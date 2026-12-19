@@ -24,7 +24,7 @@ height = energy / mass
 
 The answer was 96 meters, for a throw at 50 km/h. The formula had forgotten gravity, and the right answer is 9.8 meters. The program didn't complain, because a number divided by a number is a number.
 
-[DJUnits](https://djunits.org/manual/), made at Delft University of Technology, solves this. It has a type for every quantity, such as `Speed`, `Length` and `Energy`, and it knows that a distance divided by a time is a speed. What it doesn't have is formulas. This library adds them. The mistake from above doesn't even compile anymore:
+[DJUnits](https://djunits.org/manual/), made by Alexander Verbraeck and colleagues at Delft University of Technology, solves this. It has a type for every quantity, such as `Speed`, `Length` and `Energy`, and it knows that a distance divided by a time is a speed. What it doesn't have is formulas. This library adds them. The mistake from above doesn't even compile anymore:
 
 ```text
 error: incompatible types: SIQuantity cannot be converted to Length
@@ -173,7 +173,7 @@ After that, you use the library:
 
 [Drawing a chart](./exercises/docs/drawing_a_chart.md) explains how to show your own results in a chart.
 
-The exercises are written in Markdown. After changing one, run `exercises/docs/make-html.sh` to update the `.html` version.
+The exercises are written in Markdown. After changing one, or a page in `docs`, run `exercises/docs/make-html.sh` to update the `.html` version.
 
 ### For parents and teachers
 
@@ -187,12 +187,9 @@ There is a solution for every exercise. To make cheating a bit less easy, they a
 - **Speeds and forces have no direction**, apart from plus and minus. There are no vectors.
 - **Use Celsius or kelvin for temperatures.** In DJUnits 6.1.0, `new Temperature(..)` gives the wrong temperature for other units. For Fahrenheit, `Temperature.of(68, "degF")` works.
 
-## Sources
+## Thanks and sources
 
-- [DJUnits](https://djunits.org/manual/) for quantities, units and fundamental constants
-- [NASA](https://nssdc.gsfc.nasa.gov/planetary/factsheet/) for the Sun, the planets and the Moon
-- [OpenStax, University Physics](https://openstax.org/details/books/university-physics-volume-1) for materials and many test answers
-- [NIST](https://physics.nist.gov/cuu/Constants/) for the constants of Stefan-Boltzmann and Wien
+Stevin Physics is built on [DJUnits](https://djunits.org/manual/) by Alexander Verbraeck, Peter Knoppers and Wouter Schakel, and draws its charts with [JFreeChart](https://www.jfree.org/jfreechart/) by David Gilbert and contributors. [Thanks and sources](./docs/credits.md) has everything we use, with the licenses, and tells you where our numbers come from.
 
 ## License
 

@@ -34,7 +34,6 @@
     dl { margin: 0; }
     dt { font-weight: 600; }
     dd { margin: 0 0 .9rem; color: var(--soft); }
-    .wide { width: 100%; }
     footer { margin-top: 5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); color: var(--soft); font-size: .88rem; }
     @media (max-width: 48rem) { .hero, .two { grid-template-columns: 1fr; } .hero h1 { font-size: 2.6rem; } .hero figure { max-width: 24rem; } }
   </style>
@@ -139,7 +138,8 @@ Length height = Kinematics.highestPoint(speed, up);
 
 System.out.println(height.format(Length.Unit.m));</code></pre>
       <p>The answer is 9.8 meters. An early version of this library said 96 meters, because it forgot gravity. The program didn’t complain: to a computer, a number is a number.</p>
-      <p>Now every quantity has a type, and the same mistake doesn’t even compile. The units come from <a href="https://djunits.org/manual/">DJUnits</a>, made at Delft University of Technology.</p>
+      <p>Now every quantity has a type, and the same mistake doesn’t even compile. The units come from <a href="https://djunits.org/manual/">DJUnits</a>, made by Alexander Verbraeck and colleagues at Delft University of Technology.</p>
+      <p><a href="docs/architecture.html">See how it is built</a></p>
     </div>
     <dl>
       <dt>Mechanics</dt><dd>Braking, falling, throwing, crashing, curves and pendulums</dd>
@@ -151,16 +151,12 @@ System.out.println(height.format(Length.Unit.m));</code></pre>
     </dl>
   </div>
 
-  <h2 id="architecture">How it is built</h2>
-  <p class="text">Programs ask the question. Building blocks know how it works. DJUnits knows quantities and units. <a href="https://github.com/markhm/stevin-physics/blob/master/docs/architecture.md">Read more about the architecture</a>.</p>
-  <a href="docs/architecture.svg"><img class="wide" src="docs/architecture.svg" alt="Three layers: the exercises and examples at the top, the physics library and SimpleChart in the middle, and DJUnits as the foundation"></a>
-
   <h2 id="stevin">Who was Stevin?</h2>
   <div class="text">
     <p>Simon Stevin (1548-1620) was a scientist and engineer who was born in Bruges and worked in the Netherlands. He explained why water presses harder the deeper you go, and he made decimal numbers popular. In Delft, he dropped a heavy and a light ball of lead from a church tower, to show that they <a href="https://en.wikipedia.org/wiki/Delft_tower_experiment">fall equally fast</a>.</p>
     <p>He wrote in Dutch instead of Latin, so that everybody could read it. Physics for everybody: that is what this is about as well.</p>
   </div>
 </main>
-<footer>Made by <a href="https://github.com/markhm">Mark HM</a>. Free to use, change and share under the <a href="https://github.com/markhm/stevin-physics/blob/master/LICENSE">BSD 3-Clause license</a>.</footer>
+<footer>Made by <a href="https://github.com/markhm">Mark HM</a>, with <a href="https://djunits.org/manual/">DJUnits</a> by Alexander Verbraeck and colleagues, and <a href="https://www.jfree.org/jfreechart/">JFreeChart</a> by David Gilbert and contributors. <a href="docs/credits.html">Thanks and sources</a>.<br> Free to use, change and share under the <a href="https://github.com/markhm/stevin-physics/blob/master/LICENSE">BSD 3-Clause license</a>.</footer>
 </body>
 </html>

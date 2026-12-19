@@ -22,6 +22,8 @@ import javax.swing.*;
  * </pre>
  *
  * Points with the same name are connected to a line. A name with only one point is drawn as a dot.
+ *
+ * The real drawing is done by JFreeChart, see https://www.jfree.org/jfreechart/.
  */
 public class SimpleChart {
 
