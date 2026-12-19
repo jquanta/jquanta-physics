@@ -36,7 +36,7 @@ JetBrains, the maker of IntelliJ IDEA, asks for 8 GB of memory and 10 GB of free
 ## Step 3: open it
 
 1. In IntelliJ IDEA, click **Open**. Is there already a project on your screen? Then use the menu: **File > Open**.
-2. Choose the folder that has the file `pom.xml` in it. On Windows, that can be a folder inside a folder with the same name.
+2. Choose the whole folder `stevin-physics-master`: the one with `exercises`, `lib` and `pom.xml` in it. On Windows, that can be a folder inside a folder with the same name. Don't open only `exercises`, because it needs the library in `lib`.
 3. IntelliJ asks if you trust this project. Choose **Trust Project**. Otherwise, you can only read it.
 4. Wait. IntelliJ now downloads DJUnits and JFreeChart, which we need. At the bottom of the window, you see if it is still busy.
 
@@ -85,7 +85,7 @@ No, four times as high: 39.3 meters. And that is without the air, which would sl
 <details>
 <summary>There is no green triangle</summary>
 
-Probably, IntelliJ doesn't see that this is a Java project. Close it with **File > Close Project**, and do step 3 again. Take care that you choose the folder with `pom.xml` in it, and that you click **Trust Project**.
+Probably, IntelliJ doesn't see that this is a Java project. Close it with **File > Close Project**, and do step 3 again. Take care that you choose the whole folder, with `exercises`, `lib` and `pom.xml` in it, and that you click **Trust Project**.
 
 </details>
 
