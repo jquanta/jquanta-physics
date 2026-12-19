@@ -5,7 +5,7 @@
 
     <groupId>io.github.markhm</groupId>
     <artifactId>stevin-physics-parent</artifactId>
-    <version>0.9.0</version>
+    <version>1.0.0-SNAPSHOT</version>
     <packaging>pom</packaging>
 
     <name>Stevin Physics</name>
