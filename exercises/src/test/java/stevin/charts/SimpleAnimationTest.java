@@ -5,6 +5,7 @@ import org.djunits.quantity.Length;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 
+import java.awt.*;
 import java.awt.geom.Point2D;
 import java.awt.image.BufferedImage;
 
@@ -72,6 +73,21 @@ public class SimpleAnimationTest {
                 Assertions.assertEquals(time == other, ballIsHere, "at " + time + " s, at the place of " + other + " s");
             }
         }
+    }
+
+    @Test
+    public void testDrawsOnlyThePathThatTheBallHasGone() {
+        animation.addPoint("a", seconds(0), meters(0), meters(10));
+        animation.addPoint("a", seconds(10), meters(10), meters(0));
+        SimpleAnimation.View view = animation.new View(1000, 700);
+        BufferedImage image = new BufferedImage(1000, 700, BufferedImage.TYPE_INT_RGB);
+        animation.draw(image.createGraphics(), 1000, 700, 5);
+
+        // Between two marks, and between two lines of the grid
+        Point2D gone = view.pixel(0, animation.positionAt("a", 2.5));
+        Point2D toGo = view.pixel(0, animation.positionAt("a", 7.5));
+        Assertions.assertNotEquals(Color.WHITE.getRGB(), image.getRGB((int) gone.getX(), (int) gone.getY()));
+        Assertions.assertEquals(Color.WHITE.getRGB(), image.getRGB((int) toGo.getX(), (int) toGo.getY()));
     }
 
     @Test

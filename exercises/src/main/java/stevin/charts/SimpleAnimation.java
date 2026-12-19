@@ -8,6 +8,7 @@ import java.awt.event.WindowAdapter;
 import java.awt.event.WindowEvent;
 import java.awt.geom.Ellipse2D;
 import java.awt.geom.Line2D;
+import java.awt.geom.Path2D;
 import java.awt.geom.Point2D;
 import java.text.DecimalFormat;
 import java.text.DecimalFormatSymbols;
@@ -27,8 +28,8 @@ import javax.swing.*;
  * animation.show();
  * </pre>
  *
- * A second in your program takes a second on the screen. Every ball leaves a mark at equal moments. So if the marks are
- * further apart, the ball goes faster.
+ * A second in your program takes a second on the screen. Every ball draws a thin line, with a mark at equal moments. So if
+ * the marks are further apart, the ball goes faster.
  */
 public class SimpleAnimation {
 
@@ -173,7 +174,12 @@ public class SimpleAnimation {
         int number = 0;
         for (String name : balls.keySet()) {
             Color color = SimpleChart.COLORS[number % SimpleChart.COLORS.length];
+            g.setColor(new Color(color.getRed(), color.getGreen(), color.getBlue(), 120));
+            g.setStroke(new BasicStroke(1.5f));
+            g.draw(trail(view, number, name, seconds));
+
             g.setColor(color);
+            g.setStroke(new BasicStroke(2));
             double last = Math.min(seconds, balls.get(name).getLast().seconds);
             for (int i = 0; markStep > 0 && i * markStep <= last; i++) {
                 g.draw(circle(view.pixel(number, positionAt(name, i * markStep)), MARK_RADIUS));
@@ -193,6 +199,23 @@ public class SimpleAnimation {
             return "";
         }
         return pace > 1 ? ", " + NUMBER.format(pace) + " times as fast" : ", " + NUMBER.format(1 / pace) + " times as slow";
+    }
+
+    /** The way that a ball has gone until now. */
+    private Shape trail(View view, int number, String name, double seconds) {
+        Path2D trail = new Path2D.Double();
+        Point2D start = view.pixel(number, balls.get(name).getFirst().position());
+        trail.moveTo(start.getX(), start.getY());
+        for (Moment moment : balls.get(name)) {
+            if (moment.seconds > seconds) {
+                break;
+            }
+            Point2D place = view.pixel(number, moment.position());
+            trail.lineTo(place.getX(), place.getY());
+        }
+        Point2D now = view.pixel(number, positionAt(name, seconds));
+        trail.lineTo(now.getX(), now.getY());
+        return trail;
     }
 
     /** Below its own column, or in a list in the corner if the balls also go sideways. */

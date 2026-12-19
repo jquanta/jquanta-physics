@@ -6,7 +6,16 @@ cd "$(dirname "$0")"
 
 # A button to the homepage, above and below every page
 button=$(mktemp)
-trap 'rm -f "$button"' EXIT
+theme=$(mktemp)
+trap 'rm -f "$button" "$theme"' EXIT
+
+# Every page gets the colors that you chose on the homepage
+cat > "$theme" <<'END'
+<script>
+  // Light or dark, if you have chosen one on the homepage
+  try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+</script>
+END
 
 for md in *.md level-*/*/*.md ../../docs/*.md; do
     html="${md%.md}.html"
@@ -20,7 +29,7 @@ for md in *.md level-*/*/*.md ../../docs/*.md; do
     # Links between the exercises should lead to the .html version
     sed 's/\(([^)#]*\)\.md\([)#]\)/\1.html\2/g' "$md" |
         pandoc --from gfm --to html5 --standalone --embed-resources --resource-path "$(dirname "$md")" \
-               --include-before-body "$button" --include-after-body "$button" \
+               --include-in-header "$theme" --include-before-body "$button" --include-after-body "$button" \
                --css exercise.css --variable lang=en --metadata pagetitle="$title" --output "$html"
     echo "$html"
 done
