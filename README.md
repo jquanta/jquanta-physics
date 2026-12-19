@@ -46,7 +46,7 @@ You need Java 25 or newer, and [Maven](https://maven.apache.org/). The library i
 | Folder | What it is |
 |---|---|
 | [`lib`](./lib) | The library. It needs nothing but DJUnits |
-| [`exercises`](./exercises) | The exercises and examples, with `SimpleChart` to draw charts |
+| [`exercises`](./exercises) | The exercises and examples, with `SimpleChart` to draw charts and `SimpleAnimation` to see things move |
 
 - Run [`EverydayPhysics`](./exercises/src/main/java/stevin/exercises/examples/EverydayPhysics.java) to see what the library can do.
 - Run `mvn test` to check that everything works. A few tests are skipped: they belong to the exercises, and are for you to switch on.
@@ -214,7 +214,7 @@ No single formula gives the answer, so you design the whole program yourself.
 
 ### Good to know
 
-[Drawing a chart](./exercises/docs/drawing_a_chart.md) explains how to show your own results in a chart.
+[Drawing a chart](./exercises/docs/drawing_a_chart.md) explains how to show your own results in a chart. With [Making an animation](./exercises/docs/making_an_animation.md), you see them move.
 
 The exercises are written in Markdown. After changing one, or a page in `docs`, run `exercises/docs/make-html.sh` to update the `.html` version.
 

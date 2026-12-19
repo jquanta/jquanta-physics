@@ -218,6 +218,21 @@ At the end of the red line, the careful pilot has no fuel left, and begins to fa
 
 </details>
 
+## Step 7: watch your pilots
+
+Let your pilots land next to each other, with [`SimpleAnimation`](../../making_an_animation.md). Play it 5 times as fast. Who is the first on the ground, and who dares to fall the longest?
+
+<details>
+<summary>What the animation should look like</summary>
+
+![After 25 seconds, the careful pilot is still at almost 200 meters, and the brave one is close to the ground](moon_animation.png)
+
+The brave pilot lands after 29 seconds, the clever one after 34, and the careful one crashes after 57. The last marks of the brave pilot are still 100 meters apart, and there are only 5 seconds between them.
+
+Now play it at normal speed, and look only at the brave one. Would you stay calm?
+
+</details>
+
 ## Extra challenges
 
 - **Rocks!** When you are 10 meters above the ground, you see that you can't land there. Let your pilot hang still until you have found a better place. How many seconds do you have?

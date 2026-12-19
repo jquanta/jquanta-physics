@@ -220,6 +220,35 @@ chart.addPoint(name, distance, height);
 
 </details>
 
+## Step 7: see it fly
+
+Your second chart shows three balls that all score. But which one reaches the hoop first? The chart doesn't tell you, because there is no time in it. Guess first!
+
+Then make an animation of the same three throws, with `SimpleAnimation`. Write a method that looks like the one that draws a throw. This one also needs to keep track of the time:
+
+```java
+animation.addPoint(name, time, distance, height);
+```
+
+The hoop doesn't move, so it needs only one point, at time zero:
+
+```java
+animation.addPoint("Hoop", Duration.ZERO, HOOP_DISTANCE, HOOP_HEIGHT);
+```
+
+It goes fast. With `animation.setPace(0.5)`, you see it in slow motion. [Making an animation](../../making_an_animation.md) tells you more.
+
+<details>
+<summary>The answer</summary>
+
+![After 0.9 seconds, the ball of 35 degrees is at the hoop, and the ball of 65 degrees is still going up](throws_animation.png)
+
+The flat throw, at 35 degrees. It is there after 0.9 seconds. The throw at 50 degrees takes 1.3 seconds, and the one at 65 degrees 1.8 seconds: twice as long.
+
+A steep ball has to go all the way up first, and less of its speed goes forward. So a flat throw gives the other team less time to stop it.
+
+</details>
+
 ## Extra challenges
 
 - **Free throw:** the middle of the hoop is then only 4.2 meters away. How fast must you throw?

@@ -235,6 +235,27 @@ The lines are not straight but curved, because the ball falls faster and faster.
 
 </details>
 
+## Step 9: see it fall
+
+A chart shows the whole fall at once. With `SimpleAnimation`, you see it happen. It works just like the chart: create it, add a point in every step, and show it.
+
+```java
+animation.addPoint("Earth", time, height);
+```
+
+A second in your program takes a second on the screen. So now you see how long 6.6 seconds on the Moon really are. [Making an animation](../../making_an_animation.md) explains how it works.
+
+Every ball leaves a mark each half second. Why are the marks not equally far apart?
+
+<details>
+<summary>What the animation should look like</summary>
+
+![After 2.5 seconds, the ball on Earth has almost landed. The ball on the Moon has fallen only 5 meters](drop_animation.png)
+
+In every half second, the ball falls further than in the one before. That is what *faster and faster* looks like. On the Moon it happens too, but much more slowly.
+
+</details>
+
 ## Extra challenges
 
 - Gravity is 3.7 m/s² on Mars and 24.8 m/s² on Jupiter. Add them to your chart.
