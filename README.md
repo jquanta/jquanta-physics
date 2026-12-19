@@ -41,7 +41,7 @@ Physics for everybody: that is what this library is about as well.
 
 **New to Java?** [Getting started](./docs/getting_started.md) shows you step by step how to install everything and run your first program.
 
-You need Java 25 or newer, and [Maven](https://maven.apache.org/). The library is not published yet, so download this repository and open it in your IDE, for example IntelliJ IDEA. There are two parts:
+You need Java 25 or newer, and [Maven](https://maven.apache.org/). For the exercises, download this repository and open it in your IDE, for example IntelliJ IDEA. There are two parts:
 
 | Folder | What it is |
 |---|---|
@@ -52,13 +52,13 @@ You need Java 25 or newer, and [Maven](https://maven.apache.org/). The library i
 - Run `mvn test` to check that everything works. A few tests are skipped: they belong to the exercises, and are for you to switch on.
 - Then start with the first [exercise](#exercises).
 
-To use the library in your own program, run `mvn install` first. Then add this to your `pom.xml`:
+To use only the library, in your own program, you don't have to download anything. Add this to your `pom.xml`:
 
 ```xml
 <dependency>
     <groupId>io.github.markhm</groupId>
     <artifactId>stevin-physics</artifactId>
-    <version>0.1.0-SNAPSHOT</version>
+    <version>0.9.0</version>
 </dependency>
 ```
 
