@@ -26,7 +26,9 @@ When you let go of a ball, it doesn't fall at the same speed all the time. Gravi
 
 Speeding up like this is called *acceleration*. You write it as 9.8 m/s²: "9.8 meters per second, every second".
 
-Does a heavy ball fall faster than a light one? No! In 1971, the astronaut David Scott dropped a hammer and a feather on the Moon, and they landed at the same time. On Earth, the air slows the feather down. We leave out the air in this exercise.
+Does a heavy ball fall faster than a light one? For almost 2000 years, most people thought so. But in 1586, Simon Stevin and his friend Jan Cornets de Groot dropped two balls of lead from a church tower in Delft. One was ten times as heavy as the other, and they landed at the same time. Our library is named after him.
+
+In 1971, the astronaut David Scott did it again on the Moon, with a hammer and a feather. They landed at the same time as well. On Earth, the air slows the feather down. We leave out the air in this exercise.
 
 ## First on paper
 
