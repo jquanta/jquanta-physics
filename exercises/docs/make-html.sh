@@ -8,12 +8,12 @@ cd "$(dirname "$0")"
 button=$(mktemp)
 trap 'rm -f "$button"' EXIT
 
-for md in *.md [0-9]*/*.md ../../docs/*.md; do
+for md in *.md level-*/*/*.md ../../docs/*.md; do
     html="${md%.md}.html"
     title=$(sed -n '1s/^# //p' "$md")
     case "$md" in
         ../../docs/*) home=../index.html ;;
-        */*) home=../../../index.html ;;
+        level-*) home=../../../../index.html ;;
         *) home=../../index.html ;;
     esac
     echo "<nav><a class=\"home\" href=\"$home\">← Stevin Physics</a></nav>" > "$button"

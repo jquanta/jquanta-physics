@@ -111,8 +111,8 @@ There are two possible reasons:
 
 ## Use it in the exercises
 
-- [The race](1_the_race/the_race.md)
-- [Sink or float?](2_sink_or_float/sink_or_float.md)
-- [The big drop](3_the_big_drop/the_big_drop.md)
-- [Basketball](4_basketball/basketball.md)
-- [The impossible throw](5_the_impossible_throw/the_impossible_throw.md)
+- [The race](level-1/1_the_race/the_race.md)
+- [Sink or float?](level-1/2_sink_or_float/sink_or_float.md)
+- [The big drop](level-1/3_the_big_drop/the_big_drop.md)
+- [Basketball](level-1/4_basketball/basketball.md)
+- [The impossible throw](level-1/5_the_impossible_throw/the_impossible_throw.md)
