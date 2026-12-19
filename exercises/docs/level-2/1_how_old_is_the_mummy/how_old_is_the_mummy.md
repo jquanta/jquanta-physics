@@ -188,4 +188,4 @@ You see the number of half-lives. After 50,000 years, there is almost nothing le
 
 Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).
 
-**Next:** [Land on the Moon](../../level-3/1_land_on_the_moon/land_on_the_moon.md), the first exercise of level 3.
+**Next:** [Ice in your lemonade](../2_ice_in_your_lemonade/ice_in_your_lemonade.md).
