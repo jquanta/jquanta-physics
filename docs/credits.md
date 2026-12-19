@@ -44,6 +44,7 @@ None of this software is copied into our code, and each project keeps its own li
 - **The golf ball:** that a smooth ball has about twice as much drag comes from [Scientific American](https://www.scientificamerican.com/article/how-do-dimples-in-golf-ba/). The other numbers are rounded, and the lift is our own estimate.
 - **The journey to a star:** the [distance to Proxima Centauri](https://en.wikipedia.org/wiki/Proxima_Centauri) and the [energy that the world uses](https://ourworldindata.org/grapher/primary-energy-cons) (Our World in Data, for 2025).
 - **The clock that was too slow:** [Jean Richer](https://en.wikipedia.org/wiki/Jean_Richer) in Cayenne, with the number of 2 minutes and 28 seconds a day that Isaac Newton gives.
+- **The rescue at sea:** we made up the story. The density of jet fuel, 1.77 pounds per liter, and the plane that ran out of fuel come from the story of the [Gimli Glider](https://en.wikipedia.org/wiki/Gimli_Glider).
 - **The parachute and the Moon lander:** rounded numbers that we chose ourselves, so that the exercises work out well.
 
 ## Our name
