@@ -37,6 +37,8 @@ public class HowOldIsTheMummy {
 
         // Step 6. DJUnits has no unit for years, so we count in half-lives
         SimpleChart chart = new SimpleChart("Carbon-14 in 1 gram of carbon");
+        chart.setXAxis("Half-lives");
+        chart.setYAxis("Activity", RadioActivity.Unit.Bq);
         for (int year = 0; year <= 50_000; year += 100) {
             Duration time = years(year);
             chart.addPoint("Carbon-14", time.divide(HALF_LIFE), Decay.activityLeft(ALIVE, HALF_LIFE, time));

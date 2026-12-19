@@ -69,6 +69,8 @@ public class LiftACarByYourself {
 
         // Step 6
         SimpleChart chart = new SimpleChart("The force that lifts a car");
+        chart.setXAxis("Your side of the lever", Length.Unit.m);
+        chart.setYAxis("Force", Force.Unit.N);
         for (int dm = 10; dm <= 120; dm++) {
             Length arm = new Length(dm, Length.Unit.dm);
             chart.addPoint("With a lever", arm, Rotation.forceForTorque(torque(CAR, CAR_ARM), arm));

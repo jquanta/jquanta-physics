@@ -46,6 +46,8 @@ public class JumpWithAParachute {
 
         // Step 6
         SimpleChart chart = new SimpleChart("A jump from 1000 meters");
+        chart.setXAxis("Height", Length.Unit.m);
+        chart.setYAxis("Speed", Speed.Unit.km_h);
         for (Jumper jumper : jump(Length.ZERO, AT_ONCE)) {
             chart.addPoint("Without parachute", jumper.height(), jumper.speed());
         }

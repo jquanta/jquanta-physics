@@ -59,6 +59,8 @@ public class JourneyToAStar {
                 fastest.divide(Constants.LIGHTSPEED).si * 100, energy, energy.divide(worldPerYear).si);
 
         SimpleChart chart = new SimpleChart("How old are the twins?");
+        chart.setXAxis("Years on Earth");
+        chart.setYAxis("Age in years");
         Duration start = YEAR.scaleBy(15);
         Ship arrival = travel(PROXIMA).getLast();
         for (Ship ship : travel(PROXIMA)) {

@@ -32,6 +32,8 @@ public class IceInYourLemonade {
 
         // Step 4 and 5
         SimpleChart chart = new SimpleChart("Ice in your lemonade");
+        chart.setXAxis("Ice cubes");
+        chart.setYAxis("Temperature", Temperature.Unit.degC);
         for (int cubes = 0; cubes <= 8; cubes++) {
             Mass allCubes = CUBE.scaleBy(cubes);
             Temperature end = temperatureWith(allCubes);
