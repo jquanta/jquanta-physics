@@ -162,7 +162,7 @@ The lowest 10 degrees get only 1.0 degree, at the very edge of the window. The h
 
 - **An aquarium:** the light goes from the water through glass, with a refractive index of 1.52, and then into the air. It has an angle of 30 degrees in the water. What is its angle in the air? And if there were no glass?
 - **A lamp under water** shines up at an angle of 50 degrees. What does your program say?
-- **The edge of the window** has the colours of the rainbow. For red light, the refractive index of water is 1.331, and for violet light 1.343. How wide is the coloured edge, in degrees?
+- **The edge of the window** has the colours of the rainbow. For red light, the refractive index of water is 1.331, and for violet light 1.339. How wide is the coloured edge, in degrees?
 - **Make it general:** the light goes through *three* layers, such as air, oil and water. Does your method from step 2 still work? And the one from step 3?
 
 <details>
@@ -170,7 +170,7 @@ The lowest 10 degrees get only 1.0 degree, at the very edge of the window. The h
 
 - 41.7 degrees, with and without glass. A flat window only moves the light a bit to the side.
 - It refuses. No light gets out: all of it is reflected back into the water.
-- 0.6 degrees: the window ends at 48.7 degrees for red, and at 48.1 degrees for violet.
+- 0.4 degrees: the window ends at 48.7 degrees for red, and at 48.3 degrees for violet.
 - The method from step 2 needs only a small change: let the light go through one more layer before you look where it arrives. The method from step 3 now has to search for two points at the same time, and that is a lot harder.
 
 </details>

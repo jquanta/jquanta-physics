@@ -24,7 +24,7 @@ Look in `Fluids` and `Gases`, and read the comments well. What presses on the ba
 We forget the rubber of the balloon, which presses a little bit as well.
 
 <details>
-<summary>Is your balloon half as big at 5 meters, or infinitely big at the surface?</summary>
+<summary>Is your balloon 10 liters at 5 meters, or infinitely big at the surface?</summary>
 
 Then you forgot the air. The air presses on the sea, and the sea passes that on. So the whole pressure is that of the water *plus* 1 atmosphere.
 
