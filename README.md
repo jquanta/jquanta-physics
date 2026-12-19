@@ -1,6 +1,6 @@
 # Stevin Physics
 
-**Physics in Java, with units.** A small library of formulas that know their units, and exercises to discover physics and Java with it.
+**Learn and play with physics, in Java.** Seven exercises to discover physics and programming, and a library of formulas that know a speed from a distance.
 
 ```java
 Speed speed = new Speed(50, Speed.Unit.km_h);
