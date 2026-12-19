@@ -52,8 +52,9 @@
     .tabs button[aria-selected="true"] { color: var(--accent); background: var(--bg); border-color: var(--accent) var(--line) var(--bg); }
     .tabs button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
     @media (max-width: 40rem) { .tabs button { flex: 1; padding: .4rem .25rem .5rem; } .tabs span { display: block; margin: 0; } }
-    .diagram { display: block; max-width: 50rem; margin: 1.5rem 0; }
-    .diagram img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 10px; }
+    details { border: 1px solid var(--line); border-radius: 10px; padding: .9rem 1.25rem; margin-top: 1.5rem; scroll-margin-top: 1.5rem; }
+    summary { font-weight: 600; color: var(--accent); cursor: pointer; }
+    summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
     dl { margin: 0; }
     dt { font-weight: 600; }
     dd { margin: 0 0 .9rem; color: var(--soft); }
@@ -254,7 +255,6 @@ System.out.println(height.format(Length.Unit.m));</code></pre>
 
   <h2 id="architecture">The architecture</h2>
   <p class="text">There are three layers. Your program asks a question, the library knows the formulas, and DJUnits knows what a speed is. A layer never uses the ones above it.</p>
-  <a class="diagram" href="docs/architecture.html"><img src="docs/architecture.svg" alt="Programs at the top, the physics library and SimpleChart in the middle, and DJUnits as the foundation" loading="lazy"></a>
   <p class="text"><a href="docs/architecture.html">Read more about the architecture</a>: how the layers work together, how Java checks the physics, and how to add your own formula.</p>
 
   <h2 id="stevin">Who was Stevin?</h2>
@@ -262,7 +262,8 @@ System.out.println(height.format(Length.Unit.m));</code></pre>
     <p>Simon Stevin (1548-1620) was a scientist and engineer who was born in Bruges and worked in the Netherlands. He explained why water presses harder the deeper you go, and he made decimal numbers popular. In Delft, he dropped a heavy and a light ball of lead from a church tower, to show that they <a href="https://en.wikipedia.org/wiki/Delft_tower_experiment">fall equally fast</a>.</p>
     <p>He wrote in Dutch instead of Latin, so that everybody could read it. Physics for everybody: that is what this is about as well.</p>
 
-    <h3 id="wreath">His wreath of balls</h3>
+    <details id="wreath">
+    <summary>His wreath of balls</summary>
     <p>The picture at the top of this page is Stevin’s most famous idea. He called it the <em>clootcrans</em>, old Dutch for “wreath of balls”. In English, it is also known as the <em>Epitaph of Stevinus</em>. It is a <em>thought experiment</em>: you don’t build it, you only think about it.</p>
     <ol>
       <li>Hang a chain with 14 equal balls over two slopes. One slope is twice as long as the other, so it holds four balls, and the short one holds two. Nothing rubs or slows the chain down.</li>
@@ -273,6 +274,7 @@ System.out.println(height.format(Length.Unit.m));</code></pre>
     </ol>
     <p>That is the law of the slope: if a slope is twice as long but just as high, you need only half the force to hold something on it. That is why a road up a mountain makes so many bends. And Stevin found it without measuring anything.</p>
     <p>In our library, <code>Dynamics.slopeForce</code> calculates how hard something is pulled down a slope.</p>
+    </details>
   </div>
 </main>
 <footer>Made by <a href="https://github.com/markhm">Mark HM</a>, with <a href="https://djunits.org/manual/">DJUnits</a> by Alexander Verbraeck and colleagues, and <a href="https://www.jfree.org/jfreechart/">JFreeChart</a> by David Gilbert and contributors. <a href="docs/credits.html">Thanks and sources</a>.<br> Free to use, change and share under the <a href="https://github.com/markhm/stevin-physics/blob/master/LICENSE">BSD 3-Clause license</a>.</footer>
@@ -314,6 +316,11 @@ System.out.println(height.format(Length.Unit.m));</code></pre>
   show(tabs[0]);
   showFromAddress();
   addEventListener('hashchange', showFromAddress);
+
+  // A link to the wreath of balls also unfolds it
+  const wreath = document.getElementById('wreath');
+  wreath.open = location.hash === '#wreath';
+  document.querySelectorAll('a[href="#wreath"]').forEach(link => link.addEventListener('click', () => wreath.open = true));
 </script>
 </body>
 </html>
