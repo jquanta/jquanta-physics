@@ -24,7 +24,7 @@
     .theme:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
     .theme[hidden] { display: none; }
     .name { position: relative; width: fit-content; }
-    .stamp { position: absolute; bottom: calc(100% + .1rem); right: -5.5rem; transform: rotate(12deg); white-space: nowrap; padding: .3rem .8rem; border: 2px solid var(--accent); border-radius: 8px; outline: 1px solid var(--accent); outline-offset: 2px; color: var(--accent); text-align: center; text-decoration: none; font-size: .68rem; line-height: 1.35; }
+    .stamp { position: absolute; bottom: calc(100% - .5rem); right: -5.5rem; transform: rotate(12deg); white-space: nowrap; padding: .3rem .8rem; border: 2px solid var(--accent); border-radius: 8px; outline: 1px solid var(--accent); outline-offset: 2px; color: var(--accent); text-align: center; text-decoration: none; font-size: .68rem; line-height: 1.35; }
     .stamp strong { display: block; font-size: .82rem; letter-spacing: .08em; text-transform: uppercase; }
     .stamp:hover { background: var(--box); }
     .stamp:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
@@ -69,8 +69,8 @@
     dd { margin: 0 0 .9rem; color: var(--soft); }
     footer { margin-top: 5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); color: var(--soft); font-size: .88rem; }
     @media (max-width: 56rem) { .hero h1 { font-size: 2.6rem; } }
-    @media (max-width: 30rem) { .stamp { right: -1.2rem; bottom: calc(100% + .5rem); } }
-    @media (max-width: 22rem) { .hero h1 { font-size: 2.3rem; } .stamp { right: 0; } }
+    @media (max-width: 30rem) { .stamp { right: -1.2rem; bottom: calc(100% + .3rem); } }
+    @media (max-width: 22rem) { .hero h1 { font-size: 2.3rem; } .stamp { right: 0; bottom: calc(100% + .5rem); } }
     @media (max-width: 48rem) { body { padding-top: 9rem; } .hero, .two { grid-template-columns: 1fr; } .hero figure { max-width: 24rem; } }
   </style>
   <script>
