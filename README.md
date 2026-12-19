@@ -158,18 +158,22 @@ This chart comes from [`AirMatters`](./exercises/src/main/java/stevin/exercises/
 
 From easy to difficult. In the first one, only the calculations are missing. In the last one, you start with an empty file. The `.html` version looks best in your browser.
 
+### Level 1: from about 13 years old
+
+You need to know what a speed is, and a little bit of Java, or somebody who can help you start. The age is only a hint: if you are curious, just try.
+
 In the first four, you find the formulas yourself:
 
-1. [The race](./exercises/docs/1_the_race/the_race.md) - How much of a head start do you need to beat Usain Bolt? About speed, variables and methods.
-2. [Sink or float?](./exercises/docs/2_sink_or_float/sink_or_float.md) - Does a bowling ball float? About density, `if`/`else`, lists and loops.
-3. [The big drop](./exercises/docs/3_the_big_drop/the_big_drop.md) - How long does a ball fall from the Rundetaarn, and on the Moon? About gravity, simulation and your own test.
-4. [Basketball](./exercises/docs/4_basketball/basketball.md) - How fast must you throw to score, and at which angle? A big one, so you can also keep it for later.
+1. [The race](./exercises/docs/level-1/1_the_race/the_race.md) - How much of a head start do you need to beat Usain Bolt? About speed, variables and methods.
+2. [Sink or float?](./exercises/docs/level-1/2_sink_or_float/sink_or_float.md) - Does a bowling ball float? About density, `if`/`else`, lists and loops.
+3. [The big drop](./exercises/docs/level-1/3_the_big_drop/the_big_drop.md) - How long does a ball fall from the Rundetaarn, and on the Moon? About gravity, simulation and your own test.
+4. [Basketball](./exercises/docs/level-1/4_basketball/basketball.md) - How fast must you throw to score, and at which angle? A big one, so you can also keep it for later.
 
 After that, you use the library:
 
-5. [The impossible throw](./exercises/docs/5_the_impossible_throw/the_impossible_throw.md) - A program says that your ball gets 96 meters high. Can you find the mistake? About energy, types and bugs.
-6. [Mystery metal](./exercises/docs/6_mystery_metal/mystery_metal.md) - Which metal is this, and is the crown of the king made of gold? About density, and searching for the best answer.
-7. [Jump over a car](./exercises/docs/7_jump_over_a_car/jump_over_a_car.md) - On which planet can you do it? About energy and gravity, with an empty file.
+5. [The impossible throw](./exercises/docs/level-1/5_the_impossible_throw/the_impossible_throw.md) - A program says that your ball gets 96 meters high. Can you find the mistake? About energy, types and bugs.
+6. [Mystery metal](./exercises/docs/level-1/6_mystery_metal/mystery_metal.md) - Which metal is this, and is the crown of the king made of gold? About density, and searching for the best answer.
+7. [Jump over a car](./exercises/docs/level-1/7_jump_over_a_car/jump_over_a_car.md) - On which planet can you do it? About energy and gravity, with an empty file.
 
 [Drawing a chart](./exercises/docs/drawing_a_chart.md) explains how to show your own results in a chart.
 
@@ -177,7 +181,7 @@ The exercises are written in Markdown. After changing one, or a page in `docs`, 
 
 ### For parents and teachers
 
-There is a solution for every exercise. To make cheating a bit less easy, they are not in this download, but on a separate branch: [`solutions`](https://github.com/markhm/stevin-physics/tree/solutions/exercises/src/main/java/stevin/exercises/solutions).
+There is a solution for every exercise. To make cheating a bit less easy, they are not in this download, but on a separate branch: [`solutions`](https://github.com/markhm/stevin-physics/tree/solutions/exercises/src/main/java/stevin/exercises/level1).
 
 ## What it cannot do
 
