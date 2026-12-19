@@ -48,6 +48,8 @@ You can calculate with them, and DJUnits works out what the answer is:
 
 ## Before you start
 
+Is Java not on your computer yet? Then do [Getting started](../../../../docs/getting_started.md) first.
+
 1. Open `exercises/src/main/java/stevin/exercises/level1/TheRace.java` in IntelliJ.
 2. Click the green triangle next to `main` to run it.
 

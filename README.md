@@ -39,6 +39,8 @@ Physics for everybody: that is what this library is about as well.
 
 ## Getting started
 
+**New to Java?** [Getting started](./docs/getting_started.md) shows you step by step how to install everything and run your first program.
+
 You need Java 25 or newer, and [Maven](https://maven.apache.org/). The library is not published yet, so download this repository and open it in your IDE, for example IntelliJ IDEA. There are two parts:
 
 | Folder | What it is |
@@ -48,7 +50,7 @@ You need Java 25 or newer, and [Maven](https://maven.apache.org/). The library i
 
 - Run [`EverydayPhysics`](./exercises/src/main/java/stevin/exercises/examples/EverydayPhysics.java) to see what the library can do.
 - Run `mvn test` to check that everything works. A few tests are skipped: they belong to the exercises, and are for you to switch on.
-- New to Java? Start with the first [exercise](#exercises).
+- Then start with the first [exercise](#exercises).
 
 To use the library in your own program, run `mvn install` first. Then add this to your `pom.xml`:
 
