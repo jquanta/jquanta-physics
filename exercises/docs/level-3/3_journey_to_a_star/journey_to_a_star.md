@@ -139,12 +139,12 @@ But on Earth, 26,000 years have passed. Nobody that you know is still there to h
 
 Say that your ship has a mass of 100 tonnes. That is not much, for a home for 7 years. How much energy does it have at its highest speed, on the way to Proxima Centauri? `Relativity.kineticEnergy` knows the right formula.
 
-Compare it with all the energy that the whole world uses in one year: about 580 × 10¹⁸ joule.
+Compare it with all the energy that the whole world uses in one year: about 600 × 10¹⁸ joule.
 
 <details>
 <summary>The answer</summary>
 
-About 2 × 10²² joule. That is as much as the whole world uses in 34 years.
+About 2 × 10²² joule. That is as much as the whole world uses in 33 years.
 
 And that is only to speed up once. You also have to brake, and fly back. The fuel is not included either, and the fuel has to come along too. That is why nobody has gone yet.
 

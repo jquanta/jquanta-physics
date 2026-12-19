@@ -28,7 +28,7 @@ public class SimpleChartTest {
         SimpleChart chart = new SimpleChart("test");
         chart.addPoint("a", Dimensionless.ONE, ONE_SECOND);
 
-        Assertions.assertEquals("Number", chart.createChart().getXYPlot().getDomainAxis().getLabel());
+        Assertions.assertEquals(SimpleChart.LABEL_WITHOUT_UNIT, chart.createChart().getXYPlot().getDomainAxis().getLabel());
     }
 
     @Test
