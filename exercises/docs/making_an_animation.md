@@ -67,7 +67,7 @@ There are two ways to do it. Choose one of them for the whole animation:
 
 **A second is a second.** If your ball falls for 2.66 seconds, you see it fall for 2.66 seconds.
 
-**The marks show the speed.** Every ball leaves a mark at equal moments. At the top of the window, you see how often. Are the marks far apart? Then the ball goes fast. Do they get closer together? Then it slows down.
+**The marks show the speed.** Every ball draws a thin line, so you can see where it has been. On that line, it leaves a mark at equal moments. At the top of the window, you see how often. Are the marks far apart? Then the ball goes fast. Do they get closer together? Then it slows down.
 
 **The shape is real.** A meter to the side is as long as a meter up. So you see a throw as if you stand next to it.
 
