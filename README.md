@@ -220,6 +220,8 @@ The exercises are written in Markdown. After changing one, or a page in `docs`, 
 
 ### For parents and teachers
 
+[For teachers](./docs/for_teachers.md) helps you to choose an exercise, prepare it and discuss it.
+
 There is a solution for every exercise. To make cheating a bit less easy, they are not in this download, but on a separate branch: [`solutions`](https://github.com/markhm/stevin-physics/tree/solutions/exercises/src/main/java/stevin/exercises).
 
 ## What it cannot do
