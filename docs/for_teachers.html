@@ -102,7 +102,8 @@ it.</strong></p>
 and for programming lessons that need a real question. If you help
 somebody at home, this page is for you as well.</p>
 <p><strong>On this page:</strong> <a href="#where-to-start">Where to
-start</a> · <a href="#choose-an-exercise">Choose an exercise</a> · <a href="#do-it-for-real">Do it for real</a> · <a href="#questions-to-discuss">Questions to discuss</a> · <a href="#the-computers">The computers</a> · <a href="#answers-and-solutions">Answers and solutions</a> · <a href="#use-and-change-it">Use and change it</a></p>
+start</a> · <a href="#why-java-checks-the-units">Why Java checks the
+units</a> · <a href="#choose-an-exercise">Choose an exercise</a> · <a href="#do-it-for-real">Do it for real</a> · <a href="#questions-to-discuss">Questions to discuss</a> · <a href="#the-computers">The computers</a> · <a href="#answers-and-solutions">Answers and solutions</a> · <a href="#use-and-change-it">Use and change it</a></p>
 <h2 id="where-to-start">Where to start</h2>
 <ul>
 <li><strong>They are new to Java:</strong> begin with <a href="../exercises/docs/level-1/1_the_race/the_race.html">The race</a>,
@@ -118,6 +119,19 @@ fits your lesson.</li>
 Hints and answers are folded, so students decide for themselves when
 they need one. Let them write down a guess before they calculate
 anything. A wrong guess makes the answer much more interesting.</p>
+<h2 id="why-java-checks-the-units">Why Java checks the units</h2>
+<p>In these exercises, a speed is not just a number. Every quantity has
+its own type, such as <code>Length</code>, <code>Duration</code> and
+<code>Speed</code>. Programmers call that <em>strongly typed</em>.
+Students who multiply a distance by a time, and call the answer a speed,
+get an error right away:</p>
+<pre class="text"><code>error: incompatible types: SIQuantity cannot be converted to Speed</code></pre>
+<p>That is the same check as working out the units on paper, but nobody
+can skip it. It doesn&#39;t find everything: if you forget the ½ in ½ × m ×
+v², the unit is still right, and the answer is not. So it is still worth
+asking whether an answer makes sense.</p>
+<p>The types come from <a href="https://djunits.org/manual/">DJUnits</a>, by Alexander Verbraeck
+and colleagues at Delft University of Technology.</p>
 <h2 id="choose-an-exercise">Choose an exercise</h2>
 <p>The ages are a hint, not a rule. <em>Maths</em> is what students need
 besides adding, subtracting, multiplying and dividing. Short on time?
