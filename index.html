@@ -43,6 +43,15 @@
     .cards p { margin: 0 0 .25rem; line-height: 1.45; }
     .two { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 3rem; }
     .chart { width: 100%; margin: 1rem 0; border: 1px solid var(--line); }
+    .tabs { display: flex; gap: .25rem; margin: 1.25rem 0 1.75rem; border-bottom: 1px solid var(--line); }
+    .level { scroll-margin-top: 9rem; }
+    .tabs[hidden], .level[hidden] { display: none; }
+    .tabs button { font: inherit; font-weight: 600; color: var(--soft); background: none; border: 1px solid transparent; border-top-width: 3px; border-radius: 8px 8px 0 0; padding: .5rem 1.25rem .6rem; margin-bottom: -1px; cursor: pointer; }
+    .tabs span { font-weight: 400; font-size: .85rem; margin-left: .3rem; }
+    .tabs button:hover { color: var(--accent); }
+    .tabs button[aria-selected="true"] { color: var(--accent); background: var(--bg); border-color: var(--accent) var(--line) var(--bg); }
+    .tabs button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+    @media (max-width: 40rem) { .tabs button { flex: 1; padding: .4rem .25rem .5rem; } .tabs span { display: block; margin: 0; } }
     dl { margin: 0; }
     dt { font-weight: 600; }
     dd { margin: 0 0 .9rem; color: var(--soft); }
@@ -78,9 +87,16 @@
     <p>It is made for learning, from about 13 years old, and for the parents and teachers who help.</p>
   </div>
 
-  <h2 id="exercises">Seven exercises</h2>
-  <p class="text"><strong>Level 1, from about 13 years old.</strong> You need to know what a speed is, and a little bit of Java, or somebody who can help you start. The age is only a hint: if you are curious, just try.</p>
-  <p class="text">The exercises start with a program that is almost finished, and end with an empty file. In the first four, you find the formulas yourself.</p>
+  <h2 id="exercises">The exercises</h2>
+  <div class="tabs" role="tablist" aria-label="Levels" hidden>
+    <button role="tab" id="tab-1" aria-controls="level-1">Level 1 <span>age 13+</span></button>
+    <button role="tab" id="tab-2" aria-controls="level-2">Level 2 <span>age 15+</span></button>
+    <button role="tab" id="tab-3" aria-controls="level-3">Level 3 <span>age 17+</span></button>
+  </div>
+
+  <section class="level" id="level-1" role="tabpanel" aria-labelledby="tab-1">
+  <p class="text"><strong>Level 1.</strong> You need to know what a speed is, and a little bit of Java, or somebody who can help you start. The age is only a hint: if you are curious, just try.</p>
+  <p class="text">These seven exercises start with a program that is almost finished, and end with an empty file. In the first four, you find the formulas yourself.</p>
   <ol class="cards">
     <li>
       <a href="exercises/docs/level-1/1_the_race/the_race.html">
@@ -142,6 +158,28 @@
       <p class="about">About energy and gravity, from an empty file</p>
     </li>
   </ol>
+  </section>
+
+  <section class="level" id="level-2" role="tabpanel" aria-labelledby="tab-2">
+  <p class="text"><strong>Level 2.</strong> You combine several formulas from the library, and you get fewer hints.</p>
+  <p class="text">These exercises are not ready yet. This is what we are thinking of:</p>
+  <ul class="text">
+    <li><strong>How old is the mummy?</strong> Radioactivity tells you.</li>
+    <li><strong>Ice in your lemonade.</strong> How many ice cubes make it cold enough?</li>
+    <li><strong>Jump with a parachute.</strong> How big must it be to land safely?</li>
+    <li><strong>Lift a car by yourself.</strong> How long must the lever be?</li>
+  </ul>
+  </section>
+
+  <section class="level" id="level-3" role="tabpanel" aria-labelledby="tab-3">
+  <p class="text"><strong>Level 3.</strong> No single formula gives the answer. You design the whole program yourself.</p>
+  <p class="text">These exercises are not ready yet. This is what we are thinking of:</p>
+  <ul class="text">
+    <li><strong>Land on the Moon.</strong> Can you do it without crashing, and without running out of fuel?</li>
+    <li><strong>The perfect golf shot.</strong> With air, 45 degrees is not the best angle anymore.</li>
+    <li><strong>Journey to a star.</strong> How old are you when you return, and how old is your twin?</li>
+  </ul>
+  </section>
 
   <h2 id="chart">Draw your own chart</h2>
   <div class="two">
@@ -214,5 +252,44 @@ System.out.println(height.format(Length.Unit.m));</code></pre>
   </div>
 </main>
 <footer>Made by <a href="https://github.com/markhm">Mark HM</a>, with <a href="https://djunits.org/manual/">DJUnits</a> by Alexander Verbraeck and colleagues, and <a href="https://www.jfree.org/jfreechart/">JFreeChart</a> by David Gilbert and contributors. <a href="docs/credits.html">Thanks and sources</a>.<br> Free to use, change and share under the <a href="https://github.com/markhm/stevin-physics/blob/master/LICENSE">BSD 3-Clause license</a>.</footer>
+<script>
+  // Shows one level at a time. Without JavaScript, all levels are simply below each other
+  const tabs = [...document.querySelectorAll('[role=tab]')];
+
+  function show(tab) {
+    for (const other of tabs) {
+      const chosen = other === tab;
+      other.setAttribute('aria-selected', chosen);
+      other.tabIndex = chosen ? 0 : -1;
+      document.getElementById(other.getAttribute('aria-controls')).hidden = !chosen;
+    }
+  }
+
+  // A link to #level-2 opens that tab
+  function showFromAddress() {
+    const tab = tabs.find(t => '#' + t.getAttribute('aria-controls') === location.hash);
+    if (tab) {
+      show(tab);
+      document.querySelector(location.hash).scrollIntoView();
+    }
+  }
+
+  tabs.forEach((tab, i) => {
+    tab.addEventListener('click', () => show(tab));
+    tab.addEventListener('keydown', event => {
+      const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
+      if (step) {
+        const next = tabs[(i + step + tabs.length) % tabs.length];
+        show(next);
+        next.focus();
+      }
+    });
+  });
+
+  document.querySelector('.tabs').hidden = false;
+  show(tabs[0]);
+  showFromAddress();
+  addEventListener('hashchange', showFromAddress);
+</script>
 </body>
 </html>
