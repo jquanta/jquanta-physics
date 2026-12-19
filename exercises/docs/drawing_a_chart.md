@@ -116,3 +116,4 @@ There are two possible reasons:
 - [The big drop](level-1/3_the_big_drop/the_big_drop.md)
 - [Basketball](level-1/4_basketball/basketball.md)
 - [The impossible throw](level-1/5_the_impossible_throw/the_impossible_throw.md)
+- [How old is the mummy?](level-2/1_how_old_is_the_mummy/how_old_is_the_mummy.md)

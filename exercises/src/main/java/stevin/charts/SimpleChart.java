@@ -1,5 +1,6 @@
 package stevin.charts;
 
+import org.djunits.quantity.Dimensionless;
 import org.djunits.quantity.def.Quantity;
 import org.jfree.chart.ChartFactory;
 import org.jfree.chart.ChartPanel;
@@ -95,6 +96,9 @@ public class SimpleChart {
      * For example "Length (m)". The chart always uses the standard (SI) unit, so km and m end up in the right place.
      */
     private static String label(Quantity<?> quantity) {
+        if (quantity instanceof Dimensionless) {
+            return "Number";
+        }
         return quantity.getClass().getSimpleName() + " (" + quantity.siUnit().getDisplayAbbreviation() + ")";
     }
 

@@ -1,6 +1,6 @@
 # Stevin Physics
 
-**Learn and play with physics, in Java.** Seven exercises to discover physics and programming, and a library of formulas that know a speed from a distance.
+**Learn and play with physics, in Java.** Exercises to discover physics and programming, and a library of formulas that know a speed from a distance.
 
 ```java
 Speed speed = new Speed(50, Speed.Unit.km_h);
@@ -175,13 +175,21 @@ After that, you use the library:
 6. [Mystery metal](./exercises/docs/level-1/6_mystery_metal/mystery_metal.md) - Which metal is this, and is the crown of the king made of gold? About density, and searching for the best answer.
 7. [Jump over a car](./exercises/docs/level-1/7_jump_over_a_car/jump_over_a_car.md) - On which planet can you do it? About energy and gravity, with an empty file.
 
+### Level 2: from about 15 years old
+
+You know your way around in Java. You combine several formulas, write your own tests, and get fewer hints. There will be more of these.
+
+1. [How old is the mummy?](./exercises/docs/level-2/1_how_old_is_the_mummy/how_old_is_the_mummy.md) - Which mummies are real, and how sure can you be? About radioactivity and measuring.
+
+### Good to know
+
 [Drawing a chart](./exercises/docs/drawing_a_chart.md) explains how to show your own results in a chart.
 
 The exercises are written in Markdown. After changing one, or a page in `docs`, run `exercises/docs/make-html.sh` to update the `.html` version.
 
 ### For parents and teachers
 
-There is a solution for every exercise. To make cheating a bit less easy, they are not in this download, but on a separate branch: [`solutions`](https://github.com/markhm/stevin-physics/tree/solutions/exercises/src/main/java/stevin/exercises/level1).
+There is a solution for every exercise. To make cheating a bit less easy, they are not in this download, but on a separate branch: [`solutions`](https://github.com/markhm/stevin-physics/tree/solutions/exercises/src/main/java/stevin/exercises).
 
 ## What it cannot do
 
