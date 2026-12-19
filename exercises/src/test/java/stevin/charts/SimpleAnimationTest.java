@@ -83,6 +83,24 @@ public class SimpleAnimationTest {
     }
 
     @Test
+    public void testPace() {
+        animation.addPoint("a", seconds(0), meters(100));
+        animation.addPoint("a", seconds(30), meters(0));
+        long twoSeconds = 2_000_000_000L;
+
+        Assertions.assertEquals(2, animation.secondsAfter(twoSeconds), 1e-9);
+        animation.setPace(10);
+        Assertions.assertEquals(20, animation.secondsAfter(twoSeconds), 1e-9);
+        Assertions.assertEquals(30, animation.secondsAfter(2 * twoSeconds), 1e-9, "it stops at the end");
+        animation.setPace(0.1);
+        Assertions.assertEquals(0.2, animation.secondsAfter(twoSeconds), 1e-9);
+
+        for (double wrong : new double[] {0, -1, Double.NaN}) {
+            Assertions.assertThrows(IllegalArgumentException.class, () -> animation.setPace(wrong));
+        }
+    }
+
+    @Test
     public void testNiceSteps() {
         Assertions.assertEquals(0.5, SimpleAnimation.niceStep(6.6, 15), 1e-9);
         Assertions.assertEquals(5, SimpleAnimation.niceStep(34.8, 8), 1e-9);

@@ -37,6 +37,7 @@ public class SimpleAnimation {
     private static final int MARK_RADIUS = 4;
     private static final int MOST_MARKS = 15;
     private static final int MOST_LINES = 8;
+    private static final int PIXELS_PER_LINE = 25;
     private static final int MILLISECONDS_PER_PICTURE = 16;
     private static final Color GROUND = new Color(0x5E9C5A);
     private static final DecimalFormat NUMBER =
@@ -45,6 +46,7 @@ public class SimpleAnimation {
     private final String title;
     private final Map<String, List<Moment>> balls = new LinkedHashMap<>();
     private boolean sideways;
+    private double pace = 1;
 
     public SimpleAnimation(String title) {
         this.title = title;
@@ -79,6 +81,16 @@ public class SimpleAnimation {
                     + " s. Does another ball have the same name?");
         }
         moments.add(moment);
+    }
+
+    /**
+     * Plays the animation faster or slower than in reality: 10 is ten times as fast, and 0.1 is ten times as slow.
+     */
+    public void setPace(double pace) {
+        if (!(pace > 0)) {
+            throw new IllegalArgumentException("The pace must be more than 0, and not " + NUMBER.format(pace) + ".");
+        }
+        this.pace = pace;
     }
 
     /**
@@ -117,6 +129,11 @@ public class SimpleAnimation {
         return balls.values().stream().mapToDouble(moments -> moments.getLast().seconds).max().orElse(0);
     }
 
+    /** Which moment of the animation to show, if it has been playing for so many nanoseconds. */
+    double secondsAfter(long nanoseconds) {
+        return Math.min(end(), nanoseconds / 1e9 * pace);
+    }
+
     /** Where a ball is at this time, in meters. Between two points, it goes in a straight line from one to the other. */
     Point2D positionAt(String ballName, double seconds) {
         List<Moment> moments = balls.get(ballName);
@@ -149,7 +166,7 @@ public class SimpleAnimation {
         g.drawString(String.format(Locale.ENGLISH, "%.2f s", seconds), MARGIN, 36);
         g.setFont(g.getFont().deriveFont(Font.PLAIN, 14f));
         if (markStep > 0) {
-            g.drawString("A mark every " + NUMBER.format(markStep) + " s", MARGIN + 110, 35);
+            g.drawString("A mark every " + NUMBER.format(markStep) + " s" + describePace(), MARGIN + 110, 35);
         }
 
         int number = 0;
@@ -166,6 +183,13 @@ public class SimpleAnimation {
         }
     }
 
+    private String describePace() {
+        if (pace == 1) {
+            return "";
+        }
+        return pace > 1 ? ", " + NUMBER.format(pace) + " times as fast" : ", " + NUMBER.format(1 / pace) + " times as slow";
+    }
+
     /** Below its own column, or in a list in the corner if the balls also go sideways. */
     private void drawName(Graphics2D g, View view, int number, String name) {
         g.setFont(g.getFont().deriveFont(Font.BOLD, 16f));
@@ -180,7 +204,8 @@ public class SimpleAnimation {
     /** A line with a number for every few meters, and a green one for the ground. */
     private void drawLines(Graphics2D g, View view) {
         g.setFont(g.getFont().deriveFont(Font.PLAIN, 13f));
-        double step = niceStep(view.top - view.bottom, MOST_LINES);
+        int lines = Math.clamp(Math.round((view.y(view.bottom) - view.y(view.top)) / PIXELS_PER_LINE), 1, MOST_LINES);
+        double step = niceStep(view.top - view.bottom, lines);
         for (long i = Math.round(Math.ceil(view.bottom / step)); i * step <= view.top; i++) {
             double y = view.y(i * step);
             g.setColor(i == 0 ? GROUND : new Color(0xE4E4E4));
@@ -284,7 +309,7 @@ public class SimpleAnimation {
         }
 
         private void next() {
-            seconds = Math.min(end(), (System.nanoTime() - start) / 1e9);
+            seconds = secondsAfter(System.nanoTime() - start);
             if (seconds == end()) {
                 timer.stop();
             }
