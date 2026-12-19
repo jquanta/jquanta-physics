@@ -2,6 +2,7 @@ package stevin.charts;
 
 import org.djunits.quantity.Dimensionless;
 import org.djunits.quantity.def.Quantity;
+import org.djunits.unit.UnitInterface;
 import org.jfree.chart.ChartFactory;
 import org.jfree.chart.ChartPanel;
 import org.jfree.chart.JFreeChart;
@@ -37,8 +38,8 @@ public class SimpleChart {
 
     private final String title;
     private final XYSeriesCollection lines = new XYSeriesCollection();
-    private String xLabel;
-    private String yLabel;
+    private final Axis xAxis = new Axis("x");
+    private final Axis yAxis = new Axis("y");
 
     public SimpleChart(String title) {
         this.title = title;
@@ -48,18 +49,47 @@ public class SimpleChart {
      * Adds a point to the line with this name. The first time you use a name, a new line is created.
      */
     public void addPoint(String lineName, Quantity<?> x, Quantity<?> y) {
-        if (xLabel == null) {
-            xLabel = label(x);
-            yLabel = label(y);
+        xAxis.check(x);
+        yAxis.check(y);
+        if (xAxis.first == null) {
+            xAxis.first = x;
+            yAxis.first = y;
         }
-        checkSameQuantity("x", xLabel, label(x));
-        checkSameQuantity("y", yLabel, label(y));
 
         if (lines.getSeriesIndex(lineName) < 0) {
             // false: keep the points in the order in which they are added
             lines.addSeries(new XYSeries(lineName, false));
         }
         lines.getSeries(lineName).add(x.si, y.si);
+    }
+
+    /**
+     * Chooses the name and the unit of the horizontal axis, for example "Time" and Duration.Unit.min. You don't have to: without
+     * this, the chart uses the standard (SI) unit.
+     */
+    public void setXAxis(String name, UnitInterface<?> unit) {
+        xAxis.set(name, unit);
+    }
+
+    /**
+     * Chooses only the name of the horizontal axis. This is also what you need for plain numbers, such as "Ice cubes".
+     */
+    public void setXAxis(String name) {
+        xAxis.set(name, null);
+    }
+
+    /**
+     * Chooses the name and the unit of the vertical axis, for example "Speed" and Speed.Unit.km_h.
+     */
+    public void setYAxis(String name, UnitInterface<?> unit) {
+        yAxis.set(name, unit);
+    }
+
+    /**
+     * Chooses only the name of the vertical axis.
+     */
+    public void setYAxis(String name) {
+        yAxis.set(name, null);
     }
 
     /**
@@ -77,7 +107,7 @@ public class SimpleChart {
     }
 
     JFreeChart createChart() {
-        JFreeChart chart = ChartFactory.createXYLineChart(title, xLabel, yLabel, lines);
+        JFreeChart chart = ChartFactory.createXYLineChart(title, xAxis.label(), yAxis.label(), inChosenUnits());
         XYLineAndShapeRenderer renderer = new XYLineAndShapeRenderer(true, false);
 
         for (int i = 0; i < lines.getSeriesCount(); i++) {
@@ -94,20 +124,80 @@ public class SimpleChart {
         return chart;
     }
 
-    /**
-     * For example "Length (m)". The chart always uses the standard (SI) unit, so km and m end up in the right place.
-     */
-    private static String label(Quantity<?> quantity) {
-        if (quantity instanceof Dimensionless) {
-            return LABEL_WITHOUT_UNIT;
+    /** The points are kept in standard units. Here they are converted to the units of the axes. */
+    private XYSeriesCollection inChosenUnits() {
+        XYSeriesCollection converted = new XYSeriesCollection();
+        for (int i = 0; i < lines.getSeriesCount(); i++) {
+            XYSeries line = new XYSeries(lines.getSeriesKey(i), false);
+            for (int j = 0; j < lines.getItemCount(i); j++) {
+                line.add(xAxis.value(lines.getXValue(i, j)), yAxis.value(lines.getYValue(i, j)));
+            }
+            converted.addSeries(line);
         }
-        return quantity.getClass().getSimpleName() + " (" + quantity.siUnit().getDisplayAbbreviation() + ")";
+        return converted;
     }
 
-    private static void checkSameQuantity(String axis, String expected, String actual) {
-        if (!expected.equals(actual)) {
-            throw new IllegalArgumentException("The " + axis + "-axis of this chart shows " + expected
-                    + ", so you cannot add " + actual + " to it.");
+    /** One of the two axes: what it shows, and in which unit. */
+    private static class Axis {
+
+        private final String letter;
+        private Quantity<?> first;
+        private String name;
+        private UnitInterface<?> unit;
+
+        Axis(String letter) {
+            this.letter = letter;
+        }
+
+        void set(String name, UnitInterface<?> unit) {
+            checkUnit(first, unit);
+            this.name = name;
+            this.unit = unit;
+        }
+
+        void check(Quantity<?> quantity) {
+            if (first != null && !describe(first).equals(describe(quantity))) {
+                throw new IllegalArgumentException("The " + letter + "-axis of this chart shows " + describe(first)
+                        + ", so you cannot add " + describe(quantity) + " to it.");
+            }
+            checkUnit(quantity, unit);
+        }
+
+        private void checkUnit(Quantity<?> quantity, UnitInterface<?> unit) {
+            if (quantity != null && unit != null && !quantity.siUnit().equals(unit.siUnit())) {
+                throw new IllegalArgumentException("The " + letter + "-axis of this chart shows " + describe(quantity)
+                        + ", so its unit cannot be " + unit.getDisplayAbbreviation() + ".");
+            }
+        }
+
+        /** The value in the unit of this axis. */
+        double value(double si) {
+            return unit == null ? si : unit.fromBaseValue(si);
+        }
+
+        /** For example "Length (m)", or the name and the unit that you chose. */
+        String label() {
+            if (first == null) {
+                return name;
+            }
+            if (name == null) {
+                return describe(first);
+            }
+            if (first instanceof Dimensionless) {
+                return name;
+            }
+            return name + " (" + (unit == null ? standardUnit(first) : unit.getDisplayAbbreviation()) + ")";
+        }
+
+        private static String describe(Quantity<?> quantity) {
+            if (quantity instanceof Dimensionless) {
+                return LABEL_WITHOUT_UNIT;
+            }
+            return quantity.getClass().getSimpleName() + " (" + standardUnit(quantity) + ")";
+        }
+
+        private static String standardUnit(Quantity<?> quantity) {
+            return quantity.getDisplayUnit().getBaseUnit().getDisplayAbbreviation();
         }
     }
 }

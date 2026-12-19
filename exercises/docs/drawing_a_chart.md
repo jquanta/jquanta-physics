@@ -73,7 +73,7 @@ Every point needs three things:
 
 ## Good to know
 
-**The chart uses standard units.** You can add minutes and kilometers, but the chart shows seconds and meters. That is why the flat tire, after 6 minutes and 1.5 km, is at 360 and 1500. Volumes are in cubic meters, so 8 liters is at 0.008.
+**The chart uses standard units.** You can add minutes and kilometers, but the chart shows seconds and meters. That is why the flat tire, after 6 minutes and 1.5 km, is at 360 and 1500. Would you rather see minutes and kilometers? Then [choose your own units](#choosing-names-and-units).
 
 **You can't mix quantities.** If the first point has a distance for its height, all the others need one too. If you add a speed there, the program stops and tells you why:
 
@@ -82,6 +82,23 @@ The y-axis of this chart shows Length (m), so you cannot add Speed (m/s) to it.
 ```
 
 Would you like to draw the speed as well? Make a second chart for it.
+
+## Choosing names and units
+
+You don't have to, but you can choose what it says along the sides of your chart, and in which unit:
+
+```java
+chart.setXAxis("Time", Duration.Unit.min);
+chart.setYAxis("Distance", Length.Unit.km);
+```
+
+The *x-axis* goes from left to right, and the *y-axis* goes up. The chart converts all your points by itself. It doesn't matter if you do this before or after adding them, as long as you do it before `chart.show()`.
+
+Does your chart show plain numbers, such as a number of ice cubes? Those have no unit, so you only give a name:
+
+```java
+chart.setXAxis("Ice cubes");
+```
 
 ## It doesn't work!
 

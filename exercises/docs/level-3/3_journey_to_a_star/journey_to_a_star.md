@@ -109,7 +109,7 @@ For this journey, there is also a formula, so you can test your program. The tim
 
 ## Step 4: the twins
 
-You were both 15 when you left. You fly to Proxima Centauri, turn around at once, and fly back in the same way. How old are you both when you meet again? Draw it as well, with [`SimpleChart`](../../drawing_a_chart.md): both ages during the years on Earth.
+You were both 15 when you left. You fly to Proxima Centauri, turn around at once, and fly back in the same way. How old are you both when you meet again? Draw it as well, with [`SimpleChart`](../../drawing_a_chart.md): both ages during the years on Earth. The chart has no years either, so divide by a year, and [write next to it](../../drawing_a_chart.md#choosing-names-and-units) what the numbers are.
 
 <details>
 <summary>The answer</summary>

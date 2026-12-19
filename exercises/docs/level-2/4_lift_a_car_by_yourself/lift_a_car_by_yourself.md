@@ -125,7 +125,7 @@ Draw how much force you need for a lever between 1 and 12 meters, with [`SimpleC
 
 ![A line that goes down quickly at first and then more slowly, and crosses the line of your weight](lever_chart.png)
 
-They cross at 7.2 meters: your answer of step 2. The chart says kgm/s2. That is the same as a newton.
+They cross at 7.2 meters: your answer of step 2.
 
 </details>
 
