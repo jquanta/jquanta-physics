@@ -18,12 +18,13 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="exercises/docs/exercise.css">
   <style>
-    body { max-width: 62rem; padding-top: 7.5rem; position: relative; }
+    body { max-width: 62rem; padding-top: 4rem; position: relative; }
     .theme { position: absolute; top: 1rem; right: 1.25rem; font: inherit; font-size: .88rem; font-weight: 600; color: var(--accent); background: var(--box); border: 1px solid var(--line); border-radius: 8px; padding: .3rem .8rem; cursor: pointer; }
     .theme:hover { border-color: var(--accent); }
     .theme:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
     .theme[hidden] { display: none; }
-    .stamp { position: absolute; top: 4.1rem; right: 1.25rem; transform: rotate(4deg); padding: .3rem .8rem; border: 2px solid var(--accent); border-radius: 8px; outline: 1px solid var(--accent); outline-offset: 2px; color: var(--accent); text-align: center; text-decoration: none; font-size: .78rem; line-height: 1.35; }
+    .name { position: relative; width: fit-content; }
+    .stamp { position: absolute; bottom: calc(100% + .5rem); right: 0; transform: rotate(4deg); white-space: nowrap; padding: .3rem .8rem; border: 2px solid var(--accent); border-radius: 8px; outline: 1px solid var(--accent); outline-offset: 2px; color: var(--accent); text-align: center; text-decoration: none; font-size: .78rem; line-height: 1.35; }
     .stamp strong { display: block; font-size: .95rem; letter-spacing: .08em; text-transform: uppercase; }
     .stamp:hover { background: var(--box); }
     .stamp:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
@@ -67,8 +68,9 @@
     dt { font-weight: 600; }
     dd { margin: 0 0 .9rem; color: var(--soft); }
     footer { margin-top: 5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); color: var(--soft); font-size: .88rem; }
-    @media (max-width: 22rem) { .stamp, .stamp strong { font-size: .7rem; } }
-    @media (max-width: 48rem) { .stamp { top: 1rem; right: auto; left: 1.25rem; transform: rotate(-3deg); } body { padding-top: 6rem; } .hero, .two { grid-template-columns: 1fr; } .hero h1 { font-size: 2.6rem; } .hero figure { max-width: 24rem; } }
+    @media (max-width: 56rem) { .hero h1 { font-size: 2.6rem; } }
+    @media (max-width: 22rem) { .hero h1 { font-size: 2.3rem; } }
+    @media (max-width: 48rem) { body { padding-top: 8.5rem; } .hero, .two { grid-template-columns: 1fr; } .hero figure { max-width: 24rem; } }
   </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -77,11 +79,13 @@
 </head>
 <body>
 <button class="theme" type="button" hidden></button>
-<a class="stamp" href="#types"><strong>Strongly typed</strong> built on DJUnits</a>
 <main>
   <div class="hero">
     <div>
-      <h1>Stevin Physics</h1>
+      <div class="name">
+        <h1>Stevin Physics</h1>
+        <a class="stamp" href="#types"><strong>Strongly typed</strong> built on DJUnits</a>
+      </div>
       <p class="lead"><strong>Learn and play with physics, in Java.</strong> Exercises to discover physics and programming, and a library of formulas that know a speed from a distance.</p>
       <p class="go"><a class="main" href="exercises/docs/level-1/1_the_race/the_race.html">Start with exercise 1</a> <a href="https://github.com/markhm/stevin-physics">See the code on GitHub</a></p>
     </div>
