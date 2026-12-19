@@ -54,7 +54,7 @@ public class JourneyToAStar {
         // Step 6
         Speed fastest = fastest(travel(PROXIMA));
         Energy energy = Relativity.kineticEnergy(SHIP, fastest);
-        Energy worldPerYear = new Energy(580e18, Energy.Unit.J);
+        Energy worldPerYear = new Energy(600e18, Energy.Unit.J);
         System.out.printf("At %.1f%% of the speed of light, the ship has %s, or %.0f years of energy for the world%n",
                 fastest.divide(Constants.LIGHTSPEED).si * 100, energy, energy.divide(worldPerYear).si);
 

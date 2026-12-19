@@ -57,7 +57,7 @@ public class JourneyToAStarTest {
     @Test
     public void testEnergy() {
         Energy energy = Relativity.kineticEnergy(new Mass(100_000, Mass.Unit.kg), fastest(travel(PROXIMA)));
-        Assertions.assertEquals(34, energy.si / 580e18, 0.5);
+        Assertions.assertEquals(33, energy.si / 600e18, 0.5);
     }
 
     @Test
