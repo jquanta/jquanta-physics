@@ -239,6 +239,22 @@ animation.addPoint("Hoop", Duration.ZERO, HOOP_DISTANCE, HOOP_HEIGHT);
 It goes fast. With `animation.setPace(0.5)`, you see it in slow motion. [Making an animation](../../making_an_animation.md) tells you more.
 
 <details>
+<summary>Hint</summary>
+
+```java
+public static void animate(String name, Speed speed, Angle angle,
+                           SimpleAnimation animation) {
+```
+
+Copy what is inside `draw`. Above the loop, add a variable for the time, which starts at `Duration.ZERO`. In every step, add the point first, and then let the time go on:
+
+```java
+time = time.add(STEP);
+```
+
+</details>
+
+<details>
 <summary>The answer</summary>
 
 ![After 0.9 seconds, the ball of 35 degrees is at the hoop, and the ball of 65 degrees is still going up](throws_animation.png)
