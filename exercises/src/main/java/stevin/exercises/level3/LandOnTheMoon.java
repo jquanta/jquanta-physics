@@ -1,6 +1,7 @@
 package stevin.exercises.level3;
 
 import org.djunits.quantity.*;
+import stevin.charts.SimpleAnimation;
 import stevin.charts.SimpleChart;
 import stevin.physics.mechanics.Dynamics;
 import stevin.physics.space.SolarSystem;
@@ -81,6 +82,14 @@ public class LandOnTheMoon {
         addLine(chart, "Clever", fly(LandOnTheMoon::clever));
         addLine(chart, "Brave", fly(brave(latest)));
         chart.show();
+
+        // Step 7
+        SimpleAnimation animation = new SimpleAnimation("Three ways to land on the Moon");
+        fly(LandOnTheMoon::careful).forEach(lander -> animation.addPoint("Careful", lander.time(), lander.height()));
+        fly(LandOnTheMoon::clever).forEach(lander -> animation.addPoint("Clever", lander.time(), lander.height()));
+        fly(brave(latest)).forEach(lander -> animation.addPoint("Brave", lander.time(), lander.height()));
+        animation.setPace(5);
+        animation.show();
 
         // Step 3. Start the program with the word "play" to fly yourself
         if (args.length > 0 && args[0].equals("play")) {

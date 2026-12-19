@@ -1,6 +1,7 @@
 package stevin.exercises.level1;
 
 import org.djunits.quantity.*;
+import stevin.charts.SimpleAnimation;
 import stevin.charts.SimpleChart;
 
 /**
@@ -23,6 +24,7 @@ public class Basketball {
 
         drawDifferentSpeeds(new Angle(50, Angle.Unit.deg));
         drawDifferentAngles();
+        animateDifferentAngles();
     }
 
     private static void drawDifferentSpeeds(Angle angle) {
@@ -42,6 +44,17 @@ public class Basketball {
         }
         chart.addPoint("Hoop", HOOP_DISTANCE, HOOP_HEIGHT);
         chart.show();
+    }
+
+    private static void animateDifferentAngles() {
+        SimpleAnimation animation = new SimpleAnimation("Which ball is the first?");
+        for (int degrees = 35; degrees <= 65; degrees += 15) {
+            Angle angle = new Angle(degrees, Angle.Unit.deg);
+            animate(degrees + " degrees", scoringSpeed(angle), angle, animation);
+        }
+        animation.addPoint("Hoop", Duration.ZERO, HOOP_DISTANCE, HOOP_HEIGHT);
+        animation.setPace(0.5);
+        animation.show();
     }
 
     /**
@@ -84,6 +97,25 @@ public class Basketball {
 
         while (height.gt0()) {
             chart.addPoint(name, distance, height);
+            distance = distance.add(forward.multiply(STEP));
+            up = up.subtract(GRAVITY.multiply(STEP));
+            height = height.add(up.multiply(STEP));
+        }
+    }
+
+    /**
+     * The same loop as in draw, but an animation also needs to know the time.
+     */
+    public static void animate(String name, Speed speed, Angle angle, SimpleAnimation animation) {
+        Speed forward = speed.scaleBy(Math.cos(angle.si));
+        Speed up = speed.scaleBy(Math.sin(angle.si));
+        Duration time = Duration.ZERO;
+        Length distance = Length.ZERO;
+        Length height = START_HEIGHT;
+
+        while (height.gt0()) {
+            animation.addPoint(name, time, distance, height);
+            time = time.add(STEP);
             distance = distance.add(forward.multiply(STEP));
             up = up.subtract(GRAVITY.multiply(STEP));
             height = height.add(up.multiply(STEP));

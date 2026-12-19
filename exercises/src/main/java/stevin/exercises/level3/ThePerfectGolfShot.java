@@ -1,6 +1,7 @@
 package stevin.exercises.level3;
 
 import org.djunits.quantity.*;
+import stevin.charts.SimpleAnimation;
 import stevin.charts.SimpleChart;
 import stevin.physics.PhysicalConstants;
 import stevin.physics.matter.Fluids;
@@ -26,7 +27,7 @@ public class ThePerfectGolfShot {
     private static final Duration STEP = new Duration(0.01, Duration.Unit.s);
 
     /** Where the ball is at one moment, and how fast it goes. */
-    record Moment(Length distance, Length height, Speed forward, Speed up) {
+    record Moment(Duration time, Length distance, Length height, Speed forward, Speed up) {
     }
 
     public static void main(String[] args) {
@@ -56,12 +57,22 @@ public class ThePerfectGolfShot {
         fly(HARD, 24, SPIN, NO_WIND)
                 .forEach(moment -> chart.addPoint("Dimples and spin, 24 degrees", moment.distance(), moment.height()));
         chart.show();
+
+        // Step 8
+        SimpleAnimation animation = new SimpleAnimation("The best angle for every ball");
+        Flight.simulate(SMOOTH, HARD, degrees(36), Length.ZERO)
+                .forEach(moment -> animation.addPoint("Smooth", moment.time(), moment.distance(), moment.height()));
+        Flight.simulate(DIMPLED, HARD, degrees(38), Length.ZERO)
+                .forEach(moment -> animation.addPoint("Dimples", moment.time(), moment.distance(), moment.height()));
+        fly(HARD, 24, SPIN, NO_WIND)
+                .forEach(moment -> animation.addPoint("Dimples and spin", moment.time(), moment.distance(), moment.height()));
+        animation.show();
     }
 
     /** Follows the ball until it lands. The spin pushes it up, at a right angle to the direction in which it flies. */
     static List<Moment> fly(Speed speed, double angle, double lift, Speed wind) {
         List<Moment> flight = new ArrayList<>();
-        Moment now = new Moment(Length.ZERO, Length.ZERO,
+        Moment now = new Moment(Duration.ZERO, Length.ZERO, Length.ZERO,
                 Kinematics.horizontalSpeed(speed, degrees(angle)), Kinematics.verticalSpeed(speed, degrees(angle)));
         flight.add(now);
 
@@ -90,6 +101,7 @@ public class ThePerfectGolfShot {
 
         // The average of the old and the new speed is more precise than only one of them
         return new Moment(
+                now.time().add(STEP),
                 now.distance().add(now.forward().add(newForward).scaleBy(0.5).multiply(STEP)),
                 now.height().add(now.up().add(newUp).scaleBy(0.5).multiply(STEP)),
                 newForward, newUp);

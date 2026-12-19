@@ -1,6 +1,7 @@
 package stevin.exercises.level2;
 
 import org.djunits.quantity.*;
+import stevin.charts.SimpleAnimation;
 import stevin.charts.SimpleChart;
 import stevin.physics.PhysicalConstants;
 import stevin.physics.matter.Fluids;
@@ -58,6 +59,14 @@ public class JumpWithAParachute {
             chart.addPoint("Open as late as possible", jumper.height(), jumper.speed());
         }
         chart.show();
+
+        // Step 7
+        SimpleAnimation animation = new SimpleAnimation("A jump from 1000 meters");
+        jump(Length.ZERO, AT_ONCE).forEach(jumper -> animation.addPoint("Without parachute", jumper.time(), jumper.height()));
+        jump(middle, SLOWLY).forEach(jumper -> animation.addPoint("Open at 500 m", jumper.time(), jumper.height()));
+        jump(lowest, SLOWLY).forEach(jumper -> animation.addPoint("As late as possible", jumper.time(), jumper.height()));
+        animation.setPace(10);
+        animation.show();
     }
 
     /** Tries parachutes that are 10 cm larger each time, until the landing is safe. */

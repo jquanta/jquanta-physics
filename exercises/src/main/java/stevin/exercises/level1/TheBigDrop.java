@@ -1,6 +1,7 @@
 package stevin.exercises.level1;
 
 import org.djunits.quantity.*;
+import stevin.charts.SimpleAnimation;
 import stevin.charts.SimpleChart;
 
 /**
@@ -15,12 +16,14 @@ public class TheBigDrop {
 
     public static void main(String[] args) {
         SimpleChart chart = new SimpleChart("The big drop");
-        drop("Earth", EARTH, chart);
-        drop("Moon", MOON, chart);
+        SimpleAnimation animation = new SimpleAnimation("The big drop");
+        drop("Earth", EARTH, chart, animation);
+        drop("Moon", MOON, chart, animation);
         chart.show();
+        animation.show();
     }
 
-    private static void drop(String name, Acceleration gravity, SimpleChart chart) {
+    private static void drop(String name, Acceleration gravity, SimpleChart chart, SimpleAnimation animation) {
         Duration time = fallTime(TOWER, gravity);
         Speed landingSpeed = gravity.multiply(time);
         System.out.println(name + ": lands after " + time + " at " + landingSpeed.format(Speed.Unit.km_h));
@@ -32,6 +35,7 @@ public class TheBigDrop {
 
         while (height.gt0()) {
             chart.addPoint(name, now, height);
+            animation.addPoint(name, now, height);
             now = now.add(STEP);
             speed = speed.add(gravity.multiply(STEP));
             height = height.subtract(speed.multiply(STEP));
