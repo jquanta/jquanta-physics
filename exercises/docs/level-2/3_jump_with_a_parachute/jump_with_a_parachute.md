@@ -128,12 +128,12 @@ If you open it 10 meters lower, you land at 8 m/s, or 29 km/h. Real skydivers op
 
 ## Step 6: draw it
 
-Draw your speed at every height, with [`SimpleChart`](../../drawing_a_chart.md): without a parachute, opened at 500 meters, and opened as late as possible.
+Draw your speed at every height, with [`SimpleChart`](../../drawing_a_chart.md): without a parachute, opened at 500 meters, and opened as late as possible. [Choose km/h](../../drawing_a_chart.md#choosing-names-and-units) for the speed: that is easier to imagine.
 
 <details>
 <summary>What the chart should look like</summary>
 
-![Three lines. The speed goes up to 50 meters per second, and drops to 5 when the parachute opens](parachute_chart.png)
+![Three lines. The speed goes up to 182 km/h, and drops to 18 when the parachute opens](parachute_chart.png)
 
 Read it from the right to the left, because you start at 1000 meters. The lines go down very steeply when the parachute opens.
 

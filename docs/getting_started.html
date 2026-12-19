@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.14" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Getting started</title>
+  <style>
+
+span.smallcaps{font-variant: small-caps;}
+em, em em em, em em em em em {
+font-style: italic;
+}
+em em, em em em em {
+font-style: normal;
+}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+@media print {
+html {
+color-scheme: light only;
+}
+html, body, pre, code {
+background-color: transparent;
+}
+body, a, a:visited, blockquote {
+color: black;
+}
+pre, code {
+padding: 0;
+}
+p, h2, h3 {
+orphans: 3;
+widows: 3;
+}
+h2, h3, h4 {
+page-break-after: avoid;
+}
+} </style>
+  <style type="text/css">:root { --bg: #fbfaf7; --text: #24292f; --soft: #57606a; --line: #d9d6cf; --box: #ffffff; --accent: #b8431f; --code: #f3f1ea; }
+@media (prefers-color-scheme: dark) {
+:root { --bg: #1b1d21; --text: #e4e6ea; --soft: #a5adb8; --line: #3b4048; --box: #24272c; --accent: #ff9a6b; --code: #2b2f36; }
+}
+* { box-sizing: border-box; }
+html { font-size: 18px; background: var(--bg); color: var(--text); }
+body { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 5rem; font-family: system-ui, "Segoe UI", Helvetica, Arial, sans-serif; line-height: 1.6; overflow-wrap: break-word; }
+header { display: none; }
+.home { display: inline-block; padding: .35rem .9rem; border: 1px solid var(--line); border-radius: 8px; background: var(--box); font-weight: 600; text-decoration: none; }
+.home:hover { border-color: var(--accent); }
+nav:first-of-type { margin-bottom: 1.75rem; }
+nav:last-of-type { margin-top: 3rem; }
+h1 { font-size: 2.4rem; line-height: 1.15; margin: 0 0 1rem; }
+h2 { font-size: 1.45rem; line-height: 1.25; margin: 2.75rem 0 .75rem; }
+a { color: var(--accent); }
+img { display: block; max-width: 100%; height: auto; margin: 1.5rem 0; border-radius: 10px; }
+table { border-collapse: collapse; margin: 1.25rem 0; width: 100%; display: table; }
+th, td { text-align: left; padding: .5rem .75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--soft); font-weight: 600; }
+code, pre { font-family: ui-monospace, "Cascadia Code", Consolas, Menlo, monospace; font-size: .88em; }
+:not(pre) > code { background: var(--code); padding: .12em .35em; border-radius: 4px; }
+pre { background: var(--code); padding: 1rem; border-radius: 8px; overflow-x: auto; line-height: 1.5; }
+pre code { font-size: .95em; }
+li { margin: .3rem 0; }
+details { background: var(--box); border: 1px solid var(--line); border-radius: 8px; margin: 1rem 0; padding: 0 1rem; }
+details[open] { padding-bottom: .5rem; }
+summary { cursor: pointer; padding: .7rem 0; font-weight: 600; color: var(--accent); }
+summary:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+code span.fu, code span.va, code span.ot, code span.op, code span.cn, code span.pp, code span.ex { color: var(--text); }
+code span.kw, code span.cf { color: #a3327c; font-weight: 600; }
+code span.dt, code span.bu, code span.im { color: #1f5fa8; }
+code span.st, code span.ch { color: #2f7a36; }
+code span.dv, code span.fl { color: #a85a00; }
+code span.co, code span.at { color: #6b7280; }
+@media (prefers-color-scheme: dark) {
+code span.kw, code span.cf { color: #f08cc8; }
+code span.dt, code span.bu, code span.im { color: #82b7f5; }
+code span.st, code span.ch { color: #8fd396; }
+code span.dv, code span.fl { color: #f0b36b; }
+code span.co, code span.at { color: #9aa3af; }
+}
+@media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } }
+</style>
+</head>
+<body>
+<nav><a class="home" href="../index.html">← Stevin Physics</a></nav>
+<h1 id="getting-started">Getting started</h1>
+<p><strong>You have a computer, but no Java yet. After this page, your
+first program runs.</strong></p>
+<p>Most of the time you are waiting for downloads. You do this only
+once. Are you not allowed to install programs on your computer? Then ask
+somebody who is.</p>
+<h2 id="step-1-install-intellij-idea">Step 1: install IntelliJ IDEA</h2>
+<p>IntelliJ IDEA is the program in which you write and run Java. It is
+free, and works on Windows, Mac and Linux.</p>
+<ol type="1">
+<li>Go to the <a href="https://www.jetbrains.com/idea/download/">download page of
+IntelliJ IDEA</a> and download it.</li>
+<li>Install it and start it.</li>
+</ol>
+<p>It may offer you a trial of <em>Ultimate</em>. You don&#39;t need that:
+everything on this website works with the free part.</p>
+<details>
+<summary>On a Mac: Apple Silicon or Intel?</summary>
+
+<p>Click the apple in the top left corner of your screen, and then
+<strong>About This Mac</strong>. Look at the chip or processor. Does it
+say Apple? Then you need Apple Silicon. Does it say Intel? Then you need
+Intel.</p>
+</details>
+
+<details>
+<summary>Is your computer good enough?</summary>
+
+<p>JetBrains, the maker of IntelliJ IDEA, asks for 8 GB of memory and 10
+GB of free disk space. It doesn&#39;t work on a tablet, a phone or a
+Chromebook without Linux.</p>
+</details>
+
+<h2 id="step-2-download-stevin-physics">Step 2: download Stevin
+Physics</h2>
+<ol type="1">
+<li><a href="https://github.com/markhm/stevin-physics/archive/refs/heads/master.zip">Download
+everything</a>. You get one file:
+<code>stevin-physics-master.zip</code>.</li>
+<li>Unzip it. On Windows, click it with the right mouse button and
+choose <strong>Extract All</strong>. On a Mac, double-click it.</li>
+<li>Put the folder in a place where you can find it again, such as your
+documents.</li>
+</ol>
+<h2 id="step-3-open-it">Step 3: open it</h2>
+<ol type="1">
+<li>In IntelliJ IDEA, click <strong>Open</strong>. Is there already a
+project on your screen? Then use the menu: <strong>File &gt;
+Open</strong>.</li>
+<li>Choose the whole folder <code>stevin-physics-master</code>: the one
+with <code>exercises</code>, <code>lib</code> and <code>pom.xml</code>
+in it. On Windows, that can be a folder inside a folder with the same
+name. Don&#39;t open only <code>exercises</code>, because it needs the
+library in <code>lib</code>.</li>
+<li>IntelliJ asks if you trust this project. Choose <strong>Trust
+Project</strong>. Otherwise, you can only read it.</li>
+<li>Wait. IntelliJ now downloads DJUnits and JFreeChart, which we need.
+At the bottom of the window, you see if it is still busy.</li>
+</ol>
+<h2 id="step-4-get-java">Step 4: get Java</h2>
+<p>You need Java 25 or newer. IntelliJ can download it for you.</p>
+<ol type="1">
+<li>Go to <strong>File &gt; Project Structure</strong>, and click
+<strong>Project</strong> on the left.</li>
+<li>Look at <strong>SDK</strong>. Does it say 25 or higher? Then you are
+finished with this step.</li>
+<li>Otherwise, open that list and choose <strong>Download
+JDK</strong>.</li>
+<li>Choose version 25. There are several vendors, and all of them are
+fine. If you can&#39;t choose, take Eclipse Temurin.</li>
+<li>Click <strong>Download</strong>, and then <strong>OK</strong>.</li>
+</ol>
+<p><em>JDK</em> means Java Development Kit: everything you need to make
+Java programs.</p>
+<h2 id="step-5-run-your-first-program">Step 5: run your first
+program</h2>
+<ol type="1">
+<li>Press the <strong>Shift</strong> key twice, quickly. A search box
+opens, in which you can find any file.</li>
+<li>Type <code>EverydayPhysics</code> and press Enter.</li>
+<li>Click the green triangle next to <code>main</code>, and choose
+<strong>Run</strong>.</li>
+</ol>
+<p>The first time takes a bit longer. Then you see this at the
+bottom:</p>
+<pre><code>A ball that you throw up at 50 km/h reaches 9.84 m
+At the bottom of the pool, the water presses on your ears with 0.294 bar
+A skydiver falls no faster than about 182 km/h
+Boiling water for tea takes 0.093 kWh, and at least 2.43 min
+In summer, the Eiffel Tower is 10.8 cm taller
+Thunder after 3 seconds: the lightning was 1.03 km away</code></pre>
+<p>A window with a chart opens as well. It shows how far a car drives
+before it stops. Close it when you have seen it.</p>
+<p>It works! Now change something. Throw the ball at 100 km/h instead of
+50, and run it again. Does it go twice as high?</p>
+<details>
+<summary>The answer</summary>
+
+<p>No, four times as high: 39.3 meters. And that is without the air,
+which would slow it down a lot.</p>
+</details>
+
+<h2 id="it-doesnt-work">It doesn&#39;t work</h2>
+<details>
+<summary>There is no green triangle</summary>
+
+<p>Probably, IntelliJ doesn&#39;t see that this is a Java project. Close it
+with <strong>File &gt; Close Project</strong>, and do step 3 again. Take
+care that you choose the whole folder, with <code>exercises</code>,
+<code>lib</code> and <code>pom.xml</code> in it, and that you click
+<strong>Trust Project</strong>.</p>
+</details>
+
+<details>
+<summary>It says: release version 25 not supported</summary>
+
+<p>Your Java is too old. Do step 4 again.</p>
+</details>
+
+<details>
+<summary>Many words are red, such as Length and Speed</summary>
+
+<p>DJUnits is not there yet. Check that you are online, and that
+IntelliJ is not busy anymore. Then click with the right mouse button on
+<code>pom.xml</code>, the one in the main folder, and choose
+<strong>Maven &gt; Reload Project</strong> or <strong>Sync
+Project</strong>.</p>
+</details>
+
+<details>
+<summary>Something else</summary>
+
+<p>Read the first red line carefully. It often tells you what is wrong,
+and in which line of the program. Still stuck? <a href="https://github.com/markhm/stevin-physics/issues">Ask us on
+GitHub</a>, and copy that red line into your question. You need a GitHub
+account for that, so you can also ask a parent or teacher to do it.</p>
+</details>
+
+<p><strong>Next:</strong> <a href="../exercises/docs/level-1/1_the_race/the_race.html">The race</a>,
+the first exercise.</p>
+<nav><a class="home" href="../index.html">← Stevin Physics</a></nav>
+</body>
+</html>

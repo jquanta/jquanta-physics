@@ -158,7 +158,7 @@ So a formula can be right, and still give the wrong answer, if what you put into
 
 Draw how the activity of 1 gram of carbon goes down in 50,000 years, with [`SimpleChart`](../../drawing_a_chart.md). Add the three mummies as dots.
 
-There is one problem: the chart shows time in seconds, and 50,000 years is a lot of seconds. Find something better to put on that side. What do you get if you divide the time by the half-life?
+There is one problem: the chart shows time in seconds, and 50,000 years is a lot of seconds. Find something better to put on that side. What do you get if you divide the time by the half-life? With `chart.setXAxis("...")`, you can write next to it what it is.
 
 <details>
 <summary>What the chart should look like</summary>

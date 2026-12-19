@@ -251,14 +251,28 @@ new name, it starts a new line.</li>
 <h2 id="good-to-know">Good to know</h2>
 <p><strong>The chart uses standard units.</strong> You can add minutes
 and kilometers, but the chart shows seconds and meters. That is why the
-flat tire, after 6 minutes and 1.5 km, is at 360 and 1500. Volumes are
-in cubic meters, so 8 liters is at 0.008.</p>
+flat tire, after 6 minutes and 1.5 km, is at 360 and 1500. Would you
+rather see minutes and kilometers? Then <a href="#choosing-names-and-units">choose your own units</a>.</p>
 <p><strong>You can&#39;t mix quantities.</strong> If the first point has a
 distance for its height, all the others need one too. If you add a speed
 there, the program stops and tells you why:</p>
 <pre><code>The y-axis of this chart shows Length (m), so you cannot add Speed (m/s) to it.</code></pre>
 <p>Would you like to draw the speed as well? Make a second chart for
 it.</p>
+<h2 id="choosing-names-and-units">Choosing names and units</h2>
+<p>You don&#39;t have to, but you can choose what it says along the sides of
+your chart, and in which unit:</p>
+<div class="sourceCode" id="cb4"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>chart<span class="op">.</span><span class="fu">setXAxis</span><span class="op">(</span><span class="st">&quot;Time&quot;</span><span class="op">,</span> <span class="bu">Duration</span><span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">min</span><span class="op">);</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>chart<span class="op">.</span><span class="fu">setYAxis</span><span class="op">(</span><span class="st">&quot;Distance&quot;</span><span class="op">,</span> Length<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">km</span><span class="op">);</span></span></code></pre></div>
+<p>The <em>x-axis</em> goes from left to right, and the <em>y-axis</em>
+goes up. The chart converts all your points by itself. It doesn&#39;t matter
+if you do this before or after adding them, as long as you do it before
+<code>chart.show()</code>.</p>
+<p>Does your chart show plain numbers, such as a number of ice cubes?
+Those have no unit, so you only give a name:</p>
+<div class="sourceCode" id="cb5"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>chart<span class="op">.</span><span class="fu">setXAxis</span><span class="op">(</span><span class="st">&quot;Ice cubes&quot;</span><span class="op">);</span></span></code></pre></div>
+<p>If the unit doesn&#39;t fit, the program stops and tells you why. You
+can&#39;t show a distance in km/h, for example.</p>
 <h2 id="it-doesnt-work">It doesn&#39;t work!</h2>
 <details>
 <summary>No window opens</summary>
@@ -303,6 +317,8 @@ your lemonade</a></li>
 with a parachute</a></li>
 <li><a href="level-2/4_lift_a_car_by_yourself/lift_a_car_by_yourself.html">Lift
 a car by yourself</a></li>
+<li><a href="level-2/5_measure_gravity_with_a_string/measure_gravity_with_a_string.html">Measure
+gravity with a string</a></li>
 <li><a href="level-3/1_land_on_the_moon/land_on_the_moon.html">Land on
 the Moon</a></li>
 <li><a href="level-3/2_the_perfect_golf_shot/the_perfect_golf_shot.html">The

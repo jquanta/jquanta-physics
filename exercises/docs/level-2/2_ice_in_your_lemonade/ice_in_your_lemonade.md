@@ -142,12 +142,19 @@ Draw the temperature for 0 to 8 cubes, with [`SimpleChart`](../../drawing_a_char
 
 A chart can't show a `Temperature`, because 0 is not really zero there. But it can show a `TemperatureDifference`: how many degrees it is warmer than 0 °C. For the number of cubes, use `Dimensionless.ONE.scaleBy(cubes)`.
 
+You can also choose what it says along the sides:
+
+```java
+chart.setXAxis("Ice cubes");
+chart.setYAxis("Temperature", Temperature.Unit.degC);
+```
+
 <details>
 <summary>What the chart should look like</summary>
 
 ![A line that goes down from 25 degrees, and stays at 0 degrees from 4 cubes on](lemonade_chart.png)
 
-The chart says K, for kelvin. A difference of 1 kelvin is the same as a difference of 1 degree Celsius.
+Without `setYAxis`, the chart says K, for kelvin. The line stays the same, because a difference of 1 kelvin is the same as a difference of 1 degree Celsius.
 
 </details>
 

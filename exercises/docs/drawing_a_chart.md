@@ -73,7 +73,7 @@ Every point needs three things:
 
 ## Good to know
 
-**The chart uses standard units.** You can add minutes and kilometers, but the chart shows seconds and meters. That is why the flat tire, after 6 minutes and 1.5 km, is at 360 and 1500. Volumes are in cubic meters, so 8 liters is at 0.008.
+**The chart uses standard units.** You can add minutes and kilometers, but the chart shows seconds and meters. That is why the flat tire, after 6 minutes and 1.5 km, is at 360 and 1500. Would you rather see minutes and kilometers? Then [choose your own units](#choosing-names-and-units).
 
 **You can't mix quantities.** If the first point has a distance for its height, all the others need one too. If you add a speed there, the program stops and tells you why:
 
@@ -82,6 +82,25 @@ The y-axis of this chart shows Length (m), so you cannot add Speed (m/s) to it.
 ```
 
 Would you like to draw the speed as well? Make a second chart for it.
+
+## Choosing names and units
+
+You don't have to, but you can choose what it says along the sides of your chart, and in which unit:
+
+```java
+chart.setXAxis("Time", Duration.Unit.min);
+chart.setYAxis("Distance", Length.Unit.km);
+```
+
+The *x-axis* goes from left to right, and the *y-axis* goes up. The chart converts all your points by itself. It doesn't matter if you do this before or after adding them, as long as you do it before `chart.show()`.
+
+Does your chart show plain numbers, such as a number of ice cubes? Those have no unit, so you only give a name:
+
+```java
+chart.setXAxis("Ice cubes");
+```
+
+If the unit doesn't fit, the program stops and tells you why. You can't show a distance in km/h, for example.
 
 ## It doesn't work!
 
@@ -120,6 +139,7 @@ There are two possible reasons:
 - [Ice in your lemonade](level-2/2_ice_in_your_lemonade/ice_in_your_lemonade.md)
 - [Jump with a parachute](level-2/3_jump_with_a_parachute/jump_with_a_parachute.md)
 - [Lift a car by yourself](level-2/4_lift_a_car_by_yourself/lift_a_car_by_yourself.md)
+- [Measure gravity with a string](level-2/5_measure_gravity_with_a_string/measure_gravity_with_a_string.md)
 - [Land on the Moon](level-3/1_land_on_the_moon/land_on_the_moon.md)
 - [The perfect golf shot](level-3/2_the_perfect_golf_shot/the_perfect_golf_shot.md)
 - [Journey to a star](level-3/3_journey_to_a_star/journey_to_a_star.md)

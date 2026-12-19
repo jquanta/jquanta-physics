@@ -18,7 +18,7 @@ for md in *.md level-*/*/*.md ../../docs/*.md; do
     esac
     echo "<nav><a class=\"home\" href=\"$home\">← Stevin Physics</a></nav>" > "$button"
     # Links between the exercises should lead to the .html version
-    sed 's/\(([^)]*\)\.md)/\1.html)/g' "$md" |
+    sed 's/\(([^)#]*\)\.md\([)#]\)/\1.html\2/g' "$md" |
         pandoc --from gfm --to html5 --standalone --embed-resources --resource-path "$(dirname "$md")" \
                --include-before-body "$button" --include-after-body "$button" \
                --css exercise.css --variable lang=en --metadata pagetitle="$title" --output "$html"

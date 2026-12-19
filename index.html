@@ -14,7 +14,7 @@
   <meta property="og:image" content="https://markhm.github.io/stevin-physics/docs/preview.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="627">
-  <meta property="og:image:alt" content="Simon Stevin’s wreath of balls: a chain of 14 balls around a triangle">
+  <meta property="og:image:alt" content="Simon Stevin’s wreath of spheres: a chain of 14 balls around a triangle">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="exercises/docs/exercise.css">
   <style>
@@ -72,7 +72,7 @@
     </div>
     <figure>
       <svg viewBox="0 0 286 292" role="img" aria-labelledby="w"><title id="w">A chain of 14 balls around a triangle: four balls lie on the long slope, two on the short slope, and eight hang below</title><polygon class="slope" points="64.2,134.3 196.5,68.1 229.6,134.3"/><polyline class="chain" points="60.6,116.0 101.7,95.4 142.9,74.9 184.0,54.3 214.9,64.6 235.4,105.7 239.1,148.3 222.7,191.3 199.8,231.1 165.2,260.6 120.5,260.6 85.9,231.1 63.0,191.3 46.7,148.3 60.6,116.0"/><circle class="on" cx="60.6" cy="116.0" r="17"/><circle class="on" cx="101.7" cy="95.4" r="17"/><circle class="on" cx="142.9" cy="74.9" r="17"/><circle class="on" cx="184.0" cy="54.3" r="17"/><circle class="on" cx="214.9" cy="64.6" r="17"/><circle class="on" cx="235.4" cy="105.7" r="17"/><circle class="off" cx="46.7" cy="148.3" r="17"/><circle class="off" cx="63.0" cy="191.3" r="17"/><circle class="off" cx="85.9" cy="231.1" r="17"/><circle class="off" cx="120.5" cy="260.6" r="17"/><circle class="off" cx="165.2" cy="260.6" r="17"/><circle class="off" cx="199.8" cy="231.1" r="17"/><circle class="off" cx="222.7" cy="191.3" r="17"/><circle class="off" cx="239.1" cy="148.3" r="17"/></svg>
-      <figcaption><strong>Simon Stevin’s wreath of balls, from 1586.</strong> Will this chain start to turn by itself? If it did, it would never stop, and that is impossible. So the four balls on the long slope balance the two on the short one. <a href="#wreath">How does that work?</a></figcaption>
+      <figcaption><strong>Simon Stevin’s wreath of spheres, from 1586.</strong> Will this chain start to turn by itself? If it did, it would never stop, and that is impossible. So the four balls on the long slope balance the two on the short one. <a href="#wreath">How does that work?</a></figcaption>
     </figure>
   </div>
 
@@ -198,6 +198,14 @@
       <p>You are 24 times as light as the car. Can you still lift it?</p>
       <p class="about">About levers and pressure</p>
     </li>
+    <li>
+      <a href="exercises/docs/level-2/5_measure_gravity_with_a_string/measure_gravity_with_a_string.html">
+        <img src="exercises/docs/level-2/5_measure_gravity_with_a_string/string.svg" alt="" loading="lazy">
+        <h3>5. Measure gravity with a string</h3>
+      </a>
+      <p>All you need is a string, a stone and the stopwatch on your phone.</p>
+      <p class="about">About pendulums and measuring</p>
+    </li>
   </ol>
   </section>
 
@@ -251,12 +259,8 @@ chart.show();</code></pre>
 
   <h2 id="start">Getting started</h2>
   <div class="text">
-    <p>You need Java 25 or newer, and a program to write Java in, such as IntelliJ IDEA.</p>
-    <ol>
-      <li><a href="https://github.com/markhm/stevin-physics/archive/refs/heads/master.zip">Download everything</a> and unzip it.</li>
-      <li>Open the folder in IntelliJ IDEA.</li>
-      <li>Follow <a href="exercises/docs/level-1/1_the_race/the_race.html">The race</a>.</li>
-    </ol>
+    <p>All you need is a computer, and everything is free. <a href="docs/getting_started.html">Getting started</a> shows you step by step how to install Java and run your first program.</p>
+    <p>Do you have Java 25 already? <a href="https://github.com/markhm/stevin-physics/archive/refs/heads/master.zip">Download everything</a> and begin with <a href="exercises/docs/level-1/1_the_race/the_race.html">The race</a>.</p>
   </div>
 
   <h2 id="library">The library</h2>
@@ -292,8 +296,8 @@ System.out.println(height.format(Length.Unit.m));</code></pre>
     <p>He wrote in Dutch instead of Latin, so that everybody could read it. Physics for everybody: that is what this is about as well.</p>
 
     <details id="wreath">
-    <summary>His wreath of balls</summary>
-    <p>The picture at the top of this page is Stevin’s most famous idea. He called it the <em>clootcrans</em>, old Dutch for “wreath of balls”. In English, it is also known as the <em>Epitaph of Stevinus</em>. It is a <em>thought experiment</em>: you don’t build it, you only think about it.</p>
+    <summary>His wreath of spheres</summary>
+    <p>The picture at the top of this page is Stevin’s most famous idea. He called it the <em>clootcrans</em>, old Dutch for “wreath of spheres”. In English, it is also known as the <em>Epitaph of Stevinus</em>. It is a <em>thought experiment</em>: you don’t build it, you only think about it.</p>
     <ol>
       <li>Hang a chain with 14 equal balls over two slopes. One slope is twice as long as the other, so it holds four balls, and the short one holds two. Nothing rubs or slows the chain down.</li>
       <li>Four balls are heavier than two. So will the chain start to turn?</li>
@@ -306,7 +310,7 @@ System.out.println(height.format(Length.Unit.m));</code></pre>
     </details>
   </div>
 </main>
-<footer>Made by <a href="https://github.com/markhm">Mark HM</a>, with <a href="https://djunits.org/manual/">DJUnits</a> by Alexander Verbraeck and colleagues, and <a href="https://www.jfree.org/jfreechart/">JFreeChart</a> by David Gilbert and contributors. <a href="docs/credits.html">Thanks and sources</a>.<br> Free to use, change and share under the <a href="https://github.com/markhm/stevin-physics/blob/master/LICENSE">BSD 3-Clause license</a>.</footer>
+<footer>Made by <a href="https://github.com/markhm">Mark Hissink Muller</a>, with <a href="https://djunits.org/manual/">DJUnits</a> by Alexander Verbraeck and colleagues, and <a href="https://www.jfree.org/jfreechart/">JFreeChart</a> by David Gilbert and contributors. <a href="docs/credits.html">Thanks and sources</a>.<br> Free to use, change and share under the <a href="https://github.com/markhm/stevin-physics/blob/master/LICENSE">BSD 3-Clause license</a>.</footer>
 <script>
   // Shows one level at a time. Without JavaScript, all levels are simply below each other
   const tabs = [...document.querySelectorAll('[role=tab]')];
@@ -346,7 +350,7 @@ System.out.println(height.format(Length.Unit.m));</code></pre>
   showFromAddress();
   addEventListener('hashchange', showFromAddress);
 
-  // A link to the wreath of balls also unfolds it
+  // A link to the wreath of spheres also unfolds it
   const wreath = document.getElementById('wreath');
   wreath.open = location.hash === '#wreath';
   document.querySelectorAll('a[href="#wreath"]').forEach(link => link.addEventListener('click', () => wreath.open = true));
