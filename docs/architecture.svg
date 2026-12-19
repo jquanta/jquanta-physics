@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1090" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
-<title id="t">How Stevin Physics is built</title><desc id="d">Three layers. At the top the exercises and the examples. In the middle the library stevin.physics, with a package for every subject, and SimpleChart, which uses the JFreeChart library. At the bottom DJUnits, with quantities, units, calculations and constants.</desc>
+<title id="t">How Stevin Physics is built</title><desc id="d">Three layers. At the top the exercises and the examples. In the middle the library stevin.physics, with a package for every subject, and SimpleChart, which uses the JFreeChart library, with SimpleAnimation next to it. At the bottom DJUnits, with quantities, units, calculations and constants.</desc>
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#444"/></marker></defs>
 <rect width="1200" height="1090" rx="12" fill="#f4f7fb"/>
 <text x="40" y="44" font-size="16" font-weight="bold" fill="#57606a">PROGRAMS: ask a question and show the answer</text>
@@ -86,8 +86,8 @@
 <text x="142" y="850" font-size="15" fill="#222">has helpers for square roots and temperatures.</text>
 <rect x="900" y="340" width="260" height="140" rx="10" fill="#e8f1fb" stroke="#1f5fa8" stroke-width="2"/>
 <text x="918" y="374" font-size="20" font-weight="bold" fill="#222">SimpleChart</text>
-<text x="918" y="402" font-size="16" fill="#222">Draws a chart</text>
-<text x="918" y="424" font-size="16" fill="#222">in three steps</text>
+<text x="918" y="402" font-size="20" font-weight="bold" fill="#222">SimpleAnimation</text>
+<text x="918" y="430" font-size="16" fill="#222">Show it in three steps</text>
 <text x="918" y="462" font-size="15" fill="#57606a" font-family="Menlo, Consolas, monospace">stevin.charts</text>
 <rect x="900" y="540" width="260" height="130" rx="10" fill="#eceef1" stroke="#6b7280" stroke-width="2"/>
 <text x="918" y="574" font-size="20" font-weight="bold" fill="#222">JFreeChart</text>

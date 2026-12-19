@@ -139,6 +139,21 @@ Read it from the right to the left, because you start at 1000 meters. The lines 
 
 </details>
 
+## Step 7: see it
+
+Show the same three jumps next to each other, with [`SimpleAnimation`](../../making_an_animation.md). The longest jump takes almost two minutes, so play it 10 times as fast.
+
+Look at the marks of the jumper who opens the parachute at 500 meters. Below 400 meters, they are all equally far apart. What does that tell you? And can you calculate the speed from them?
+
+<details>
+<summary>The answer</summary>
+
+![After 60 seconds, two jumpers are on the ground. The third one hangs below a parachute, at about 240 meters](parachute_animation.png)
+
+The speed doesn't change anymore: this is the terminal speed, now with a parachute. There are 49 meters between two marks, and 10 seconds. So the speed is 4.9 m/s.
+
+</details>
+
 ## Extra challenges
 
 - **Two people** jump together with one parachute, 160 kg in total. Guess first: must it be twice as wide? And for an elephant of 4000 kg?

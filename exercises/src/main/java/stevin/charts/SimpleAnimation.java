@@ -163,10 +163,11 @@ public class SimpleAnimation {
         double markStep = niceStep(end(), MOST_MARKS);
         g.setColor(Color.DARK_GRAY);
         g.setFont(g.getFont().deriveFont(Font.BOLD, 22f));
-        g.drawString(String.format(Locale.ENGLISH, "%.2f s", seconds), MARGIN, 36);
+        g.drawString(clock(seconds), MARGIN, 36);
+        int clockWidth = g.getFontMetrics().stringWidth(clock(end()));
         g.setFont(g.getFont().deriveFont(Font.PLAIN, 14f));
         if (markStep > 0) {
-            g.drawString("A mark every " + NUMBER.format(markStep) + " s" + describePace(), MARGIN + 110, 35);
+            g.drawString("A mark every " + NUMBER.format(markStep) + " s" + describePace(), MARGIN + clockWidth + 30, 35);
         }
 
         int number = 0;
@@ -181,6 +182,10 @@ public class SimpleAnimation {
             drawName(g, view, number, name);
             number++;
         }
+    }
+
+    private static String clock(double seconds) {
+        return String.format(Locale.ENGLISH, "%.2f s", seconds);
     }
 
     private String describePace() {

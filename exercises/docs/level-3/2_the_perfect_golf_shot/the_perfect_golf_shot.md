@@ -172,6 +172,21 @@ Draw the best shot of the smooth ball, the ball with dimples, and the ball with 
 
 </details>
 
+## Step 8: see it fly
+
+Now let the three balls fly at the same time, with [`SimpleAnimation`](../../making_an_animation.md). You hit them all equally hard. Which one lands first, and which one last? Where are the marks close together, and why?
+
+<details>
+<summary>What the animation should look like</summary>
+
+![After 4 seconds, the smooth ball is far behind and already coming down. The other two are still high in the air](golf_animation.png)
+
+The smooth ball lands first, after 5.5 seconds. The ball with dimples takes 6.7 seconds. The one with spin starts the flattest, but still lands last, after 7.4 seconds, because the lift carries it.
+
+The marks get closer together along the way. The balls leave at 70 m/s, and the air takes away more than half of that speed.
+
+</details>
+
 ## Extra challenges
 
 - **Wind:** what is the best angle with a wind of 10 m/s against you? And if it comes from behind? Think carefully: which speed does the drag depend on?

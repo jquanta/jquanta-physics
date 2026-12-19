@@ -102,6 +102,8 @@ chart.setXAxis("Ice cubes");
 
 If the unit doesn't fit, the program stops and tells you why. You can't show a distance in km/h, for example.
 
+**Do you want to see it move?** Then [make an animation](making_an_animation.md). It works almost the same.
+
 ## It doesn't work!
 
 <details>
