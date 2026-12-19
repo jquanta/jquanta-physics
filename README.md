@@ -175,6 +175,10 @@ After that, you use the library:
 
 The exercises are written in Markdown. After changing one, run `exercises/docs/make-html.sh` to update the `.html` version.
 
+### For parents and teachers
+
+There is a solution for every exercise. To make cheating a bit less easy, they are not in this download, but on a separate branch: [`solutions`](https://github.com/markhm/stevin-physics/tree/solutions/exercises/src/main/java/stevin/exercises/solutions).
+
 ## What it cannot do
 
 - **Plain numbers are not checked.** If you forget the ½ in ½mv², the answer is still an energy, but twice too much. That is why there are tests.

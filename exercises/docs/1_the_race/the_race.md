@@ -178,6 +178,6 @@ Remove the line again when you are done.
 - A cheetah runs about 100 km/h. How much of a head start does Usain Bolt need? You don't need a new method for this.
 - You can cycle faster than you can run. How much head start do you need on a bike?
 
-Finished, or really stuck? You can find a solution in `exercises/src/main/java/stevin/exercises/solutions/TheRaceSolution.java`.
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).
 
 Next exercise: [Sink or float?](../2_sink_or_float/sink_or_float.md)

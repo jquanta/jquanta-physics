@@ -180,6 +180,6 @@ The red line stops when the ball with air lands. At that moment, the ball withou
 
 </details>
 
-Finished, or really stuck? You can find a solution in `exercises/src/main/java/stevin/exercises/solutions/TheImpossibleThrowSolution.java`.
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).
 
 **Next:** [Mystery metal](../6_mystery_metal/mystery_metal.md), about a king who doesn't trust his crown.

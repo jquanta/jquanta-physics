@@ -41,6 +41,6 @@ At 45 degrees, the ball needs 9.8 m/s. At 50 degrees, 9.7 m/s is enough.
 
 </details>
 
-You can find a solution in `exercises/src/main/java/stevin/exercises/solutions/BasketballFlightSimulation.java`.
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).
 
 **Next:** [The impossible throw](../5_the_impossible_throw/the_impossible_throw.md), about a program that makes a mistake.

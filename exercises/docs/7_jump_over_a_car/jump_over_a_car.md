@@ -120,4 +120,4 @@ You jump with 2.8 m/s, or 10 km/h. That is enough for an asteroid with a radius 
 
 </details>
 
-Finished, or really stuck? You can find a solution in `exercises/src/main/java/stevin/exercises/solutions/JumpOverACarSolution.java`.
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).

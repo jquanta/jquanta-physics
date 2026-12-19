@@ -200,6 +200,6 @@ Everything above the line is heavier than the same amount of water, so it sinks.
 
 </details>
 
-Finished, or really stuck? You can find a solution in `exercises/src/main/java/stevin/exercises/solutions/SinkOrFloatSolution.java`.
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).
 
 Next exercise: [The big drop](../3_the_big_drop/the_big_drop.md)

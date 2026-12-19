@@ -238,6 +238,6 @@ The lines are not straight but curved, because the ball falls faster and faster.
 - How high must a tower be, if the ball should fall for exactly 5 seconds on Earth? Try different heights, or let a loop search for you.
 - What if you don't drop the ball, but throw it *up* at 10 m/s first? You only have to change one line in your loop method. What speed does the ball start with?
 
-Finished, or really stuck? You can find a solution in `exercises/src/main/java/stevin/exercises/solutions/TheBigDropSolution.java`.
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).
 
 **You now know everything you need for the big one:** the [basketball exercise](../4_basketball/basketball.md). That is also a ball that falls, but this time it flies forward as well.
