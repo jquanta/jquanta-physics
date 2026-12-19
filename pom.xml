@@ -9,7 +9,7 @@
     <packaging>pom</packaging>
 
     <name>Stevin Physics</name>
-    <description>Learn and play with physics, in Java. Seven exercises to discover physics and programming, and a library of formulas.</description>
+    <description>Learn and play with physics, in Java. Exercises to discover physics and programming, and a library of formulas.</description>
     <url>https://github.com/markhm/stevin-physics</url>
 
     <licenses>

@@ -24,6 +24,14 @@ public class SimpleChartTest {
     }
 
     @Test
+    public void testNumbersWithoutAUnit() {
+        SimpleChart chart = new SimpleChart("test");
+        chart.addPoint("a", Dimensionless.ONE, ONE_SECOND);
+
+        Assertions.assertEquals("Number", chart.createChart().getXYPlot().getDomainAxis().getLabel());
+    }
+
+    @Test
     public void testCannotMixQuantitiesOnOneAxis() {
         SimpleChart chart = new SimpleChart("test");
         chart.addPoint("a", ONE_SECOND, new Length(1, Length.Unit.m));

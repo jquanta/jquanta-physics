@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" font-size="18" role="img" aria-label="A lander with a burning engine, 1000 meters above the Moon, falls at 40 meters per second. It has 300 kg of fuel">
+  <rect width="800" height="420" rx="12" fill="#1c2233"/>
+  <g fill="#fff"><circle cx="70" cy="60" r="2"/><circle cx="260" cy="90" r="1.5"/><circle cx="150" cy="200" r="2"/><circle cx="290" cy="40" r="2"/><circle cx="520" cy="50" r="1.5"/><circle cx="600" cy="150" r="2"/><circle cx="740" cy="190" r="2"/><circle cx="60" cy="280" r="1.5"/><circle cx="640" cy="260" r="1.5"/><circle cx="250" cy="260" r="1.5"/></g>
+  <circle cx="700" cy="80" r="34" fill="#2f7fd0"/><path d="M680 62q16-14 26-4q2 12-12 14q-12 4-14-10M700 92q14-8 24 0q-4 14-16 14q-10-4-8-14" fill="#4fa35f"/>
+  <path d="M0 372Q200 350 400 366T800 358V408Q800 420 788 420H12Q0 420 0 408Z" fill="#b9bcc6"/><g fill="#9a9eab"><ellipse cx="130" cy="392" rx="46" ry="9"/><ellipse cx="560" cy="386" rx="60" ry="10"/><ellipse cx="340" cy="404" rx="28" ry="6"/></g>
+  <path d="M388 192L400 262L412 192Z" fill="#ffb347"/><path d="M393 192L400 232L407 192Z" fill="#fff3c4"/>
+  <g stroke="#222" stroke-width="2" stroke-linejoin="round"><path d="M372 92L384 74H416L428 92V124L416 134H384L372 124Z" fill="#d5d9e2"/><rect x="352" y="134" width="96" height="38" rx="4" fill="#e0a93b"/><path d="M390 172H410L416 192H384Z" fill="#6b7280"/><circle cx="390" cy="104" r="8" fill="#2f7fd0"/><circle cx="412" cy="104" r="8" fill="#2f7fd0"/></g>
+  <g stroke="#d5d9e2" stroke-width="5" stroke-linecap="round"><path d="M354 158L318 208M446 158L482 208M306 209H330M470 209H494"/></g>
+  <g stroke="#ff8a70" stroke-width="4" fill="none"><path d="M530 110V176M520 164L530 178L540 164"/></g>
+  <g stroke="#fff" stroke-width="2"><path d="M270 210V358M262 210H278M262 358H278"/></g>
+  <g fill="#fff"><text x="552" y="150" font-weight="bold">40 m/s</text><text x="256" y="290" text-anchor="end" font-weight="bold">1000 m</text><text x="40" y="112" font-weight="bold" font-size="24">Fuel: 300 kg</text><text x="40" y="144">Enough for 30 seconds</text><text x="40" y="166">of full power</text></g>
+</svg>
