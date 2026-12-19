@@ -112,7 +112,7 @@ There are three layers: programs ask the question, building blocks know how it w
 
 ![Programs at the top, the physics library and SimpleChart in the middle, and DJUnits as the foundation](./docs/architecture.svg)
 
-The library needs nothing but DJUnits. [How it is built](./docs/architecture.md) tells you more: how the layers work together, where constants live, and how to add a formula.
+The library needs nothing but DJUnits. [The architecture page](./docs/architecture.md) tells you more: how the layers work together, where constants live, and how to add a formula.
 
 ## Examples
 
@@ -177,15 +177,20 @@ After that, you use the library:
 
 ### Level 2: from about 15 years old
 
-You know your way around in Java. You combine several formulas, write your own tests, and get fewer hints. There will be more of these.
+You know your way around in Java. You combine several formulas, write your own tests, and get fewer hints.
 
 1. [How old is the mummy?](./exercises/docs/level-2/1_how_old_is_the_mummy/how_old_is_the_mummy.md) - Which mummies are real, and how sure can you be? About radioactivity and measuring.
+2. [Ice in your lemonade](./exercises/docs/level-2/2_ice_in_your_lemonade/ice_in_your_lemonade.md) - How many ice cubes make it cold, and does it help to add even more? About heat, melting and special cases.
+3. [Jump with a parachute](./exercises/docs/level-2/3_jump_with_a_parachute/jump_with_a_parachute.md) - How big must it be, and how long can you wait before you open it? About air drag and simulation.
+4. [Lift a car by yourself](./exercises/docs/level-2/4_lift_a_car_by_yourself/lift_a_car_by_yourself.md) - You are 24 times as light as the car. Can you still lift it? About levers, pressure and making your own classes.
 
 ### Level 3: from about 17 years old
 
-No single formula gives the answer, so you design the whole program yourself. There will be more of these too.
+No single formula gives the answer, so you design the whole program yourself.
 
 1. [Land on the Moon](./exercises/docs/level-3/1_land_on_the_moon/land_on_the_moon.md) - Can you land before the fuel runs out, and can your program do it better? About rockets, simulation and an autopilot.
+2. [The perfect golf shot](./exercises/docs/level-3/2_the_perfect_golf_shot/the_perfect_golf_shot.md) - Your physics book says 45 degrees. What does the air say? About drag, lift and clever ways to search.
+3. [Journey to a star](./exercises/docs/level-3/3_journey_to_a_star/journey_to_a_star.md) - Your twin stays at home. Who is older when you return? About relativity, and the limits of a `double`.
 
 ### Good to know
 

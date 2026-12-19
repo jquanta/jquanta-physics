@@ -232,3 +232,5 @@ At the end of the red line, the careful pilot has no fuel left, and begins to fa
 </details>
 
 Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).
+
+**Next:** [The perfect golf shot](../2_the_perfect_golf_shot/the_perfect_golf_shot.md).

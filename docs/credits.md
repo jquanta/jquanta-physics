@@ -41,6 +41,9 @@ None of this software is copied into our code, and each project keeps its own li
 - **The materials:** values from the tables in [University Physics](https://openstax.org/details/books/university-physics-volume-1) by William Moebs, Samuel J. Ling and Jeff Sanny, published by OpenStax (CC BY-NC-SA 4.0). We also test some of our formulas with the answers from this book. You can read it for free.
 - **The density of air:** the International Standard Atmosphere, at sea level and 15 degrees Celsius.
 - **The constants of Stefan-Boltzmann and Wien:** [NIST](https://physics.nist.gov/cuu/Constants/), CODATA 2022. The other fundamental constants come from DJUnits.
+- **The golf ball:** that a smooth ball has about twice as much drag comes from [Scientific American](https://www.scientificamerican.com/article/how-do-dimples-in-golf-ba/). The other numbers are rounded, and the lift is our own estimate.
+- **The journey to a star:** the [distance to Proxima Centauri](https://en.wikipedia.org/wiki/Proxima_Centauri) and the [energy that the world uses](https://ourworldindata.org/grapher/primary-energy-cons) (Our World in Data, for 2025).
+- **The parachute and the Moon lander:** rounded numbers that we chose ourselves, so that the exercises work out well.
 
 ## Our name
 

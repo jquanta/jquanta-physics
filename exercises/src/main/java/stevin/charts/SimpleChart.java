@@ -31,6 +31,8 @@ public class SimpleChart {
     private static final Color[] COLORS = {
             new Color(0xC8452F), new Color(0x1F5FA8), new Color(0x2F8F4E), new Color(0x8E44AD), new Color(0xD98200), Color.DARK_GRAY
     };
+    static final String LABEL_WITHOUT_UNIT = "Number";
+
     private static final Shape DOT = new Ellipse2D.Double(-6, -6, 12, 12);
 
     private final String title;
@@ -97,7 +99,7 @@ public class SimpleChart {
      */
     private static String label(Quantity<?> quantity) {
         if (quantity instanceof Dimensionless) {
-            return "Number";
+            return LABEL_WITHOUT_UNIT;
         }
         return quantity.getClass().getSimpleName() + " (" + quantity.siUnit().getDisplayAbbreviation() + ")";
     }

@@ -1,4 +1,4 @@
-# How it is built
+# The architecture
 
 There are three layers. A layer never uses the ones above it.
 
@@ -12,7 +12,7 @@ There are three layers. A layer never uses the ones above it.
 | **Building blocks** | How it works: the formulas, the data, and how to draw a chart | `stevin.physics`, and `SimpleChart` in `stevin.charts` |
 | **Foundation** | What a speed is, and that a distance divided by a time is a speed | The DJUnits library |
 
-The first four exercises don't use `stevin.physics`. That is on purpose: finding the formula is the exercise. From The impossible throw on, the exercises use the library.
+The first four exercises of level 1 don't use `stevin.physics`. That is on purpose: finding the formula is the exercise. From The impossible throw on, the exercises use the library.
 
 ## From question to answer
 
@@ -87,6 +87,6 @@ The `pom.xml` in the root has the versions and settings for both. The ones in th
 
 ## Packages
 
-Every subject has its own package. Packages may use each other, but never in a circle: `matter` uses `mechanics`, so `mechanics` does not use `matter`. `PhysicalConstants` is above them all, because it belongs to no subject.
+Every subject has its own package. Packages may use each other, but never in a circle: `matter` uses `mechanics`, so `mechanics` does not use `matter`. `PhysicalConstants` is above them all, because it belongs to no subject. `ArchitectureTest` fails if there is a circle.
 
 The package `internal` has two helpers: `Root` for square roots, and `AbsoluteZero` for temperatures. They are public because all packages need them, but they are not meant for your own program. They can change at any time.

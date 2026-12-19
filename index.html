@@ -52,6 +52,9 @@
     .tabs button[aria-selected="true"] { color: var(--accent); background: var(--bg); border-color: var(--accent) var(--line) var(--bg); }
     .tabs button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
     @media (max-width: 40rem) { .tabs button { flex: 1; padding: .4rem .25rem .5rem; } .tabs span { display: block; margin: 0; } }
+    details { border: 1px solid var(--line); border-radius: 10px; padding: .9rem 1.25rem; margin-top: 1.5rem; scroll-margin-top: 1.5rem; }
+    summary { font-weight: 600; color: var(--accent); cursor: pointer; }
+    summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
     dl { margin: 0; }
     dt { font-weight: 600; }
     dd { margin: 0 0 .9rem; color: var(--soft); }
@@ -171,13 +174,31 @@
       <p>Three mummies are for sale. Which ones are real, and how sure can you be?</p>
       <p class="about">About radioactivity and measuring</p>
     </li>
+    <li>
+      <a href="exercises/docs/level-2/2_ice_in_your_lemonade/ice_in_your_lemonade.html">
+        <img src="exercises/docs/level-2/2_ice_in_your_lemonade/lemonade.svg" alt="" loading="lazy">
+        <h3>2. Ice in your lemonade</h3>
+      </a>
+      <p>How many ice cubes make it cold? And does it help to add even more?</p>
+      <p class="about">About heat and melting</p>
+    </li>
+    <li>
+      <a href="exercises/docs/level-2/3_jump_with_a_parachute/jump_with_a_parachute.html">
+        <img src="exercises/docs/level-2/3_jump_with_a_parachute/parachute.svg" alt="" loading="lazy">
+        <h3>3. Jump with a parachute</h3>
+      </a>
+      <p>How big must it be? And how long can you wait before you open it?</p>
+      <p class="about">About air drag and simulation</p>
+    </li>
+    <li>
+      <a href="exercises/docs/level-2/4_lift_a_car_by_yourself/lift_a_car_by_yourself.html">
+        <img src="exercises/docs/level-2/4_lift_a_car_by_yourself/lever.svg" alt="" loading="lazy">
+        <h3>4. Lift a car by yourself</h3>
+      </a>
+      <p>You are 24 times as light as the car. Can you still lift it?</p>
+      <p class="about">About levers and pressure</p>
+    </li>
   </ol>
-  <p class="text">The next ones are not ready yet. This is what we are thinking of:</p>
-  <ul class="text">
-    <li><strong>Ice in your lemonade.</strong> How many ice cubes make it cold enough?</li>
-    <li><strong>Jump with a parachute.</strong> How big must it be to land safely?</li>
-    <li><strong>Lift a car by yourself.</strong> How long must the lever be?</li>
-  </ul>
   </section>
 
   <section class="level" id="level-3" role="tabpanel" aria-labelledby="tab-3">
@@ -191,12 +212,23 @@
       <p>Can you land before the fuel runs out? And can your program do it better than you?</p>
       <p class="about">About rockets, simulation and an autopilot</p>
     </li>
+    <li>
+      <a href="exercises/docs/level-3/2_the_perfect_golf_shot/the_perfect_golf_shot.html">
+        <img src="exercises/docs/level-3/2_the_perfect_golf_shot/golf.svg" alt="" loading="lazy">
+        <h3>2. The perfect golf shot</h3>
+      </a>
+      <p>Your physics book says 45 degrees. What does the air say?</p>
+      <p class="about">About drag, lift and clever searching</p>
+    </li>
+    <li>
+      <a href="exercises/docs/level-3/3_journey_to_a_star/journey_to_a_star.html">
+        <img src="exercises/docs/level-3/3_journey_to_a_star/star.svg" alt="" loading="lazy">
+        <h3>3. Journey to a star</h3>
+      </a>
+      <p>Your twin stays at home. Who is older when you return?</p>
+      <p class="about">About relativity and the limits of a computer</p>
+    </li>
   </ol>
-  <p class="text">The next ones are not ready yet. This is what we are thinking of:</p>
-  <ul class="text">
-    <li><strong>The perfect golf shot.</strong> With air, 45 degrees is not the best angle anymore.</li>
-    <li><strong>Journey to a star.</strong> How old are you when you return, and how old is your twin?</li>
-  </ul>
   </section>
 
   <h2 id="chart">Draw your own chart</h2>
@@ -239,7 +271,6 @@ Length height = Kinematics.highestPoint(speed, up);
 System.out.println(height.format(Length.Unit.m));</code></pre>
       <p>The answer is 9.8 meters. An early version of this library said 96 meters, because it forgot gravity. The program didn’t complain: to a computer, a number is a number.</p>
       <p>Now every quantity has a type, and the same mistake doesn’t even compile. The units come from <a href="https://djunits.org/manual/">DJUnits</a>, made by Alexander Verbraeck and colleagues at Delft University of Technology.</p>
-      <p><a href="docs/architecture.html">See how it is built</a></p>
     </div>
     <dl>
       <dt>Mechanics</dt><dd>Braking, falling, throwing, crashing, curves and pendulums</dd>
@@ -251,12 +282,17 @@ System.out.println(height.format(Length.Unit.m));</code></pre>
     </dl>
   </div>
 
+  <h2 id="architecture">The architecture</h2>
+  <p class="text">There are three layers. Your program asks a question, the library knows the formulas, and DJUnits knows what a speed is. A layer never uses the ones above it.</p>
+  <p class="text"><a href="docs/architecture.html">Read more about the architecture</a>: how the layers work together, how Java checks the physics, and how to add your own formula.</p>
+
   <h2 id="stevin">Who was Stevin?</h2>
   <div class="text">
-    <p>Simon Stevin (1548-1620) was a scientist and engineer who was born in Bruges and worked in the Netherlands. He explained why water presses harder the deeper you go, and he made decimal numbers popular. In Delft, he dropped a heavy and a light ball of lead from a church tower, to show that they <a href="https://en.wikipedia.org/wiki/Delft_tower_experiment">fall equally fast</a>.</p>
+    <p>Simon Stevin (1548-1620) was a scientist and engineer who was born in Bruges and worked in the Netherlands. He explained why water presses harder the deeper you go, and he made decimal numbers popular. In Delft, he dropped a heavy and a light ball of lead from a church tower, to show that they <a href="https://en.wikipedia.org/wiki/Delft_tower_experiment">fall equally fast</a>. Try it yourself in <a href="exercises/docs/level-1/3_the_big_drop/the_big_drop.html">The big drop</a>.</p>
     <p>He wrote in Dutch instead of Latin, so that everybody could read it. Physics for everybody: that is what this is about as well.</p>
 
-    <h3 id="wreath">His wreath of balls</h3>
+    <details id="wreath">
+    <summary>His wreath of balls</summary>
     <p>The picture at the top of this page is Stevin’s most famous idea. He called it the <em>clootcrans</em>, old Dutch for “wreath of balls”. In English, it is also known as the <em>Epitaph of Stevinus</em>. It is a <em>thought experiment</em>: you don’t build it, you only think about it.</p>
     <ol>
       <li>Hang a chain with 14 equal balls over two slopes. One slope is twice as long as the other, so it holds four balls, and the short one holds two. Nothing rubs or slows the chain down.</li>
@@ -267,6 +303,7 @@ System.out.println(height.format(Length.Unit.m));</code></pre>
     </ol>
     <p>That is the law of the slope: if a slope is twice as long but just as high, you need only half the force to hold something on it. That is why a road up a mountain makes so many bends. And Stevin found it without measuring anything.</p>
     <p>In our library, <code>Dynamics.slopeForce</code> calculates how hard something is pulled down a slope.</p>
+    </details>
   </div>
 </main>
 <footer>Made by <a href="https://github.com/markhm">Mark HM</a>, with <a href="https://djunits.org/manual/">DJUnits</a> by Alexander Verbraeck and colleagues, and <a href="https://www.jfree.org/jfreechart/">JFreeChart</a> by David Gilbert and contributors. <a href="docs/credits.html">Thanks and sources</a>.<br> Free to use, change and share under the <a href="https://github.com/markhm/stevin-physics/blob/master/LICENSE">BSD 3-Clause license</a>.</footer>
@@ -308,6 +345,11 @@ System.out.println(height.format(Length.Unit.m));</code></pre>
   show(tabs[0]);
   showFromAddress();
   addEventListener('hashchange', showFromAddress);
+
+  // A link to the wreath of balls also unfolds it
+  const wreath = document.getElementById('wreath');
+  wreath.open = location.hash === '#wreath';
+  document.querySelectorAll('a[href="#wreath"]').forEach(link => link.addEventListener('click', () => wreath.open = true));
 </script>
 </body>
 </html>

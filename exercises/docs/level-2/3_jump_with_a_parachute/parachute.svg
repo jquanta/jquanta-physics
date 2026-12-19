@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" font-size="18" role="img" aria-label="Somebody hangs under an open parachute. The air pushes up and gravity pulls down. How wide must the parachute be?">
+  <rect width="800" height="420" rx="12" fill="#dcecf9"/><g fill="#fff"><ellipse cx="130" cy="230" rx="60" ry="18"/><ellipse cx="165" cy="216" rx="42" ry="20"/><ellipse cx="660" cy="270" rx="64" ry="18"/><ellipse cx="628" cy="256" rx="40" ry="20"/></g>
+  <path d="M0 384Q200 366 400 380T800 374V408Q800 420 788 420H12Q0 420 0 408Z" fill="#6fae6f"/>
+  <path d="M270 170A130 112 0 0 1 530 170Q508 156 486 170Q465 156 443 170Q421 156 400 170Q379 156 357 170Q335 156 314 170Q292 156 270 170Z" fill="#c8452f"/>
+  <path d="M357 170C345 120 365 75 400 58C435 75 455 120 443 170Q421 156 400 170Q379 156 357 170Z" fill="#fff" opacity=".85"/>
+  <g stroke="#444" stroke-width="2" fill="none"><path d="M270 170L392 272M314 170L394 270M357 170L396 268M443 170L404 268M486 170L406 270M530 170L408 272"/></g>
+  <g stroke="#222" stroke-width="6" stroke-linecap="round" fill="none"><circle cx="400" cy="272" r="11" fill="#f0c9a0" stroke-width="3"/><path d="M400 284V318M400 290L384 270M400 290L416 270M400 318L388 344M400 318L412 344"/></g>
+  <g stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M570 190V120M558 134L570 118L582 134" stroke="#1f5fa8"/><path d="M460 290V350M448 336L460 352L472 336" stroke="#c8452f"/></g>
+  <g stroke="#222" stroke-width="2"><path d="M270 36H530M270 28V44M530 28V44"/></g>
+  <g fill="#222"><text x="400" y="26" text-anchor="middle" font-weight="bold">How wide?</text><text x="592" y="150" font-weight="bold">The air</text><text x="592" y="172">pushes up</text><text x="484" y="318" font-weight="bold">Gravity</text><text x="484" y="340">pulls down</text>
+  <text x="40" y="66" font-size="24" font-weight="bold">When do</text><text x="40" y="96" font-size="24" font-weight="bold">you open it?</text></g>
+</svg>
