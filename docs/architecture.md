@@ -87,6 +87,6 @@ The `pom.xml` in the root has the versions and settings for both. The ones in th
 
 ## Packages
 
-Every subject has its own package. Packages may use each other, but never in a circle: `matter` uses `mechanics`, so `mechanics` does not use `matter`. `PhysicalConstants` is above them all, because it belongs to no subject.
+Every subject has its own package. Packages may use each other, but never in a circle: `matter` uses `mechanics`, so `mechanics` does not use `matter`. `PhysicalConstants` is above them all, because it belongs to no subject. `ArchitectureTest` fails if there is a circle.
 
 The package `internal` has two helpers: `Root` for square roots, and `AbsoluteZero` for temperatures. They are public because all packages need them, but they are not meant for your own program. They can change at any time.
