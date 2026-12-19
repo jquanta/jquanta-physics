@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.14" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>For teachers</title>
+  <style>
+
+span.smallcaps{font-variant: small-caps;}
+em, em em em, em em em em em {
+font-style: italic;
+}
+em em, em em em em {
+font-style: normal;
+}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+@media print {
+html {
+color-scheme: light only;
+}
+html, body, pre, code {
+background-color: transparent;
+}
+body, a, a:visited, blockquote {
+color: black;
+}
+pre, code {
+padding: 0;
+}
+p, h2, h3 {
+orphans: 3;
+widows: 3;
+}
+h2, h3, h4 {
+page-break-after: avoid;
+}
+} </style>
+  <style type="text/css">:root { --bg: #fbfaf7; --text: #24292f; --soft: #57606a; --line: #d9d6cf; --box: #ffffff; --accent: #b8431f; --code: #f3f1ea; }
+@media (prefers-color-scheme: dark) {
+:root { --bg: #1b1d21; --text: #e4e6ea; --soft: #a5adb8; --line: #3b4048; --box: #24272c; --accent: #ff9a6b; --code: #2b2f36; }
+}
+* { box-sizing: border-box; }
+html { font-size: 18px; background: var(--bg); color: var(--text); }
+body { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 5rem; font-family: system-ui, "Segoe UI", Helvetica, Arial, sans-serif; line-height: 1.6; overflow-wrap: break-word; }
+header { display: none; }
+.home { display: inline-block; padding: .35rem .9rem; border: 1px solid var(--line); border-radius: 8px; background: var(--box); font-weight: 600; text-decoration: none; }
+.home:hover { border-color: var(--accent); }
+nav:first-of-type { margin-bottom: 1.75rem; }
+nav:last-of-type { margin-top: 3rem; }
+h1 { font-size: 2.4rem; line-height: 1.15; margin: 0 0 1rem; }
+h2 { font-size: 1.45rem; line-height: 1.25; margin: 2.75rem 0 .75rem; }
+a { color: var(--accent); }
+img { display: block; max-width: 100%; height: auto; margin: 1.5rem 0; border-radius: 10px; }
+table { border-collapse: collapse; margin: 1.25rem 0; width: 100%; display: table; }
+th, td { text-align: left; padding: .5rem .75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--soft); font-weight: 600; }
+code, pre { font-family: ui-monospace, "Cascadia Code", Consolas, Menlo, monospace; font-size: .88em; }
+:not(pre) > code { background: var(--code); padding: .12em .35em; border-radius: 4px; }
+pre { background: var(--code); padding: 1rem; border-radius: 8px; overflow-x: auto; line-height: 1.5; }
+pre code { font-size: .95em; }
+li { margin: .3rem 0; }
+details { background: var(--box); border: 1px solid var(--line); border-radius: 8px; margin: 1rem 0; padding: 0 1rem; }
+details[open] { padding-bottom: .5rem; }
+summary { cursor: pointer; padding: .7rem 0; font-weight: 600; color: var(--accent); }
+summary:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+code span.fu, code span.va, code span.ot, code span.op, code span.cn, code span.pp, code span.ex { color: var(--text); }
+code span.kw, code span.cf { color: #a3327c; font-weight: 600; }
+code span.dt, code span.bu, code span.im { color: #1f5fa8; }
+code span.st, code span.ch { color: #2f7a36; }
+code span.dv, code span.fl { color: #a85a00; }
+code span.co, code span.at { color: #6b7280; }
+@media (prefers-color-scheme: dark) {
+code span.kw, code span.cf { color: #f08cc8; }
+code span.dt, code span.bu, code span.im { color: #82b7f5; }
+code span.st, code span.ch { color: #8fd396; }
+code span.dv, code span.fl { color: #f0b36b; }
+code span.co, code span.at { color: #9aa3af; }
+}
+@media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+</style>
+</head>
+<body>
+<nav><a class="home" href="../index.html">← Stevin Physics</a></nav>
+<h1 id="for-teachers">For teachers</h1>
+<p><strong>Twenty exercises in which students discover physics by
+programming it. This page helps you choose one, prepare it and discuss
+it.</strong></p>
+<p>They work for physics lessons in which students can program a little,
+and for programming lessons that need a real question. If you help
+somebody at home, this page is for you as well.</p>
+<p><strong>On this page:</strong> <a href="#where-to-start">Where to
+start</a> · <a href="#choose-an-exercise">Choose an exercise</a> · <a href="#do-it-for-real">Do it for real</a> · <a href="#questions-to-discuss">Questions to discuss</a> · <a href="#the-computers">The computers</a> · <a href="#answers-and-solutions">Answers and solutions</a> · <a href="#use-and-change-it">Use and change it</a></p>
+<h2 id="where-to-start">Where to start</h2>
+<ul>
+<li><strong>They are new to Java:</strong> begin with <a href="../exercises/docs/level-1/1_the_race/the_race.html">The race</a>,
+and do the first four exercises in order. This is not a complete Java
+course. Somebody who has never programmed needs help with the first
+one.</li>
+<li><strong>They know some Java:</strong> do <a href="../exercises/docs/level-1/1_the_race/the_race.html">The race</a>
+to learn how quantities work, and <a href="../exercises/docs/level-1/3_the_big_drop/the_big_drop.html">The
+big drop</a> to learn how a simulation works. After that, choose what
+fits your lesson.</li>
+</ul>
+<p>Every exercise begins with a question, and is divided into steps.
+Hints and answers are folded, so students decide for themselves when
+they need one. Let them write down a guess before they calculate
+anything. A wrong guess makes the answer much more interesting.</p>
+<h2 id="choose-an-exercise">Choose an exercise</h2>
+<p>The ages are a hint, not a rule. <em>Maths</em> is what students need
+besides adding, subtracting, multiplying and dividing. Short on time?
+After the step in the last column, they have a complete result.</p>
+<h3 id="level-1-from-about-13-years-old">Level 1: from about 13 years
+old</h3>
+<p>The exercises go from a program that is almost finished to an empty
+file.</p>
+<table>
+<thead>
+<tr>
+<th>Exercise</th>
+<th>Physics</th>
+<th>Java</th>
+<th>Maths</th>
+<th>Stop after</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../exercises/docs/level-1/1_the_race/the_race.html">1. The
+race</a></td>
+<td>Speed</td>
+<td>Variables, methods</td>
+<td></td>
+<td>Step 4</td>
+</tr>
+<tr>
+<td><a href="../exercises/docs/level-1/2_sink_or_float/sink_or_float.html">2.
+Sink or float?</a></td>
+<td>Density</td>
+<td><code>if</code>, records, lists, loops</td>
+<td>Volume of a ball</td>
+<td>Step 4</td>
+</tr>
+<tr>
+<td><a href="../exercises/docs/level-1/3_the_big_drop/the_big_drop.html">3. The
+big drop</a></td>
+<td>Gravity</td>
+<td><code>while</code>, writing a test</td>
+<td></td>
+<td>Step 5</td>
+</tr>
+<tr>
+<td><a href="../exercises/docs/level-1/4_basketball/basketball.html">4.
+Basketball</a></td>
+<td>Moving in two directions</td>
+<td>Methods that use each other</td>
+<td>Sine and cosine, explained with a table</td>
+<td>Step 4</td>
+</tr>
+<tr>
+<td><a href="../exercises/docs/level-1/5_the_impossible_throw/the_impossible_throw.html">5.
+The impossible throw</a></td>
+<td>Energy, weight</td>
+<td>Finding a bug, types</td>
+<td>Squares</td>
+<td>Step 4</td>
+</tr>
+<tr>
+<td><a href="../exercises/docs/level-1/6_mystery_metal/mystery_metal.html">6.
+Mystery metal</a></td>
+<td>Density</td>
+<td>Finding the best in a list</td>
+<td>Percentages, in step 5</td>
+<td>Step 3</td>
+</tr>
+<tr>
+<td><a href="../exercises/docs/level-1/7_jump_over_a_car/jump_over_a_car.html">7.
+Jump over a car</a></td>
+<td>Energy, escape speed</td>
+<td>From an empty file</td>
+<td>Volume of a ball, in step 4</td>
+<td>Step 3</td>
+</tr>
+<tr>
+<td><a href="../exercises/docs/level-1/8_charge_a_phone_with_lemons/charge_a_phone_with_lemons.html">8.
+Charge a phone with lemons</a></td>
+<td>Ohm&#39;s law, circuits</td>
+<td>A loop in a loop</td>
+<td>Fractions</td>
+<td>Step 3</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Do these first:</strong> The big drop before Basketball. It
+also helps to do The big drop before The impossible throw, Sink or
+float? before Mystery metal, and The impossible throw before Jump over a
+car.</p>
+<h3 id="level-2-from-about-15-years-old">Level 2: from about 15 years
+old</h3>
+<p>Students combine several formulas, write their own tests, and get
+fewer hints.</p>
+<table>
+<thead>
+<tr>
+<th>Exercise</th>
+<th>Physics</th>
+<th>Java</th>
+<th>Maths</th>
+<th>Stop after</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../exercises/docs/level-2/1_how_old_is_the_mummy/how_old_is_the_mummy.html">1.
+How old is the mummy?</a></td>
+<td>Radioactivity, uncertainty</td>
+<td>Own methods and tests</td>
+<td>Square roots, percentages</td>
+<td>Step 4</td>
+</tr>
+<tr>
+<td><a href="../exercises/docs/level-2/2_ice_in_your_lemonade/ice_in_your_lemonade.html">2.
+Ice in your lemonade</a></td>
+<td>Heat, melting</td>
+<td>Small methods, special cases</td>
+<td>Negative numbers</td>
+<td>Step 3</td>
+</tr>
+<tr>
+<td><a href="../exercises/docs/level-2/3_jump_with_a_parachute/jump_with_a_parachute.html">3.
+Jump with a parachute</a></td>
+<td>Air drag, forces</td>
+<td>A simulation that changes halfway</td>
+<td>Area of a circle</td>
+<td>Step 3</td>
+</tr>
+<tr>
+<td><a href="../exercises/docs/level-2/4_lift_a_car_by_yourself/lift_a_car_by_yourself.html">4.
+Lift a car by yourself</a></td>
+<td>Levers, pressure, work</td>
+<td>Own <code>record</code> with methods</td>
+<td>Area of a circle, in step 5</td>
+<td>Step 2</td>
+</tr>
+<tr>
+<td><a href="../exercises/docs/level-2/5_measure_gravity_with_a_string/measure_gravity_with_a_string.html">5.
+Measure gravity with a string</a></td>
+<td>Pendulums, uncertainty</td>
+<td>A list of measurements</td>
+<td>Turning a formula around, square roots</td>
+<td>Step 4</td>
+</tr>
+<tr>
+<td><a href="../exercises/docs/level-2/6_the_airbag/the_airbag.html">6.
+The airbag</a></td>
+<td>Momentum, force</td>
+<td>Two movements at once</td>
+<td>Negative speeds, in step 4</td>
+<td>Step 2</td>
+</tr>
+<tr>
+<td><a href="../exercises/docs/level-2/7_the_ambulance/the_ambulance.html">7.
+The ambulance</a></td>
+<td>Sound, Doppler effect</td>
+<td>Turning a formula around</td>
+<td>Logarithms, two equations, Pythagoras</td>
+<td>Step 3</td>
+</tr>
+<tr>
+<td><a href="../exercises/docs/level-2/8_a_balloon_under_the_sea/a_balloon_under_the_sea.html">8.
+A balloon under the sea</a></td>
+<td>Pressure, Boyle&#39;s law</td>
+<td>Binary search</td>
+<td></td>
+<td>Step 4</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Do these first:</strong> it helps to do The big drop before
+the parachute and the airbag.</p>
+<h3 id="level-3-from-about-17-years-old">Level 3: from about 17 years
+old</h3>
+<p>Students design the whole program themselves.</p>
+<table>
+<thead>
+<tr>
+<th>Exercise</th>
+<th>Physics</th>
+<th>Java</th>
+<th>Maths</th>
+<th>Stop after</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../exercises/docs/level-3/1_land_on_the_moon/land_on_the_moon.html">1.
+Land on the Moon</a></td>
+<td>Rockets, changing mass</td>
+<td>Records, interfaces, autopilot</td>
+<td>Square roots</td>
+<td>Step 3</td>
+</tr>
+<tr>
+<td><a href="../exercises/docs/level-3/2_the_perfect_golf_shot/the_perfect_golf_shot.html">2.
+The perfect golf shot</a></td>
+<td>Drag and lift</td>
+<td>Functions as parameters</td>
+<td>Splitting a force with sine and cosine</td>
+<td>Step 2</td>
+</tr>
+<tr>
+<td><a href="../exercises/docs/level-3/3_journey_to_a_star/journey_to_a_star.html">3.
+Journey to a star</a></td>
+<td>Relativity</td>
+<td>The limits of a <code>double</code></td>
+<td>Powers of ten</td>
+<td>Step 4</td>
+</tr>
+<tr>
+<td><a href="../exercises/docs/level-3/4_what_a_fish_sees/what_a_fish_sees.html">4.
+What a fish sees</a></td>
+<td>Refraction, Fermat&#39;s principle</td>
+<td>Two ways to search</td>
+<td>Sine, tangent, Pythagoras</td>
+<td>Step 2</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Do these first:</strong> it helps to do The big drop before
+Land on the Moon, Basketball and The impossible throw before the golf
+shot, Land on the Moon before Journey to a star, and the balloon before
+the fish.</p>
+<h2 id="do-it-for-real">Do it for real</h2>
+<p>Many answers can be checked with simple things. Comparing a program
+with a real measurement is worth the mess.</p>
+<table>
+<thead>
+<tr>
+<th>Exercise</th>
+<th>What you do</th>
+<th>What you need</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The race</td>
+<td>Measure how fast you run 20 meters</td>
+<td>Tape measure, stopwatch</td>
+</tr>
+<tr>
+<td>Sink or float?</td>
+<td>Predict what floats, and then try it</td>
+<td>Kitchen scales, measuring jug, some fruit</td>
+</tr>
+<tr>
+<td>Jump over a car</td>
+<td>Measure how high you jump</td>
+<td>A wall</td>
+</tr>
+<tr>
+<td>Charge a phone with lemons</td>
+<td>Build a battery</td>
+<td>Lemon, zinc-coated nail, copper coin, voltmeter</td>
+</tr>
+<tr>
+<td>Ice in your lemonade</td>
+<td>Cool a glass of water</td>
+<td>Ice, scales, thermometer</td>
+</tr>
+<tr>
+<td>Lift a car by yourself</td>
+<td>Balance coins on a lever</td>
+<td>Ruler, pencil, coins</td>
+</tr>
+<tr>
+<td>Measure gravity with a string</td>
+<td>Time ten swings</td>
+<td>String, something small and heavy, stopwatch</td>
+</tr>
+<tr>
+<td>The ambulance</td>
+<td>Record something that drives past</td>
+<td>Phone with an app that shows frequencies</td>
+</tr>
+<tr>
+<td>A balloon under the sea</td>
+<td>Make a Cartesian diver</td>
+<td>Plastic bottle, sachet of ketchup</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Take care:</strong> nobody eats the lemon afterwards, or
+connects it to a phone. Nobody tries the lever with a real car. For the
+ambulance, stay on the pavement or behind the fence.</p>
+<p>Can&#39;t measure the swings? There are measurements in the exercise that
+you can use instead.</p>
+<h2 id="questions-to-discuss">Questions to discuss</h2>
+<p>A program always gives an answer. These are good moments to stop and
+ask: <em>can it be right?</em></p>
+<ul>
+<li><strong>Mystery metal, step 4:</strong> the program says that the
+crown is made of gold. Why is that wrong?</li>
+<li><strong>Ice in your lemonade, step 4:</strong> many programs say
+that eight ice cubes make the drink colder than 0 degrees. What did they
+forget?</li>
+<li><strong>How old is the mummy?, step 5:</strong> the formula is
+right, and still more than 400 years off. How is that possible?</li>
+<li><strong>A balloon under the sea, the deepest place:</strong> at 11
+kilometers, the air would be heavier than water. Where does Boyle&#39;s law
+stop working?</li>
+<li><strong>Journey to a star, Andromeda:</strong> smaller steps make
+the answer worse. Why?</li>
+</ul>
+<p>And these are questions on which many people guess wrong:</p>
+<ul>
+<li><strong>The impossible throw, step 5:</strong> does a bowling ball
+get less high than a basketball, if you throw it just as fast?</li>
+<li><strong>Ice in your lemonade, extra challenge:</strong> does water
+of 0 degrees cool as well as ice?</li>
+<li><strong>Jump with a parachute, extra challenge:</strong> must a
+parachute for two people be twice as wide?</li>
+<li><strong>The airbag, step 4:</strong> two equal cars crash head-on,
+both at 50 km/h. Is that like a wall at 50, or at 100?</li>
+</ul>
+<p>Do you want a contest? In Land on the Moon, students can compete for
+the autopilot that lands safely with the most fuel left.</p>
+<h2 id="the-computers">The computers</h2>
+<p><a href="./getting_started.html">Getting started</a> explains the
+installation step by step. For a school, this is important:</p>
+<ul>
+<li><strong>Installing:</strong> students need IntelliJ IDEA and Java 25
+or newer. Ask in time if they are not allowed to install programs.</li>
+<li><strong>The computer:</strong> Windows, Mac or Linux, with at least
+8 GB of memory. It doesn&#39;t work on a tablet, a phone or a Chromebook
+without Linux.</li>
+<li><strong>Internet:</strong> the first time, the project downloads
+what it needs from Maven Central. Check that your school network allows
+this.</li>
+<li><strong>Accounts:</strong> students don&#39;t need an account to
+download or use Stevin Physics.</li>
+</ul>
+<p>Try it on one of the school computers first: do Getting started, and
+then the first step of The race, with its test. Then you have had all
+the downloads, and you know what your students will see.</p>
+<h2 id="answers-and-solutions">Answers and solutions</h2>
+<p><strong>The answers are on the exercise pages</strong>, folded, where
+every student can open them. So the number at the end says little about
+what somebody understands. Better ask them to explain their program, or
+to change it: what if the tower stood on Mars? The extra challenges are
+useful for this too.</p>
+<p><strong>The complete programs</strong> are on a separate branch on
+GitHub, with the name <code>solutions</code>. It is public, so a curious
+student can find it.</p>
+<ul>
+<li><a href="https://github.com/markhm/stevin-physics/tree/solutions/exercises/src/main/java/stevin/exercises">See
+the solutions</a>, in a folder for each level</li>
+<li><a href="https://github.com/markhm/stevin-physics/tree/solutions/exercises/src/test/java/stevin/exercises">See
+their tests</a></li>
+<li><a href="https://github.com/markhm/stevin-physics/archive/refs/heads/solutions.zip">Download
+everything with the solutions</a>, to run them yourself</li>
+</ul>
+<p>They show one way to do it. A program that looks very different can
+be just as good.</p>
+<p><strong>Tests for students:</strong> The race, Sink or float?,
+Basketball and Mystery metal come with tests that students switch on
+themselves. From The big drop on, they also learn to write their own.
+The tests of the other solutions only fit our own programs, because
+students choose their own names for methods.</p>
+<h2 id="use-and-change-it">Use and change it</h2>
+<p>Everything is free. You may use, change, translate and share it, as
+long as you keep the <a href="https://github.com/markhm/stevin-physics/blob/master/LICENSE">copyright
+notice</a>. Each exercise page is a single file with its pictures
+inside, so you can also save it and hand it out.</p>
+<p>The formulas are simple models, and the exercises say what they leave
+out. <a href="https://github.com/markhm/stevin-physics#what-it-cannot-do">What
+it cannot do</a> lists the most important limits.</p>
+<p>We have not measured how long the exercises take in a class, so try
+one yourself before you plan a lesson. Did you use one? We would love to
+hear how long it took, and where your students got stuck: <a href="https://github.com/markhm/stevin-physics/issues">tell us on
+GitHub</a>. You need a GitHub account for that.</p>
+<nav><a class="home" href="../index.html">← Stevin Physics</a></nav>
+</body>
+</html>
