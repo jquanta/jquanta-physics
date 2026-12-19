@@ -158,7 +158,7 @@ This chart comes from [`AirMatters`](./exercises/src/main/java/stevin/exercises/
 
 ### What else DJUnits can do
 
-A yacht is in trouble, and a helicopter takes off. The wind is in knots, the distance in nautical miles, the height in feet and the fuel in gallons, pounds and kilograms. [`SeaRescue`](./exercises/src/main/java/stevin/exercises/examples/SeaRescue.java) is our most difficult example. It shows what else is in DJUnits: directions, clocks, vectors, matrices, tables, and units that you make yourself.
+A yacht is in trouble, and a helicopter takes off. The wind is in knots, the distance in nautical miles, the height in feet and the fuel in gallons, pounds and kilograms. [`SeaRescue`](./exercises/src/main/java/stevin/exercises/examples/SeaRescue.java) is our most difficult example. It shows what else is in DJUnits: directions, clocks, vectors, matrices, tables, and units that you make yourself. [Rescue at sea](./docs/sea_rescue.md) tells the story step by step.
 
 ```text
 The yacht is at 21.7 NM from the southern station

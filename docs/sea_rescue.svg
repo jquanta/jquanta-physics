@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 560" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#222" role="img" aria-label="A map. The southern station hears the yacht at 50 degrees, and the northern station at 110 degrees. The lines cross 21.7 nautical miles from the southern station. An enlargement shows that the yacht drifts 8.26 cables, while you can see only 5 cables far">
+<defs><marker id="57606a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#57606a"/></marker><marker id="3f7d4e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#3f7d4e"/></marker><marker id="7a3fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#7a3fa0"/></marker><clipPath id="c"><circle cx="655" cy="375" r="135"/></clipPath></defs>
+<rect width="820" height="560" rx="12" fill="#dcebf7"/>
+<path d="M12 0H82Q104 60 92 130Q84 200 100 260Q112 330 94 400Q84 450 104 500Q112 530 100 560H12Q0 560 0 548V12Q0 0 12 0Z" fill="#dfe8cf" stroke="#b9c79c" stroke-width="2"/>
+<g opacity=".45"><path d="M110.0 500.0L456.8 212.8" stroke="#7a3fa0" stroke-width="9" marker-end="none"/></g>
+<g fill="none" stroke-width="3" stroke-dasharray="9 7"><path d="M110 500L442.5 221.0" stroke="#c8452f"/><path d="M110 100L442.5 221.0" stroke="#1f5fa8"/></g>
+<g transform="translate(214.0 413.9) rotate(45.546)"><path d="M0 14V42M-8 42H8" stroke="#222" stroke-width="4"/><ellipse cy="0" rx="11" ry="18" fill="#f2a33a" stroke="#222" stroke-width="2"/><path d="M-24 -20L24 20M24 -20L-24 20" stroke="#222" stroke-width="2.5"/></g>
+<g stroke="#222" stroke-width="2"><circle cx="110" cy="500" r="9" fill="#c8452f"/><circle cx="110" cy="100" r="9" fill="#1f5fa8"/><circle cx="442.5" cy="221.0" r="6" fill="#fff"/></g>
+<g font-weight="bold"><text x="130" y="524">Southern station: 50°</text><text x="130" y="86">Northern station: 110°</text></g>
+<text transform="translate(310.0 318.2) rotate(-40)" fill="#a83a26" font-weight="bold">21.7 NM</text>
+<text x="248.0" y="445.9" font-weight="bold" fill="#5f2f80">The helicopter</text>
+<g><text x="560" y="62" font-weight="bold" fill="#57606a">Wind: 35 knots</text><path d="M575.0 112.0L664.3 79.5" stroke="#57606a" stroke-width="6" marker-end="url(#57606a)"/></g>
+<g transform="translate(765 70)"><path d="M0 34V-20" stroke="#222" stroke-width="3"/><path d="M-9 -14L0 -34L9 -14Z" fill="#222"/><text y="-40" text-anchor="middle" font-weight="bold">N</text></g>
+<path d="M452.5 223.0L585 259M458.5 215.0L715 254" stroke="#57606a" stroke-width="1.5"/>
+<circle cx="655" cy="375" r="135" fill="#eef6fc" stroke="#57606a" stroke-width="3"/>
+<circle cx="605" cy="405" r="70.0" fill="#fff6d6" stroke="#b58a1b" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M605.0 405.0L692.2 354.2" stroke="#3f7d4e" stroke-width="4" marker-end="url(#3f7d4e)"/>
+<g transform="translate(605 405)" opacity=".4"><path d="M-15 0H15L9 10H-9Z" fill="#8a5a2b" stroke="#222" stroke-width="2"/><path d="M0 -2V-24L12 -4Z" fill="#fff" stroke="#222" stroke-width="2"/></g><g transform="translate(705.2 347.2)"><path d="M-15 0H15L9 10H-9Z" fill="#c8452f" stroke="#222" stroke-width="2"/><path d="M0 -2V-24L12 -4Z" fill="#fff" stroke="#222" stroke-width="2"/></g>
+<g text-anchor="middle" font-weight="bold"><text x="677" y="293" fill="#2f6340">The yacht drifts</text><text x="677" y="313" fill="#2f6340">8.26 cables</text><text x="608" y="439" fill="#7d5e0c" font-size="14">You can see</text><text x="608" y="456" fill="#7d5e0c" font-size="14">5 cables</text></g>
+</svg>

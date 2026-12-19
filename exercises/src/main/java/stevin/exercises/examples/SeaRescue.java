@@ -20,7 +20,7 @@ import java.util.Locale;
  * Example: a helicopter rescues the crew of a yacht in a storm. It shows how much DJUnits can do.
  *
  * At sea and in the air, everybody uses other units: knots, nautical miles, feet, gallons, pounds and kilograms. A mistake can
- * cost lives, so this is where DJUnits is at its best. The story and its numbers are made up.
+ * cost lives, so this is where DJUnits is at its best. The story and its numbers are made up. You can read it in docs/sea_rescue.md.
  *
  * This is the most difficult example. You find in it:
  * <ul>
