@@ -100,6 +100,8 @@ Does your chart show plain numbers, such as a number of ice cubes? Those have no
 chart.setXAxis("Ice cubes");
 ```
 
+If the unit doesn't fit, the program stops and tells you why. You can't show a distance in km/h, for example.
+
 ## It doesn't work!
 
 <details>
@@ -137,6 +139,7 @@ There are two possible reasons:
 - [Ice in your lemonade](level-2/2_ice_in_your_lemonade/ice_in_your_lemonade.md)
 - [Jump with a parachute](level-2/3_jump_with_a_parachute/jump_with_a_parachute.md)
 - [Lift a car by yourself](level-2/4_lift_a_car_by_yourself/lift_a_car_by_yourself.md)
+- [Measure gravity with a string](level-2/5_measure_gravity_with_a_string/measure_gravity_with_a_string.md)
 - [Land on the Moon](level-3/1_land_on_the_moon/land_on_the_moon.md)
 - [The perfect golf shot](level-3/2_the_perfect_golf_shot/the_perfect_golf_shot.md)
 - [Journey to a star](level-3/3_journey_to_a_star/journey_to_a_star.md)

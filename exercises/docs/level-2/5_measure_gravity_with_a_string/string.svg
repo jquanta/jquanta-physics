@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" font-size="18" role="img" aria-label="A stone swings on a string of 1 meter that hangs from a beam. A stopwatch says that 10 swings take 20.1 seconds">
+  <rect width="800" height="420" rx="12" fill="#f4f7fb"/><path d="M40 380H760" stroke="#3f7d4e" stroke-width="6"/>
+  <rect x="250" y="40" width="260" height="18" rx="4" fill="#b07a3c" stroke="#7a5122" stroke-width="2"/><circle cx="380" cy="62" r="5" fill="#444"/>
+  <path d="M289 317A270 270 0 0 0 471 317" fill="none" stroke="#1f5fa8" stroke-width="4" stroke-dasharray="3 9" stroke-linecap="round"/>
+  <path d="M380 62V332" stroke="#9aa3ad" stroke-width="2" stroke-dasharray="7 7"/><circle cx="380" cy="332" r="20" fill="none" stroke="#9aa3ad" stroke-width="2" stroke-dasharray="5 5"/>
+  <path d="M380 62L471 317" stroke="#222" stroke-width="3"/><path d="M455 305Q468 294 485 300Q499 308 494 324Q486 339 469 337Q451 330 455 305Z" fill="#7d8590" stroke="#4b525b" stroke-width="3"/>
+  <path d="M410 51L501 306" stroke="#222" stroke-width="0"/>
+  <g stroke="#222" stroke-width="2"><path d="M417 56L508 311M409 59L425 53M500 314L516 308"/></g>
+  <g fill="#222"><text x="60" y="130" font-size="24" font-weight="bold">How strong</text><text x="60" y="160" font-size="24" font-weight="bold">is gravity?</text>
+  <text x="480" y="180" font-weight="bold">1 meter</text></g>
+  <g><rect x="640" y="150" width="20" height="20" rx="4" fill="#444"/><circle cx="650" cy="238" r="70" fill="#fff" stroke="#444" stroke-width="8"/><path d="M650 182V192M650 284V294M594 238H604M696 238H706" stroke="#444" stroke-width="3"/>
+  <text x="650" y="247" text-anchor="middle" font-size="26" font-weight="bold" fill="#c8452f">20.1 s</text><text x="650" y="346" text-anchor="middle" font-weight="bold" fill="#222">10 swings</text></g>
+</svg>

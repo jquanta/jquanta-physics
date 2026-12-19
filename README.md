@@ -185,6 +185,7 @@ You know your way around in Java. You combine several formulas, write your own t
 2. [Ice in your lemonade](./exercises/docs/level-2/2_ice_in_your_lemonade/ice_in_your_lemonade.md) - How many ice cubes make it cold, and does it help to add even more? About heat, melting and special cases.
 3. [Jump with a parachute](./exercises/docs/level-2/3_jump_with_a_parachute/jump_with_a_parachute.md) - How big must it be, and how long can you wait before you open it? About air drag and simulation.
 4. [Lift a car by yourself](./exercises/docs/level-2/4_lift_a_car_by_yourself/lift_a_car_by_yourself.md) - You are 24 times as light as the car. Can you still lift it? About levers, pressure and making your own classes.
+5. [Measure gravity with a string](./exercises/docs/level-2/5_measure_gravity_with_a_string/measure_gravity_with_a_string.md) - All you need is a string, a stone and the stopwatch on your phone. About pendulums, and how sure you can be of a measurement.
 
 ### Level 3: from about 17 years old
 
