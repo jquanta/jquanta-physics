@@ -6,6 +6,8 @@
 
 On 20 July 1969, Neil Armstrong and Buzz Aldrin landed on the Moon. The place where the computer wanted to land was full of rocks, so Armstrong took over and flew on. When they landed, they had less than a minute of fuel left.
 
+In the autumn of that same year, Jim Storer turned it into a computer game. He was still in high school. His program had no pictures: you read your height and your speed, and typed how much fuel you wanted to burn. People have made new versions of his *Lunar Landing Game* ever since. Now it's your turn.
+
 First you fly yourself. Then you write a program that does it better than you.
 
 - **Level:** 3, from about 17 years old

@@ -2,6 +2,10 @@
 
 Stevin Physics stands on the work of others. These are the people and projects that we thank, and the sources that we used.
 
+## Who made it
+
+Made by [Mark Hissink Muller](https://github.com/markhm) and [Claude Code](https://claude.com/claude-code), an AI assistant that writes programs and texts.
+
 ## DJUnits
 
 **By [Alexander Verbraeck](https://github.com/averbraeck), Peter Knoppers and Wouter Schakel, at Delft University of Technology.**
@@ -45,6 +49,12 @@ None of this software is copied into our code, and each project keeps its own li
 - **The journey to a star:** the [distance to Proxima Centauri](https://en.wikipedia.org/wiki/Proxima_Centauri) and the [energy that the world uses](https://ourworldindata.org/grapher/primary-energy-cons) (Our World in Data, for 2025).
 - **The clock that was too slow:** [Jean Richer](https://en.wikipedia.org/wiki/Jean_Richer) in Cayenne, with the number of 2 minutes and 28 seconds a day that Isaac Newton gives.
 - **The rescue at sea:** we made up the story. The density of jet fuel, 1.77 pounds per liter, and the plane that ran out of fuel come from the story of the [Gimli Glider](https://en.wikipedia.org/wiki/Gimli_Glider).
+- **Land on the Moon:** the idea goes back to the [Lunar Landing Game](https://en.wikipedia.org/wiki/Lunar_Lander_(video_game_genre)) that Jim Storer wrote in 1969.
+- **The lemons:** a lemon gives [0.9 volt, and up to about 1 milliampere](https://en.wikipedia.org/wiki/Lemon_battery). The resistance inside is what you calculate from these two. The phone, the lamp and the AA battery have rounded numbers.
+- **The airbag:** the limit of 80 times gravity for 3 milliseconds comes from an [American rule](https://www.law.cornell.edu/cfr/text/49/571.201) for dashboards. How fast the airbag is full, and how far everything gives way, are our own estimates.
+- **The ambulance:** the story of Buys Ballot comes from the [KNMI](https://www.knmi.nl/over-het-knmi/nieuws/doppler-experiment-buys-ballot-160-jaar-geleden), which he founded, and from [Physics Today](https://physicstoday.aip.org/features/the-fall-and-rise-of-the-doppler-effect).
+- **The balloon under the sea:** the [density of seawater](https://en.wikipedia.org/wiki/Seawater). The numbers for the diving bottle are rounded.
+- **What a fish sees:** [Snell's window](https://en.wikipedia.org/wiki/Snell%27s_window), the [archerfish](https://en.wikipedia.org/wiki/Archerfish), the [principle of Fermat](https://en.wikipedia.org/wiki/Fermat%27s_principle), and the refractive index for [red and violet light](https://en.wikipedia.org/wiki/Optical_properties_of_water_and_ice).
 - **The parachute and the Moon lander:** rounded numbers that we chose ourselves, so that the exercises work out well.
 
 ## Our name

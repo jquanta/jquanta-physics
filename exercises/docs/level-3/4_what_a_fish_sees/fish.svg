@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#222" role="img" aria-label="You stand at the edge of a pond, with your eyes 1.6 meters above the water. Light goes from your eyes to a fish that is 1 meter deep and 4 meters away, and it bends at the surface">
+<rect width="800" height="420" rx="12" fill="#f4f7fb"/>
+<path d="M164 235H800V408Q800 420 788 420H164Z" fill="#9fcde8"/><path d="M0 235H164V420H12Q0 420 0 408Z" fill="#b99a63"/><path d="M0 235H164" stroke="#3f7d4e" stroke-width="7"/><path d="M164 396Q400 376 800 396V408Q800 420 788 420H164Z" fill="#d9c48f"/>
+<path d="M150 59.0L590.0 345.0" stroke="#57606a" stroke-width="2.5" stroke-dasharray="7 7"/>
+<path d="M150 59.0L491.2 235L590.0 345.0" fill="none" stroke="#e08a00" stroke-width="5" stroke-linejoin="round"/>
+<path d="M491.2 165V315" stroke="#222" stroke-width="2" stroke-dasharray="3 5"/>
+<g stroke="#222" stroke-width="7" stroke-linecap="round" fill="none"><path d="M144 77V163L130 230M144 163L158 230M144 97L122 140M144 97L168 135"/></g><circle cx="144" cy="59.0" r="19" fill="#f3c9a5" stroke="#222" stroke-width="3"/><circle cx="156" cy="59.0" r="3.5" fill="#222"/>
+<g transform="translate(590.0 345.0)"><path d="M0 0Q22 -26 60 -8L84 -24V24L60 8Q22 26 0 0Z" fill="#e2533a" stroke="#8f2a18" stroke-width="3"/><circle cx="17" cy="-3" r="4" fill="#222"/></g>
+<g font-weight="bold"><text x="330" y="56" font-size="24">Where does the light</text><text x="330" y="86" font-size="24">enter the water?</text><text x="501.2" y="223" font-size="24" fill="#a85a00">?</text></g>
+<g font-size="16" font-weight="bold" fill="#1f5fa8"><path d="M60 59.0V231M50 59.0H70M50 231H70" stroke="#1f5fa8" stroke-width="3"/><text x="8" y="151" fill="#123a66">1.6 m</text><path d="M730 235V345.0M720 235H740M720 345.0H740" stroke="#1f5fa8" stroke-width="3"/><text x="742" y="295" fill="#123a66">1 m</text><text x="330" y="359.0" fill="#123a66">4 m</text><path d="M170 369.0H590.0M170 359.0V379.0M590.0 365.0V379.0" stroke="#1f5fa8" stroke-width="3"/></g>
+</svg>

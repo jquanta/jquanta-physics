@@ -188,6 +188,7 @@ After that, you use the library:
 5. [The impossible throw](./exercises/docs/level-1/5_the_impossible_throw/the_impossible_throw.md) - A program says that your ball gets 96 meters high. Can you find the mistake? About energy, types and bugs.
 6. [Mystery metal](./exercises/docs/level-1/6_mystery_metal/mystery_metal.md) - Which metal is this, and is the crown of the king made of gold? About density, and searching for the best answer.
 7. [Jump over a car](./exercises/docs/level-1/7_jump_over_a_car/jump_over_a_car.md) - On which planet can you do it? About energy and gravity, with an empty file.
+8. [Charge a phone with lemons](./exercises/docs/level-1/8_charge_a_phone_with_lemons/charge_a_phone_with_lemons.md) - 5 lemons, 50, or 500? About voltage, resistance, and a loop in a loop.
 
 ### Level 2: from about 15 years old
 
@@ -198,6 +199,9 @@ You know your way around in Java. You combine several formulas, write your own t
 3. [Jump with a parachute](./exercises/docs/level-2/3_jump_with_a_parachute/jump_with_a_parachute.md) - How big must it be, and how long can you wait before you open it? About air drag and simulation.
 4. [Lift a car by yourself](./exercises/docs/level-2/4_lift_a_car_by_yourself/lift_a_car_by_yourself.md) - You are 24 times as light as the car. Can you still lift it? About levers, pressure and making your own classes.
 5. [Measure gravity with a string](./exercises/docs/level-2/5_measure_gravity_with_a_string/measure_gravity_with_a_string.md) - All you need is a string, a stone and the stopwatch on your phone. About pendulums, and how sure you can be of a measurement.
+6. [The airbag](./exercises/docs/level-2/6_the_airbag/the_airbag.md) - How can a bag of air save your life, and why do you still need a seat belt? About collisions and force.
+7. [The ambulance](./exercises/docs/level-2/7_the_ambulance/the_ambulance.md) - Find out how fast it was, only by listening. About sound and the Doppler effect.
+8. [A balloon under the sea](./exercises/docs/level-2/8_a_balloon_under_the_sea/a_balloon_under_the_sea.md) - At which depth does it sink by itself? About pressure, diving and a clever way to search.
 
 ### Level 3: from about 17 years old
 
@@ -206,6 +210,7 @@ No single formula gives the answer, so you design the whole program yourself.
 1. [Land on the Moon](./exercises/docs/level-3/1_land_on_the_moon/land_on_the_moon.md) - Can you land before the fuel runs out, and can your program do it better? About rockets, simulation and an autopilot.
 2. [The perfect golf shot](./exercises/docs/level-3/2_the_perfect_golf_shot/the_perfect_golf_shot.md) - Your physics book says 45 degrees. What does the air say? About drag, lift and clever ways to search.
 3. [Journey to a star](./exercises/docs/level-3/3_journey_to_a_star/journey_to_a_star.md) - Your twin stays at home. Who is older when you return? About relativity, and the limits of a `double`.
+4. [What a fish sees](./exercises/docs/level-3/4_what_a_fish_sees/what_a_fish_sees.md) - Where are you in its round window, and how does light know the fastest way? About refraction, and two ways to find the same answer.
 
 ### Good to know
 
@@ -226,6 +231,8 @@ There is a solution for every exercise. To make cheating a bit less easy, they a
 - **Use Celsius or kelvin for temperatures.** In DJUnits 6.1.0, `new Temperature(..)` gives the wrong temperature for other units. For Fahrenheit, `Temperature.of(68, "degF")` works.
 
 ## Thanks and sources
+
+Made by [Mark Hissink Muller](https://github.com/markhm) and [Claude Code](https://claude.com/claude-code).
 
 Stevin Physics is built on [DJUnits](https://djunits.org/manual/) by Alexander Verbraeck, Peter Knoppers and Wouter Schakel, and draws its charts with [JFreeChart](https://www.jfree.org/jfreechart/) by David Gilbert and contributors. [Thanks and sources](./docs/credits.md) has everything we use, with the licenses, and tells you where our numbers come from.
 
