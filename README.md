@@ -112,7 +112,7 @@ There are three layers: programs ask the question, building blocks know how it w
 
 ![Programs at the top, the physics library and SimpleChart in the middle, and DJUnits as the foundation](./docs/architecture.svg)
 
-The library needs nothing but DJUnits. [How it is built](./docs/architecture.md) tells you more: how the layers work together, where constants live, and how to add a formula.
+The library needs nothing but DJUnits. [The architecture page](./docs/architecture.md) tells you more: how the layers work together, where constants live, and how to add a formula.
 
 ## Examples
 

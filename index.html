@@ -52,6 +52,8 @@
     .tabs button[aria-selected="true"] { color: var(--accent); background: var(--bg); border-color: var(--accent) var(--line) var(--bg); }
     .tabs button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
     @media (max-width: 40rem) { .tabs button { flex: 1; padding: .4rem .25rem .5rem; } .tabs span { display: block; margin: 0; } }
+    .diagram { display: block; max-width: 50rem; margin: 1.5rem 0; }
+    .diagram img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 10px; }
     dl { margin: 0; }
     dt { font-weight: 600; }
     dd { margin: 0 0 .9rem; color: var(--soft); }
@@ -239,7 +241,6 @@ Length height = Kinematics.highestPoint(speed, up);
 System.out.println(height.format(Length.Unit.m));</code></pre>
       <p>The answer is 9.8 meters. An early version of this library said 96 meters, because it forgot gravity. The program didn’t complain: to a computer, a number is a number.</p>
       <p>Now every quantity has a type, and the same mistake doesn’t even compile. The units come from <a href="https://djunits.org/manual/">DJUnits</a>, made by Alexander Verbraeck and colleagues at Delft University of Technology.</p>
-      <p><a href="docs/architecture.html">See how it is built</a></p>
     </div>
     <dl>
       <dt>Mechanics</dt><dd>Braking, falling, throwing, crashing, curves and pendulums</dd>
@@ -250,6 +251,11 @@ System.out.println(height.format(Length.Unit.m));</code></pre>
       <dt>Modern physics</dt><dd>Slow clocks, black holes and the age of a mummy</dd>
     </dl>
   </div>
+
+  <h2 id="architecture">The architecture</h2>
+  <p class="text">There are three layers. Your program asks a question, the library knows the formulas, and DJUnits knows what a speed is. A layer never uses the ones above it.</p>
+  <a class="diagram" href="docs/architecture.html"><img src="docs/architecture.svg" alt="Programs at the top, the physics library and SimpleChart in the middle, and DJUnits as the foundation" loading="lazy"></a>
+  <p class="text"><a href="docs/architecture.html">Read more about the architecture</a>: how the layers work together, how Java checks the physics, and how to add your own formula.</p>
 
   <h2 id="stevin">Who was Stevin?</h2>
   <div class="text">

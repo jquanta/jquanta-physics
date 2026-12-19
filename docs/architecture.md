@@ -1,4 +1,4 @@
-# How it is built
+# The architecture
 
 There are three layers. A layer never uses the ones above it.
 
@@ -12,7 +12,7 @@ There are three layers. A layer never uses the ones above it.
 | **Building blocks** | How it works: the formulas, the data, and how to draw a chart | `stevin.physics`, and `SimpleChart` in `stevin.charts` |
 | **Foundation** | What a speed is, and that a distance divided by a time is a speed | The DJUnits library |
 
-The first four exercises don't use `stevin.physics`. That is on purpose: finding the formula is the exercise. From The impossible throw on, the exercises use the library.
+The first four exercises of level 1 don't use `stevin.physics`. That is on purpose: finding the formula is the exercise. From The impossible throw on, the exercises use the library.
 
 ## From question to answer
 
