@@ -31,6 +31,7 @@
     .cards h3 { margin: 0 0 .25rem; font-size: 1.1rem; }
     .cards p { margin: 0 0 .25rem; line-height: 1.45; }
     .two { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 3rem; }
+    .chart { width: 100%; margin: 1rem 0; border: 1px solid var(--line); }
     dl { margin: 0; }
     dt { font-weight: 600; }
     dd { margin: 0 0 .9rem; color: var(--soft); }
@@ -129,7 +130,24 @@
       <p class="about">About energy and gravity, from an empty file</p>
     </li>
   </ol>
-  <p class="text">Do you want to show your own results? <a href="exercises/docs/drawing_a_chart.html">Drawing a chart</a> explains how, in three steps.</p>
+
+  <h2 id="chart">Draw your own chart</h2>
+  <div class="two">
+    <div>
+      <p>Who gets further in 10 minutes, if you walk and your friend cycles? A chart shows it at once. You need three steps:</p>
+      <pre><code>// 1. Create the chart
+SimpleChart chart =
+        new SimpleChart("Walking or cycling?");
+
+// 2. Add points, as many as you like
+chart.addPoint("Walking", time, distance);
+
+// 3. Show the chart
+chart.show();</code></pre>
+      <p>The chart finds out the units by itself. <a href="exercises/docs/drawing_a_chart.html">Read how to draw a chart</a>, with a complete example and help if it doesn’t work.</p>
+    </div>
+    <a href="exercises/docs/drawing_a_chart.html"><img class="chart" src="exercises/docs/chart_example.png" alt="A chart with a line for walking, a steeper line for cycling, and a dot for a flat tire"></a>
+  </div>
 
   <h2 id="start">Getting started</h2>
   <div class="text">
