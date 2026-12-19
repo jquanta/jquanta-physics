@@ -18,7 +18,11 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="exercises/docs/exercise.css">
   <style>
-    body { max-width: 62rem; padding-top: 3rem; }
+    body { max-width: 62rem; padding-top: 4rem; position: relative; }
+    .theme { position: absolute; top: 1rem; right: 1.25rem; font: inherit; font-size: .88rem; font-weight: 600; color: var(--accent); background: var(--box); border: 1px solid var(--line); border-radius: 8px; padding: .3rem .8rem; cursor: pointer; }
+    .theme:hover { border-color: var(--accent); }
+    .theme:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    .theme[hidden] { display: none; }
     .hero { display: grid; grid-template-columns: 1.15fr 1fr; gap: 3rem; align-items: center; }
     .hero > *, .two > * { min-width: 0; }
     .hero h1 { font-size: 3.4rem; letter-spacing: -.02em; margin-bottom: .75rem; }
@@ -61,8 +65,13 @@
     footer { margin-top: 5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); color: var(--soft); font-size: .88rem; }
     @media (max-width: 48rem) { .hero, .two { grid-template-columns: 1fr; } .hero h1 { font-size: 2.6rem; } .hero figure { max-width: 24rem; } }
   </style>
+  <script>
+    // Light or dark, if you have chosen one on the homepage
+    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+  </script>
 </head>
 <body>
+<button class="theme" type="button" hidden></button>
 <main>
   <div class="hero">
     <div>
@@ -391,6 +400,31 @@ System.out.println(height.format(Length.Unit.m));</code></pre>
   show(tabs[0]);
   showFromAddress();
   addEventListener('hashchange', showFromAddress);
+
+  // The button for light or dark. If you choose what your computer uses already, the page follows the computer again
+  const themeButton = document.querySelector('.theme');
+  const computerIsDark = matchMedia('(prefers-color-scheme: dark)');
+
+  function isDark() {
+    const chosen = document.documentElement.dataset.theme;
+    return chosen ? chosen === 'dark' : computerIsDark.matches;
+  }
+
+  function showThemeButton() {
+    themeButton.textContent = isDark() ? '☀ Light' : '☾ Dark';
+    themeButton.setAttribute('aria-label', 'Switch to ' + (isDark() ? 'light' : 'dark') + ' colors');
+  }
+
+  themeButton.addEventListener('click', () => {
+    const dark = !isDark();
+    const theme = dark === computerIsDark.matches ? '' : dark ? 'dark' : 'light';
+    document.documentElement.dataset.theme = theme;
+    try { localStorage.setItem('theme', theme); } catch { /* then only this page changes */ }
+    showThemeButton();
+  });
+  computerIsDark.addEventListener('change', showThemeButton);
+  themeButton.hidden = false;
+  showThemeButton();
 
   // A link to the wreath of spheres also unfolds it
   const wreath = document.getElementById('wreath');

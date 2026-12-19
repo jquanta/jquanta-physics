@@ -50,10 +50,10 @@ h2, h3, h4 {
 page-break-after: avoid;
 }
 } </style>
-  <style type="text/css">:root { --bg: #fbfaf7; --text: #24292f; --soft: #57606a; --line: #d9d6cf; --box: #ffffff; --accent: #b8431f; --code: #f3f1ea; }
-@media (prefers-color-scheme: dark) {
-:root { --bg: #1b1d21; --text: #e4e6ea; --soft: #a5adb8; --line: #3b4048; --box: #24272c; --accent: #ff9a6b; --code: #2b2f36; }
-}
+  <style type="text/css">
+:root { color-scheme: light dark; --bg: light-dark(#fbfaf7, #1b1d21); --text: light-dark(#24292f, #e4e6ea); --soft: light-dark(#57606a, #a5adb8); --line: light-dark(#d9d6cf, #3b4048); --box: light-dark(#ffffff, #24272c); --accent: light-dark(#b8431f, #ff9a6b); --code: light-dark(#f3f1ea, #2b2f36); }
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
 * { box-sizing: border-box; }
 html { font-size: 18px; background: var(--bg); color: var(--text); }
 body { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 5rem; font-family: system-ui, "Segoe UI", Helvetica, Arial, sans-serif; line-height: 1.6; overflow-wrap: break-word; }
@@ -80,20 +80,17 @@ summary { cursor: pointer; padding: .7rem 0; font-weight: 600; color: var(--acce
 summary:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 
 code span.fu, code span.va, code span.ot, code span.op, code span.cn, code span.pp, code span.ex { color: var(--text); }
-code span.kw, code span.cf { color: #a3327c; font-weight: 600; }
-code span.dt, code span.bu, code span.im { color: #1f5fa8; }
-code span.st, code span.ch { color: #2f7a36; }
-code span.dv, code span.fl { color: #a85a00; }
-code span.co, code span.at { color: #6b7280; }
-@media (prefers-color-scheme: dark) {
-code span.kw, code span.cf { color: #f08cc8; }
-code span.dt, code span.bu, code span.im { color: #82b7f5; }
-code span.st, code span.ch { color: #8fd396; }
-code span.dv, code span.fl { color: #f0b36b; }
-code span.co, code span.at { color: #9aa3af; }
-}
+code span.kw, code span.cf { color: light-dark(#a3327c, #f08cc8); font-weight: 600; }
+code span.dt, code span.bu, code span.im { color: light-dark(#1f5fa8, #82b7f5); }
+code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
+code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
+code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
 </style>
+  <script>
+    // Light or dark, if you have chosen one on the homepage
+    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+  </script>
 </head>
 <body>
 <nav><a class="home" href="../index.html">← Stevin Physics</a></nav>
