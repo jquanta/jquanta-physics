@@ -156,4 +156,4 @@ The line bends: to make a swing take twice as long, you need a string that is fo
 
 Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).
 
-**Next:** [Land on the Moon](../../level-3/1_land_on_the_moon/land_on_the_moon.md), the first exercise of level 3.
+**Next:** [The airbag](../6_the_airbag/the_airbag.md).

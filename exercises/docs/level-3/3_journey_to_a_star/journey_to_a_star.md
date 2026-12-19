@@ -177,4 +177,4 @@ Computers calculate very precisely, but not perfectly. Scientists solve this by 
 
 Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).
 
-**This was the last exercise.** Now it is your turn: what do *you* want to know? Look through [the library](https://github.com/markhm/stevin-physics#what-is-in-the-library), and make up your own question.
+**Next:** [What a fish sees](../4_what_a_fish_sees/what_a_fish_sees.md).
