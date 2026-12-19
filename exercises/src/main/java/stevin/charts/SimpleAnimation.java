@@ -257,7 +257,7 @@ public class SimpleAnimation {
         }
     }
 
-    /** Translates meters to places on the screen. The ground is always visible, and a meter is as long sideways as it is up. */
+    /** Translates meters to places on the screen. The ground is always visible, and a meter is as long sideways as up. */
     class View {
 
         private final int width;
