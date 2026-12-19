@@ -8,7 +8,7 @@ Length height = Kinematics.highestPoint(speed, new Angle(90, Angle.Unit.deg));
 System.out.println(height.format(Length.Unit.m)); // how high a ball gets that you throw straight up
 ```
 
-The formulas are easy to read, and you can try them in a few lines. They are made for learning. If you design bridges or rockets, you need something else.
+The formulas are easy to read, and you can try them in a few lines. They are made for learning.
 
 **Contents:** [Background](#background) · [Getting started](#getting-started) · [What is in the library](#what-is-in-the-library) · [Concepts](#concepts) · [Architecture](#architecture) · [Examples](#examples) · [Exercises](#exercises) · [What it cannot do](#what-it-cannot-do)
 
