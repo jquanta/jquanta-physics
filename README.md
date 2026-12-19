@@ -156,6 +156,18 @@ Length distance = flight.getLast().distance(); // 33.1 meters
 
 This chart comes from [`AirMatters`](./exercises/src/main/java/stevin/exercises/examples/AirMatters.java). It needs only a few lines, because `SimpleChart` does the drawing.
 
+### What else DJUnits can do
+
+A yacht is in trouble, and a helicopter takes off. The wind is in knots, the distance in nautical miles, the height in feet and the fuel in gallons, pounds and kilograms. [`SeaRescue`](./exercises/src/main/java/stevin/exercises/examples/SeaRescue.java) is our most difficult example. It shows what else is in DJUnits: directions, clocks, vectors, matrices, tables, and units that you make yourself. [Rescue at sea](./docs/sea_rescue.md) tells the story step by step.
+
+```text
+The yacht is at 21.7 NM from the southern station
+The call came at 14:05 in London. The helicopter arrives at 14:25, and that is 15:25 in Copenhagen
+The pilot steers 46 degrees on the compass
+The yacht has drifted 8.26 cables, and you can see only 5 cables far
+Crew, look at 9 o'clock!
+```
+
 ## Exercises
 
 From easy to difficult. In the first one, only the calculations are missing. In the last one, you start with an empty file. The `.html` version looks best in your browser.

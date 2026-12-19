@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.14" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Rescue at sea</title>
+  <style>
+
+span.smallcaps{font-variant: small-caps;}
+em, em em em, em em em em em {
+font-style: italic;
+}
+em em, em em em em {
+font-style: normal;
+}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+{ counter-reset: source-line 0; }
+pre.numberSource code > span
+{ position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+{ content: counter(source-line);
+position: relative; left: -1em; text-align: right; vertical-align: baseline;
+border: none; display: inline-block;
+-webkit-touch-callout: none; -webkit-user-select: none;
+-khtml-user-select: none; -moz-user-select: none;
+-ms-user-select: none; user-select: none;
+padding: 0 4px; width: 4em;
+color: #aaaaaa;
+}
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa; padding-left: 4px; }
+div.sourceCode
+{ }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } 
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.at { color: #7d9029; } 
+code span.bn { color: #40a070; } 
+code span.bu { color: #008000; } 
+code span.cf { color: #007020; font-weight: bold; } 
+code span.ch { color: #4070a0; } 
+code span.cn { color: #880000; } 
+code span.co { color: #60a0b0; font-style: italic; } 
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.do { color: #ba2121; font-style: italic; } 
+code span.dt { color: #902000; } 
+code span.dv { color: #40a070; } 
+code span.er { color: #ff0000; font-weight: bold; } 
+code span.ex { } 
+code span.fl { color: #40a070; } 
+code span.fu { color: #06287e; } 
+code span.im { color: #008000; font-weight: bold; } 
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.kw { color: #007020; font-weight: bold; } 
+code span.op { color: #666666; } 
+code span.ot { color: #007020; } 
+code span.pp { color: #bc7a00; } 
+code span.sc { color: #4070a0; } 
+code span.ss { color: #bb6688; } 
+code span.st { color: #4070a0; } 
+code span.va { color: #19177c; } 
+code span.vs { color: #4070a0; } 
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } 
+@media print {
+html {
+color-scheme: light only;
+}
+html, body, pre, code {
+background-color: transparent;
+}
+body, a, a:visited, blockquote {
+color: black;
+}
+pre, code {
+padding: 0;
+}
+p, h2, h3 {
+orphans: 3;
+widows: 3;
+}
+h2, h3, h4 {
+page-break-after: avoid;
+}
+} </style>
+  <style type="text/css">:root { --bg: #fbfaf7; --text: #24292f; --soft: #57606a; --line: #d9d6cf; --box: #ffffff; --accent: #b8431f; --code: #f3f1ea; }
+@media (prefers-color-scheme: dark) {
+:root { --bg: #1b1d21; --text: #e4e6ea; --soft: #a5adb8; --line: #3b4048; --box: #24272c; --accent: #ff9a6b; --code: #2b2f36; }
+}
+* { box-sizing: border-box; }
+html { font-size: 18px; background: var(--bg); color: var(--text); }
+body { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 5rem; font-family: system-ui, "Segoe UI", Helvetica, Arial, sans-serif; line-height: 1.6; overflow-wrap: break-word; }
+header { display: none; }
+.home { display: inline-block; padding: .35rem .9rem; border: 1px solid var(--line); border-radius: 8px; background: var(--box); font-weight: 600; text-decoration: none; }
+.home:hover { border-color: var(--accent); }
+nav:first-of-type { margin-bottom: 1.75rem; }
+nav:last-of-type { margin-top: 3rem; }
+h1 { font-size: 2.4rem; line-height: 1.15; margin: 0 0 1rem; }
+h2 { font-size: 1.45rem; line-height: 1.25; margin: 2.75rem 0 .75rem; }
+a { color: var(--accent); }
+img { display: block; max-width: 100%; height: auto; margin: 1.5rem 0; border-radius: 10px; }
+table { border-collapse: collapse; margin: 1.25rem 0; width: 100%; display: table; }
+th, td { text-align: left; padding: .5rem .75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--soft); font-weight: 600; }
+code, pre { font-family: ui-monospace, "Cascadia Code", Consolas, Menlo, monospace; font-size: .88em; }
+:not(pre) > code { background: var(--code); padding: .12em .35em; border-radius: 4px; }
+pre { background: var(--code); padding: 1rem; border-radius: 8px; overflow-x: auto; line-height: 1.5; }
+pre code { font-size: .95em; }
+li { margin: .3rem 0; }
+details { background: var(--box); border: 1px solid var(--line); border-radius: 8px; margin: 1rem 0; padding: 0 1rem; }
+details[open] { padding-bottom: .5rem; }
+summary { cursor: pointer; padding: .7rem 0; font-weight: 600; color: var(--accent); }
+summary:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+code span.fu, code span.va, code span.ot, code span.op, code span.cn, code span.pp, code span.ex { color: var(--text); }
+code span.kw, code span.cf { color: #a3327c; font-weight: 600; }
+code span.dt, code span.bu, code span.im { color: #1f5fa8; }
+code span.st, code span.ch { color: #2f7a36; }
+code span.dv, code span.fl { color: #a85a00; }
+code span.co, code span.at { color: #6b7280; }
+@media (prefers-color-scheme: dark) {
+code span.kw, code span.cf { color: #f08cc8; }
+code span.dt, code span.bu, code span.im { color: #82b7f5; }
+code span.st, code span.ch { color: #8fd396; }
+code span.dv, code span.fl { color: #f0b36b; }
+code span.co, code span.at { color: #9aa3af; }
+}
+@media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } }
+</style>
+</head>
+<body>
+<nav><a class="home" href="../index.html">← Stevin Physics</a></nav>
+<h1 id="rescue-at-sea">Rescue at sea</h1>
+<p><strong>A yacht is in trouble in a storm. Where is it, how do you get
+there, and do you have enough fuel to come back?</strong></p>
+<p>At sea and in the air, everybody uses other units: knots, nautical
+miles, feet, gallons, pounds and kilograms. A mistake can cost lives.
+This story shows how DJUnits keeps them apart. We made up the rescue and
+its numbers, but further down you find a plane that really ran out of
+fuel.</p>
+<p><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgNTYwIiBmb250LWZhbWlseT0iSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzIyMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBIG1hcC4gVGhlIHNvdXRoZXJuIHN0YXRpb24gaGVhcnMgdGhlIHlhY2h0IGF0IDUwIGRlZ3JlZXMsIGFuZCB0aGUgbm9ydGhlcm4gc3RhdGlvbiBhdCAxMTAgZGVncmVlcy4gVGhlIGxpbmVzIGNyb3NzIDIxLjcgbmF1dGljYWwgbWlsZXMgZnJvbSB0aGUgc291dGhlcm4gc3RhdGlvbi4gQW4gZW5sYXJnZW1lbnQgc2hvd3MgdGhhdCB0aGUgeWFjaHQgZHJpZnRzIDguMjYgY2FibGVzLCB3aGlsZSB5b3UgY2FuIHNlZSBvbmx5IDUgY2FibGVzIGZhciI+CjxkZWZzPjxtYXJrZXIgaWQ9IjU3NjA2YSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNSIgbWFya2VySGVpZ2h0PSI1IiBvcmllbnQ9ImF1dG8iPjxwYXRoIGQ9Ik0wIDBMMTAgNUwwIDEwWiIgZmlsbD0iIzU3NjA2YSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9IjNmN2Q0ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNSIgbWFya2VySGVpZ2h0PSI1IiBvcmllbnQ9ImF1dG8iPjxwYXRoIGQ9Ik0wIDBMMTAgNUwwIDEwWiIgZmlsbD0iIzNmN2Q0ZSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9IjdhM2ZhMCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNSIgbWFya2VySGVpZ2h0PSI1IiBvcmllbnQ9ImF1dG8iPjxwYXRoIGQ9Ik0wIDBMMTAgNUwwIDEwWiIgZmlsbD0iIzdhM2ZhMCIvPjwvbWFya2VyPjxjbGlwUGF0aCBpZD0iYyI+PGNpcmNsZSBjeD0iNjU1IiBjeT0iMzc1IiByPSIxMzUiLz48L2NsaXBQYXRoPjwvZGVmcz4KPHJlY3Qgd2lkdGg9IjgyMCIgaGVpZ2h0PSI1NjAiIHJ4PSIxMiIgZmlsbD0iI2RjZWJmNyIvPgo8cGF0aCBkPSJNMTIgMEg4MlExMDQgNjAgOTIgMTMwUTg0IDIwMCAxMDAgMjYwUTExMiAzMzAgOTQgNDAwUTg0IDQ1MCAxMDQgNTAwUTExMiA1MzAgMTAwIDU2MEgxMlEwIDU2MCAwIDU0OFYxMlEwIDAgMTIgMFoiIGZpbGw9IiNkZmU4Y2YiIHN0cm9rZT0iI2I5Yzc5YyIgc3Ryb2tlLXdpZHRoPSIyIi8+CjxnIG9wYWNpdHk9Ii40NSI+PHBhdGggZD0iTTExMC4wIDUwMC4wTDQ1Ni44IDIxMi44IiBzdHJva2U9IiM3YTNmYTAiIHN0cm9rZS13aWR0aD0iOSIgbWFya2VyLWVuZD0ibm9uZSIvPjwvZz4KPGcgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtZGFzaGFycmF5PSI5IDciPjxwYXRoIGQ9Ik0xMTAgNTAwTDQ0Mi41IDIyMS4wIiBzdHJva2U9IiNjODQ1MmYiLz48cGF0aCBkPSJNMTEwIDEwMEw0NDIuNSAyMjEuMCIgc3Ryb2tlPSIjMWY1ZmE4Ii8+PC9nPgo8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMTQuMCA0MTMuOSkgcm90YXRlKDQ1LjU0NikiPjxwYXRoIGQ9Ik0wIDE0VjQyTS04IDQySDgiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGVsbGlwc2UgY3k9IjAiIHJ4PSIxMSIgcnk9IjE4IiBmaWxsPSIjZjJhMzNhIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0tMjQgLTIwTDI0IDIwTTI0IC0yMEwtMjQgMjAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48L2c+CjxnIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIj48Y2lyY2xlIGN4PSIxMTAiIGN5PSI1MDAiIHI9IjkiIGZpbGw9IiNjODQ1MmYiLz48Y2lyY2xlIGN4PSIxMTAiIGN5PSIxMDAiIHI9IjkiIGZpbGw9IiMxZjVmYTgiLz48Y2lyY2xlIGN4PSI0NDIuNSIgY3k9IjIyMS4wIiByPSI2IiBmaWxsPSIjZmZmIi8+PC9nPgo8ZyBmb250LXdlaWdodD0iYm9sZCI+PHRleHQgeD0iMTMwIiB5PSI1MjQiPlNvdXRoZXJuIHN0YXRpb246IDUwwrA8L3RleHQ+PHRleHQgeD0iMTMwIiB5PSI4NiI+Tm9ydGhlcm4gc3RhdGlvbjogMTEwwrA8L3RleHQ+PC9nPgo8dGV4dCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMTAuMCAzMTguMikgcm90YXRlKC00MCkiIGZpbGw9IiNhODNhMjYiIGZvbnQtd2VpZ2h0PSJib2xkIj4yMS43IE5NPC90ZXh0Pgo8dGV4dCB4PSIyNDguMCIgeT0iNDQ1LjkiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjNWYyZjgwIj5UaGUgaGVsaWNvcHRlcjwvdGV4dD4KPGc+PHRleHQgeD0iNTYwIiB5PSI2MiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiM1NzYwNmEiPldpbmQ6IDM1IGtub3RzPC90ZXh0PjxwYXRoIGQ9Ik01NzUuMCAxMTIuMEw2NjQuMyA3OS41IiBzdHJva2U9IiM1NzYwNmEiIHN0cm9rZS13aWR0aD0iNiIgbWFya2VyLWVuZD0idXJsKCM1NzYwNmEpIi8+PC9nPgo8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3NjUgNzApIj48cGF0aCBkPSJNMCAzNFYtMjAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBhdGggZD0iTS05IC0xNEwwIC0zNEw5IC0xNFoiIGZpbGw9IiMyMjIiLz48dGV4dCB5PSItNDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj5OPC90ZXh0PjwvZz4KPHBhdGggZD0iTTQ1Mi41IDIyMy4wTDU4NSAyNTlNNDU4LjUgMjE1LjBMNzE1IDI1NCIgc3Ryb2tlPSIjNTc2MDZhIiBzdHJva2Utd2lkdGg9IjEuNSIvPgo8Y2lyY2xlIGN4PSI2NTUiIGN5PSIzNzUiIHI9IjEzNSIgZmlsbD0iI2VlZjZmYyIgc3Ryb2tlPSIjNTc2MDZhIiBzdHJva2Utd2lkdGg9IjMiLz4KPGNpcmNsZSBjeD0iNjA1IiBjeT0iNDA1IiByPSI3MC4wIiBmaWxsPSIjZmZmNmQ2IiBzdHJva2U9IiNiNThhMWIiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWRhc2hhcnJheT0iNiA1Ii8+CjxwYXRoIGQ9Ik02MDUuMCA0MDUuMEw2OTIuMiAzNTQuMiIgc3Ryb2tlPSIjM2Y3ZDRlIiBzdHJva2Utd2lkdGg9IjQiIG1hcmtlci1lbmQ9InVybCgjM2Y3ZDRlKSIvPgo8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg2MDUgNDA1KSIgb3BhY2l0eT0iLjQiPjxwYXRoIGQ9Ik0tMTUgMEgxNUw5IDEwSC05WiIgZmlsbD0iIzhhNWEyYiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMCAtMlYtMjRMMTIgLTRaIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3MDUuMiAzNDcuMikiPjxwYXRoIGQ9Ik0tMTUgMEgxNUw5IDEwSC05WiIgZmlsbD0iI2M4NDUyZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMCAtMlYtMjRMMTIgLTRaIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz4KPGcgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjx0ZXh0IHg9IjY3NyIgeT0iMjkzIiBmaWxsPSIjMmY2MzQwIj5UaGUgeWFjaHQgZHJpZnRzPC90ZXh0Pjx0ZXh0IHg9IjY3NyIgeT0iMzEzIiBmaWxsPSIjMmY2MzQwIj44LjI2IGNhYmxlczwvdGV4dD48dGV4dCB4PSI2MDgiIHk9IjQzOSIgZmlsbD0iIzdkNWUwYyIgZm9udC1zaXplPSIxNCI+WW91IGNhbiBzZWU8L3RleHQ+PHRleHQgeD0iNjA4IiB5PSI0NTYiIGZpbGw9IiM3ZDVlMGMiIGZvbnQtc2l6ZT0iMTQiPjUgY2FibGVzPC90ZXh0PjwvZz4KPC9zdmc+" alt="A map. Two radio stations at the coast each draw a line to the yacht. While the helicopter flies there, the yacht drifts further than the crew of the helicopter can see" /></p>
+<p>It is our most difficult example, so you don&#39;t have to understand
+every line. The complete program is <a href="https://github.com/markhm/stevin-physics/blob/master/exercises/src/main/java/stevin/exercises/examples/SeaRescue.java"><code>SeaRescue</code></a>.</p>
+<h2 id="1405-the-radio-call">14:05, the radio call</h2>
+<p>&quot;Mayday, mayday!&quot; The wind is 35 knots, and the yacht has lost its
+rudder. The current takes it along at 2.5 knots. Through the rain, you
+can see only 5 cables far.</p>
+<p>A <strong>knot</strong> is one nautical mile per hour, and a
+<strong>nautical mile</strong> is 1852 meters. Sailors call a tenth of a
+nautical mile a <strong>cable</strong>. DJUnits doesn&#39;t know cables, so
+we teach it that unit:</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">static</span> <span class="dt">final</span> Length<span class="op">.</span><span class="fu">Unit</span> CABLE <span class="op">=</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>        Length<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">NM</span><span class="op">.</span><span class="fu">deriveUnit</span><span class="op">(</span><span class="st">&quot;cables&quot;</span><span class="op">,</span> <span class="st">&quot;cable length&quot;</span><span class="op">,</span> <span class="fl">0.1</span><span class="op">,</span> UnitSystem<span class="op">.</span><span class="fu">OTHER</span><span class="op">);</span></span></code></pre></div>
+<p>From now on, DJUnits even understands it in a text:</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>Length visibility <span class="op">=</span> Length<span class="op">.</span><span class="fu">valueOf</span><span class="op">(</span><span class="st">&quot;5 cables&quot;</span><span class="op">);</span></span></code></pre></div>
+<details>
+<summary>Watch out: 2.5 or 2,5?</summary>
+
+<p>In English, you write 2.5 with a point. In Danish, Dutch and German,
+the point separates thousands. DJUnits follows the language of your
+computer, so on a Danish computer <code>Speed.valueOf(&quot;2.5 kt&quot;)</code>
+is 25 knots! It doesn&#39;t warn you. That is why our program first says
+that the message is in English:</p>
+<div class="sourceCode" id="cb3"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="bu">Locale</span><span class="op">.</span><span class="fu">setDefault</span><span class="op">(</span><span class="bu">Locale</span><span class="op">.</span><span class="fu">ENGLISH</span><span class="op">);</span></span></code></pre></div>
+</details>
+
+<h2 id="where-is-the-yacht">Where is the yacht?</h2>
+<p>Two radio stations hear the call. They can&#39;t hear how far away the
+yacht is, only from which direction the signal comes. The southern
+station says 50 degrees on the compass, and the northern station says
+110 degrees.</p>
+<p>One direction is not enough: the yacht can be anywhere on that line.
+But two lines cross in only one place.</p>
+<div class="sourceCode" id="cb4"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>Vector2<span class="op">.</span><span class="fu">Col</span><span class="op">&lt;</span>Length<span class="op">&gt;</span> yacht <span class="op">=</span> <span class="fu">locate</span><span class="op">(</span>SOUTH_STATION<span class="op">,</span> <span class="fu">compass</span><span class="op">(</span><span class="dv">50</span><span class="op">),</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>        NORTH_STATION<span class="op">,</span> <span class="fu">compass</span><span class="op">(</span><span class="dv">110</span><span class="op">));</span></span></code></pre></div>
+<pre class="text"><code>The yacht is at 21.7 NM from the southern station</code></pre>
+<details>
+<summary>How do you calculate where two lines cross?</summary>
+
+<p>There are two unknowns: how far the yacht is from the first station,
+and how far from the second. There are also two equations: one for the
+east, and one for the north. A <strong>matrix</strong> is a block of
+numbers that holds both equations, and its inverse solves them at once.
+You can do that with a pencil too, but it takes longer.</p>
+<p>If the lines are parallel, they never cross. Then the matrix has no
+inverse, and the program tells you so.</p>
+</details>
+
+<h2 id="1417-take-off">14:17, take-off</h2>
+<p>The helicopter flies at 140 knots. Can it just fly to the place where
+the yacht was? No, for two reasons:</p>
+<ul>
+<li>The yacht drifts. When the helicopter arrives, it is somewhere
+else.</li>
+<li>The wind pushes the helicopter to the side. The pilot has to point
+the nose a bit into the wind.</li>
+</ul>
+<p>The wind, the current and the flight all have a size <em>and</em> a
+direction. That is a <strong>vector</strong>: an arrow. You can add
+arrows by putting one behind the other, and DJUnits can do that too.</p>
+<div class="sourceCode" id="cb6"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>Meeting rescue <span class="op">=</span> <span class="fu">meet</span><span class="op">(</span>SOUTH_STATION<span class="op">,</span> atTakeOff<span class="op">,</span> current<span class="op">,</span> wind<span class="op">,</span> airspeed<span class="op">);</span></span></code></pre></div>
+<pre class="text"><code>The pilot steers 46 degrees on the compass
+The yacht has drifted 8.26 cables, and you can see only 5 cables far</code></pre>
+<p>So a pilot who flies to the old place sees only waves. You have to
+fly to where the yacht <em>will be</em>.</p>
+<details>
+<summary>How do you know where it will be?</summary>
+
+<p>How far the yacht drifts depends on how long you fly. How long you
+fly depends on how far it drifts. You seem to need the answer before you
+can begin!</p>
+<p>The trick: guess. Say the flight takes no time, and calculate how
+long it really takes. Use that answer as your next guess, and repeat.
+Every round is more precise.</p>
+</details>
+
+<details>
+<summary>The wind is 250 degrees, but it blows to 70 degrees?</summary>
+
+<p>Yes. A wind has the name of the direction where it comes
+<em>from</em>: a west wind comes from the west. A current has the name
+of the direction it goes <em>to</em>. If you forget this, you steer to
+the wrong side.</p>
+</details>
+
+<h2 id="1425-look-at-9-oclock">14:25, &quot;Look at 9 o&#39;clock!&quot;</h2>
+<p>The crew of the yacht wants to know where the helicopter comes from.
+Pilots use a clock for this: 12 o&#39;clock is straight ahead, 3 o&#39;clock is
+on your right, and 6 o&#39;clock is behind you. The yacht points to the
+north-west, so the crew must look to the left.</p>
+<pre class="text"><code>Crew, look at 9 o&#39;clock!</code></pre>
+<p>An angle and a direction are not the same. You can add two angles,
+but what is north-west plus south? DJUnits has an <code>Angle</code> and
+a <code>Direction</code>. You can subtract two directions, and the
+answer is an angle.</p>
+<p>The same is true for time. 14:25 in London is 15:25 in Copenhagen, so
+a time only means something if you know whose clock it is:</p>
+<div class="sourceCode" id="cb9"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="dt">static</span> <span class="dt">final</span> <span class="bu">Time</span><span class="op">.</span><span class="fu">Reference</span> COPENHAGEN <span class="op">=</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>        <span class="kw">new</span> <span class="bu">Time</span><span class="op">.</span><span class="fu">Reference</span><span class="op">(</span><span class="st">&quot;COPENHAGEN&quot;</span><span class="op">,</span> <span class="st">&quot;midnight in Copenhagen&quot;</span><span class="op">,</span></span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>                <span class="kw">new</span> <span class="bu">Duration</span><span class="op">(-</span><span class="dv">1</span><span class="op">,</span> <span class="bu">Duration</span><span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">h</span><span class="op">),</span> LONDON<span class="op">);</span></span></code></pre></div>
+<h2 id="up-into-the-helicopter">Up into the helicopter</h2>
+<p>The helicopter hangs 80 feet above the sea. The top of the waves is
+1.5 meters above the average sea, and the deck of the yacht is 1 meter
+above that. How far must the winch pull?</p>
+<div class="sourceCode" id="cb10"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="bu">Position</span> helicopter <span class="op">=</span> <span class="kw">new</span> <span class="bu">Position</span><span class="op">(</span><span class="kw">new</span> <span class="fu">Length</span><span class="op">(</span><span class="dv">80</span><span class="op">,</span> Length<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">ft</span><span class="op">),</span> SEA_LEVEL<span class="op">);</span></span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a><span class="bu">Position</span> deck <span class="op">=</span> <span class="kw">new</span> <span class="bu">Position</span><span class="op">(</span><span class="kw">new</span> <span class="fu">Length</span><span class="op">(</span><span class="dv">1</span><span class="op">,</span> Length<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">m</span><span class="op">),</span> WAVE_TOP<span class="op">);</span></span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>Length height <span class="op">=</span> helicopter<span class="op">.</span><span class="fu">subtract</span><span class="op">(</span>deck<span class="op">);</span></span></code></pre></div>
+<pre class="text"><code>The winch pulls them up 21.9 m. That takes 34.3 kJ, and a motor of 1.57 kW</code></pre>
+<p>Feet and meters, the sea and the waves: DJUnits sorts it out. The two
+people together weigh 160 kg, and our own library calculates how much
+work it is to lift them.</p>
+<h2 id="is-there-enough-fuel">Is there enough fuel?</h2>
+<p>Out on the sea, there is no fuel station. So the pilot calculates
+this before take-off. The engine uses 135 gallons an hour, the tank
+holds 700 liters, and the fuel weighs 1.77 pounds per liter.</p>
+<table>
+<thead>
+<tr>
+<th>Part of the flight</th>
+<th>Time</th>
+<th>Fuel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>To the yacht, with the wind</td>
+<td>7.8 minutes</td>
+<td>54 kg</td>
+</tr>
+<tr>
+<td>Hovering above the yacht</td>
+<td>15 minutes</td>
+<td>103 kg</td>
+</tr>
+<tr>
+<td>Home, against the wind</td>
+<td>12.7 minutes</td>
+<td>87 kg</td>
+</tr>
+<tr>
+<td>Reserve</td>
+<td>30 minutes</td>
+<td>205 kg</td>
+</tr>
+<tr>
+<td><strong>Together</strong></td>
+<td><strong>65.5 minutes</strong></td>
+<td><strong>448 kg</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The four parts are rounded. That is why they seem to be 449 kg
+together.</p>
+<p>The tank holds 562 kg, so it&#39;s a go! DJUnits calculates the whole row
+at once: every time is multiplied by the fuel per hour and by the
+density.</p>
+<div class="sourceCode" id="cb12"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="cf">return</span> parts<span class="op">.</span><span class="fu">multiplyEntries</span><span class="op">(</span>engine<span class="op">).</span><span class="fu">multiplyEntries</span><span class="op">(</span>JET_FUEL<span class="op">).</span><span class="fu">as</span><span class="op">(</span>Mass<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">kg</span><span class="op">);</span></span></code></pre></div>
+<h3 id="the-plane-that-became-a-glider">The plane that became a
+glider</h3>
+<p>On 23 July 1983, a big passenger plane of Air Canada flew at 41,000
+feet, more than 12 kilometers high. Then one engine stopped, and soon
+after that the other one. There was no fuel left.</p>
+<p>The plane was new, and it counted its fuel in
+<strong>kilograms</strong>. All other planes of Air Canada still used
+<strong>pounds</strong>. The fuel was measured in liters, and for the
+weight, the crew used the number that they always got: 1.77. But that
+was in pounds per liter. In kilograms, it is only 0.80. So they had less
+than half of the fuel that they needed.</p>
+<p>The pilots glided for 17 minutes without engines, and landed on an
+old air base that had become a racetrack. Nobody was seriously injured.
+The plane is still known as the <a href="https://en.wikipedia.org/wiki/Gimli_Glider">Gimli Glider</a>.</p>
+<p>With plain numbers, 1.77 is just 1.77. With DJUnits, the unit belongs
+to the number:</p>
+<div class="sourceCode" id="cb13"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="dt">static</span> <span class="dt">final</span> Density JET_FUEL <span class="op">=</span></span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>        <span class="kw">new</span> <span class="fu">Mass</span><span class="op">(</span><span class="fl">1.77</span><span class="op">,</span> Mass<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">lb</span><span class="op">).</span><span class="fu">divide</span><span class="op">(</span><span class="kw">new</span> <span class="fu">Volume</span><span class="op">(</span><span class="dv">1</span><span class="op">,</span> Volume<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">L</span><span class="op">));</span></span></code></pre></div>
+<p>Our helicopter would have made the same mistake with plain numbers:
+700 × 1.77 = 1239, and that looks like a lot of kilograms. There are
+only 562.</p>
+<h2 id="and-if-the-storm-gets-worse">And if the storm gets worse?</h2>
+<p>The way home is against the wind. How many minutes does it take? The
+program fills a whole table with answers:</p>
+<table>
+<thead>
+<tr>
+<th>Wind</th>
+<th>At 120 knots</th>
+<th>At 140 knots</th>
+<th>At 160 knots</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>20 knots</td>
+<td>13.4</td>
+<td>11.2</td>
+<td>9.6</td>
+</tr>
+<tr>
+<td>35 knots</td>
+<td>15.6</td>
+<td>12.7</td>
+<td>10.7</td>
+</tr>
+<tr>
+<td>50 knots</td>
+<td>18.8</td>
+<td>14.7</td>
+<td>12.1</td>
+</tr>
+</tbody>
+</table>
+<h2 id="try-it-yourself">Try it yourself</h2>
+<p>Open <code>SeaRescue</code> and change the numbers at the top of
+<code>main</code>. Don&#39;t have Java yet? <a href="getting_started.html">Getting started</a> helps you.</p>
+<ol type="1">
+<li>Make it calm: a wind of 0 knots. Does the helicopter need more fuel,
+or less?</li>
+<li>How hard can the wind blow, before the helicopter has to stay at
+home?</li>
+</ol>
+<details>
+<summary>The answer to question 1</summary>
+
+<p>Less: 440 kg instead of 448 kg. That is strange, because the wind
+helps you on the way out. But against the wind, you fly slower, so you
+also lose time for longer. You never win it all back. That is true for
+cycling too!</p>
+</details>
+
+<details>
+<summary>The answer to question 2</summary>
+
+<p>At 98 knots, you need 558 kg, and the tank holds 562 kg. At 99 knots,
+it is not enough anymore. But 98 knots is 181 km/h, and a hurricane
+begins at 64 knots. A real pilot would say no much earlier!</p>
+</details>
+
+<p><strong>More examples:</strong> you find them in the <a href="https://github.com/markhm/stevin-physics#examples">README</a> on
+GitHub.</p>
+<nav><a class="home" href="../index.html">← Stevin Physics</a></nav>
+</body>
+</html>
