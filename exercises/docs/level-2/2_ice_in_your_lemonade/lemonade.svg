@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" font-size="18" role="img" aria-label="A glass with 250 grams of lemonade of 25 degrees, and ice cubes of 20 grams and 18 degrees below zero">
+  <rect width="800" height="420" rx="12" fill="#f4f7fb"/><path d="M40 370H760" stroke="#3f7d4e" stroke-width="6"/>
+  <path d="M312 170L326 364H474L488 170Z" fill="#ffd95a"/><path d="M304 100L324 367H476L496 100" fill="none" stroke="#6b8fb5" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M430 340L470 60L506 44" fill="none" stroke="#c8452f" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+  <g fill="#f3a81f" stroke="#c97f0a" stroke-width="2"><circle cx="496" cy="112" r="34"/><circle cx="496" cy="112" r="26" fill="#ffe38a"/><path d="M496 86V138M470 112H522M478 94L514 130M514 94L478 130" fill="none"/></g>
+  <g fill="#d8eefb" stroke="#6fa8d0" stroke-width="3" stroke-linejoin="round"><rect x="334" y="152" width="46" height="46" rx="7" transform="rotate(-12 357 175)"/><rect x="392" y="160" width="46" height="46" rx="7" transform="rotate(9 415 183)"/>
+  <rect x="610" y="321" width="46" height="46" rx="7"/><rect x="664" y="321" width="46" height="46" rx="7"/><rect x="637" y="271" width="46" height="46" rx="7" transform="rotate(-6 660 294)"/></g>
+  <g fill="#222"><text x="60" y="70" font-size="24" font-weight="bold">How many cubes</text><text x="60" y="100" font-size="24" font-weight="bold">make it cold?</text>
+  <text x="286" y="262" text-anchor="end" font-weight="bold">250 grams</text><text x="286" y="286" text-anchor="end">of lemonade, 25 °C</text>
+  <text x="660" y="226" text-anchor="middle" font-weight="bold">20 grams each</text><text x="660" y="250" text-anchor="middle">-18 °C</text></g>
+</svg>
