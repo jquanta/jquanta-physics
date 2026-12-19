@@ -1,8 +1,8 @@
 # Basketball
 
-**You throw a basketball from 8 meters away. How fast must it go to fall through the hoop?**
+**You throw a basketball from 8 meters away. How fast must it go to fall through the hoop? And what if you choose another angle?**
 
-![The player throws from a height of 1.6 meters, at an angle of 45 degrees. The hoop is 8 meters away and 3.05 meters high](question.png)
+![You throw from a height of 1.6 meters, at an angle of 45 degrees. The hoop is 8 meters away and 3.05 meters high](hoop.svg)
 
 In [The big drop](../3_the_big_drop/the_big_drop.md), you followed a ball that fell straight down. This ball flies forward as well. You will write a simulation again, and then let the computer search for the best throw.
 
@@ -147,9 +147,9 @@ return speed;
 
 </details>
 
-## Step 5: the easiest throw
+## Step 5: another angle
 
-At which angle do you need the *lowest* speed? Guess first. Then let `main` print the speed for every angle from 25 to 75 degrees, in steps of 5.
+Until now, you threw at 45 degrees. But is that the best angle? At which angle do you need the *lowest* speed? Guess first. Then let `main` print the speed for every angle from 25 to 75 degrees, in steps of 5.
 
 <details>
 <summary>Hint</summary>
@@ -172,20 +172,50 @@ A throw at 45 or 55 degrees needs almost the same speed. So you don't have to be
 
 </details>
 
-## Step 6: draw it
+## Step 6: draw both
 
-Draw three throws in one chart: at 35, 50 and 65 degrees, each with the speed that you need to score. Put the distance on one side and the height on the other. Add the hoop as well: a name with only one point becomes a dot.
+You have now looked at the throw in two ways. Draw a chart for each of them:
+
+1. **One angle, different speeds.** Throw at 50 degrees with 8.7, 9.7 and 10.7 m/s. Which ball scores, and where do the other two go?
+2. **Different angles, each with its own speed.** Throw at 35, 50 and 65 degrees, and use `scoringSpeed` to find the speed for each angle. Do the three lines meet at the hoop?
+
+Put the distance on one side and the height on the other. Add the hoop as well: a name with only one point becomes a dot.
 
 ```java
 chart.addPoint("Hoop", HOOP_DISTANCE, HOOP_HEIGHT);
 ```
 
-[Drawing a chart](../drawing_a_chart.md) explains how it works. Do the three lines meet at the hoop?
+That is six throws. Write one method that draws a throw, and use it six times. The loop in it is almost the same as in `heightAtHoop`, but now you follow the ball until it hits the ground.
+
+[Drawing a chart](../drawing_a_chart.md) explains how a chart works. Do you see only one window? Then the other one is right behind it. Drag the first one away.
 
 <details>
-<summary>What the chart should look like</summary>
+<summary>Hint</summary>
 
-![Three curved lines that start at the player and meet at the hoop](basketball_chart.png)
+```java
+public static void draw(String name, Speed speed, Angle angle,
+                        SimpleChart chart) {
+```
+
+Inside the loop, add a point in every step:
+
+```java
+chart.addPoint(name, distance, height);
+```
+
+</details>
+
+<details>
+<summary>What the first chart should look like</summary>
+
+![Three throws at 50 degrees. The slow one falls short, the middle one goes through the hoop, and the fast one flies over it](speeds_chart.png)
+
+</details>
+
+<details>
+<summary>What the second chart should look like</summary>
+
+![Throws at 35, 50 and 65 degrees. The three lines start at the player and meet at the hoop](angles_chart.png)
 
 </details>
 
@@ -195,7 +225,7 @@ chart.addPoint("Hoop", HOOP_DISTANCE, HOOP_HEIGHT);
 - **Taller players** throw from higher up. How much does it help if you start at 2.2 meters?
 - **On the Moon**, gravity is 1.6 m/s². Can you score there by throwing very softly? Tip: your search starts at 5 m/s. Is that slow enough?
 - **A very flat throw** of 15 degrees reaches the right height too, but it doesn't score. Draw it. Can you see why?
-- **Many throws:** draw all angles from step 5 in one chart, and different speeds at the same angle in another one.
+- **Many throws:** draw both charts from step 6 again, but with many more angles and speeds.
 
 <details>
 <summary>What the many throws look like</summary>
