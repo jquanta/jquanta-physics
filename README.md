@@ -181,6 +181,12 @@ You know your way around in Java. You combine several formulas, write your own t
 
 1. [How old is the mummy?](./exercises/docs/level-2/1_how_old_is_the_mummy/how_old_is_the_mummy.md) - Which mummies are real, and how sure can you be? About radioactivity and measuring.
 
+### Level 3: from about 17 years old
+
+No single formula gives the answer, so you design the whole program yourself. There will be more of these too.
+
+1. [Land on the Moon](./exercises/docs/level-3/1_land_on_the_moon/land_on_the_moon.md) - Can you land before the fuel runs out, and can your program do it better? About rockets, simulation and an autopilot.
+
 ### Good to know
 
 [Drawing a chart](./exercises/docs/drawing_a_chart.md) explains how to show your own results in a chart.
