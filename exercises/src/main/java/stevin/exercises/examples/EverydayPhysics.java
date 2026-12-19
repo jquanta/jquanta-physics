@@ -22,7 +22,8 @@ public class EverydayPhysics {
         Speed throwSpeed = new Speed(50, Speed.Unit.km_h);
         Angle straightUp = new Angle(90, Angle.Unit.deg);
         Length height = Kinematics.highestPoint(throwSpeed, straightUp);
-        System.out.println("A ball that you throw up at 50 km/h reaches " + Rounded.text(height, Length.Unit.m));
+        System.out.println("A ball that you throw up at " + Rounded.text(throwSpeed, Speed.Unit.km_h)
+                + " reaches " + Rounded.text(height, Length.Unit.m));
 
         Pressure pressure = Fluids.pressureAtDepth(Material.WATER.density(), new Length(3, Length.Unit.m));
         System.out.println("At the bottom of the pool, the water presses on your ears with "
