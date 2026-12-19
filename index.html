@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stevin Physics</title>
+  <meta name="description" content="Physics in Java, with units. A library of formulas, and exercises to discover physics and Java.">
+  <link rel="stylesheet" href="exercises/docs/exercise.css">
+  <style>
+    body { max-width: 62rem; padding-top: 3rem; }
+    .hero { display: grid; grid-template-columns: 1.15fr 1fr; gap: 3rem; align-items: center; }
+    .hero > *, .two > * { min-width: 0; }
+    .hero h1 { font-size: 3.4rem; letter-spacing: -.02em; margin-bottom: .75rem; }
+    .lead { font-size: 1.25rem; line-height: 1.45; margin: 0 0 1.5rem; }
+    .go { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center; }
+    .go .main { background: var(--accent); color: var(--bg); text-decoration: none; font-weight: 600; padding: .6rem 1.1rem; border-radius: 8px; }
+    figure { margin: 0; }
+    figure svg { display: block; width: 100%; height: auto; }
+    figcaption, .about { color: var(--soft); font-size: .88rem; line-height: 1.5; }
+    .slope { fill: var(--code); stroke: var(--text); stroke-width: 2; stroke-linejoin: round; }
+    .chain { fill: none; stroke: var(--soft); stroke-width: 2; }
+    .on { fill: var(--accent); }
+    .off { fill: var(--box); stroke: var(--soft); stroke-width: 2; }
+    h2 { font-size: 1.7rem; margin-top: 4.5rem; }
+    .text { max-width: 42rem; }
+    .cards { list-style: none; padding: 0; margin: 1.5rem 0 2.5rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr)); gap: 2rem 1.5rem; }
+    .cards li { margin: 0; }
+    .cards a { text-decoration: none; display: block; }
+    .cards a:hover h3 { text-decoration: underline; }
+    .cards img { width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #f4f7fb; border: 1px solid var(--line); margin: 0 0 .75rem; }
+    .cards h3 { margin: 0 0 .25rem; font-size: 1.1rem; }
+    .cards p { margin: 0 0 .25rem; line-height: 1.45; }
+    .two { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 3rem; }
+    dl { margin: 0; }
+    dt { font-weight: 600; }
+    dd { margin: 0 0 .9rem; color: var(--soft); }
+    .wide { width: 100%; }
+    footer { margin-top: 5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); color: var(--soft); font-size: .88rem; }
+    @media (max-width: 48rem) { .hero, .two { grid-template-columns: 1fr; } .hero h1 { font-size: 2.6rem; } .hero figure { max-width: 24rem; } }
+  </style>
+</head>
+<body>
+<main>
+  <div class="hero">
+    <div>
+      <h1>Stevin Physics</h1>
+      <p class="lead">Physics in Java, with units. Exercises to discover physics and programming, and a library of formulas that know a speed from a distance.</p>
+      <p class="go"><a class="main" href="exercises/docs/1_the_race/the_race.html">Start with exercise 1</a> <a href="https://github.com/markhm/stevin-physics">See the code on GitHub</a></p>
+    </div>
+    <figure>
+      <svg viewBox="0 0 286 292" role="img" aria-labelledby="w"><title id="w">A chain of 14 balls around a triangle: four balls lie on the long slope, two on the short slope, and eight hang below</title><polygon class="slope" points="64.2,134.3 196.5,68.1 229.6,134.3"/><polyline class="chain" points="60.6,116.0 101.7,95.4 142.9,74.9 184.0,54.3 214.9,64.6 235.4,105.7 239.1,148.3 222.7,191.3 199.8,231.1 165.2,260.6 120.5,260.6 85.9,231.1 63.0,191.3 46.7,148.3 60.6,116.0"/><circle class="on" cx="60.6" cy="116.0" r="17"/><circle class="on" cx="101.7" cy="95.4" r="17"/><circle class="on" cx="142.9" cy="74.9" r="17"/><circle class="on" cx="184.0" cy="54.3" r="17"/><circle class="on" cx="214.9" cy="64.6" r="17"/><circle class="on" cx="235.4" cy="105.7" r="17"/><circle class="off" cx="46.7" cy="148.3" r="17"/><circle class="off" cx="63.0" cy="191.3" r="17"/><circle class="off" cx="85.9" cy="231.1" r="17"/><circle class="off" cx="120.5" cy="260.6" r="17"/><circle class="off" cx="165.2" cy="260.6" r="17"/><circle class="off" cx="199.8" cy="231.1" r="17"/><circle class="off" cx="222.7" cy="191.3" r="17"/><circle class="off" cx="239.1" cy="148.3" r="17"/></svg>
+      <figcaption>Simon Stevin’s wreath of balls. One slope is twice as long as the other, so it holds twice as many balls. They balance, or else the chain would turn forever.</figcaption>
+    </figure>
+  </div>
+
+  <h2 id="exercises">Seven exercises</h2>
+  <p class="text">They start with a program that is almost finished, and end with an empty file. In the first four, you find the formulas yourself.</p>
+  <ol class="cards">
+    <li>
+      <a href="exercises/docs/1_the_race/the_race.html">
+        <img src="exercises/docs/1_the_race/race.svg" alt="" loading="lazy">
+        <h3>1. The race</h3>
+      </a>
+      <p>How much of a head start do you need to beat Usain Bolt over 100 meters?</p>
+      <p class="about">About speed, variables and methods</p>
+    </li>
+    <li>
+      <a href="exercises/docs/2_sink_or_float/sink_or_float.html">
+        <img src="exercises/docs/2_sink_or_float/float.svg" alt="" loading="lazy">
+        <h3>2. Sink or float?</h3>
+      </a>
+      <p>A basketball floats, of course. But what about a bowling ball?</p>
+      <p class="about">About density, lists and loops</p>
+    </li>
+    <li>
+      <a href="exercises/docs/3_the_big_drop/the_big_drop.html">
+        <img src="exercises/docs/3_the_big_drop/drop.svg" alt="" loading="lazy">
+        <h3>3. The big drop</h3>
+      </a>
+      <p>How long does a ball fall from a tower? And what if the tower stood on the Moon?</p>
+      <p class="about">About gravity, simulation and your own test</p>
+    </li>
+    <li>
+      <a href="exercises/docs/4_basketball/basketball.html">
+        <img src="exercises/docs/4_basketball/hoop.svg" alt="" loading="lazy">
+        <h3>4. Basketball</h3>
+      </a>
+      <p>You throw from 8 meters away. How fast must the ball go to fall through the hoop?</p>
+      <p class="about">About moving in two directions</p>
+    </li>
+  </ol>
+  <p class="text">After that, you use the library.</p>
+  <ol class="cards" start="5">
+    <li>
+      <a href="exercises/docs/5_the_impossible_throw/the_impossible_throw.html">
+        <img src="exercises/docs/5_the_impossible_throw/throw.svg" alt="" loading="lazy">
+        <h3>5. The impossible throw</h3>
+      </a>
+      <p>A program says that your ball gets 96 meters high. Can that be right?</p>
+      <p class="about">About energy, types and bugs</p>
+    </li>
+    <li>
+      <a href="exercises/docs/6_mystery_metal/mystery_metal.html">
+        <img src="exercises/docs/6_mystery_metal/metal.svg" alt="" loading="lazy">
+        <h3>6. Mystery metal</h3>
+      </a>
+      <p>Three painted blocks. Which metal is it, and is the crown of the king made of gold?</p>
+      <p class="about">About density, and finding the best answer</p>
+    </li>
+    <li>
+      <a href="exercises/docs/7_jump_over_a_car/jump_over_a_car.html">
+        <img src="exercises/docs/7_jump_over_a_car/jump.svg" alt="" loading="lazy">
+        <h3>7. Jump over a car</h3>
+      </a>
+      <p>You can’t do it on Earth. On which planet can you?</p>
+      <p class="about">About energy and gravity, from an empty file</p>
+    </li>
+  </ol>
+  <p class="text">Do you want to show your own results? <a href="exercises/docs/drawing_a_chart.html">Drawing a chart</a> explains how, in three steps.</p>
+
+  <h2 id="start">Getting started</h2>
+  <div class="text">
+    <p>You need Java 25 or newer, and a program to write Java in, such as IntelliJ IDEA.</p>
+    <ol>
+      <li><a href="https://github.com/markhm/stevin-physics/archive/refs/heads/master.zip">Download everything</a> and unzip it.</li>
+      <li>Open the folder in IntelliJ IDEA.</li>
+      <li>Follow <a href="exercises/docs/1_the_race/the_race.html">The race</a>.</li>
+    </ol>
+  </div>
+
+  <h2 id="library">The library</h2>
+  <div class="two">
+    <div>
+      <p>How high does a ball get that you throw straight up at 50 km/h?</p>
+      <pre><code>Speed speed = new Speed(50, Speed.Unit.km_h);
+Angle up = new Angle(90, Angle.Unit.deg);
+
+Length height = Kinematics.highestPoint(speed, up);
+
+System.out.println(height.format(Length.Unit.m));</code></pre>
+      <p>The answer is 9.8 meters. An early version of this library said 96 meters, because it forgot gravity. The program didn’t complain: to a computer, a number is a number.</p>
+      <p>Now every quantity has a type, and the same mistake doesn’t even compile. The units come from <a href="https://djunits.org/manual/">DJUnits</a>, made at Delft University of Technology.</p>
+    </div>
+    <dl>
+      <dt>Mechanics</dt><dd>Braking, falling, throwing, crashing, curves and pendulums</dd>
+      <dt>Matter</dt><dd>Floating, air drag, balloons, melting and insulating</dd>
+      <dt>Waves and light</dt><dd>Echoes, the Doppler effect, colours and lenses</dd>
+      <dt>Electricity</dt><dd>Circuits, batteries and charges</dd>
+      <dt>Space</dt><dd>Orbits, escape speed, and data of the Sun, the planets and the Moon</dd>
+      <dt>Modern physics</dt><dd>Slow clocks, black holes and the age of a mummy</dd>
+    </dl>
+  </div>
+
+  <h2 id="architecture">How it is built</h2>
+  <p class="text">Programs ask the question. Building blocks know how it works. DJUnits knows quantities and units. <a href="https://github.com/markhm/stevin-physics/blob/master/docs/architecture.md">Read more about the architecture</a>.</p>
+  <a href="docs/architecture.svg"><img class="wide" src="docs/architecture.svg" alt="Three layers: the exercises and examples at the top, the physics library and SimpleChart in the middle, and DJUnits as the foundation"></a>
+
+  <h2 id="stevin">Who was Stevin?</h2>
+  <div class="text">
+    <p>Simon Stevin (1548-1620) was a scientist and engineer who was born in Bruges and worked in the Netherlands. He explained why water presses harder the deeper you go, and he made decimal numbers popular. In Delft, he dropped a heavy and a light ball of lead from a church tower, to show that they <a href="https://en.wikipedia.org/wiki/Delft_tower_experiment">fall equally fast</a>.</p>
+    <p>He wrote in Dutch instead of Latin, so that everybody could read it. Physics for everybody: that is what this is about as well.</p>
+  </div>
+</main>
+<footer>Made by <a href="https://github.com/markhm">Mark HM</a>. Free to use, change and share under the <a href="https://github.com/markhm/stevin-physics/blob/master/LICENSE">BSD 3-Clause license</a>.</footer>
+</body>
+</html>
