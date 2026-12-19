@@ -131,7 +131,7 @@ Now that you have this ship, why stop at the nearest star? Fly to the centre of 
 
 Almost 35! It takes less than 20 years on board. You can cross a large part of the galaxy in one lifetime.
 
-But on Earth, 26,000 years have passed. There is nobody left to tell about it.
+But on Earth, 26,000 years have passed. Nobody that you know is still there to hear about it.
 
 </details>
 
