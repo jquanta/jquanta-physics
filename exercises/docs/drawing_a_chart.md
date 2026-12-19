@@ -1,0 +1,118 @@
+# Drawing a chart
+
+A chart often shows you more than a list of numbers. With `SimpleChart` you can draw one in three steps:
+
+1. **Create** the chart and give it a title.
+2. **Add** points to it.
+3. **Show** it.
+
+## Try it
+
+You walk at 5 km/h and cycle at 15 km/h. How far do you get in 10 minutes?
+
+Make a new class `ChartExample` in `exercises/src/main/java/stevin/exercises`, copy this into it, and run it:
+
+```java
+package stevin.exercises;
+
+import org.djunits.quantity.*;
+import stevin.charts.SimpleChart;
+
+public class ChartExample {
+
+    public static void main(String[] args) {
+        Speed walking = new Speed(5, Speed.Unit.km_h);
+        Speed cycling = new Speed(15, Speed.Unit.km_h);
+
+        // 1. Create the chart
+        SimpleChart chart = new SimpleChart("Walking or cycling?");
+
+        // 2. Add points: one for every minute
+        for (int i = 0; i <= 10; i++) {
+            Duration time = new Duration(i, Duration.Unit.min);
+            chart.addPoint("Walking", time, walking.multiply(time));
+            chart.addPoint("Cycling", time, cycling.multiply(time));
+        }
+
+        // One extra point, with its own name
+        Duration tireTime = new Duration(6, Duration.Unit.min);
+        Length tirePlace = new Length(1.5, Length.Unit.km);
+        chart.addPoint("Flat tire!", tireTime, tirePlace);
+
+        // 3. Show the chart
+        chart.show();
+    }
+}
+```
+
+This window opens:
+
+![A chart with a line for walking, a steeper line for cycling, and a dot for the flat tire](chart_example.png)
+
+The program stops when you close the window.
+
+Do you want a chart in another program? Then that program also needs the line `import stevin.charts.SimpleChart;` at the top. IntelliJ can add it for you.
+
+## Adding points
+
+```java
+chart.addPoint("Walking", time, distance);
+```
+
+Every point needs three things:
+
+| | In the example | What it does |
+|---|---|---|
+| The name | `"Walking"` | Tells which line the point belongs to |
+| The first quantity | `time` | How far to the right the point is |
+| The second quantity | `distance` | How high the point is |
+
+- Points with the **same name** are connected, and become a line. They are connected in the order in which you add them.
+- A name with **only one point** becomes a dot.
+- You don't have to tell the chart which names there are. If it sees a new name, it starts a new line.
+
+## Good to know
+
+**The chart uses standard units.** You can add minutes and kilometers, but the chart shows seconds and meters. That is why the flat tire, after 6 minutes and 1.5 km, is at 360 and 1500. Volumes are in cubic meters, so 8 liters is at 0.008.
+
+**You can't mix quantities.** If the first point has a distance for its height, all the others need one too. If you add a speed there, the program stops and tells you why:
+
+```
+The y-axis of this chart shows Length (m), so you cannot add Speed (m/s) to it.
+```
+
+Would you like to draw the speed as well? Make a second chart for it.
+
+## It doesn't work!
+
+<details>
+<summary>No window opens</summary>
+
+Did you call `chart.show()` at the end?
+
+</details>
+
+<details>
+<summary>I get lots of windows</summary>
+
+Then `chart.show()` is inside your loop. Put it below the loop.
+
+</details>
+
+<details>
+<summary>I see only one dot instead of a line</summary>
+
+There are two possible reasons:
+
+- You create the chart inside the loop, so you get a new, empty chart every time. Put `new SimpleChart(...)` above the loop.
+- Your `addPoint` is below the loop, so it only happens once. Put it inside.
+
+</details>
+
+## Use it in the exercises
+
+- [The race](1_the_race/the_race.md)
+- [Sink or float?](2_sink_or_float/sink_or_float.md)
+- [The big drop](3_the_big_drop/the_big_drop.md)
+- [Basketball](4_basketball/basketball.md)
+- [The impossible throw](5_the_impossible_throw/the_impossible_throw.md)

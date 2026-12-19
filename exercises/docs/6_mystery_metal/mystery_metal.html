@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.14" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Mystery metal</title>
+  <style>
+
+span.smallcaps{font-variant: small-caps;}
+em, em em em, em em em em em {
+font-style: italic;
+}
+em em, em em em em {
+font-style: normal;
+}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+{ counter-reset: source-line 0; }
+pre.numberSource code > span
+{ position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+{ content: counter(source-line);
+position: relative; left: -1em; text-align: right; vertical-align: baseline;
+border: none; display: inline-block;
+-webkit-touch-callout: none; -webkit-user-select: none;
+-khtml-user-select: none; -moz-user-select: none;
+-ms-user-select: none; user-select: none;
+padding: 0 4px; width: 4em;
+color: #aaaaaa;
+}
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa; padding-left: 4px; }
+div.sourceCode
+{ }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } 
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.at { color: #7d9029; } 
+code span.bn { color: #40a070; } 
+code span.bu { color: #008000; } 
+code span.cf { color: #007020; font-weight: bold; } 
+code span.ch { color: #4070a0; } 
+code span.cn { color: #880000; } 
+code span.co { color: #60a0b0; font-style: italic; } 
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.do { color: #ba2121; font-style: italic; } 
+code span.dt { color: #902000; } 
+code span.dv { color: #40a070; } 
+code span.er { color: #ff0000; font-weight: bold; } 
+code span.ex { } 
+code span.fl { color: #40a070; } 
+code span.fu { color: #06287e; } 
+code span.im { color: #008000; font-weight: bold; } 
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.kw { color: #007020; font-weight: bold; } 
+code span.op { color: #666666; } 
+code span.ot { color: #007020; } 
+code span.pp { color: #bc7a00; } 
+code span.sc { color: #4070a0; } 
+code span.ss { color: #bb6688; } 
+code span.st { color: #4070a0; } 
+code span.va { color: #19177c; } 
+code span.vs { color: #4070a0; } 
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } 
+@media print {
+html {
+color-scheme: light only;
+}
+html, body, pre, code {
+background-color: transparent;
+}
+body, a, a:visited, blockquote {
+color: black;
+}
+pre, code {
+padding: 0;
+}
+p, h2, h3 {
+orphans: 3;
+widows: 3;
+}
+h2, h3, h4 {
+page-break-after: avoid;
+}
+} </style>
+  <style type="text/css">:root { --bg: #fbfaf7; --text: #24292f; --soft: #57606a; --line: #d9d6cf; --box: #ffffff; --accent: #b8431f; --code: #f3f1ea; }
+@media (prefers-color-scheme: dark) {
+:root { --bg: #1b1d21; --text: #e4e6ea; --soft: #a5adb8; --line: #3b4048; --box: #24272c; --accent: #ff9a6b; --code: #2b2f36; }
+}
+* { box-sizing: border-box; }
+html { font-size: 18px; background: var(--bg); color: var(--text); }
+body { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 5rem; font-family: system-ui, "Segoe UI", Helvetica, Arial, sans-serif; line-height: 1.6; overflow-wrap: break-word; }
+header { display: none; }
+h1 { font-size: 2.4rem; line-height: 1.15; margin: 0 0 1rem; }
+h2 { font-size: 1.45rem; line-height: 1.25; margin: 2.75rem 0 .75rem; }
+a { color: var(--accent); }
+img { display: block; max-width: 100%; height: auto; margin: 1.5rem 0; border-radius: 10px; }
+table { border-collapse: collapse; margin: 1.25rem 0; width: 100%; display: table; }
+th, td { text-align: left; padding: .5rem .75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--soft); font-weight: 600; }
+code, pre { font-family: ui-monospace, "Cascadia Code", Consolas, Menlo, monospace; font-size: .88em; }
+:not(pre) > code { background: var(--code); padding: .12em .35em; border-radius: 4px; }
+pre { background: var(--code); padding: 1rem; border-radius: 8px; overflow-x: auto; line-height: 1.5; }
+pre code { font-size: .95em; }
+li { margin: .3rem 0; }
+details { background: var(--box); border: 1px solid var(--line); border-radius: 8px; margin: 1rem 0; padding: 0 1rem; }
+details[open] { padding-bottom: .5rem; }
+summary { cursor: pointer; padding: .7rem 0; font-weight: 600; color: var(--accent); }
+summary:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+code span.fu, code span.va, code span.ot, code span.op, code span.cn, code span.pp, code span.ex { color: var(--text); }
+code span.kw, code span.cf { color: #a3327c; font-weight: 600; }
+code span.dt, code span.bu, code span.im { color: #1f5fa8; }
+code span.st, code span.ch { color: #2f7a36; }
+code span.dv, code span.fl { color: #a85a00; }
+code span.co, code span.at { color: #6b7280; }
+@media (prefers-color-scheme: dark) {
+code span.kw, code span.cf { color: #f08cc8; }
+code span.dt, code span.bu, code span.im { color: #82b7f5; }
+code span.st, code span.ch { color: #8fd396; }
+code span.dv, code span.fl { color: #f0b36b; }
+code span.co, code span.at { color: #9aa3af; }
+}
+@media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } }
+</style>
+</head>
+<body>
+<h1 id="mystery-metal">Mystery metal</h1>
+<p><strong>You find three painted blocks of metal. You can&#39;t see what
+they are made of. Can you find out without scratching them?</strong></p>
+<p><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDIwIiBmb250LWZhbWlseT0iSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBIG1lYXN1cmluZyBqdWcgd2l0aCA1MDAgbWlsbGlsaXRlcnMgb2Ygd2F0ZXIuIFdpdGggYSBtZXRhbCBibG9jayBpbiBpdCwgdGhlIHdhdGVyIHJpc2VzIHRvIDU2NCBtaWxsaWxpdGVycy4iPgogIDxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNDIwIiByeD0iMTIiIGZpbGw9IiNmNGY3ZmIiLz4KICA8cGF0aCBkPSJNNDAgMzcwSDc2MCIgc3Ryb2tlPSIjOGE1YTJiIiBzdHJva2Utd2lkdGg9IjYiLz4KICA8cGF0aCBkPSJNOTIgMjE4SDI0OFYzNjBIOTJaIiBmaWxsPSIjOWNjOWVlIi8+PHBhdGggZD0iTTkwIDExMFYzNjJIMjUwVjExMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMUY1RkE4IiBzdHJva2Utd2lkdGg9IjQiLz4KICA8cGF0aCBkPSJNMzUyIDE4Nkg1MDhWMzYwSDM1MloiIGZpbGw9IiM5Y2M5ZWUiLz48cGF0aCBkPSJNMzUwIDExMFYzNjJINTEwVjExMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMUY1RkE4IiBzdHJva2Utd2lkdGg9IjQiLz4KICA8cmVjdCB4PSIzOTUiIHk9IjI5MiIgd2lkdGg9IjcwIiBoZWlnaHQ9IjY2IiBmaWxsPSIjNmI3MjgwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIvPjx0ZXh0IHg9IjQzMCIgeT0iMzM0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZmZmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIyNCI+PzwvdGV4dD4KICA8ZyBzdHJva2U9IiMxRjVGQTgiIHN0cm9rZS13aWR0aD0iMyI+PHBhdGggZD0iTTkwIDIxOEgxMTJNOTAgMTg2SDEwNE05MCAyNTBIMTA0TTkwIDI4MkgxMDRNMzUwIDIxOEgzNjRNMzUwIDE4NkgzNzJNMzUwIDI1MEgzNjRNMzUwIDI4MkgzNjQiLz48L2c+CiAgPHBhdGggZD0iTTI3MCAyNTBIMzMwTTMyMCAyNDJMMzMxIDI1MEwzMjAgMjU4IiBzdHJva2U9IiNjODQ1MmYiIHN0cm9rZS13aWR0aD0iNCIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPGcgZmlsbD0iIzIyMiI+PHRleHQgeD0iMTcwIiB5PSI5NCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NTAwIG1MPC90ZXh0Pjx0ZXh0IHg9IjQzMCIgeT0iOTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjU2NCBtTDwvdGV4dD48dGV4dCB4PSI1NTAiIHk9IjIwMCIgZm9udC13ZWlnaHQ9ImJvbGQiPlRoZSBibG9jayB3ZWlnaHMgNTAwIGcuPC90ZXh0Pjx0ZXh0IHg9IjU1MCIgeT0iMjMwIj5JdCBwdXNoZXMgdGhlIHdhdGVyIHVwLjwvdGV4dD48dGV4dCB4PSI1NTAiIHk9IjI4MCIgZm9udC13ZWlnaHQ9ImJvbGQiPldoaWNoIG1ldGFsIGlzIGl0PzwvdGV4dD48L2c+Cjwvc3ZnPgo=" alt="A block of metal pushes the water in a measuring jug up from 500 to 564 milliliters" /></p>
+<p>More than 2000 years ago, a king had the same problem. He had ordered
+a crown of pure gold, but he didn&#39;t trust the goldsmith. The story goes
+that Archimedes solved it when he stepped into his bath, and that he ran
+through the street shouting &quot;Eureka!&quot;: I have found it!</p>
+<ul>
+<li><strong>Physics:</strong> density</li>
+<li><strong>Java:</strong> finding the best one in a list, and searching
+with a <code>while</code> loop</li>
+<li><strong>You get:</strong> two empty methods and a list of
+metals</li>
+</ul>
+<p>It helps if you have done <a href="../2_sink_or_float/sink_or_float.html">Sink or float?</a>
+first.</p>
+<h2 id="the-physics-measure-with-water">The physics: measure with
+water</h2>
+<p>Every metal has its own density. If you know the density, you know
+the metal. You need the mass and the volume:</p>
+<p><strong>density = mass ÷ volume</strong></p>
+<p>For the mass, you use a scale. But what is the volume of a crown,
+with all its curls? Put it in water! The water goes up by exactly the
+volume of the crown.</p>
+<p>The block in the picture weighs 500 grams. The water goes up from 500
+to 564 milliliters. What is its volume?</p>
+<details>
+<summary>The answer</summary>
+
+<p>564 - 500 = 64 milliliters.</p>
+</details>
+
+<p>A milliliter is the same as a cubic centimeter. In DJUnits, you write
+64 milliliters as <code>new Volume(64, Volume.Unit.cm3)</code>.</p>
+<h2 id="step-1-the-density">Step 1: the density</h2>
+<p>Open <code>MysteryMetal.java</code> and finish the method
+<code>density</code>. It gets the mass, and how much water the jug
+showed before and after. <code>MysteryMetalTest</code> checks it.</p>
+<p>Then use it in <code>main</code> for the three blocks. They all weigh
+500 grams, and the jug starts at 500 milliliters:</p>
+<table>
+<thead>
+<tr>
+<th>Block</th>
+<th>The water goes up to</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>685 mL</td>
+</tr>
+<tr>
+<td>B</td>
+<td>564 mL</td>
+</tr>
+<tr>
+<td>C</td>
+<td>544 mL</td>
+</tr>
+</tbody>
+</table>
+<details>
+<summary>The answer</summary>
+
+<table>
+<thead>
+<tr>
+<th>Block</th>
+<th>Density</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>about 2700 kg/m³</td>
+</tr>
+<tr>
+<td>B</td>
+<td>about 7810 kg/m³</td>
+</tr>
+<tr>
+<td>C</td>
+<td>about 11,360 kg/m³</td>
+</tr>
+</tbody>
+</table>
+</details>
+
+<h2 id="step-2-ask-the-library">Step 2: ask the library</h2>
+<p>The physics library knows many materials.
+<code>Material.IRON.density()</code> gives you the density of iron.</p>
+<p>At the top of the class, there is a list with the name
+<code>METALS</code>. Print every metal and its density, with a loop.
+Which one is block B?</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> <span class="op">(</span>Material metal <span class="op">:</span> METALS<span class="op">)</span> <span class="op">{</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">// print it</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
+<p>Do you see the problem? None of them is <em>exactly</em> the same.
+You never measure something perfectly. Maybe a drop of water stayed on
+the scale.</p>
+<h2 id="step-3-the-closest-one">Step 3: the closest one</h2>
+<p>So we don&#39;t look for the same density, but for the closest one.
+Finish the method <code>closestMetal</code>.</p>
+<p>How would you do it yourself? You go through the list, and remember
+the best one so far. If you see a better one, you remember that one
+instead.</p>
+<table>
+<thead>
+<tr>
+<th>In Java</th>
+<th>What you get</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>METALS.getFirst()</code></td>
+<td>the first metal of the list: the best one so far</td>
+</tr>
+<tr>
+<td><code>a.subtract(b)</code></td>
+<td>the difference between two densities</td>
+</tr>
+<tr>
+<td><code>a.abs()</code></td>
+<td>the difference without a minus sign</td>
+</tr>
+<tr>
+<td><code>a.lt(b)</code></td>
+<td><code>true</code> if <code>a</code> is less than <code>b</code></td>
+</tr>
+</tbody>
+</table>
+<details>
+<summary>Hint</summary>
+
+<div class="sourceCode" id="cb2"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>Material closest <span class="op">=</span> METALS<span class="op">.</span><span class="fu">getFirst</span><span class="op">();</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> <span class="op">(</span>Material metal <span class="op">:</span> METALS<span class="op">)</span> <span class="op">{</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>    <span class="co">// Is the difference with this metal less than the difference with the closest one?</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>    <span class="co">// Then this metal is the closest one</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a><span class="cf">return</span> closest<span class="op">;</span></span></code></pre></div>
+</details>
+
+<details>
+<summary>Another hint</summary>
+
+<p>Make a small method that calculates the difference, because you need
+it twice:</p>
+<div class="sourceCode" id="cb3"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="kw">private</span> <span class="dt">static</span> Density <span class="fu">difference</span><span class="op">(</span>Material metal<span class="op">,</span> Density density<span class="op">)</span> <span class="op">{</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> metal<span class="op">.</span><span class="fu">density</span><span class="op">().</span><span class="fu">subtract</span><span class="op">(</span>density<span class="op">).</span><span class="fu">abs</span><span class="op">();</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
+</details>
+
+<details>
+<summary>The answer</summary>
+
+<p>Block A is aluminium, block B is iron, and block C is lead.</p>
+</details>
+
+<h2 id="step-4-the-crown-of-the-king">Step 4: the crown of the king</h2>
+<p>The crown weighs exactly 1 kilogram, as it should. The water goes up
+by 60 milliliters. Is it made of pure gold?</p>
+<details>
+<summary>The answer</summary>
+
+<p>No! Its density is about 16,700 kg/m³, and that of gold is 19,300
+kg/m³. A crown of pure gold would push the water up by only 52
+milliliters.</p>
+<p><code>closestMetal</code> still says &quot;gold&quot;, because that is the
+closest one. A program always gives an answer. You have to decide if it
+makes sense.</p>
+</details>
+
+<h2 id="step-5-how-much-did-the-goldsmith-steal">Step 5: how much did
+the goldsmith steal?</h2>
+<p>The goldsmith replaced some of the gold by copper. How much gold is
+left?</p>
+<p>Let your program search. Start with 0% gold, and calculate the volume
+of that crown. It is too large, because copper is much lighter for its
+size. So try 1%, 2%, 3%, until the volume is 60 milliliters or less.</p>
+<p>A crown of 1 kg with 30% gold has 300 grams of gold and 700 grams of
+copper. <code>mass.divide(density)</code> gives you the volume of each
+part, and <code>add</code> adds them up.</p>
+<details>
+<summary>Hint</summary>
+
+<div class="sourceCode" id="cb4"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> percentage <span class="op">=</span> <span class="dv">0</span><span class="op">;</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="cf">while</span> <span class="op">(</span>percentage <span class="op">&lt;</span> <span class="dv">100</span> <span class="op">&amp;&amp;</span> <span class="fu">volumeOfMix</span><span class="op">(</span>crown<span class="op">,</span> percentage<span class="op">).</span><span class="fu">gt</span><span class="op">(</span>volume<span class="op">))</span> <span class="op">{</span></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>    percentage<span class="op">++;</span></span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
+<p><code>percentage++</code> adds 1 to the percentage.
+<code>&amp;&amp;</code> means &quot;and&quot;: it makes sure that the loop stops
+at 100%, whatever happens. You have to write the method
+<code>volumeOfMix</code> yourself.</p>
+</details>
+
+<details>
+<summary>The answer</summary>
+
+<p>87% gold. The goldsmith kept 130 grams of gold for himself.</p>
+</details>
+
+<h2 id="extra-challenges">Extra challenges</h2>
+<ul>
+<li>There is another way to recognise a metal. Heat the block to 100
+degrees, and drop it in 500 grams of water of 20 degrees. How warm does
+the water get? <code>Heat.mixedTemperature</code> calculates it. Which
+metals can you tell apart like this, and which ones not?</li>
+<li>Add silver to your search. It is not in the library, so you have to
+look up its density, and find your own way to compare it.</li>
+<li>Find something small of metal at home, such as a key or a spoon.
+Measure it with a kitchen scale and a measuring jug. What does your
+program say?</li>
+</ul>
+<details>
+<summary>The answer of the first one</summary>
+
+<p>The water gets 34 degrees with aluminium, 28 with iron, 27 with
+copper, and 22 with gold or lead. So you can&#39;t tell gold and lead apart
+like this. With their density, that is easy.</p>
+</details>
+
+<p>Finished, or really stuck? You can find a solution in
+<code>exercises/src/main/java/stevin/exercises/solutions/MysteryMetalSolution.java</code>.</p>
+<p><strong>Next:</strong> <a href="../7_jump_over_a_car/jump_over_a_car.html">Jump over a car</a>, on
+another planet.</p>
+</body>
+</html>

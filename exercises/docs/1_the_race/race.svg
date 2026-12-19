@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" font-family="Helvetica, Arial, sans-serif" font-size="18" role="img" aria-label="A 100 meter track. Bolt starts at 0 meters, you start further ahead, and you both finish at 100 meters.">
+  <rect width="800" height="260" rx="12" fill="#f4f7fb"/>
+  <rect x="60" y="50" width="680" height="120" fill="#d9775f"/>
+  <path d="M60 110H740" stroke="#fff" stroke-width="3" stroke-dasharray="14 10"/>
+  <path d="M740 50V170" stroke="#222" stroke-width="8" stroke-dasharray="12 12"/>
+  <g fill="none" stroke="#1d3557" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(90 58)"><circle cx="12" cy="6" r="6" fill="#1d3557" stroke="none"/><path d="M9 14L4 28L14 36L8 46M4 28L-6 38M9 16L20 22M8 17L-4 20"/></g>
+    <g transform="translate(468 118)"><circle cx="12" cy="6" r="6" fill="#1d3557" stroke="none"/><path d="M9 14L4 28L14 36L8 46M4 28L-6 38M9 16L20 22M8 17L-4 20"/></g>
+  </g>
+  <g fill="#fff" font-weight="bold"><text x="125" y="90">Usain Bolt</text><text x="503" y="150">You</text></g>
+  <path d="M62 200H466" stroke="#222" stroke-width="2.5"/><path d="M62 192V208M466 192V208" stroke="#222" stroke-width="2.5"/>
+  <text x="264" y="228" text-anchor="middle" fill="#222" font-weight="bold">your head start = ?</text>
+  <text x="60" y="38" fill="#222">0 m</text><text x="740" y="38" text-anchor="end" fill="#222">100 m: finish</text>
+</svg>

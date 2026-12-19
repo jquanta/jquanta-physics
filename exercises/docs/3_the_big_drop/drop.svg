@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" font-size="18" role="img" aria-label="A ball falls from a tower of 34.8 meters. After every second it falls faster.">
+  <rect width="800" height="420" rx="12" fill="#f4f7fb"/>
+  <rect x="120" y="70" width="150" height="300" fill="#e3b778" stroke="#8a5a2b" stroke-width="3"/><rect x="110" y="58" width="170" height="14" fill="#8a5a2b"/>
+  <g fill="#8a5a2b"><rect x="150" y="100" width="20" height="36" rx="10"/><rect x="220" y="100" width="20" height="36" rx="10"/><rect x="150" y="180" width="20" height="36" rx="10"/><rect x="220" y="180" width="20" height="36" rx="10"/><rect x="150" y="260" width="20" height="36" rx="10"/><rect x="220" y="260" width="20" height="36" rx="10"/><path d="M180 370V335a15 15 0 0 1 30 0V370Z"/></g>
+  <path d="M40 370H760" stroke="#3f7d4e" stroke-width="6"/>
+  <path d="M80 60V367" stroke="#222" stroke-width="2.5"/><path d="M72 60H88M72 367H88" stroke="#222" stroke-width="2.5"/><text x="66" y="215" transform="rotate(-90 66 215)" text-anchor="middle" fill="#222" font-weight="bold">34.8 m</text>
+  <g fill="#c8452f"><circle cx="350" cy="62" r="11"/><circle cx="350" cy="105" r="11"/><circle cx="350" cy="233" r="11"/></g>
+  <g stroke="#c8452f" stroke-width="4" fill="none" stroke-linecap="round"><path d="M350 120V144M343 137L350 144L357 137"/><path d="M350 248V296M343 289L350 296L357 289"/></g>
+  <g fill="#222"><text x="385" y="68">Start: the ball hangs still</text><text x="385" y="111">After 1 second: 9.8 m/s</text><text x="385" y="239">After 2 seconds: 19.6 m/s</text><text x="385" y="355" font-weight="bold">When does it land, and how fast?</text></g>
+</svg>

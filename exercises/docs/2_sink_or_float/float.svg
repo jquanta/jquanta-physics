@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" font-family="Helvetica, Arial, sans-serif" font-size="18" role="img" aria-label="A tank of water. A basketball floats on top. For a bowling ball and a golf ball we do not know yet.">
+  <rect width="800" height="300" rx="12" fill="#f4f7fb"/>
+  <circle cx="170" cy="96" r="46" fill="#e07a3f"/><path d="M124 96H216M170 50V142M138 63Q170 96 138 129M202 63Q170 96 202 129" stroke="#222" stroke-width="2.5" fill="none"/>
+  <circle cx="400" cy="72" r="41" fill="#3b3f58"/><g fill="#f4f7fb"><circle cx="390" cy="58" r="5"/><circle cx="406" cy="55" r="5"/><circle cx="400" cy="72" r="5"/></g>
+  <circle cx="620" cy="90" r="12" fill="#fff" stroke="#888" stroke-width="2"/>
+  <path d="M60 130H740V270H60Z" fill="#4a90c2" fill-opacity=".55"/><path d="M60 90V270H740V90" fill="none" stroke="#222" stroke-width="5"/>
+  <g fill="#222" text-anchor="middle" font-weight="bold"><text x="170" y="180">Basketball</text><text x="400" y="180">Bowling ball?</text><text x="620" y="180">Golf ball?</text></g>
+  <text x="400" y="245" text-anchor="middle" fill="#102a43">Water: 1 liter weighs 1 kg</text>
+</svg>

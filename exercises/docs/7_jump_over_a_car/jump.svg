@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" font-size="18" role="img" aria-label="Somebody jumps over a car on the Moon. The Earth hangs in the black sky.">
+  <rect width="800" height="420" rx="12" fill="#1b2233"/>
+  <g fill="#fff"><circle cx="70" cy="60" r="2"/><circle cx="190" cy="120" r="2"/><circle cx="300" cy="50" r="2"/><circle cx="520" cy="90" r="2"/><circle cx="600" cy="40" r="2"/><circle cx="740" cy="240" r="2"/><circle cx="110" cy="220" r="2"/></g>
+  <circle cx="680" cy="95" r="38" fill="#3f86d0"/><path d="M655 80q14-16 26-6t18 2q-6 16-20 14t-24-10ZM668 112q14-8 24 2q-8 12-16 9t-8-11Z" fill="#5fae6b"/>
+  <path d="M0 340Q200 322 400 338T800 332V408a12 12 0 0 1-12 12H12a12 12 0 0 1-12-12Z" fill="#b9bcc4"/><g fill="#a0a4ad"><ellipse cx="130" cy="380" rx="46" ry="10"/><ellipse cx="650" cy="375" rx="60" ry="12"/><ellipse cx="400" cy="396" rx="30" ry="7"/></g>
+  <path d="M300 318V290Q302 280 314 278L338 276L362 250H432L462 276L494 282Q504 285 504 296V318Z" fill="#c8452f"/><path d="M350 276L368 257H394V276ZM402 257H427L446 276H402Z" fill="#cfe4f7"/>
+  <g fill="#222" stroke="#8b8f98" stroke-width="4"><circle cx="345" cy="320" r="18"/><circle cx="460" cy="320" r="18"/></g>
+  <path d="M215 325Q400 -30 590 325" fill="none" stroke="#ffd166" stroke-width="3" stroke-dasharray="8 9"/>
+  <g stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"><circle cx="402" cy="112" r="11" fill="#fff"/><path d="M402 124V152M402 152L384 168L372 160M402 152L420 168L432 160M402 132L380 120M402 132L424 120"/></g>
+  <g fill="#fff"><text x="36" y="185" font-weight="bold">On Earth you jump 40 cm.</text><text x="575" y="185" font-weight="bold">And on the Moon?</text></g>
+</svg>

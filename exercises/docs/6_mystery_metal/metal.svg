@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" font-size="18" role="img" aria-label="A measuring jug with 500 milliliters of water. With a metal block in it, the water rises to 564 milliliters.">
+  <rect width="800" height="420" rx="12" fill="#f4f7fb"/>
+  <path d="M40 370H760" stroke="#8a5a2b" stroke-width="6"/>
+  <path d="M92 218H248V360H92Z" fill="#9cc9ee"/><path d="M90 110V362H250V110" fill="none" stroke="#1F5FA8" stroke-width="4"/>
+  <path d="M352 186H508V360H352Z" fill="#9cc9ee"/><path d="M350 110V362H510V110" fill="none" stroke="#1F5FA8" stroke-width="4"/>
+  <rect x="395" y="292" width="70" height="66" fill="#6b7280" stroke="#222" stroke-width="3"/><text x="430" y="334" text-anchor="middle" fill="#fff" font-weight="bold" font-size="24">?</text>
+  <g stroke="#1F5FA8" stroke-width="3"><path d="M90 218H112M90 186H104M90 250H104M90 282H104M350 218H364M350 186H372M350 250H364M350 282H364"/></g>
+  <path d="M270 250H330M320 242L331 250L320 258" stroke="#c8452f" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <g fill="#222"><text x="170" y="94" text-anchor="middle">500 mL</text><text x="430" y="94" text-anchor="middle">564 mL</text><text x="550" y="200" font-weight="bold">The block weighs 500 g.</text><text x="550" y="230">It pushes the water up.</text><text x="550" y="280" font-weight="bold">Which metal is it?</text></g>
+</svg>

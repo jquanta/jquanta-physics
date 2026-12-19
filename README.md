@@ -1,0 +1,195 @@
+# Stevin Physics
+
+**Physics in Java, with units.** A small library of formulas that know their units, and exercises to discover physics and Java with it.
+
+```java
+Speed speed = new Speed(50, Speed.Unit.km_h);
+Length height = Kinematics.highestPoint(speed, new Angle(90, Angle.Unit.deg));
+System.out.println(height.format(Length.Unit.m)); // how high a ball gets that you throw straight up
+```
+
+The formulas are easy to read, and you can try them in a few lines. They are made for learning. If you design bridges or rockets, you need something else.
+
+**Contents:** [Background](#background) · [Getting started](#getting-started) · [What is in the library](#what-is-in-the-library) · [Concepts](#concepts) · [Architecture](#architecture) · [Examples](#examples) · [Exercises](#exercises) · [What it cannot do](#what-it-cannot-do)
+
+## Background
+
+In 1999, NASA lost the [Mars Climate Orbiter](https://en.wikipedia.org/wiki/Mars_Climate_Orbiter). One program calculated in pounds, the other one expected newtons. To a computer, both are just numbers, so nobody got a warning.
+
+The same happens in small programs. An early version of this library calculated how high you can throw a ball:
+
+```text
+height = energy / mass
+```
+
+The answer was 96 meters, for a throw at 50 km/h. The formula had forgotten gravity, and the right answer is 9.8 meters. The program didn't complain, because a number divided by a number is a number.
+
+[DJUnits](https://djunits.org/manual/), made at Delft University of Technology, solves this. It has a type for every quantity, such as `Speed`, `Length` and `Energy`, and it knows that a distance divided by a time is a speed. What it doesn't have is formulas. This library adds them. The mistake from above doesn't even compile anymore:
+
+```text
+error: incompatible types: SIQuantity cannot be converted to Length
+        return energy.divide(mass);
+```
+
+### Why Stevin?
+
+Simon Stevin (1548-1620) was a scientist and engineer who was born in Bruges and worked in the Netherlands. He explained why water presses harder the deeper you go, he made decimal numbers popular, and he wrote in Dutch instead of Latin, so that everybody could read it. In Delft, he dropped a heavy and a light ball of lead from a church tower, to show that they [fall equally fast](https://en.wikipedia.org/wiki/Delft_tower_experiment). In the exercise The big drop, you drop a ball from a tower yourself.
+
+Physics for everybody: that is what this library is about as well.
+
+## Getting started
+
+You need Java 25 or newer, and [Maven](https://maven.apache.org/). The library is not published yet, so download this repository and open it in your IDE, for example IntelliJ IDEA. There are two parts:
+
+| Folder | What it is |
+|---|---|
+| [`lib`](./lib) | The library. It needs nothing but DJUnits |
+| [`exercises`](./exercises) | The exercises and examples, with `SimpleChart` to draw charts |
+
+- Run [`EverydayPhysics`](./exercises/src/main/java/stevin/exercises/examples/EverydayPhysics.java) to see what the library can do.
+- Run `mvn test` to check that everything works. A few tests are skipped: they belong to the exercises, and are for you to switch on.
+- New to Java? Start with the first [exercise](#exercises).
+
+To use the library in your own program, run `mvn install` first. Then add this to your `pom.xml`:
+
+```xml
+<dependency>
+    <groupId>io.github.markhm</groupId>
+    <artifactId>stevin-physics</artifactId>
+    <version>0.1.0-SNAPSHOT</version>
+</dependency>
+```
+
+## What is in the library
+
+Every subject has its own package in `stevin.physics`. In `mechanics`, for example, you find `stevin.physics.mechanics.Kinematics`.
+
+| Package | Class | What you can calculate |
+|---|---|---|
+| `mechanics` | `Kinematics` | How things move: speed, braking distance, falling and throwing |
+| | `Dynamics` | Why they move: weight, friction, slopes, momentum, energy, work and power |
+| | `Collisions` | Objects that stick together or bounce, and what an airbag does |
+| | `Rotation` | Curves, merry-go-rounds, levers and seesaws |
+| | `Oscillations` | Pendulums and springs |
+| `matter` | `Fluids` | Floating, pressure under water, air drag and terminal speed |
+| | `Gases` | Balloons, tires and diving bottles |
+| | `Heat` | Warming up, melting, boiling, expanding, insulating and radiating |
+| | `Material` | Data: density, specific heat and more, for 20 materials |
+| `waves` | `Waves` | The speed of sound, echoes and the Doppler effect |
+| | `Light` | Colours, photons, refraction and lenses |
+| `electricity` | `Electricity` | Ohm's law, power, resistors, batteries, capacitors and charges |
+| `space` | `Gravitation` | The attraction between planets, satellites and escape speed |
+| | `SolarSystem` | Data: the Sun, the planets and the Moon |
+| `modern` | `Relativity` | Slow clocks, E = mc² and black holes |
+| | `Decay` | Half-life, and the age of a mummy |
+| `simulation` | `Flight` | The path of a `Ball` through the air, step by step |
+
+`stevin.physics.PhysicalConstants` has the constants that DJUnits does not have.
+
+## Concepts
+
+**Quantities in, quantities out.** You give a formula a `Speed` in any unit you like, and you get a `Length` that you can show in any unit you like. You never have to convert anything yourself.
+
+**Java checks the physics.** The formulas calculate with quantities instead of plain numbers. If you forget the gravity or swap the speed and the mass, it doesn't compile.
+
+**Some steps are checked later.** DJUnits has no name for things like m²/s² or the stiffness of a spring. There, the units are checked when the program runs. You get an error, and never a wrong unit.
+
+**Gravity is up to you.** Most formulas with gravity come in two versions: one for Earth, and one where you choose:
+
+```java
+Mass you = new Mass(50, Mass.Unit.kg);
+Force onEarth = Dynamics.weight(you);
+Force onMars = Dynamics.weight(you, SolarSystem.MARS.gravity());
+```
+
+**Better no answer than a wrong one.** Faster than light, or a property of a material that we don't know? Then you get an error that explains why.
+
+**Every formula is tested.** The tests compare with answers that you can calculate by hand, or that were published by others. For example, we calculate the gravity, escape speed and year of all planets, and compare them with the [fact sheets of NASA](https://nssdc.gsfc.nasa.gov/planetary/factsheet/).
+
+## Architecture
+
+There are three layers: programs ask the question, building blocks know how it works, and DJUnits knows quantities and units.
+
+![Programs at the top, the physics library and SimpleChart in the middle, and DJUnits as the foundation](./docs/architecture.svg)
+
+The library needs nothing but DJUnits. [How it is built](./docs/architecture.md) tells you more: how the layers work together, where constants live, and how to add a formula.
+
+## Examples
+
+### In the kitchen
+
+How long does it take to boil a liter of water for tea?
+
+```java
+Energy energy = Heat.energyToWarm(new Mass(1, Mass.Unit.kg), Material.WATER,
+        new TemperatureDifference(80, Temperature.Unit.degC));
+Power kettle = Electricity.power(new ElectricPotential(230, ElectricPotential.Unit.V),
+        new ElectricCurrent(10, ElectricCurrent.Unit.A));
+Duration time = Dynamics.timeNeeded(energy, kettle); // 2.43 minutes
+```
+
+### On another planet
+
+[`SpaceTrip`](./exercises/src/main/java/stevin/exercises/examples/SpaceTrip.java) takes you to other planets:
+
+```text
+EARTH: you weigh 491 N, jump 39.9 cm high, and leave with a rocket at 11.2 km/s
+MOON: you weigh 81.2 N, jump 242 cm high, and leave with a rocket at 2.38 km/s
+MARS: you weigh 186 N, jump 105 cm high, and leave with a rocket at 5.03 km/s
+JUPITER: you weigh 1300 N, jump 15.1 cm high, and leave with a rocket at 60.2 km/s
+```
+
+### Does the air matter?
+
+You shoot a basketball, a football and a table tennis ball away at 100 km/h. The formula gives the same answer for all of them: 78.7 meters. But it forgets the air. `Flight` doesn't:
+
+```java
+Ball football = new Ball(new Mass(430, Mass.Unit.g), new Length(11, Length.Unit.cm), 0.5);
+List<Flight.Moment> flight = Flight.simulate(football, new Speed(100, Speed.Unit.km_h),
+        new Angle(45, Angle.Unit.deg), Length.ZERO);
+Length distance = flight.getLast().distance(); // 33.1 meters
+```
+
+![The football lands after 33 meters, the table tennis ball after 12. Without air, both would get almost 79 meters far](./docs/air_matters.png)
+
+This chart comes from [`AirMatters`](./exercises/src/main/java/stevin/exercises/examples/AirMatters.java). It needs only a few lines, because `SimpleChart` does the drawing.
+
+## Exercises
+
+From easy to difficult. In the first one, only the calculations are missing. In the last one, you start with an empty file. The `.html` version looks best in your browser.
+
+In the first four, you find the formulas yourself:
+
+1. [The race](./exercises/docs/1_the_race/the_race.md) - How much of a head start do you need to beat Usain Bolt? About speed, variables and methods.
+2. [Sink or float?](./exercises/docs/2_sink_or_float/sink_or_float.md) - Does a bowling ball float? About density, `if`/`else`, lists and loops.
+3. [The big drop](./exercises/docs/3_the_big_drop/the_big_drop.md) - How long does a ball fall from the Rundetaarn, and on the Moon? About gravity, simulation and your own test.
+4. [Basketball](./exercises/docs/4_basketball/basketball.md) - How fast must you throw to score? A big one, so you can also keep it for later.
+
+After that, you use the library:
+
+5. [The impossible throw](./exercises/docs/5_the_impossible_throw/the_impossible_throw.md) - A program says that your ball gets 96 meters high. Can you find the mistake? About energy, types and bugs.
+6. [Mystery metal](./exercises/docs/6_mystery_metal/mystery_metal.md) - Which metal is this, and is the crown of the king made of gold? About density, and searching for the best answer.
+7. [Jump over a car](./exercises/docs/7_jump_over_a_car/jump_over_a_car.md) - On which planet can you do it? About energy and gravity, with an empty file.
+
+[Drawing a chart](./exercises/docs/drawing_a_chart.md) explains how to show your own results in a chart.
+
+The exercises are written in Markdown. After changing one, run `exercises/docs/make-html.sh` to update the `.html` version.
+
+## What it cannot do
+
+- **Plain numbers are not checked.** If you forget the ½ in ½mv², the answer is still an energy, but twice too much. That is why there are tests.
+- **The formulas are simple models.** Their comments say what they leave out. `Kinematics` forgets the air, and orbits are perfect circles.
+- **The data are averages.** One piece of oak is heavier than another one.
+- **Speeds and forces have no direction**, apart from plus and minus. There are no vectors.
+- **Use Celsius or kelvin for temperatures.** In DJUnits 6.1.0, `new Temperature(..)` gives the wrong temperature for other units. For Fahrenheit, `Temperature.of(68, "degF")` works.
+
+## Sources
+
+- [DJUnits](https://djunits.org/manual/) for quantities, units and fundamental constants
+- [NASA](https://nssdc.gsfc.nasa.gov/planetary/factsheet/) for the Sun, the planets and the Moon
+- [OpenStax, University Physics](https://openstax.org/details/books/university-physics-volume-1) for materials and many test answers
+- [NIST](https://physics.nist.gov/cuu/Constants/) for the constants of Stefan-Boltzmann and Wien
+
+## License
+
+[BSD 3-Clause](./LICENSE). You may use, change and share everything, as long as you keep the copyright notice.
