@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.14" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Thanks and sources</title>
+  <style>
+
+span.smallcaps{font-variant: small-caps;}
+em, em em em, em em em em em {
+font-style: italic;
+}
+em em, em em em em {
+font-style: normal;
+}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+@media print {
+html {
+color-scheme: light only;
+}
+html, body, pre, code {
+background-color: transparent;
+}
+body, a, a:visited, blockquote {
+color: black;
+}
+pre, code {
+padding: 0;
+}
+p, h2, h3 {
+orphans: 3;
+widows: 3;
+}
+h2, h3, h4 {
+page-break-after: avoid;
+}
+} </style>
+  <style type="text/css">:root { --bg: #fbfaf7; --text: #24292f; --soft: #57606a; --line: #d9d6cf; --box: #ffffff; --accent: #b8431f; --code: #f3f1ea; }
+@media (prefers-color-scheme: dark) {
+:root { --bg: #1b1d21; --text: #e4e6ea; --soft: #a5adb8; --line: #3b4048; --box: #24272c; --accent: #ff9a6b; --code: #2b2f36; }
+}
+* { box-sizing: border-box; }
+html { font-size: 18px; background: var(--bg); color: var(--text); }
+body { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 5rem; font-family: system-ui, "Segoe UI", Helvetica, Arial, sans-serif; line-height: 1.6; overflow-wrap: break-word; }
+header { display: none; }
+h1 { font-size: 2.4rem; line-height: 1.15; margin: 0 0 1rem; }
+h2 { font-size: 1.45rem; line-height: 1.25; margin: 2.75rem 0 .75rem; }
+a { color: var(--accent); }
+img { display: block; max-width: 100%; height: auto; margin: 1.5rem 0; border-radius: 10px; }
+table { border-collapse: collapse; margin: 1.25rem 0; width: 100%; display: table; }
+th, td { text-align: left; padding: .5rem .75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--soft); font-weight: 600; }
+code, pre { font-family: ui-monospace, "Cascadia Code", Consolas, Menlo, monospace; font-size: .88em; }
+:not(pre) > code { background: var(--code); padding: .12em .35em; border-radius: 4px; }
+pre { background: var(--code); padding: 1rem; border-radius: 8px; overflow-x: auto; line-height: 1.5; }
+pre code { font-size: .95em; }
+li { margin: .3rem 0; }
+details { background: var(--box); border: 1px solid var(--line); border-radius: 8px; margin: 1rem 0; padding: 0 1rem; }
+details[open] { padding-bottom: .5rem; }
+summary { cursor: pointer; padding: .7rem 0; font-weight: 600; color: var(--accent); }
+summary:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+code span.fu, code span.va, code span.ot, code span.op, code span.cn, code span.pp, code span.ex { color: var(--text); }
+code span.kw, code span.cf { color: #a3327c; font-weight: 600; }
+code span.dt, code span.bu, code span.im { color: #1f5fa8; }
+code span.st, code span.ch { color: #2f7a36; }
+code span.dv, code span.fl { color: #a85a00; }
+code span.co, code span.at { color: #6b7280; }
+@media (prefers-color-scheme: dark) {
+code span.kw, code span.cf { color: #f08cc8; }
+code span.dt, code span.bu, code span.im { color: #82b7f5; }
+code span.st, code span.ch { color: #8fd396; }
+code span.dv, code span.fl { color: #f0b36b; }
+code span.co, code span.at { color: #9aa3af; }
+}
+@media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } }
+</style>
+</head>
+<body>
+<h1 id="thanks-and-sources">Thanks and sources</h1>
+<p>Stevin Physics stands on the work of others. These are the people and
+projects that we thank, and the sources that we used.</p>
+<h2 id="djunits">DJUnits</h2>
+<p><strong>By <a href="https://github.com/averbraeck">Alexander
+Verbraeck</a>, Peter Knoppers and Wouter Schakel, at Delft University of
+Technology.</strong></p>
+<p>Without DJUnits, there would be no Stevin Physics. It knows what a
+speed is, how many meters go in a mile, and that a distance divided by a
+time is a speed. All our formulas calculate with it, and it is the
+reason that Java can check our physics.</p>
+<ul>
+<li>Website: <a href="https://djunits.org/manual/">djunits.org</a></li>
+<li>Code: <a href="https://github.com/averbraeck/djunits">github.com/averbraeck/djunits</a></li>
+<li>License: BSD 3-Clause</li>
+</ul>
+<h2 id="jfreechart">JFreeChart</h2>
+<p><strong>By David Gilbert and contributors.</strong></p>
+<p>JFreeChart draws all our charts. Our own <code>SimpleChart</code> is
+only a small layer on top, so that you can start with three lines of
+code. JFreeChart can do much more: if <code>SimpleChart</code> gets too
+simple for you, look there.</p>
+<ul>
+<li>Website: <a href="https://www.jfree.org/jfreechart/">jfree.org/jfreechart</a></li>
+<li>Code: <a href="https://github.com/jfree/jfreechart">github.com/jfree/jfreechart</a></li>
+<li>License: GNU LGPL, version 2.1 or later</li>
+</ul>
+<h2 id="other-software">Other software</h2>
+<table>
+<thead>
+<tr>
+<th>Project</th>
+<th>What it does for us</th>
+<th>License</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://junit.org/">JUnit</a></td>
+<td>Runs all our tests</td>
+<td>EPL 2.0</td>
+</tr>
+<tr>
+<td><a href="https://pandoc.org/">pandoc</a></td>
+<td>Makes the web pages of the exercises</td>
+<td>GPL 2.0 or later</td>
+</tr>
+</tbody>
+</table>
+<p>DJUnits brings a few libraries of its own: DJUtils (BSD 3-Clause),
+SLF4J (MIT), Logback (EPL 1.0 or LGPL 2.1) and Jakarta Annotations (EPL
+2.0 or GPL 2.0 with the Classpath Exception).</p>
+<p>None of this software is copied into our code, and each project keeps
+its own license. Maven downloads the Java libraries when you build the
+project.</p>
+<h2 id="where-our-numbers-come-from">Where our numbers come from</h2>
+<ul>
+<li><strong>The Sun, the planets and the Moon:</strong> the <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/">planetary fact
+sheets</a> of NASA.</li>
+<li><strong>The materials:</strong> values from the tables in <a href="https://openstax.org/details/books/university-physics-volume-1">University
+Physics</a> by William Moebs, Samuel J. Ling and Jeff Sanny, published
+by OpenStax (CC BY-NC-SA 4.0). We also test some of our formulas with
+the answers from this book. You can read it for free.</li>
+<li><strong>The density of air:</strong> the International Standard
+Atmosphere, at sea level and 15 degrees Celsius.</li>
+<li><strong>The constants of Stefan-Boltzmann and Wien:</strong> <a href="https://physics.nist.gov/cuu/Constants/">NIST</a>, CODATA 2022.
+The other fundamental constants come from DJUnits.</li>
+</ul>
+<h2 id="our-name">Our name</h2>
+<p>Simon Stevin (1548-1620) explained physics in a language that
+everybody could read. Read more about <a href="https://en.wikipedia.org/wiki/Simon_Stevin">his life</a> and <a href="https://en.wikipedia.org/wiki/Delft_tower_experiment">his
+experiment in Delft</a>.</p>
+</body>
+</html>
