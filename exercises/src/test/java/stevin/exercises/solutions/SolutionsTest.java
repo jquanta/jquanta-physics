@@ -48,6 +48,17 @@ public class SolutionsTest {
     }
 
     @Test
+    public void testBasketball() {
+        Angle angle = new Angle(50, Angle.Unit.deg);
+        Length startHeight = new Length(1.6, Length.Unit.m);
+
+        // The simple solution searches for the speed, the bigger one has a formula for it
+        Speed speed = BasketballSolution.scoringSpeed(angle);
+        Assertions.assertEquals(9.7, speed.si, 0.05);
+        Assertions.assertEquals(BasketballFlightSimulation.calculateScoringSpeed(angle, startHeight).si, speed.si, 0.1);
+    }
+
+    @Test
     public void testImpossibleThrow() {
         Mass mass = new Mass(0.62, Mass.Unit.kg);
         Speed speed = new Speed(50, Speed.Unit.km_h);
