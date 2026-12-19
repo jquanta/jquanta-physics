@@ -23,6 +23,11 @@
     .theme:hover { border-color: var(--accent); }
     .theme:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
     .theme[hidden] { display: none; }
+    .name { position: relative; width: fit-content; }
+    .stamp { position: absolute; bottom: calc(100% - .5rem); right: -5.5rem; transform: rotate(12deg); white-space: nowrap; padding: .3rem .8rem; border: 2px solid var(--accent); border-radius: 8px; outline: 1px solid var(--accent); outline-offset: 2px; color: var(--accent); text-align: center; text-decoration: none; font-size: .68rem; line-height: 1.35; }
+    .stamp strong { display: block; font-size: .82rem; letter-spacing: .08em; text-transform: uppercase; }
+    .stamp:hover { background: var(--box); }
+    .stamp:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
     .hero { display: grid; grid-template-columns: 1.15fr 1fr; gap: 3rem; align-items: center; }
     .hero > *, .two > * { min-width: 0; }
     .hero h1 { font-size: 3.4rem; letter-spacing: -.02em; margin-bottom: .75rem; }
@@ -63,7 +68,10 @@
     dt { font-weight: 600; }
     dd { margin: 0 0 .9rem; color: var(--soft); }
     footer { margin-top: 5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); color: var(--soft); font-size: .88rem; }
-    @media (max-width: 48rem) { .hero, .two { grid-template-columns: 1fr; } .hero h1 { font-size: 2.6rem; } .hero figure { max-width: 24rem; } }
+    @media (max-width: 56rem) { .hero h1 { font-size: 2.6rem; } }
+    @media (max-width: 30rem) { .stamp { right: -1.2rem; bottom: calc(100% + .3rem); } }
+    @media (max-width: 22rem) { .hero h1 { font-size: 2.3rem; } .stamp { right: 0; bottom: calc(100% + .5rem); } }
+    @media (max-width: 48rem) { body { padding-top: 9rem; } .hero, .two { grid-template-columns: 1fr; } .hero figure { max-width: 24rem; } }
   </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -75,7 +83,10 @@
 <main>
   <div class="hero">
     <div>
-      <h1>Stevin Physics</h1>
+      <div class="name">
+        <h1>Stevin Physics</h1>
+        <a class="stamp" href="#types"><strong>Strongly typed</strong> built on DJUnits</a>
+      </div>
       <p class="lead"><strong>Learn and play with physics, in Java.</strong> Exercises to discover physics and programming, and a library of formulas that know a speed from a distance.</p>
       <p class="go"><a class="main" href="exercises/docs/level-1/1_the_race/the_race.html">Start with exercise 1</a> <a href="https://github.com/markhm/stevin-physics">See the code on GitHub</a></p>
     </div>
@@ -97,6 +108,23 @@
       <li><strong>Free for everybody.</strong> Use it at home or at school, change it, and share it.</li>
     </ul>
     <p>It is made for learning, from about 13 years old, and for the parents and teachers who help. <a href="docs/for_teachers.html">For teachers</a> shows which exercise fits your lesson.</p>
+  </div>
+
+  <h2 id="types">Numbers that know what they are</h2>
+  <div class="two">
+    <div>
+      <p>In most programs, a speed is just a number. If you add 5 meters to 3 seconds, the computer says 8, and doesn’t complain.</p>
+      <p>Here, <strong>every quantity has its own type</strong>, such as <code>Length</code>, <code>Duration</code>, <code>Speed</code> and <code>Energy</code>. Programmers call that <em>strongly typed</em>. If you mix them up, your program doesn’t start, and Java shows you where to look.</p>
+      <p>This is the work of <a href="https://djunits.org/manual/">DJUnits</a>, by Alexander Verbraeck and colleagues at Delft University of Technology. Stevin Physics is built on it, and adds the formulas and the exercises.</p>
+    </div>
+    <pre><code>Length distance = new Length(100, Length.Unit.m);
+Duration time = new Duration(9.58, Duration.Unit.s);
+
+Speed right = distance.divide(time);
+Speed wrong = distance.multiply(time);
+
+error: incompatible types:
+SIQuantity cannot be converted to Speed</code></pre>
   </div>
 
   <h2 id="exercises">The exercises</h2>
@@ -325,7 +353,7 @@ Length height = Kinematics.highestPoint(speed, up);
 
 System.out.println(height.format(Length.Unit.m));</code></pre>
       <p>The answer is 9.8 meters. An early version of this library said 96 meters, because it forgot gravity. The program didn’t complain: to a computer, a number is a number.</p>
-      <p>Now every quantity has a type, and the same mistake doesn’t even compile. The units come from <a href="https://djunits.org/manual/">DJUnits</a>, made by Alexander Verbraeck and colleagues at Delft University of Technology.</p>
+      <p>Now that <a href="#types">every quantity has a type</a>, the same mistake doesn’t even compile.</p>
     </div>
     <dl>
       <dt>Mechanics</dt><dd>Braking, falling, throwing, crashing, curves and pendulums</dd>

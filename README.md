@@ -24,7 +24,7 @@ height = energy / mass
 
 The answer was 96 meters, for a throw at 50 km/h. The formula had forgotten gravity, and the right answer is 9.8 meters. The program didn't complain, because a number divided by a number is a number.
 
-[DJUnits](https://djunits.org/manual/), made by Alexander Verbraeck and colleagues at Delft University of Technology, solves this. It has a type for every quantity, such as `Speed`, `Length` and `Energy`, and it knows that a distance divided by a time is a speed. What it doesn't have is formulas. This library adds them. The mistake from above doesn't even compile anymore:
+[DJUnits](https://djunits.org/manual/), made by Alexander Verbraeck and colleagues at Delft University of Technology, solves this. It is *strongly typed*: every quantity has its own type, such as `Speed`, `Length` and `Energy`. And it knows that a distance divided by a time is a speed. What it doesn't have is formulas. This library adds them. The mistake from above doesn't even compile anymore:
 
 ```text
 error: incompatible types: SIQuantity cannot be converted to Length

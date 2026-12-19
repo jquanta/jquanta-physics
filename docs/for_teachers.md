@@ -4,7 +4,7 @@
 
 They work for physics lessons in which students can program a little, and for programming lessons that need a real question. If you help somebody at home, this page is for you as well.
 
-**On this page:** [Where to start](#where-to-start) · [Choose an exercise](#choose-an-exercise) · [Do it for real](#do-it-for-real) · [Questions to discuss](#questions-to-discuss) · [The computers](#the-computers) · [Answers and solutions](#answers-and-solutions) · [Use and change it](#use-and-change-it)
+**On this page:** [Where to start](#where-to-start) · [Why Java checks the units](#why-java-checks-the-units) · [Choose an exercise](#choose-an-exercise) · [Do it for real](#do-it-for-real) · [Questions to discuss](#questions-to-discuss) · [The computers](#the-computers) · [Answers and solutions](#answers-and-solutions) · [Use and change it](#use-and-change-it)
 
 ## Where to start
 
@@ -12,6 +12,18 @@ They work for physics lessons in which students can program a little, and for pr
 - **They know some Java:** do [The race](../exercises/docs/level-1/1_the_race/the_race.md) to learn how quantities work, and [The big drop](../exercises/docs/level-1/3_the_big_drop/the_big_drop.md) to learn how a simulation works. After that, choose what fits your lesson.
 
 Every exercise begins with a question, and is divided into steps. Hints and answers are folded, so students decide for themselves when they need one. Let them write down a guess before they calculate anything. A wrong guess makes the answer much more interesting.
+
+## Why Java checks the units
+
+In these exercises, a speed is not just a number. Every quantity has its own type, such as `Length`, `Duration` and `Speed`. Programmers call that *strongly typed*. Students who multiply a distance by a time, and call the answer a speed, get an error right away:
+
+```text
+error: incompatible types: SIQuantity cannot be converted to Speed
+```
+
+That is the same check as working out the units on paper, but nobody can skip it. It doesn't find everything: if you forget the ½ in ½ × m × v², the unit is still right, and the answer is not. So it is still worth asking whether an answer makes sense.
+
+The types come from [DJUnits](https://djunits.org/manual/), by Alexander Verbraeck and colleagues at Delft University of Technology.
 
 ## Choose an exercise
 
