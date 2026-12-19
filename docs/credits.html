@@ -58,6 +58,10 @@ page-break-after: avoid;
 html { font-size: 18px; background: var(--bg); color: var(--text); }
 body { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 5rem; font-family: system-ui, "Segoe UI", Helvetica, Arial, sans-serif; line-height: 1.6; overflow-wrap: break-word; }
 header { display: none; }
+.home { display: inline-block; padding: .35rem .9rem; border: 1px solid var(--line); border-radius: 8px; background: var(--box); font-weight: 600; text-decoration: none; }
+.home:hover { border-color: var(--accent); }
+nav:first-of-type { margin-bottom: 1.75rem; }
+nav:last-of-type { margin-top: 3rem; }
 h1 { font-size: 2.4rem; line-height: 1.15; margin: 0 0 1rem; }
 h2 { font-size: 1.45rem; line-height: 1.25; margin: 2.75rem 0 .75rem; }
 a { color: var(--accent); }
@@ -92,6 +96,7 @@ code span.co, code span.at { color: #9aa3af; }
 </style>
 </head>
 <body>
+<nav><a class="home" href="../index.html">← Stevin Physics</a></nav>
 <h1 id="thanks-and-sources">Thanks and sources</h1>
 <p>Stevin Physics stands on the work of others. These are the people and
 projects that we thank, and the sources that we used.</p>
@@ -106,6 +111,7 @@ reason that Java can check our physics.</p>
 <ul>
 <li>Website: <a href="https://djunits.org/manual/">djunits.org</a></li>
 <li>Code: <a href="https://github.com/averbraeck/djunits">github.com/averbraeck/djunits</a></li>
+<li>Version that we use: 6.1.0</li>
 <li>License: BSD 3-Clause</li>
 </ul>
 <h2 id="jfreechart">JFreeChart</h2>
@@ -117,6 +123,7 @@ simple for you, look there.</p>
 <ul>
 <li>Website: <a href="https://www.jfree.org/jfreechart/">jfree.org/jfreechart</a></li>
 <li>Code: <a href="https://github.com/jfree/jfreechart">github.com/jfree/jfreechart</a></li>
+<li>Version that we use: 1.5.6</li>
 <li>License: GNU LGPL, version 2.1 or later</li>
 </ul>
 <h2 id="other-software">Other software</h2>
@@ -164,5 +171,6 @@ The other fundamental constants come from DJUnits.</li>
 <p>Simon Stevin (1548-1620) explained physics in a language that
 everybody could read. Read more about <a href="https://en.wikipedia.org/wiki/Simon_Stevin">his life</a> and <a href="https://en.wikipedia.org/wiki/Delft_tower_experiment">his
 experiment in Delft</a>.</p>
+<nav><a class="home" href="../index.html">← Stevin Physics</a></nav>
 </body>
 </html>

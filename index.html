@@ -49,7 +49,7 @@
     </div>
     <figure>
       <svg viewBox="0 0 286 292" role="img" aria-labelledby="w"><title id="w">A chain of 14 balls around a triangle: four balls lie on the long slope, two on the short slope, and eight hang below</title><polygon class="slope" points="64.2,134.3 196.5,68.1 229.6,134.3"/><polyline class="chain" points="60.6,116.0 101.7,95.4 142.9,74.9 184.0,54.3 214.9,64.6 235.4,105.7 239.1,148.3 222.7,191.3 199.8,231.1 165.2,260.6 120.5,260.6 85.9,231.1 63.0,191.3 46.7,148.3 60.6,116.0"/><circle class="on" cx="60.6" cy="116.0" r="17"/><circle class="on" cx="101.7" cy="95.4" r="17"/><circle class="on" cx="142.9" cy="74.9" r="17"/><circle class="on" cx="184.0" cy="54.3" r="17"/><circle class="on" cx="214.9" cy="64.6" r="17"/><circle class="on" cx="235.4" cy="105.7" r="17"/><circle class="off" cx="46.7" cy="148.3" r="17"/><circle class="off" cx="63.0" cy="191.3" r="17"/><circle class="off" cx="85.9" cy="231.1" r="17"/><circle class="off" cx="120.5" cy="260.6" r="17"/><circle class="off" cx="165.2" cy="260.6" r="17"/><circle class="off" cx="199.8" cy="231.1" r="17"/><circle class="off" cx="222.7" cy="191.3" r="17"/><circle class="off" cx="239.1" cy="148.3" r="17"/></svg>
-      <figcaption>Simon Stevin’s wreath of balls. One slope is twice as long as the other, so it holds twice as many balls. They balance, or else the chain would turn forever.</figcaption>
+      <figcaption><strong>Simon Stevin’s wreath of balls, from 1586.</strong> Will this chain start to turn by itself? If it did, it would never stop, and that is impossible. So the four balls on the long slope balance the two on the short one. <a href="#wreath">How does that work?</a></figcaption>
     </figure>
   </div>
 
@@ -99,7 +99,7 @@
         <img src="exercises/docs/4_basketball/hoop.svg" alt="" loading="lazy">
         <h3>4. Basketball</h3>
       </a>
-      <p>You throw from 8 meters away. How fast must the ball go to fall through the hoop?</p>
+      <p>How fast must you throw to score from 8 meters away? And at which angle?</p>
       <p class="about">About moving in two directions</p>
     </li>
   </ol>
@@ -187,6 +187,18 @@ System.out.println(height.format(Length.Unit.m));</code></pre>
   <div class="text">
     <p>Simon Stevin (1548-1620) was a scientist and engineer who was born in Bruges and worked in the Netherlands. He explained why water presses harder the deeper you go, and he made decimal numbers popular. In Delft, he dropped a heavy and a light ball of lead from a church tower, to show that they <a href="https://en.wikipedia.org/wiki/Delft_tower_experiment">fall equally fast</a>.</p>
     <p>He wrote in Dutch instead of Latin, so that everybody could read it. Physics for everybody: that is what this is about as well.</p>
+
+    <h3 id="wreath">His wreath of balls</h3>
+    <p>The picture at the top of this page is Stevin’s most famous idea. He called it the <em>clootcrans</em>, old Dutch for “wreath of balls”. In English, it is also known as the <em>Epitaph of Stevinus</em>. It is a <em>thought experiment</em>: you don’t build it, you only think about it.</p>
+    <ol>
+      <li>Hang a chain with 14 equal balls over two slopes. One slope is twice as long as the other, so it holds four balls, and the short one holds two. Nothing rubs or slows the chain down.</li>
+      <li>Four balls are heavier than two. So will the chain start to turn?</li>
+      <li>Suppose it does. When every ball has moved up one place, the chain looks exactly the same as before. So it has to keep turning, forever and by itself.</li>
+      <li>A machine that runs forever by itself is impossible. So the chain hangs still.</li>
+      <li>The eight balls below hang the same on both sides, so they pull equally hard on both sides. Take them away, and nothing changes: <strong>the four balls on the long slope balance the two on the short one</strong>.</li>
+    </ol>
+    <p>That is the law of the slope: if a slope is twice as long but just as high, you need only half the force to hold something on it. That is why a road up a mountain makes so many bends. And Stevin found it without measuring anything.</p>
+    <p>In our library, <code>Dynamics.slopeForce</code> calculates how hard something is pulled down a slope.</p>
   </div>
 </main>
 <footer>Made by <a href="https://github.com/markhm">Mark HM</a>, with <a href="https://djunits.org/manual/">DJUnits</a> by Alexander Verbraeck and colleagues, and <a href="https://www.jfree.org/jfreechart/">JFreeChart</a> by David Gilbert and contributors. <a href="docs/credits.html">Thanks and sources</a>.<br> Free to use, change and share under the <a href="https://github.com/markhm/stevin-physics/blob/master/LICENSE">BSD 3-Clause license</a>.</footer>

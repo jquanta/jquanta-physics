@@ -10,6 +10,7 @@ Without DJUnits, there would be no Stevin Physics. It knows what a speed is, how
 
 - Website: [djunits.org](https://djunits.org/manual/)
 - Code: [github.com/averbraeck/djunits](https://github.com/averbraeck/djunits)
+- Version that we use: 6.1.0
 - License: BSD 3-Clause
 
 ## JFreeChart
@@ -20,6 +21,7 @@ JFreeChart draws all our charts. Our own `SimpleChart` is only a small layer on 
 
 - Website: [jfree.org/jfreechart](https://www.jfree.org/jfreechart/)
 - Code: [github.com/jfree/jfreechart](https://github.com/jfree/jfreechart)
+- Version that we use: 1.5.6
 - License: GNU LGPL, version 2.1 or later
 
 ## Other software

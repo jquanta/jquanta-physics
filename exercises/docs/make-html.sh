@@ -4,12 +4,23 @@
 set -e
 cd "$(dirname "$0")"
 
+# A button to the homepage, above and below every page
+button=$(mktemp)
+trap 'rm -f "$button"' EXIT
+
 for md in *.md [0-9]*/*.md ../../docs/*.md; do
     html="${md%.md}.html"
     title=$(sed -n '1s/^# //p' "$md")
+    case "$md" in
+        ../../docs/*) home=../index.html ;;
+        */*) home=../../../index.html ;;
+        *) home=../../index.html ;;
+    esac
+    echo "<nav><a class=\"home\" href=\"$home\">← Stevin Physics</a></nav>" > "$button"
     # Links between the exercises should lead to the .html version
     sed 's/\(([^)]*\)\.md)/\1.html)/g' "$md" |
         pandoc --from gfm --to html5 --standalone --embed-resources --resource-path "$(dirname "$md")" \
+               --include-before-body "$button" --include-after-body "$button" \
                --css exercise.css --variable lang=en --metadata pagetitle="$title" --output "$html"
     echo "$html"
 done

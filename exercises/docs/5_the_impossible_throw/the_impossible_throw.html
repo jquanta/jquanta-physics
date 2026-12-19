@@ -123,6 +123,10 @@ page-break-after: avoid;
 html { font-size: 18px; background: var(--bg); color: var(--text); }
 body { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 5rem; font-family: system-ui, "Segoe UI", Helvetica, Arial, sans-serif; line-height: 1.6; overflow-wrap: break-word; }
 header { display: none; }
+.home { display: inline-block; padding: .35rem .9rem; border: 1px solid var(--line); border-radius: 8px; background: var(--box); font-weight: 600; text-decoration: none; }
+.home:hover { border-color: var(--accent); }
+nav:first-of-type { margin-bottom: 1.75rem; }
+nav:last-of-type { margin-top: 3rem; }
 h1 { font-size: 2.4rem; line-height: 1.15; margin: 0 0 1rem; }
 h2 { font-size: 1.45rem; line-height: 1.25; margin: 2.75rem 0 .75rem; }
 a { color: var(--accent); }
@@ -157,6 +161,7 @@ code span.co, code span.at { color: #9aa3af; }
 </style>
 </head>
 <body>
+<nav><a class="home" href="../../../index.html">← Stevin Physics</a></nav>
 <h1 id="the-impossible-throw">The impossible throw</h1>
 <p><strong>You throw a ball straight up at 50 km/h. A program says that
 it gets 96 meters high. Can that be right?</strong></p>
@@ -347,5 +352,6 @@ parent or teacher: <a href="https://github.com/markhm/stevin-physics#for-parents
 is where they find it</a>.</p>
 <p><strong>Next:</strong> <a href="../6_mystery_metal/mystery_metal.html">Mystery metal</a>, about a
 king who doesn&#39;t trust his crown.</p>
+<nav><a class="home" href="../../../index.html">← Stevin Physics</a></nav>
 </body>
 </html>

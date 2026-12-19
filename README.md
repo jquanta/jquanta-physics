@@ -163,7 +163,7 @@ In the first four, you find the formulas yourself:
 1. [The race](./exercises/docs/1_the_race/the_race.md) - How much of a head start do you need to beat Usain Bolt? About speed, variables and methods.
 2. [Sink or float?](./exercises/docs/2_sink_or_float/sink_or_float.md) - Does a bowling ball float? About density, `if`/`else`, lists and loops.
 3. [The big drop](./exercises/docs/3_the_big_drop/the_big_drop.md) - How long does a ball fall from the Rundetaarn, and on the Moon? About gravity, simulation and your own test.
-4. [Basketball](./exercises/docs/4_basketball/basketball.md) - How fast must you throw to score? A big one, so you can also keep it for later.
+4. [Basketball](./exercises/docs/4_basketball/basketball.md) - How fast must you throw to score, and at which angle? A big one, so you can also keep it for later.
 
 After that, you use the library:
 
