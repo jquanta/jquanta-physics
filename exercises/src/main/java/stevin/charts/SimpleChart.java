@@ -29,7 +29,7 @@ import javax.swing.*;
  */
 public class SimpleChart {
 
-    private static final Color[] COLORS = {
+    static final Color[] COLORS = {
             new Color(0xC8452F), new Color(0x1F5FA8), new Color(0x2F8F4E), new Color(0x8E44AD), new Color(0xD98200), Color.DARK_GRAY
     };
     static final String LABEL_WITHOUT_UNIT = "Number";
