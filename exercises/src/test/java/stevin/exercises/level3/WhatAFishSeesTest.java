@@ -60,7 +60,7 @@ public class WhatAFishSeesTest {
         assertDegrees(41.7, throughGlass(degrees(30)));
         Assertions.assertEquals(Light.refractionAngle(degrees(30), WATER, AIR).si, throughGlass(degrees(30)).si, 1e-9);
         assertDegrees(48.7, Light.criticalAngle(RED, AIR));
-        assertDegrees(48.1, Light.criticalAngle(VIOLET, AIR));
+        assertDegrees(48.3, Light.criticalAngle(VIOLET, AIR));
         Assertions.assertThrows(IllegalArgumentException.class, () -> Light.refractionAngle(degrees(50), WATER, AIR));
     }
 

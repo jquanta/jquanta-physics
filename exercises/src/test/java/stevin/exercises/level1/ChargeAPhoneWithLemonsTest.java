@@ -54,6 +54,16 @@ public class ChargeAPhoneWithLemonsTest {
     }
 
     @Test
+    public void testBetterLemon() {
+        // Ten times less resistance: 203 rows of 11 are enough, and no other length needs fewer lemons
+        Assertions.assertTrue(withBetterLemons(11, 203).si >= 5);
+        Assertions.assertTrue(withBetterLemons(11, 202).si < 5);
+        for (int perRow = 6; perRow <= 30; perRow++) {
+            Assertions.assertTrue(perRow == 11 || withBetterLemons(perRow, 2233 / perRow).si < 5);
+        }
+    }
+
+    @Test
     public void testNormalBatteries() {
         Assertions.assertTrue(withNormalBatteries(4).si < 5);
         Assertions.assertTrue(withNormalBatteries(5).si > 5);
@@ -66,6 +76,11 @@ public class ChargeAPhoneWithLemonsTest {
         ElectricPotential left = LEMON.subtract(Electricity.voltage(lamp, INSIDE_LEMON));
         Assertions.assertEquals(0.63, left.si, 1e-9);
         Assertions.assertTrue(left.si * 3 < 2 && left.si * 4 > 2);
+    }
+
+    /** The same as 10 times as many rows of normal lemons. */
+    private static ElectricPotential withBetterLemons(int perRow, int rows) {
+        return phoneVoltage(perRow, 10 * rows);
     }
 
     private static ElectricPotential withNormalBatteries(int number) {

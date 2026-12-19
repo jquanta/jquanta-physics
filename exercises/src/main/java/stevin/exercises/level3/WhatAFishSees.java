@@ -13,7 +13,7 @@ public class WhatAFishSees {
     static final double AIR = 1;
     static final double WATER = 1.33;
     static final double RED = 1.331;
-    static final double VIOLET = 1.343;
+    static final double VIOLET = 1.339;
     private static final double GLASS = 1.52;
 
     static final Length YOUR_EYES = meters(1.6);
