@@ -65,7 +65,7 @@ public class ThePerfectGolfShot {
         Flight.simulate(DIMPLED, HARD, degrees(38), Length.ZERO)
                 .forEach(moment -> animation.addPoint("Dimples", moment.time(), moment.distance(), moment.height()));
         fly(HARD, 24, SPIN, NO_WIND)
-                .forEach(moment -> animation.addPoint("Dimples and spin", moment.time(), moment.distance(), moment.height()));
+                .forEach(moment -> animation.addPoint("Dimples, spin", moment.time(), moment.distance(), moment.height()));
         animation.show();
     }
 

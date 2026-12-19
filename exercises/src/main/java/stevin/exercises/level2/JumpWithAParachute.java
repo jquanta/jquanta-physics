@@ -62,7 +62,8 @@ public class JumpWithAParachute {
 
         // Step 7
         SimpleAnimation animation = new SimpleAnimation("A jump from 1000 meters");
-        jump(Length.ZERO, AT_ONCE).forEach(jumper -> animation.addPoint("Without parachute", jumper.time(), jumper.height()));
+        jump(Length.ZERO, AT_ONCE)
+                .forEach(jumper -> animation.addPoint("Without parachute", jumper.time(), jumper.height()));
         jump(middle, SLOWLY).forEach(jumper -> animation.addPoint("Open at 500 m", jumper.time(), jumper.height()));
         jump(lowest, SLOWLY).forEach(jumper -> animation.addPoint("As late as possible", jumper.time(), jumper.height()));
         animation.setPace(10);
