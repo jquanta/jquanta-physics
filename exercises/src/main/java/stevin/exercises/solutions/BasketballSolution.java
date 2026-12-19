@@ -21,9 +21,24 @@ public class BasketballSolution {
             System.out.println(degrees + " degrees: " + speed);
         }
 
-        SimpleChart chart = new SimpleChart("Three throws that score");
+        drawDifferentSpeeds(new Angle(50, Angle.Unit.deg));
+        drawDifferentAngles();
+    }
+
+    private static void drawDifferentSpeeds(Angle angle) {
+        SimpleChart chart = new SimpleChart("One angle, different speeds");
+        for (double metersPerSecond : new double[] {8.7, 9.7, 10.7}) {
+            draw(metersPerSecond + " m/s", new Speed(metersPerSecond, Speed.Unit.m_s), angle, chart);
+        }
+        chart.addPoint("Hoop", HOOP_DISTANCE, HOOP_HEIGHT);
+        chart.show();
+    }
+
+    private static void drawDifferentAngles() {
+        SimpleChart chart = new SimpleChart("Different angles, each with its own speed");
         for (int degrees = 35; degrees <= 65; degrees += 15) {
-            draw(degrees + " degrees", new Angle(degrees, Angle.Unit.deg), chart);
+            Angle angle = new Angle(degrees, Angle.Unit.deg);
+            draw(degrees + " degrees", scoringSpeed(angle), angle, chart);
         }
         chart.addPoint("Hoop", HOOP_DISTANCE, HOOP_HEIGHT);
         chart.show();
@@ -61,8 +76,7 @@ public class BasketballSolution {
     /**
      * The same loop as in heightAtHoop, but now we draw every step, until the ball hits the ground.
      */
-    private static void draw(String name, Angle angle, SimpleChart chart) {
-        Speed speed = scoringSpeed(angle);
+    public static void draw(String name, Speed speed, Angle angle, SimpleChart chart) {
         Speed forward = speed.scaleBy(Math.cos(angle.si));
         Speed up = speed.scaleBy(Math.sin(angle.si));
         Length distance = Length.ZERO;
