@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#222" role="img" aria-label="A dike with the sea on one side. 2 meters below the water, a finger closes a small hole">
+<rect width="800" height="420" rx="12" fill="#f4f7fb"/><text x="400" y="42" text-anchor="middle" font-size="24" font-weight="bold">Can you stop the sea with one finger?</text>
+<path d="M0 140Q40 128 80 140T160 140T240 140T320 140V372H0Z" fill="#4f9bd0"/><path d="M0 372H800V408Q800 420 788 420H12Q0 420 0 408Z" fill="#8fb070"/>
+<path d="M130 372L330 96H430L600 372Z" fill="#cdb287" stroke="#8a7247" stroke-width="3" stroke-linejoin="round"/><path d="M330 96H430L600 372" fill="none" stroke="#6f9a50" stroke-width="10" stroke-linejoin="round"/>
+<path d="M214 256H529" stroke="#4f9bd0" stroke-width="10"/>
+<g stroke="#1f5fa8" stroke-width="3" fill="none"><path d="M60 142V256M50 142h20M50 256h20"/><path d="M76 256H205" stroke-dasharray="5 6" stroke-width="2"/></g><text x="76" y="206" fill="#fff" font-weight="bold">2 m</text><text x="24" y="340" fill="#fff" font-weight="bold">The sea</text>
+<g stroke="#222" stroke-width="5" stroke-linecap="round" fill="none"><circle cx="622" cy="232" r="19" fill="#f2c49b"/><path d="M622 252V318M622 318L602 370M622 318L644 370M622 272L534 257M622 272L648 300"/></g>
+<text x="622" y="168" text-anchor="middle" font-weight="bold">How hard</text><text x="622" y="194" text-anchor="middle" font-weight="bold">must he push?</text>
+</svg>

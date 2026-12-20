@@ -177,4 +177,4 @@ The lowest 10 degrees get only 1.0 degree, at the very edge of the window. The h
 
 Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).
 
-**This was the last exercise.** Now it is your turn: what do *you* want to know? Look through [the library](https://github.com/markhm/stevin-physics#what-is-in-the-library), and make up your own question.
+**Next:** [An Earth without air](../5_an_earth_without_air/an_earth_without_air.md).
