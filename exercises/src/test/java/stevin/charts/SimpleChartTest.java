@@ -33,6 +33,19 @@ public class SimpleChartTest {
     }
 
     @Test
+    public void testPlainNumbers() {
+        SimpleChart chart = new SimpleChart("test");
+        chart.setXAxis("People");
+        chart.addPoint("a", 23, 50.7);
+
+        XYPlot plot = chart.createChart().getXYPlot();
+        Assertions.assertEquals(23, plot.getDataset().getXValue(0, 0), 0.001);
+        Assertions.assertEquals(50.7, plot.getDataset().getYValue(0, 0), 0.001);
+        Assertions.assertEquals("People", plot.getDomainAxis().getLabel());
+        Assertions.assertThrows(IllegalArgumentException.class, () -> chart.addPoint("a", ONE_SECOND, ONE_SECOND));
+    }
+
+    @Test
     public void testStandardUnitHasItsOwnName() {
         SimpleChart chart = new SimpleChart("test");
         chart.addPoint("a", ONE_SECOND, new Force(1, Force.Unit.N));

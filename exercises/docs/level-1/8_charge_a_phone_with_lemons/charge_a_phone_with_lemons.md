@@ -135,7 +135,7 @@ The best is 2021 rows of 11. One lemon weighs about 100 grams, so you need more 
 
 ## Step 5: draw it
 
-Draw how many lemons you need for every length of the rows, with [`SimpleChart`](../../drawing_a_chart.md). For a number without a unit, use `Dimensionless.ofSi(...)`.
+Draw how many lemons you need for every length of the rows, with [`SimpleChart`](../../drawing_a_chart.md). Both are plain numbers without a unit, so you can add them just like that: `chart.addPoint("Lemons", perRow, lemons)`.
 
 <details>
 <summary>What the chart should look like</summary>

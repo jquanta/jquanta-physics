@@ -100,6 +100,8 @@ Does your chart show plain numbers, such as a number of ice cubes? Those have no
 chart.setXAxis("Ice cubes");
 ```
 
+If both are plain numbers, you can add them just like that: `chart.addPoint("Lemons", 6, 81000)`. If only one of them is, write it as `Dimensionless.ofSi(6)`.
+
 If the unit doesn't fit, the program stops and tells you why. You can't show a distance in km/h, for example.
 
 **Do you want to see it move?** Then [make an animation](making_an_animation.md). It works almost the same.
