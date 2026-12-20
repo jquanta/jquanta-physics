@@ -33,7 +33,7 @@ public class ChargeAPhoneWithLemons {
         for (int perRow = 6; perRow <= 30; perRow++) {
             int lemons = perRow * rowsNeeded(perRow);
             System.out.println(perRow + " in a row: " + lemons + " lemons");
-            chart.addPoint("Lemons", Dimensionless.ofSi(perRow), Dimensionless.ofSi(lemons));
+            chart.addPoint("Lemons", perRow, lemons);
             if (lemons < best * rowsNeeded(best)) {
                 best = perRow;
             }
