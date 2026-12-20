@@ -60,6 +60,7 @@ You write `addPoint(name, time, x, y)`. The first time you use a name, a new bod
 
 - `x` goes to the right, and `y` goes up. Where (0, 0) is, you choose yourself. The center of the Earth or the Sun is a good place.
 - A name with **only one point** stands still, like the Sun above.
+- The animation starts at **time 0**. Points with a negative time only give a body a tail from the start.
 - Between two points, a body goes **in a straight line**. So add enough points, or your circle gets corners.
 
 ## What you can change
@@ -70,6 +71,10 @@ You write `addPoint(name, time, x, y)`. The first time you use a name, a new bod
 | `setRadius("Earth", SolarSystem.EARTH.radius())` | The Earth gets its real size. Normally, everything is a dot |
 | `setColor("Mars", Color.RED)` | You choose the color, with `java.awt.Color` |
 | `setTail(new Duration(100, Duration.Unit.day))` | You only see where it was in the last 100 days. Normally, you see the whole way |
+| `setTail("Mars", SolarSystem.MARS.orbitalPeriod())` | The same for only one body. This is exactly one round, so you see its orbit |
+| `setStartDate(LocalDate.now())` | You see a date instead of a clock. The animation starts on this day |
+| `squeezeDistances()` | What is far away, comes closer to (0, 0). So you can see Mercury and Neptune at once, but the distances are not real anymore |
+| `repeat()` | At the end, it jumps back to the start, until you close the window |
 | `showAxes()` | You see lines with numbers. Normally, there is only a small scale in the corner |
 | `followBodies()` | The camera zooms in and out, to where the bodies are now. Normally, you see everything from the start |
 
@@ -93,7 +98,7 @@ Are all your points at the same place? Print the first few. Or did you give them
 <details>
 <summary>My planet is a tiny dot in the middle</summary>
 
-Something else goes very far away, and the window shows everywhere it will go. Stop your simulation earlier, or use `followBodies()`.
+Something else goes very far away, and the window shows everywhere it will go. Stop your simulation earlier, or use `followBodies()` or `squeezeDistances()`.
 
 </details>
 
