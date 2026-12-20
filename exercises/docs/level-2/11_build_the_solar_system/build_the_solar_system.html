@@ -430,7 +430,7 @@ reason?</p>
 are ellipses, and a planet goes faster when it is closer to the Sun. The
 orbit of Mercury is the least round of all, and after that the one of
 Mars. The orbit of Venus is almost a circle.</p>
-<p>The mistake doesn&#39;t grow, though. Also after 40 years, Mercury is
+<p>For Mercury, the mistake hardly grows. Also after 40 years, it&#39;s
 never more than 24 degrees off. In one half of its orbit it&#39;s ahead of
 yours, and in the other half it&#39;s behind.</p>
 <p>It was Mars that gave it away. Johannes Kepler failed about 40 times
@@ -514,8 +514,8 @@ first and the last day.</p>
 <p><code>Math.atan2(y, x)</code> gives the angle of the arrow from the
 Earth to Mars. Most of the time it grows. Mars goes back on the days
 when it gets smaller.</p>
-<p>Take care: from 359 to 1 degree is 2 degrees forward, and not 358
-back.</p>
+<p>Take care: <code>atan2</code> gives an angle between −180 and 180
+degrees. So from 179 to −179 is 2 degrees forward, and not 358 back.</p>
 </details>
 
 <details>
