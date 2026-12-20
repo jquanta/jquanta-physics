@@ -48,7 +48,7 @@ You need Java 25 or newer, and [Maven](https://maven.apache.org/). For the exerc
 | Folder | What it is |
 |---|---|
 | [`lib`](./lib) | The library. It needs nothing but DJUnits |
-| [`exercises`](./exercises) | The exercises and examples, with `SimpleChart` to draw charts and `SimpleAnimation` to see things move |
+| [`exercises`](./exercises) | The exercises and examples, with `SimpleChart` to draw charts and `SimpleAnimation` and `PlanetaryAnimation` to see things move |
 
 - Run [`EverydayPhysics`](./exercises/src/main/java/stevin/exercises/examples/EverydayPhysics.java) to see what the library can do.
 - Run `mvn test` to check that everything works. A few tests are skipped: they belong to the exercises, and are for you to switch on.
@@ -217,10 +217,11 @@ No single formula gives the answer, so you design the whole program yourself.
 3. [Journey to a star](./exercises/docs/level-3/3_journey_to_a_star/journey_to_a_star.md) - Your twin stays at home. Who is older when you return? About relativity, and the limits of a `double`.
 4. [What a fish sees](./exercises/docs/level-3/4_what_a_fish_sees/what_a_fish_sees.md) - Where are you in its round window, and how does light know the fastest way? About refraction, and two ways to find the same answer.
 5. [An Earth without air](./exercises/docs/level-3/5_an_earth_without_air/an_earth_without_air.md) - Can the whole Earth freeze, while the Sun shines as always? About radiation, climate and tipping points.
+6. [Throw a ball around the Earth](./exercises/docs/level-3/6_throw_a_ball_around_the_earth/throw_a_ball_around_the_earth.md) - How hard must you throw, so that it never comes down? About orbits, Kepler's laws, and a bug that you can't see in the code.
 
 ### Good to know
 
-[Drawing a chart](./exercises/docs/drawing_a_chart.md) explains how to show your own results in a chart. With [Making an animation](./exercises/docs/making_an_animation.md), you see them move.
+[Drawing a chart](./exercises/docs/drawing_a_chart.md) explains how to show your own results in a chart. With [Making an animation](./exercises/docs/making_an_animation.md), you see them move, and with [Making a planetary animation](./exercises/docs/making_a_planetary_animation.md), you see them move in space.
 
 The exercises are written in Markdown. After changing one, or a page in `docs`, run `exercises/docs/make-html.sh` to update the `.html` version.
 

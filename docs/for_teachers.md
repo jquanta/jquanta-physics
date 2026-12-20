@@ -63,8 +63,9 @@ Students design the whole program themselves.
 | [3. Journey to a star](../exercises/docs/level-3/3_journey_to_a_star/journey_to_a_star.md) | Relativity | The limits of a `double` | Powers of ten | Step 4 |
 | [4. What a fish sees](../exercises/docs/level-3/4_what_a_fish_sees/what_a_fish_sees.md) | Refraction, Fermat's principle | Two ways to search | Sine, tangent, Pythagoras | Step 2 |
 | [5. An Earth without air](../exercises/docs/level-3/5_an_earth_without_air/an_earth_without_air.md) | Radiation, greenhouse effect, climate | Binary search, simulation | Fourth powers, in the library | Step 4 |
+| [6. Throw a ball around the Earth](../exercises/docs/level-3/6_throw_a_ball_around_the_earth/throw_a_ball_around_the_earth.md) | Gravity, orbits, Kepler's laws | The order of two lines in a simulation, binary search | Pythagoras, angles, third powers | Step 4 |
 
-**Do these first:** it helps to do The big drop before Land on the Moon, Basketball and The impossible throw before the golf shot, Land on the Moon before Journey to a star, and the balloon before the fish and before the Earth without air.
+**Do these first:** it helps to do The big drop before Land on the Moon, Basketball and The impossible throw before the golf shot, Land on the Moon before Journey to a star and before the ball around the Earth, and the balloon before the fish and before the Earth without air.
 
 ## Do it for real
 
@@ -99,6 +100,7 @@ A program always gives an answer. These are good moments to stop and ask: *can i
 - **A finger in the dike, step 5:** the dike is 20 times as heavy as the push of the sea, and it still breaks. Which question should you have asked?
 - **An Earth without air, step 4:** we chose the number 0.78 because it gives the right answer. What does the program prove then?
 - **Journey to a star, Andromeda:** smaller steps make the answer worse. Why?
+- **Throw a ball around the Earth, step 4:** the code looks right, and the ball still climbs 96 kilometers by itself. How could you have found out?
 
 And these are questions on which many people guess wrong:
 
@@ -106,6 +108,7 @@ And these are questions on which many people guess wrong:
 - **Ice in your lemonade, extra challenge:** does water of 0 degrees cool as well as ice?
 - **Jump with a parachute, extra challenge:** must a parachute for two people be twice as wide?
 - **Dry a lake with windmills, step 1:** the wind blows twice as hard. How much more power is that?
+- **Throw a ball around the Earth, step 3:** is there gravity in the space station?
 - **The airbag, step 4:** two equal cars crash head-on, both at 50 km/h. Is that like a wall at 50, or at 100?
 
 Do you want a contest? In Land on the Moon, students can compete for the autopilot that lands safely with the most fuel left.

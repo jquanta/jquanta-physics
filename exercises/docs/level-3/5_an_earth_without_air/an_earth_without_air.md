@@ -194,4 +194,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **The Moon:** the [fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html) of NASA.
 - **The frozen Earth:** [Snowball Earth](https://en.wikipedia.org/wiki/Snowball_Earth) on Wikipedia.
 
-**This was the last exercise.** Now it is your turn: what do *you* want to know? Look through [the library](https://github.com/markhm/stevin-physics#what-is-in-the-library), and make up your own question.
+**Next:** [Throw a ball around the Earth](../6_throw_a_ball_around_the_earth/throw_a_ball_around_the_earth.md).

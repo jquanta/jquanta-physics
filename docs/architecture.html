@@ -181,8 +181,9 @@ stops?&quot;</td>
 <tr>
 <td><strong>Building blocks</strong></td>
 <td>How it works: the formulas, the data, and how to draw a chart</td>
-<td><code>stevin.physics</code>, and <code>SimpleChart</code> and
-<code>SimpleAnimation</code> in <code>stevin.charts</code></td>
+<td><code>stevin.physics</code>, and <code>SimpleChart</code>,
+<code>SimpleAnimation</code> and <code>PlanetaryAnimation</code> in
+<code>stevin.charts</code></td>
 </tr>
 <tr>
 <td><strong>Foundation</strong></td>
@@ -272,12 +273,13 @@ up.</li>
 <li><strong><code>lib</code></strong> is the library. It needs nothing
 but DJUnits. For Maven, its name is <code>stevin-physics</code>.</li>
 <li><strong><code>exercises</code></strong> has the exercises, the
-examples, <code>SimpleChart</code> and <code>SimpleAnimation</code>. It
-needs the library and JFreeChart.</li>
+examples, <code>SimpleChart</code>, <code>SimpleAnimation</code> and
+<code>PlanetaryAnimation</code>. It needs the library and
+JFreeChart.</li>
 </ul>
 <p>So you can use the formulas in your own program, without getting the
-charts and the exercises too. That is why <code>SimpleChart</code> and
-<code>SimpleAnimation</code> are not in <code>lib</code>.</p>
+charts and the exercises too. That is why these three are not in
+<code>lib</code>.</p>
 <p>The <code>pom.xml</code> in the root has the versions and settings
 for both. The ones in the modules only say what they are and what they
 need.</p>
