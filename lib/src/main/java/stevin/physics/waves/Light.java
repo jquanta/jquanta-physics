@@ -12,7 +12,7 @@ import static org.djunits.util.Constants.LIGHTSPEED;
 import static org.djunits.util.Constants.PLANCK;
 
 /**
- * Light: colours, lenses and refraction.
+ * Light: colors, lenses and refraction.
  *
  * The refractive index is a number without a unit that tells how much slower light is in a material. It is 1 for air, 1.33 for
  * water, 1.52 for window glass and 2.42 for diamond.

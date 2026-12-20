@@ -48,7 +48,7 @@ public class JourneyToAStar {
         System.out.printf("You leave at 15, and return at %.1f. Your twin is %.1f%n", 15 + 2 * there, 15 + 2 * onEarth);
 
         // Step 5
-        print("Centre of the Milky Way", lightYears(26_000));
+        print("Center of the Milky Way", lightYears(26_000));
         print("Andromeda galaxy", lightYears(2_500_000));
 
         // Step 6
