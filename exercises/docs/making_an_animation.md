@@ -112,6 +112,10 @@ You used both ways of `addPoint` in one animation. Choose one of them.
 
 </details>
 
+## Do you need planets or satellites?
+
+Then [make a planetary animation](making_a_planetary_animation.md). It has no ground, and it shows days and millions of kilometers.
+
 ## Use it in the exercises
 
 - [The big drop](level-1/3_the_big_drop/the_big_drop.md)
