@@ -7,6 +7,7 @@ import org.djunits.quantity.Force;
 import org.djunits.quantity.Length;
 import org.djunits.quantity.MagneticFluxDensity;
 import org.djunits.quantity.Mass;
+import org.djunits.quantity.SIQuantity;
 import org.djunits.quantity.Speed;
 import org.djunits.vecmat.d3.Matrix3x3;
 import org.djunits.vecmat.d3.Vector3;
@@ -24,6 +25,7 @@ public final class Magnetism {
     /** How strong the field of the Earth is at the magnetic equator, at the ground. */
     public static final MagneticFluxDensity EARTH_FIELD_AT_EQUATOR = new MagneticFluxDensity(31.2, MagneticFluxDensity.Unit.muT);
 
+    private static final Length EARTH_RADIUS = SolarSystem.EARTH.radius();
     private static final int POINTS_ON_FIELD_LINE = 100;
 
     private Magnetism() {
@@ -35,13 +37,7 @@ public final class Magnetism {
      */
     public static Vector3.Col<Force> forceOnCharge(ElectricCharge charge, Vector3.Col<Speed> velocity,
             Vector3.Col<MagneticFluxDensity> field) {
-        // v x B, written as a matrix with the field, times the velocity. DJUnits checks that tesla times speed times charge is a force
-        double x = field.x().si;
-        double y = field.y().si;
-        double z = field.z().si;
-        Matrix3x3<MagneticFluxDensity> cross = Matrix3x3.of(new double[] {0, z, -y, -z, 0, x, y, -x, 0},
-                MagneticFluxDensity.Unit.T);
-        return cross.multiply(velocity).multiplyEntries(charge).as(Force.Unit.N);
+        return cross(velocity, field).multiplyEntries(charge).as(Force.Unit.N);
     }
 
     /**
@@ -58,28 +54,29 @@ public final class Magnetism {
     }
 
     /**
-     * How a charge moves on after a small step in time. The field turns the velocity around the direction of the field, and
-     * doesn't make it faster or slower. Adding force / mass * time to the velocity would make it a bit faster at every step.
+     * How a charge moves on after a small step in time. The field doesn't make it faster or slower: it only turns the velocity
+     * around the direction of the field, by the angle q * B * t / m. The part of the velocity along the field stays the same.
+     * Adding force / mass * time to the velocity instead would make it a bit faster at every step.
      */
     public static Vector3.Col<Speed> turnInField(Vector3.Col<Speed> velocity, Vector3.Col<MagneticFluxDensity> field,
             ElectricCharge charge, Mass mass, Duration step) {
-        double strength = field.normL2().si;
-        if (strength == 0) {
+        MagneticFluxDensity strength = field.normL2();
+        if (strength.si == 0) {
             return velocity;
         }
-        // The axis to turn around, one long. A positive charge turns clockwise, if the field points towards you
-        double[] axis = {field.x().si / strength, field.y().si / strength, field.z().si / strength};
-        double angle = -charge.si * strength / mass.si * step.si;
-        double[] v = {velocity.x().si, velocity.y().si, velocity.z().si};
-        double along = axis[0] * v[0] + axis[1] * v[1] + axis[2] * v[2];
-        double[] across = {axis[1] * v[2] - axis[2] * v[1], axis[2] * v[0] - axis[0] * v[2], axis[0] * v[1] - axis[1] * v[0]};
-        double cos = Math.cos(angle);
-        double sin = Math.sin(angle);
-        double[] turned = new double[3];
-        for (int i = 0; i < 3; i++) {
-            turned[i] = v[i] * cos + across[i] * sin + axis[i] * along * (1 - cos);
+        // q * B * t / m has no unit left: it is the angle in radians. DJUnits doesn't turn "no unit" into an angle by itself
+        Angle angle = new Angle(charge.multiply(strength).multiply(step).divide(mass).si, Angle.Unit.rad);
+        // Split the velocity: a part along the field, and a part across it. Only the part across turns
+        Speed along = dot(velocity, field).divide(strength).as(Speed.Unit.m_s);
+        Vector3.Col<Speed> alongField = field.multiplyEntries(along.divide(strength)).as(Speed.Unit.m_s);
+        Vector3.Col<Speed> across = velocity.subtract(alongField);
+        // The direction in which the force pushes: at right angles to the part across, just as fast
+        Vector3.Col<Speed> sideways = cross(velocity, field).multiplyEntries(strength.reciprocal()).as(Speed.Unit.m_s);
+        if (charge.si < 0) {
+            sideways = sideways.negate();
         }
-        return Vector3.Col.of(turned, Speed.Unit.m_s);
+        Vector3.Col<Speed> turned = across.scaleBy(Math.cos(angle.si)).add(sideways.scaleBy(Math.sin(Math.abs(angle.si))));
+        return alongField.add(turned);
     }
 
     /**
@@ -87,20 +84,17 @@ public final class Magnetism {
      * The Earth is a magnet whose south pole is in the north. So outside the Earth, the field goes from the south to the north,
      * and above the equator it points to the north. It gets 8 times weaker if you go twice as far away.
      *
-     * <p>This is the field of one straight magnet in the middle of the Earth. The real magnet is about 10 degrees tilted, and
+     * <p>This is the field of one straight magnet in the middle of the Earth. The real magnet is about 11 degrees tilted, and
      * the Sun pushes the field out of shape far away.
      */
     public static Vector3.Col<MagneticFluxDensity> earthField(Vector3.Col<Length> place) {
-        double earth = SolarSystem.EARTH.radius().si;
-        double x = place.x().si / earth;
-        double y = place.y().si / earth;
-        double z = place.z().si / earth;
-        double distance = Math.sqrt(x * x + y * y + z * z);
-        // B = B0 / r^3 * (3 * (m . r) r - m), with the magnet m pointing to the south, and r one long
-        double strength = EARTH_FIELD_AT_EQUATOR.si / Math.pow(distance, 3);
-        double up = z / distance;
-        return Vector3.Col.of(-3 * strength * up * x / distance, -3 * strength * up * y / distance,
-                strength * (1 - 3 * up * up), MagneticFluxDensity.Unit.T);
+        Length distance = place.normL2();
+        MagneticFluxDensity strength = EARTH_FIELD_AT_EQUATOR.scaleBy(Math.pow(EARTH_RADIUS.divide(distance).si, 3));
+        // B = strength * ((0, 0, 1) - 3 * up * place / distance), where up is the sine of the latitude
+        double up = place.z().divide(distance).si;
+        Vector3.Col<MagneticFluxDensity> outward = place.multiplyEntries(strength.divide(distance)).as(MagneticFluxDensity.Unit.T);
+        Vector3.Col<MagneticFluxDensity> north = Vector3.Col.of(strength.scaleBy(0), strength.scaleBy(0), strength);
+        return north.subtract(outward.scaleBy(3 * up));
     }
 
     /**
@@ -109,21 +103,38 @@ public final class Magnetism {
      * the shape r = distance * cos^2(latitude).
      */
     public static List<Vector3.Col<Length>> earthFieldLine(Length distanceAtEquator, Angle longitude) {
-        double earth = SolarSystem.EARTH.radius().si;
-        if (distanceAtEquator.si <= earth) {
+        if (!distanceAtEquator.gt(EARTH_RADIUS)) {
             throw new IllegalArgumentException("A field line must cross the equator above the ground, and not at "
                     + distanceAtEquator + " from the middle.");
         }
-        // Where the line reaches the ground: there, r is the radius of the Earth
-        double ground = Math.acos(Math.sqrt(earth / distanceAtEquator.si));
+        // Where the line reaches the ground: there, the distance is the radius of the Earth
+        double ground = Math.acos(Math.sqrt(EARTH_RADIUS.divide(distanceAtEquator).si));
         List<Vector3.Col<Length>> line = new ArrayList<>();
         for (int i = 0; i <= POINTS_ON_FIELD_LINE; i++) {
             double latitude = -ground + 2 * ground * i / POINTS_ON_FIELD_LINE;
-            double distance = distanceAtEquator.si * Math.pow(Math.cos(latitude), 2);
-            double flat = distance * Math.cos(latitude);
-            line.add(Vector3.Col.of(flat * Math.cos(longitude.si), flat * Math.sin(longitude.si), distance * Math.sin(latitude),
-                    Length.Unit.m));
+            Length distance = distanceAtEquator.scaleBy(Math.pow(Math.cos(latitude), 2));
+            Length flat = distance.scaleBy(Math.cos(latitude));
+            line.add(Vector3.Col.of(flat.scaleBy(Math.cos(longitude.si)), flat.scaleBy(Math.sin(longitude.si)),
+                    distance.scaleBy(Math.sin(latitude))));
         }
         return line;
+    }
+
+    /**
+     * v x B. DJUnits has no cross product for vectors yet, but it can multiply a matrix by a vector. With the field in this
+     * matrix, that gives the same. The answer is in tesla times meters per second.
+     */
+    private static Vector3.Col<SIQuantity> cross(Vector3.Col<Speed> velocity, Vector3.Col<MagneticFluxDensity> field) {
+        MagneticFluxDensity x = field.x();
+        MagneticFluxDensity y = field.y();
+        MagneticFluxDensity z = field.z();
+        MagneticFluxDensity zero = x.scaleBy(0);
+        return Matrix3x3.of(new MagneticFluxDensity[] {zero, z, y.negate(), z.negate(), zero, x, y, x.negate(), zero})
+                .multiply(velocity);
+    }
+
+    /** v . B: how much of the velocity goes along the field, times the field. DJUnits has no dot product for vectors yet. */
+    private static SIQuantity dot(Vector3.Col<Speed> velocity, Vector3.Col<MagneticFluxDensity> field) {
+        return velocity.x().multiply(field.x()).add(velocity.y().multiply(field.y())).add(velocity.z().multiply(field.z()));
     }
 }
