@@ -41,7 +41,7 @@ The x-axis and the y-axis lie flat, and the z-axis points up. Here, the z-axis g
 
 Far away looks smaller, and things can hide behind each other. Still, a picture on a screen is flat. You only see what is in front when something moves. That's why the camera slowly goes around.
 
-Do you want to look from another side? Drag the picture with your mouse. You can also say it in your program:
+Do you want to look from another side? Drag the picture with your mouse. With the scroll wheel, you zoom in and out. To move the picture, drag it with the right mouse button, or hold Shift while you drag. You can also choose where the camera starts in your program:
 
 ```java
 animation.lookFrom(new Angle(30, Angle.Unit.deg),

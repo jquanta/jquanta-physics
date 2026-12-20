@@ -8,6 +8,7 @@ import org.djunits.vecmat.d3.Vector3;
 import java.awt.*;
 import java.awt.event.MouseAdapter;
 import java.awt.event.MouseEvent;
+import java.awt.event.MouseWheelEvent;
 import java.awt.event.WindowAdapter;
 import java.awt.event.WindowEvent;
 import java.awt.geom.Path2D;
@@ -35,7 +36,8 @@ import javax.swing.*;
  * </pre>
  *
  * The z-axis points up. What is far away is smaller, and things can hide behind each other. The camera slowly goes around, because
- * that's how you see what is in front. You can also drag the picture with your mouse.
+ * that's how you see what is in front. You can also drag the picture with your mouse to look from another side, zoom with the
+ * scroll wheel, and move the picture if you drag it with the right mouse button or with Shift.
  *
  * <p>The map of the Earth is a smaller version of the Blue Marble of NASA Earth Observatory. It is in the public domain.
  */
@@ -47,6 +49,10 @@ public class Animation3D {
     /** How far away the camera is. 1 is the edge of everything that you can see. */
     private static final double CAMERA_DISTANCE = 4;
     private static final double DEGREES_PER_PIXEL = 0.4;
+    /** How much larger one click of the scroll wheel makes it. */
+    private static final double ZOOM_PER_CLICK = 1.15;
+    private static final double LEAST_ZOOM = 0.2;
+    private static final double MOST_ZOOM = 50;
     /**
      * A map on a ball is drawn at most this many pixels wide, and made larger if the ball is larger. That keeps it fast, and the
      * map of the Earth has no more detail anyway.
@@ -65,6 +71,9 @@ public class Animation3D {
     private double around = Math.toRadians(-60);
     private double above = Math.toRadians(20);
     private double turn = Math.toRadians(90);
+    private double zoom = 1;
+    private double panRight;
+    private double panDown;
     private Scene scene;
 
     public Animation3D(String title) {
@@ -221,6 +230,21 @@ public class Animation3D {
     void drag(int pixelsRight, int pixelsDown) {
         around -= Math.toRadians(pixelsRight * DEGREES_PER_PIXEL);
         above = straightUpAtMost(above + Math.toRadians(pixelsDown * DEGREES_PER_PIXEL));
+    }
+
+    /** Makes everything larger, around the middle of the window. Less than 1 makes it smaller. */
+    void zoom(double factor) {
+        double before = zoom;
+        zoom = Math.clamp(zoom * factor, LEAST_ZOOM, MOST_ZOOM);
+        // What is in the middle of the window stays there
+        panRight *= zoom / before;
+        panDown *= zoom / before;
+    }
+
+    /** Moves the picture, as far as you dragged it. */
+    void pan(int pixelsRight, int pixelsDown) {
+        panRight += pixelsRight;
+        panDown += pixelsDown;
     }
 
     private static double straightUpAtMost(double angle) {
@@ -478,7 +502,7 @@ public class Animation3D {
             around = Animation3D.this.around + (end() == 0 ? 0 : turn * seconds / end());
             // You see a bit less than half of a ball, so it looks larger than a flat circle in the middle
             double largerBall = CAMERA_DISTANCE / Math.sqrt(CAMERA_DISTANCE * CAMERA_DISTANCE - 1);
-            pixelsPerMeter = 0.46 * Math.min(width, height) / scene.radius / largerBall;
+            pixelsPerMeter = 0.46 * Math.min(width, height) / scene.radius / largerBall * zoom;
         }
 
         Dot dot(Place place) {
@@ -490,8 +514,8 @@ public class Animation3D {
             double up = z * Math.cos(above) - outward * Math.sin(above);
             double near = outward * Math.cos(above) + z * Math.sin(above);
             double zoom = CAMERA_DISTANCE / (CAMERA_DISTANCE - near / scene.radius);
-            return new Dot(new Point2D.Double(width / 2.0 + right * pixelsPerMeter * zoom,
-                    height / 2.0 - up * pixelsPerMeter * zoom), near, zoom);
+            return new Dot(new Point2D.Double(width / 2.0 + panRight + right * pixelsPerMeter * zoom,
+                    height / 2.0 + panDown - up * pixelsPerMeter * zoom), near, zoom);
         }
 
         /** The direction to the right on the screen, as x, y and z. */
@@ -543,13 +567,24 @@ public class Animation3D {
 
                 @Override
                 public void mouseDragged(MouseEvent event) {
-                    drag(event.getX() - last.x, event.getY() - last.y);
+                    if (event.isShiftDown() || SwingUtilities.isRightMouseButton(event)) {
+                        pan(event.getX() - last.x, event.getY() - last.y);
+                    } else {
+                        drag(event.getX() - last.x, event.getY() - last.y);
+                    }
                     last = event.getPoint();
+                    repaint();
+                }
+
+                @Override
+                public void mouseWheelMoved(MouseWheelEvent event) {
+                    zoom(Math.pow(ZOOM_PER_CLICK, -event.getPreciseWheelRotation()));
                     repaint();
                 }
             };
             addMouseListener(mouse);
             addMouseMotionListener(mouse);
+            addMouseWheelListener(mouse);
         }
 
         void play() {

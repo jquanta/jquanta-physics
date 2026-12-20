@@ -197,6 +197,27 @@ public class Animation3DTest {
     }
 
     @Test
+    public void testZoomAndMove() {
+        cube();
+        animation.turnCamera(degrees(0));
+        double apart = pixel(0, 1, 0).distance(pixel(0, 0, 0));
+        Point2D middle = pixel(0, 0, 0);
+
+        animation.zoom(2);
+        assertEquals(2 * apart, pixel(0, 1, 0).distance(pixel(0, 0, 0)), 1e-9, "twice as large");
+        assertEquals(0, pixel(0, 0, 0).distance(middle), 1e-9, "the middle stays in the middle");
+
+        animation.pan(30, -20);
+        assertEquals(middle.getX() + 30, pixel(0, 0, 0).getX(), 1e-9);
+        assertEquals(middle.getY() - 20, pixel(0, 0, 0).getY(), 1e-9);
+        animation.zoom(0.5);
+        assertEquals(middle.getX() + 15, pixel(0, 0, 0).getX(), 1e-9, "what is in the middle of the window stays there");
+
+        animation.zoom(1e-9);
+        assertTrue(pixel(0, 1, 0).distance(pixel(0, 0, 0)) > 0.1 * apart, "not endlessly small");
+    }
+
+    @Test
     public void testMistakes() {
         assertThrows(IllegalStateException.class, animation::show);
         assertThrows(IllegalArgumentException.class, () -> animation.setMap("a", new BufferedImage(10, 10, BufferedImage.TYPE_INT_RGB)));
