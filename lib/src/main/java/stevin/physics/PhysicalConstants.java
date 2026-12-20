@@ -27,7 +27,7 @@ public final class PhysicalConstants {
     /** The Stefan-Boltzmann constant, in W/(m2 K4): how much heat something radiates. Source: NIST, CODATA 2022. */
     public static final SIQuantity STEFAN_BOLTZMANN = SIQuantity.of(5.670374419e-8, "kg/s3K4");
 
-    /** Wien's constant, in m K: which colour something glows. Source: NIST, CODATA 2022. */
+    /** Wien's constant, in m K: which color something glows. Source: NIST, CODATA 2022. */
     public static final SIQuantity WIEN = SIQuantity.of(2.897771955e-3, "mK");
 
     private PhysicalConstants() {

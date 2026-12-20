@@ -80,7 +80,7 @@ Every subject has its own package in `stevin.physics`. In `mechanics`, for examp
 | | `Heat` | Warming up, melting, boiling, expanding, insulating and radiating |
 | | `Material` | Data: density, specific heat and more, for 20 materials |
 | `waves` | `Waves` | The speed of sound, echoes and the Doppler effect |
-| | `Light` | Colours, photons, refraction and lenses |
+| | `Light` | Colors, photons, refraction and lenses |
 | `electricity` | `Electricity` | Ohm's law, power, resistors, batteries, capacitors and charges |
 | | `Magnetism` | How a magnetic field pushes a charge that moves, and the field of the Earth |
 | `space` | `Gravitation` | The attraction between planets, satellites and escape speed |

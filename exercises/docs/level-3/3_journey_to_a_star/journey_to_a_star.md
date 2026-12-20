@@ -124,7 +124,7 @@ Do you see where your line is the flattest? That is halfway, when you fly the fa
 
 ## Step 5: further away
 
-Now that you have this ship, why stop at the nearest star? Fly to the centre of our Milky Way, 26,000 light-years away. How old are you when you arrive?
+Now that you have this ship, why stop at the nearest star? Fly to the center of our Milky Way, 26,000 light-years away. How old are you when you arrive?
 
 <details>
 <summary>The answer</summary>

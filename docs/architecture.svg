@@ -52,7 +52,7 @@
 <text x="71" y="624" font-size="14" fill="#222">sound, echoes</text>
 <rect x="217.5" y="572" width="150" height="68" rx="10" fill="#fff" stroke="#1f5fa8" stroke-width="2"/>
 <text x="228.5" y="601" font-size="17" font-weight="bold" fill="#222">Light</text>
-<text x="228.5" y="624" font-size="14" fill="#222">colours, lenses</text>
+<text x="228.5" y="624" font-size="14" fill="#222">colors, lenses</text>
 <text x="375.0" y="560" font-size="15" font-weight="bold" fill="#57606a" font-family="Menlo, Consolas, monospace">space</text>
 <rect x="375.0" y="572" width="150" height="68" rx="10" fill="#fff" stroke="#1f5fa8" stroke-width="2"/>
 <text x="386.0" y="601" font-size="17" font-weight="bold" fill="#222">Gravitation</text>
