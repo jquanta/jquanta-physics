@@ -179,7 +179,7 @@ The way home is against the wind. How many minutes does it take? The program fil
 
 ## Try it yourself
 
-Open `SeaRescue` and change the numbers at the top of `main`. Don't have Java yet? [Getting started](getting_started.md) helps you.
+Open `SeaRescue` and change the numbers at the top of `main`. Don't have Java yet? [Getting started](https://markhm.github.io/docs/getting_started.html) helps you.
 
 1. Make it calm: a wind of 0 knots. Does the helicopter need more fuel, or less?
 2. How hard can the wind blow, before the helicopter has to stay at home?

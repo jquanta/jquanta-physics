@@ -1,33 +1,19 @@
-# For teachers
+# For teachers: choose a physics exercise
 
 **Twenty exercises in which students discover physics by programming it. This page helps you choose one, prepare it and discuss it.**
 
-They work for physics lessons in which students can program a little, and for programming lessons that need a real question. If you help somebody at home, this page is for you as well.
+**Read first:** [For teachers](https://markhm.github.io/docs/for_teachers.html) tells you what is the same for every subject: how an exercise works, why Java checks the units, and what your school computers need.
 
-**On this page:** [Where to start](#where-to-start) · [Why Java checks the units](#why-java-checks-the-units) · [Choose an exercise](#choose-an-exercise) · [Do it for real](#do-it-for-real) · [Questions to discuss](#questions-to-discuss) · [The computers](#the-computers) · [Answers and solutions](#answers-and-solutions) · [Use and change it](#use-and-change-it)
+**On this page:** [Where to start](#where-to-start) · [Choose an exercise](#choose-an-exercise) · [Do it for real](#do-it-for-real) · [Questions to discuss](#questions-to-discuss) · [Solutions and tests](#solutions-and-tests)
 
 ## Where to start
 
-- **They are new to Java:** begin with [The race](../exercises/docs/level-1/1_the_race/the_race.md), and do the first four exercises in order. This is not a complete Java course. Somebody who has never programmed needs help with the first one.
+- **They are new to Java:** begin with [The race](../exercises/docs/level-1/1_the_race/the_race.md), and do the first four exercises in order.
 - **They know some Java:** do [The race](../exercises/docs/level-1/1_the_race/the_race.md) to learn how quantities work, and [The big drop](../exercises/docs/level-1/3_the_big_drop/the_big_drop.md) to learn how a simulation works. After that, choose what fits your lesson.
-
-Every exercise begins with a question, and is divided into steps. Hints and answers are folded, so students decide for themselves when they need one. Let them write down a guess before they calculate anything. A wrong guess makes the answer much more interesting.
-
-## Why Java checks the units
-
-In these exercises, a speed is not just a number. Every quantity has its own type, such as `Length`, `Duration` and `Speed`. Programmers call that *strongly typed*. Students who multiply a distance by a time, and call the answer a speed, get an error right away:
-
-```text
-error: incompatible types: SIQuantity cannot be converted to Speed
-```
-
-That is the same check as working out the units on paper, but nobody can skip it. It doesn't find everything: if you forget the ½ in ½ × m × v², the unit is still right, and the answer is not. So it is still worth asking whether an answer makes sense.
-
-The types come from [DJUnits](https://djunits.org/manual/), by Alexander Verbraeck and colleagues at Delft University of Technology.
 
 ## Choose an exercise
 
-The ages are a hint, not a rule. *Maths* is what students need besides adding, subtracting, multiplying and dividing. Short on time? After the step in the last column, they have a complete result.
+*Maths* is what students need besides adding, subtracting, multiplying and dividing. Short on time? After the step in the last column, they have a complete result.
 
 ### Level 1: from about 13 years old
 
@@ -115,35 +101,14 @@ And these are questions on which many people guess wrong:
 
 Do you want a contest? In Land on the Moon, students can compete for the autopilot that lands safely with the most fuel left.
 
-## The computers
+## Solutions and tests
 
-[Getting started](./getting_started.md) explains the installation step by step. For a school, this is important:
-
-- **Installing:** students need IntelliJ IDEA and Java 25 or newer. Ask in time if they are not allowed to install programs.
-- **The computer:** Windows, Mac or Linux, with at least 8 GB of memory. It doesn't work on a tablet, a phone or a Chromebook without Linux.
-- **Internet:** the first time, the project downloads what it needs from Maven Central. Check that your school network allows this.
-- **Accounts:** students don't need an account to download or use Stevin Physics.
-
-Try it on one of the school computers first: do Getting started, and then the first step of The race, with its test. Then you have had all the downloads, and you know what your students will see.
-
-## Answers and solutions
-
-**The answers are on the exercise pages**, folded, where every student can open them. So the number at the end says little about what somebody understands. Better ask them to explain their program, or to change it: what if the tower stood on Mars? The extra challenges are useful for this too.
-
-**The complete programs** are on a separate branch on GitHub, with the name `solutions`. It is public, so a curious student can find it.
+The complete programs are on a separate branch on GitHub, with the name `solutions`.
 
 - [See the solutions](https://github.com/markhm/stevin-physics/tree/solutions/exercises/src/main/java/stevin/exercises), in a folder for each level
 - [See their tests](https://github.com/markhm/stevin-physics/tree/solutions/exercises/src/test/java/stevin/exercises)
 - [Download everything with the solutions](https://github.com/markhm/stevin-physics/archive/refs/heads/solutions.zip), to run them yourself
 
-They show one way to do it. A program that looks very different can be just as good.
-
 **Tests for students:** The race, Sink or float?, Basketball and Mystery metal come with tests that students switch on themselves. From The big drop on, they also learn to write their own. The tests of the other solutions only fit our own programs, because students choose their own names for methods.
 
-## Use and change it
-
-Everything is free. You may use, change, translate and share it, as long as you keep the [copyright notice](https://github.com/markhm/stevin-physics/blob/master/LICENSE). Each exercise page is a single file with its pictures inside, so you can also save it and hand it out.
-
-The formulas are simple models, and the exercises say what they leave out. [What it cannot do](https://github.com/markhm/stevin-physics#what-it-cannot-do) lists the most important limits.
-
-We have not measured how long the exercises take in a class, so try one yourself before you plan a lesson. Did you use one? We would love to hear how long it took, and where your students got stuck: [tell us on GitHub](https://github.com/markhm/stevin-physics/issues). You need a GitHub account for that.
+[What it cannot do](https://github.com/markhm/stevin-physics#what-it-cannot-do) lists the most important limits of the formulas.
