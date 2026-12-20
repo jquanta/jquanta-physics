@@ -45,15 +45,15 @@ The mass and the radius of the Earth are in `SolarSystem.EARTH`.
 <summary>Hint: the design</summary>
 
 ```java
-record Moment(Duration time, Length x, Length y,
-              Speed speedX, Speed speedY) {
+record Snapshot(Duration time, Length x, Length y,
+                Speed speedX, Speed speedY) {
 
     Length distance() {
         return new Length(Math.hypot(x.si, y.si), Length.Unit.m);
     }
 
-    Moment next() {
-        // Return a new Moment, one second later
+    Snapshot next() {
+        // Return a new Snapshot, one second later
     }
 }
 ```
