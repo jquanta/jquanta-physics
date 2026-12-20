@@ -40,6 +40,18 @@ public class RelativityTest {
     }
 
     @Test
+    public void testSpeedFromEnergy() {
+        // A proton of 50 MeV goes at 31.4% of the speed of light: (1 + 50 / 938.27)^2 = 1 / (1 - v^2 / c^2)
+        Energy fiftyMeV = new Energy(50e6 * Constants.PROTONCHARGE.si, Energy.Unit.J);
+        Speed speed = Relativity.speed(Constants.PROTONMASS, fiftyMeV);
+        assertEquals(0.3141, speed.divide(Constants.LIGHTSPEED).si, 1e-4);
+        assertEquals(fiftyMeV.si, Relativity.kineticEnergy(Constants.PROTONMASS, speed).si, 1e-20, "the other way around");
+
+        // Slowly, it is the usual 1/2 * m * v^2: 1 kg with 50 J goes at 10 m/s
+        assertEquals(10, Relativity.speed(new Mass(1, Mass.Unit.kg), new Energy(50, Energy.Unit.J)).si, 1e-6);
+    }
+
+    @Test
     public void testAddSpeeds() {
         // (0.6 + 0.8) / (1 + 0.6 * 0.8) = 1.4 / 1.48
         Speed sum = Relativity.addSpeeds(SIXTY_PERCENT, EIGHTY_PERCENT);

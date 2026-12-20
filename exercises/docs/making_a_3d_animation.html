@@ -199,7 +199,9 @@ the z-axis goes through the North Pole.</p>
 a picture on a screen is flat. You only see what is in front when
 something moves. That&#39;s why the camera slowly goes around.</p>
 <p>Do you want to look from another side? Drag the picture with your
-mouse. You can also say it in your program:</p>
+mouse. With the scroll wheel, you zoom in and out. To move the picture,
+drag it with the right mouse button, or hold Shift while you drag. You
+can also choose where the camera starts in your program:</p>
 <div class="sourceCode" id="cb2"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>animation<span class="op">.</span><span class="fu">lookFrom</span><span class="op">(</span><span class="kw">new</span> <span class="fu">Angle</span><span class="op">(</span><span class="dv">30</span><span class="op">,</span> Angle<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">deg</span><span class="op">),</span></span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>        <span class="kw">new</span> <span class="fu">Angle</span><span class="op">(</span><span class="dv">60</span><span class="op">,</span> Angle<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">deg</span><span class="op">));</span></span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>animation<span class="op">.</span><span class="fu">turnCamera</span><span class="op">(</span><span class="kw">new</span> <span class="fu">Angle</span><span class="op">(</span><span class="dv">360</span><span class="op">,</span> Angle<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">deg</span><span class="op">));</span></span></code></pre></div>
@@ -207,6 +209,8 @@ mouse. You can also say it in your program:</p>
 the camera is. With 90 degrees, you look straight down.
 <code>turnCamera</code> tells how far the camera goes around during the
 animation. With 0 degrees, it stands still.</p>
+<p>Do you want to try it right away? Run <a href="https://github.com/markhm/stevin-physics/blob/master/exercises/src/main/java/stevin/exercises/examples/SatellitesIn3D.java"><code>SatellitesIn3D</code></a>:
+three satellites, each with another tilt.</p>
 <h2 id="make-it-nicer">Make it nicer</h2>
 <table>
 <thead>
@@ -236,8 +240,24 @@ animation. With 0 degrees, it stands still.</p>
 <td>Draw a line that stands still</td>
 <td><code>addLine(points)</code>, with a list of vectors</td>
 </tr>
+<tr>
+<td>Give that line its own color</td>
+<td><code>addLine(points, Color.ORANGE)</code></td>
+</tr>
+<tr>
+<td>Put the map of the Earth on a body</td>
+<td><code>setMap(&quot;Earth&quot;, Animation3D.earthMap())</code></td>
+</tr>
+<tr>
+<td>Let a body turn around, once a day</td>
+<td><code>setDayLength(&quot;Earth&quot;, new Duration(1, Duration.Unit.day))</code></td>
+</tr>
 </tbody>
 </table>
+<p>The map of the Earth is made from photos by satellites: the Blue
+Marble of NASA. The North Pole is on the z-axis, and the x-axis goes
+through Greenwich, at 0 degrees. Without <code>setDayLength</code>, the
+Earth stands still.</p>
 <h2 id="counting-with-vectors">Counting with vectors</h2>
 <p>DJUnits knows how to count with vectors, and it still checks your
 units. If you multiply every part of a speed by a time, you get a

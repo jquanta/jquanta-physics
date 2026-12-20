@@ -154,8 +154,74 @@ public class Animation3DTest {
     }
 
     @Test
+    public void testTheMapIsTheRightWayAround() {
+        BufferedImage map = Animation3D.earthMap();
+        // The desert in Libya, and the ocean at the same latitude to the west of Africa: so the map is not mirrored
+        assertTrue(isLand(map, 27, 20));
+        assertFalse(isLand(map, 27, -20));
+        // Kansas, and the Pacific Ocean just as far to the south: so the map is not upside down
+        assertTrue(isLand(map, 39, -98));
+        assertFalse(isLand(map, -39, -98));
+    }
+
+    @Test
+    public void testYouSeeThePlaceOnTheMapThatIsInFront() {
+        animation.addPoint("Earth", Duration.ZERO, km(0, 0, 0));
+        animation.setRadius("Earth", new Length(6371, Length.Unit.km));
+        animation.setMap("Earth", Animation3D.earthMap());
+        animation.turnCamera(degrees(0));
+        // A bit below the middle, where the name isn't
+        Point2D inFront = new Point2D.Double(WIDTH / 2.0, HEIGHT / 2.0 + 40);
+
+        animation.lookFrom(degrees(20), degrees(27));
+        assertTrue(isLand(colorAt(inFront, 0)), "Libya is in front");
+        animation.lookFrom(degrees(-20), degrees(27));
+        assertFalse(isLand(colorAt(inFront, 0)), "the ocean is in front");
+
+        // The Earth turns to the east. A quarter of a day later, Libya has gone a quarter of a round further
+        animation.addPoint("Earth", new Duration(6, Duration.Unit.h), km(0, 0, 0));
+        animation.setDayLength("Earth", new Duration(24, Duration.Unit.h));
+        animation.lookFrom(degrees(110), degrees(27));
+        assertTrue(isLand(colorAt(inFront, 6 * 3600)), "Libya is in front again");
+        animation.lookFrom(degrees(-70), degrees(27));
+        assertFalse(isLand(colorAt(inFront, 6 * 3600)), "and not on the other side");
+    }
+
+    private static boolean isLand(BufferedImage map, double latitude, double longitude) {
+        return isLand(new Color(Animation3D.mapColor(map, Math.toRadians(latitude), Math.toRadians(longitude))));
+    }
+
+    /** The sea is blue, and land is green, brown or yellow. */
+    private static boolean isLand(Color color) {
+        return color.getRed() > color.getBlue();
+    }
+
+    @Test
+    public void testZoomAndMove() {
+        cube();
+        animation.turnCamera(degrees(0));
+        double apart = pixel(0, 1, 0).distance(pixel(0, 0, 0));
+        Point2D middle = pixel(0, 0, 0);
+
+        animation.zoom(2);
+        assertEquals(2 * apart, pixel(0, 1, 0).distance(pixel(0, 0, 0)), 1e-9, "twice as large");
+        assertEquals(0, pixel(0, 0, 0).distance(middle), 1e-9, "the middle stays in the middle");
+
+        animation.pan(30, -20);
+        assertEquals(middle.getX() + 30, pixel(0, 0, 0).getX(), 1e-9);
+        assertEquals(middle.getY() - 20, pixel(0, 0, 0).getY(), 1e-9);
+        animation.zoom(0.5);
+        assertEquals(middle.getX() + 15, pixel(0, 0, 0).getX(), 1e-9, "what is in the middle of the window stays there");
+
+        animation.zoom(1e-9);
+        assertTrue(pixel(0, 1, 0).distance(pixel(0, 0, 0)) > 0.1 * apart, "not endlessly small");
+    }
+
+    @Test
     public void testMistakes() {
         assertThrows(IllegalStateException.class, animation::show);
+        assertThrows(IllegalArgumentException.class, () -> animation.setMap("a", new BufferedImage(10, 10, BufferedImage.TYPE_INT_RGB)));
+        assertThrows(IllegalArgumentException.class, () -> animation.setDayLength("a", Duration.ZERO));
         animation.addPoint("a", seconds(2), km(0, 0, 0));
         assertThrows(IllegalArgumentException.class, () -> animation.addPoint("a", seconds(1), km(0, 0, 0)));
         assertThrows(IllegalArgumentException.class, () -> animation.setRadius("a", Length.ZERO));

@@ -57,6 +57,16 @@ public final class Relativity {
     }
 
     /**
+     * The speed that belongs to an energy of motion, the other way around from {@link #kineticEnergy}. With e = E / (m * c^2),
+     * it is v = c * square root of (e * (e + 2)) / (e + 1). However much energy you add, it stays below the speed of light. At
+     * low speeds, it is the well-known square root of (2 * E / m).
+     */
+    public static Speed speed(Mass mass, Energy kineticEnergy) {
+        double part = kineticEnergy.divide(restEnergy(mass)).si;
+        return LIGHTSPEED.scaleBy(Math.sqrt(part * (part + 2)) / (part + 1));
+    }
+
+    /**
      * The speed of something that is launched forward from a moving spaceship: (v + w) / (1 + v * w / c^2). It never gets faster than
      * light.
      */
