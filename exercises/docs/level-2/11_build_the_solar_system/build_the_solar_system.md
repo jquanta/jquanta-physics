@@ -171,7 +171,7 @@ Which planets are right, and which are the worst? What could be the reason?
 
 Your program has no bug. The *circles* are wrong! Real orbits are ellipses, and a planet goes faster when it is closer to the Sun. The orbit of Mercury is the least round of all, and after that the one of Mars. The orbit of Venus is almost a circle.
 
-The mistake doesn't grow, though. Also after 40 years, Mercury is never more than 24 degrees off. In one half of its orbit it's ahead of yours, and in the other half it's behind.
+For Mercury, the mistake hardly grows. Also after 40 years, it's never more than 24 degrees off. In one half of its orbit it's ahead of yours, and in the other half it's behind.
 
 It was Mars that gave it away. Johannes Kepler failed about 40 times to describe its orbit. Then, in 1604, he tried an ellipse.
 
@@ -255,7 +255,7 @@ When does Mars go back for the next time? Let your program find the first and th
 
 `Math.atan2(y, x)` gives the angle of the arrow from the Earth to Mars. Most of the time it grows. Mars goes back on the days when it gets smaller.
 
-Take care: from 359 to 1 degree is 2 degrees forward, and not 358 back.
+Take care: `atan2` gives an angle between −180 and 180 degrees. So from 179 to −179 is 2 degrees forward, and not 358 back.
 
 </details>
 
