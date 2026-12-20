@@ -27,7 +27,7 @@ public class ThePerfectGolfShot {
     private static final Duration STEP = new Duration(0.01, Duration.Unit.s);
 
     /** Where the ball is at one moment, and how fast it goes. */
-    record Moment(Duration time, Length distance, Length height, Speed forward, Speed up) {
+    record Snapshot(Duration time, Length distance, Length height, Speed forward, Speed up) {
     }
 
     public static void main(String[] args) {
@@ -51,28 +51,28 @@ public class ThePerfectGolfShot {
 
         SimpleChart chart = new SimpleChart("The best angle for every ball");
         Flight.simulate(SMOOTH, HARD, degrees(36), Length.ZERO)
-                .forEach(moment -> chart.addPoint("Smooth, 36 degrees", moment.distance(), moment.height()));
+                .forEach(snapshot -> chart.addPoint("Smooth, 36 degrees", snapshot.distance(), snapshot.height()));
         Flight.simulate(DIMPLED, HARD, degrees(38), Length.ZERO)
-                .forEach(moment -> chart.addPoint("Dimples, 38 degrees", moment.distance(), moment.height()));
+                .forEach(snapshot -> chart.addPoint("Dimples, 38 degrees", snapshot.distance(), snapshot.height()));
         fly(HARD, 24, SPIN, NO_WIND)
-                .forEach(moment -> chart.addPoint("Dimples and spin, 24 degrees", moment.distance(), moment.height()));
+                .forEach(snapshot -> chart.addPoint("Dimples and spin, 24 degrees", snapshot.distance(), snapshot.height()));
         chart.show();
 
         // Step 8
         SimpleAnimation animation = new SimpleAnimation("The best angle for every ball");
         Flight.simulate(SMOOTH, HARD, degrees(36), Length.ZERO)
-                .forEach(moment -> animation.addPoint("Smooth", moment.time(), moment.distance(), moment.height()));
+                .forEach(snapshot -> animation.addPoint("Smooth", snapshot.time(), snapshot.distance(), snapshot.height()));
         Flight.simulate(DIMPLED, HARD, degrees(38), Length.ZERO)
-                .forEach(moment -> animation.addPoint("Dimples", moment.time(), moment.distance(), moment.height()));
+                .forEach(snapshot -> animation.addPoint("Dimples", snapshot.time(), snapshot.distance(), snapshot.height()));
         fly(HARD, 24, SPIN, NO_WIND)
-                .forEach(moment -> animation.addPoint("Dimples, spin", moment.time(), moment.distance(), moment.height()));
+                .forEach(snapshot -> animation.addPoint("Dimples, spin", snapshot.time(), snapshot.distance(), snapshot.height()));
         animation.show();
     }
 
     /** Follows the ball until it lands. The spin pushes it up, at a right angle to the direction in which it flies. */
-    static List<Moment> fly(Speed speed, double angle, double lift, Speed wind) {
-        List<Moment> flight = new ArrayList<>();
-        Moment now = new Moment(Duration.ZERO, Length.ZERO, Length.ZERO,
+    static List<Snapshot> fly(Speed speed, double angle, double lift, Speed wind) {
+        List<Snapshot> flight = new ArrayList<>();
+        Snapshot now = new Snapshot(Duration.ZERO, Length.ZERO, Length.ZERO,
                 Kinematics.horizontalSpeed(speed, degrees(angle)), Kinematics.verticalSpeed(speed, degrees(angle)));
         flight.add(now);
 
@@ -83,7 +83,7 @@ public class ThePerfectGolfShot {
         return flight;
     }
 
-    private static Moment next(Moment now, double lift, Speed wind) {
+    private static Snapshot next(Snapshot now, double lift, Speed wind) {
         // What counts is the speed through the air
         Speed forward = now.forward().subtract(wind);
         Speed total = metersPerSecond(Math.hypot(forward.si, now.up().si));
@@ -100,7 +100,7 @@ public class ThePerfectGolfShot {
         Speed newUp = now.up().add(higher.multiply(STEP));
 
         // The average of the old and the new speed is more precise than only one of them
-        return new Moment(
+        return new Snapshot(
                 now.time().add(STEP),
                 now.distance().add(now.forward().add(newForward).scaleBy(0.5).multiply(STEP)),
                 now.height().add(now.up().add(newUp).scaleBy(0.5).multiply(STEP)),
@@ -114,9 +114,9 @@ public class ThePerfectGolfShot {
 
     /** How many meters the ball flies. The last step ends below the ground, so we look where in between it landed. */
     static double distance(Speed speed, double angle, double lift, Speed wind) {
-        List<Moment> flight = fly(speed, angle, lift, wind);
-        Moment below = flight.getLast();
-        Moment above = flight.get(flight.size() - 2);
+        List<Snapshot> flight = fly(speed, angle, lift, wind);
+        Snapshot below = flight.getLast();
+        Snapshot above = flight.get(flight.size() - 2);
         double part = above.height().divide(above.height().subtract(below.height())).si;
         return above.distance().add(below.distance().subtract(above.distance()).scaleBy(part)).si;
     }

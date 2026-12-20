@@ -35,7 +35,7 @@ public class TheImpossibleThrow {
 
         // Step 6: with air
         Ball basketball = new Ball(mass, new Length(12, Length.Unit.cm), 0.5);
-        List<Flight.Moment> flight = Flight.simulate(basketball, speed, STRAIGHT_UP, Length.ZERO);
+        List<Flight.Snapshot> flight = Flight.simulate(basketball, speed, STRAIGHT_UP, Length.ZERO);
         System.out.println("With air, it reaches " + highestPoint(flight));
         drawChart(speed, flight);
 
@@ -52,24 +52,24 @@ public class TheImpossibleThrow {
         return energy.divide(weight);
     }
 
-    public static Length highestPoint(List<Flight.Moment> flight) {
+    public static Length highestPoint(List<Flight.Snapshot> flight) {
         Length highest = Length.ZERO;
 
-        for (Flight.Moment moment : flight) {
-            if (moment.height().gt(highest)) {
-                highest = moment.height();
+        for (Flight.Snapshot snapshot : flight) {
+            if (snapshot.height().gt(highest)) {
+                highest = snapshot.height();
             }
         }
 
         return highest;
     }
 
-    private static void drawChart(Speed speed, List<Flight.Moment> flight) {
+    private static void drawChart(Speed speed, List<Flight.Snapshot> flight) {
         SimpleChart chart = new SimpleChart("A ball that you throw straight up");
 
-        for (Flight.Moment moment : flight) {
-            chart.addPoint("With air", moment.time(), moment.height());
-            chart.addPoint("Without air", moment.time(), Kinematics.heightOfThrow(speed, STRAIGHT_UP, moment.time()));
+        for (Flight.Snapshot snapshot : flight) {
+            chart.addPoint("With air", snapshot.time(), snapshot.height());
+            chart.addPoint("Without air", snapshot.time(), Kinematics.heightOfThrow(speed, STRAIGHT_UP, snapshot.time()));
         }
 
         chart.show();

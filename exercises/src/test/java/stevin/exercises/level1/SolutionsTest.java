@@ -64,7 +64,7 @@ public class SolutionsTest {
         Speed speed = new Speed(50, Speed.Unit.km_h);
         Energy energy = TheImpossibleThrow.kineticEnergy(mass, speed);
         Ball basketball = new Ball(mass, new Length(12, Length.Unit.cm), 0.5);
-        List<Flight.Moment> flight = Flight.simulate(basketball, speed, new Angle(90, Angle.Unit.deg), Length.ZERO);
+        List<Flight.Snapshot> flight = Flight.simulate(basketball, speed, new Angle(90, Angle.Unit.deg), Length.ZERO);
 
         Assertions.assertEquals(9.84, TheImpossibleThrow.maximumHeight(energy, mass, PhysicalConstants.EARTH_GRAVITY).si, 0.005);
         Assertions.assertEquals(59, TheImpossibleThrow.maximumHeight(energy, mass, SolarSystem.MOON.gravity()).si, 0.5);
