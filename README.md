@@ -10,6 +10,8 @@ System.out.println(height.format(Length.Unit.m)); // how high a ball gets that y
 
 The formulas are easy to read, and you can try them in a few lines. They are made for learning.
 
+Part of [Learn and play with science, in Java](https://markhm.github.io/), together with [Van 't Hoff Chemistry](https://markhm.github.io/vant-hoff-chemistry/) and [Van Leeuwenhoek Biology](https://markhm.github.io/van-leeuwenhoek-biology/).
+
 **Contents:** [Background](#background) · [Getting started](#getting-started) · [What is in the library](#what-is-in-the-library) · [Concepts](#concepts) · [Architecture](#architecture) · [Examples](#examples) · [Exercises](#exercises) · [What it cannot do](#what-it-cannot-do)
 
 ## Background
