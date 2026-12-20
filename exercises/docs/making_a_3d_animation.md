@@ -51,6 +51,8 @@ animation.turnCamera(new Angle(360, Angle.Unit.deg));
 
 The first angle goes around the z-axis, and the second tells how high the camera is. With 90 degrees, you look straight down. `turnCamera` tells how far the camera goes around during the animation. With 0 degrees, it stands still.
 
+Do you want to try it right away? Run [`SatellitesIn3D`](https://github.com/markhm/stevin-physics/blob/master/exercises/src/main/java/stevin/exercises/examples/SatellitesIn3D.java): three satellites, each with another tilt.
+
 ## Make it nicer
 
 | You want to | Use |
