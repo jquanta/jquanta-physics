@@ -120,7 +120,7 @@ public class BuildTheSolarSystem {
     static boolean goesBack(Planet planet, LocalDate date) {
         Angle turned = directionFromTheEarth(planet, time(date.plusDays(1)))
                 .subtract(directionFromTheEarth(planet, time(date)));
-        // From 359 to 1 degree is 2 degrees forward, and not 358 back
+        // From 179 to -179 degrees is 2 degrees forward, and not 358 back
         return Math.sin(turned.si) < 0;
     }
 
