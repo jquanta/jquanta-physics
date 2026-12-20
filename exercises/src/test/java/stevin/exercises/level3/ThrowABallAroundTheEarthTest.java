@@ -21,7 +21,7 @@ public class ThrowABallAroundTheEarthTest {
 
         assertTrue(drop.landed());
         assertEquals(5.0, minutes(drop.time()), 0.05);
-        assertEquals(2.7, drop.moments().getLast().speed().getInUnit(Speed.Unit.km_s), 0.05);
+        assertEquals(2.7, drop.snapshots().getLast().speed().getInUnit(Speed.Unit.km_s), 0.05);
         assertEquals(8.69, Gravitation.surfaceGravity(EARTH.mass(), START).si, 0.005);
     }
 
@@ -46,7 +46,7 @@ public class ThrowABallAroundTheEarthTest {
 
     @Test
     public void testOnlyTheNewSpeedBringsItBack() {
-        assertEquals(400, km(throwBall(ROUND).moments().getLast().height(EARTH)), 0.05);
+        assertEquals(400, km(throwBall(ROUND).snapshots().getLast().height(EARTH)), 0.05);
         assertEquals(496, km(throwWithOldSpeed(ROUND, STEP, 1, 1).height(EARTH)), 0.5);
         assertEquals(448, km(throwWithOldSpeed(ROUND, STEP, 0.5, 1).height(EARTH)), 0.5);
 
@@ -78,7 +78,7 @@ public class ThrowABallAroundTheEarthTest {
     public void testKepler() {
         Orbit orbit = throwBall(kmPerSecond(9));
         assertEquals(4.08, farthest(orbit).speed().getInUnit(Speed.Unit.km_s), 0.005);
-        assertEquals(30_470, area(orbit.moments().getFirst()), 1);
+        assertEquals(30_470, area(orbit.snapshots().getFirst()), 1);
         assertEquals(30_470, area(farthest(orbit)), 1);
 
         for (double speed : new double[] {8, 9, 10}) {
@@ -133,7 +133,7 @@ public class ThrowABallAroundTheEarthTest {
         Orbit orbit = throwBall(kmPerSecond(speed));
         assertFalse(orbit.landed());
         assertEquals(highest, km(orbit.highest()), 5);
-        assertEquals(400, km(orbit.moments().getLast().height(EARTH)), 0.2);
+        assertEquals(400, km(orbit.snapshots().getLast().height(EARTH)), 0.2);
         assertEquals(hours, orbit.time().getInUnit(Duration.Unit.h), 0.05);
     }
 

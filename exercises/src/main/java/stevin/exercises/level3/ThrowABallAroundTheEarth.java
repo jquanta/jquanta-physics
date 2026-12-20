@@ -23,7 +23,7 @@ public class ThrowABallAroundTheEarth {
     }
 
     /** Where the ball is at one moment, measured from the center of the planet, and how fast it goes. */
-    record Moment(Duration time, Length x, Length y, Speed speedX, Speed speedY) {
+    record Snapshot(Duration time, Length x, Length y, Speed speedX, Speed speedY) {
 
         Length distance() {
             return new Length(Math.hypot(x.si, y.si), Length.Unit.m);
@@ -38,40 +38,40 @@ public class ThrowABallAroundTheEarth {
         }
 
         /** Gravity always points to the center. First the new speed, and then we move with that new speed. */
-        Moment next(Planet planet, Duration step) {
+        Snapshot next(Planet planet, Duration step) {
             Acceleration gravity = Gravitation.surfaceGravity(planet.mass(), distance());
             Speed newX = speedX.subtract(gravity.scaleBy(x.divide(distance()).si).multiply(step));
             Speed newY = speedY.subtract(gravity.scaleBy(y.divide(distance()).si).multiply(step));
-            return new Moment(time.add(step), x.add(newX.multiply(step)), y.add(newY.multiply(step)), newX, newY);
+            return new Snapshot(time.add(step), x.add(newX.multiply(step)), y.add(newY.multiply(step)), newX, newY);
         }
 
         /** Step 4: moves partly with the old speed: 1 is completely, and 0.5 is the average. Then the ball climbs all by itself. */
-        Moment nextWithOldSpeed(Planet planet, Duration step, double partOld) {
-            Moment next = next(planet, step);
+        Snapshot nextWithOldSpeed(Planet planet, Duration step, double partOld) {
+            Snapshot next = next(planet, step);
             Speed moveX = speedX.scaleBy(partOld).add(next.speedX().scaleBy(1 - partOld));
             Speed moveY = speedY.scaleBy(partOld).add(next.speedY().scaleBy(1 - partOld));
-            return new Moment(next.time(), x.add(moveX.multiply(step)), y.add(moveY.multiply(step)), next.speedX(), next.speedY());
+            return new Snapshot(next.time(), x.add(moveX.multiply(step)), y.add(moveY.multiply(step)), next.speedX(), next.speedY());
         }
     }
 
     /** One throw, until the ball lands or is back above the place where it started. */
-    record Orbit(Planet planet, List<Moment> moments, boolean landed) {
+    record Orbit(Planet planet, List<Snapshot> snapshots, boolean landed) {
 
         Duration time() {
-            return moments.getLast().time();
+            return snapshots.getLast().time();
         }
 
         Length lowest() {
-            return moments.stream().map(Moment::distance).min(Length::compareTo).orElseThrow().subtract(planet.radius());
+            return snapshots.stream().map(Snapshot::distance).min(Length::compareTo).orElseThrow().subtract(planet.radius());
         }
 
         Length highest() {
-            return moments.stream().map(Moment::distance).max(Length::compareTo).orElseThrow().subtract(planet.radius());
+            return snapshots.stream().map(Snapshot::distance).max(Length::compareTo).orElseThrow().subtract(planet.radius());
         }
 
         /** How far it is from the mountain to the landing, if you walk over the ground. */
         Length walk() {
-            Moment last = moments.getLast();
+            Snapshot last = snapshots.getLast();
             double angle = Math.atan2(last.x().si, last.y().si);
             return planet.radius().scaleBy(angle < 0 ? angle + 2 * Math.PI : angle);
         }
@@ -80,7 +80,7 @@ public class ThrowABallAroundTheEarth {
     public static void main(String[] args) {
         // Step 1
         Orbit drop = throwBall(Speed.ZERO);
-        System.out.printf("Drop: %.1f minutes, %.2f km/s%n", minutes(drop), kmPerSecond(drop.moments().getLast().speed()));
+        System.out.printf("Drop: %.1f minutes, %.2f km/s%n", minutes(drop), kmPerSecond(drop.snapshots().getLast().speed()));
         System.out.printf("Gravity on the mountain: %.2f m/s2%n", Gravitation.surfaceGravity(EARTH.mass(), EARTH.radius().add(MOUNTAIN)).si);
 
         // Step 2
@@ -108,9 +108,9 @@ public class ThrowABallAroundTheEarth {
             print(speed + " km/s", orbit);
 
             // Step 6
-            Moment highest = farthest(orbit);
+            Snapshot highest = farthest(orbit);
             System.out.printf("   %.2f km/s at the top; area %.0f and %.0f km2/s; T2/a3 %.4e s2/m3%n", kmPerSecond(highest.speed()),
-                    area(orbit.moments().getFirst()), area(highest), kepler(orbit));
+                    area(orbit.snapshots().getFirst()), area(highest), kepler(orbit));
         }
         System.out.printf("Escape: %.2f km/s%n", kmPerSecond(Gravitation.escapeSpeed(EARTH.mass(), start)));
 
@@ -145,18 +145,18 @@ public class ThrowABallAroundTheEarth {
     }
 
     static Orbit throwBall(Planet planet, Length height, Speed speed, Duration step) {
-        List<Moment> moments = new ArrayList<>();
-        Moment now = new Moment(Duration.ZERO, Length.ZERO, planet.radius().add(height), speed, Speed.ZERO);
-        moments.add(now);
+        List<Snapshot> snapshots = new ArrayList<>();
+        Snapshot now = new Snapshot(Duration.ZERO, Length.ZERO, planet.radius().add(height), speed, Speed.ZERO);
+        snapshots.add(now);
 
         while (now.time().lt(LONG_ENOUGH)) {
-            Moment next = now.next(planet, step);
-            moments.add(next);
+            Snapshot next = now.next(planet, step);
+            snapshots.add(next);
             if (next.height(planet).lt0()) {
-                return new Orbit(planet, moments, true);
+                return new Orbit(planet, snapshots, true);
             }
             if (isBack(now, next)) {
-                return new Orbit(planet, moments, false);
+                return new Orbit(planet, snapshots, false);
             }
             now = next;
         }
@@ -164,15 +164,15 @@ public class ThrowABallAroundTheEarth {
     }
 
     /** The ball comes back from the left, and passes the mountain. */
-    private static boolean isBack(Moment now, Moment next) {
+    private static boolean isBack(Snapshot now, Snapshot next) {
         return now.x().lt0() && !next.x().lt0() && next.y().gt0();
     }
 
     /** Step 4: where the ball is after some rounds, if you use a part of the old speed to move. */
-    static Moment throwWithOldSpeed(Speed speed, Duration step, double partOld, int rounds) {
-        Moment now = new Moment(Duration.ZERO, Length.ZERO, EARTH.radius().add(MOUNTAIN), speed, Speed.ZERO);
+    static Snapshot throwWithOldSpeed(Speed speed, Duration step, double partOld, int rounds) {
+        Snapshot now = new Snapshot(Duration.ZERO, Length.ZERO, EARTH.radius().add(MOUNTAIN), speed, Speed.ZERO);
         for (int round = 0; round < rounds; ) {
-            Moment next = now.nextWithOldSpeed(EARTH, step, partOld);
+            Snapshot next = now.nextWithOldSpeed(EARTH, step, partOld);
             if (isBack(now, next)) {
                 round++;
             }
@@ -216,13 +216,13 @@ public class ThrowABallAroundTheEarth {
         return tooFast;
     }
 
-    static Moment farthest(Orbit orbit) {
-        return orbit.moments().stream().max((a, b) -> a.distance().compareTo(b.distance())).orElseThrow();
+    static Snapshot farthest(Orbit orbit) {
+        return orbit.snapshots().stream().max((a, b) -> a.distance().compareTo(b.distance())).orElseThrow();
     }
 
     /** Step 6: the area that the line between the Earth and the ball covers, in square kilometers per second. */
-    static double area(Moment moment) {
-        return moment.distance().multiply(moment.speed()).scaleBy(0.5).si / 1e6;
+    static double area(Snapshot snapshot) {
+        return snapshot.distance().multiply(snapshot.speed()).scaleBy(0.5).si / 1e6;
     }
 
     /** Step 6: the time of a round squared, divided by the average distance to the third power. */
@@ -236,8 +236,8 @@ public class ThrowABallAroundTheEarth {
         animation.addPoint("Earth", Duration.ZERO, Length.ZERO, Length.ZERO);
         animation.setRadius("Earth", EARTH.radius());
         for (double speed : new double[] {5, 7, 7.67, 9}) {
-            for (Moment moment : throwBall(kmPerSecond(speed)).moments()) {
-                animation.addPoint(speed + " km/s", moment.time(), moment.x(), moment.y());
+            for (Snapshot snapshot : throwBall(kmPerSecond(speed)).snapshots()) {
+                animation.addPoint(speed + " km/s", snapshot.time(), snapshot.x(), snapshot.y());
             }
         }
         return animation;
@@ -246,7 +246,7 @@ public class ThrowABallAroundTheEarth {
     private static void print(String name, Orbit orbit) {
         System.out.printf("%s: %s after %.2f minutes, between %.0f and %.0f km high, ends at %.1f km%n", name,
                 orbit.landed() ? "lands" : "back", minutes(orbit), km(orbit.lowest()), km(orbit.highest()),
-                km(orbit.moments().getLast().height(orbit.planet())));
+                km(orbit.snapshots().getLast().height(orbit.planet())));
     }
 
     private static double minutes(Orbit orbit) {
