@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="generator" content="pandoc 3.14" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
-  <title>For teachers</title>
+  <title>For teachers: choose a physics exercise</title>
   <style>
 
 span.smallcaps{font-variant: small-caps;}
@@ -94,48 +94,29 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 </head>
 <body>
 <nav><a class="home" href="../index.html">← Stevin Physics</a></nav>
-<h1 id="for-teachers">For teachers</h1>
+<h1 id="for-teachers-choose-a-physics-exercise">For teachers: choose a
+physics exercise</h1>
 <p><strong>Twenty exercises in which students discover physics by
 programming it. This page helps you choose one, prepare it and discuss
 it.</strong></p>
-<p>They work for physics lessons in which students can program a little,
-and for programming lessons that need a real question. If you help
-somebody at home, this page is for you as well.</p>
+<p><strong>Read first:</strong> <a href="https://markhm.github.io/docs/for_teachers.html">For teachers</a>
+tells you what is the same for every subject: how an exercise works, why
+Java checks the units, and what your school computers need.</p>
 <p><strong>On this page:</strong> <a href="#where-to-start">Where to
-start</a> · <a href="#why-java-checks-the-units">Why Java checks the
-units</a> · <a href="#choose-an-exercise">Choose an exercise</a> · <a href="#do-it-for-real">Do it for real</a> · <a href="#questions-to-discuss">Questions to discuss</a> · <a href="#the-computers">The computers</a> · <a href="#answers-and-solutions">Answers and solutions</a> · <a href="#use-and-change-it">Use and change it</a></p>
+start</a> · <a href="#choose-an-exercise">Choose an exercise</a> · <a href="#do-it-for-real">Do it for real</a> · <a href="#questions-to-discuss">Questions to discuss</a> · <a href="#solutions-and-tests">Solutions and tests</a></p>
 <h2 id="where-to-start">Where to start</h2>
 <ul>
 <li><strong>They are new to Java:</strong> begin with <a href="../exercises/docs/level-1/1_the_race/the_race.html">The race</a>,
-and do the first four exercises in order. This is not a complete Java
-course. Somebody who has never programmed needs help with the first
-one.</li>
+and do the first four exercises in order.</li>
 <li><strong>They know some Java:</strong> do <a href="../exercises/docs/level-1/1_the_race/the_race.html">The race</a>
 to learn how quantities work, and <a href="../exercises/docs/level-1/3_the_big_drop/the_big_drop.html">The
 big drop</a> to learn how a simulation works. After that, choose what
 fits your lesson.</li>
 </ul>
-<p>Every exercise begins with a question, and is divided into steps.
-Hints and answers are folded, so students decide for themselves when
-they need one. Let them write down a guess before they calculate
-anything. A wrong guess makes the answer much more interesting.</p>
-<h2 id="why-java-checks-the-units">Why Java checks the units</h2>
-<p>In these exercises, a speed is not just a number. Every quantity has
-its own type, such as <code>Length</code>, <code>Duration</code> and
-<code>Speed</code>. Programmers call that <em>strongly typed</em>.
-Students who multiply a distance by a time, and call the answer a speed,
-get an error right away:</p>
-<pre class="text"><code>error: incompatible types: SIQuantity cannot be converted to Speed</code></pre>
-<p>That is the same check as working out the units on paper, but nobody
-can skip it. It doesn&#39;t find everything: if you forget the ½ in ½ × m ×
-v², the unit is still right, and the answer is not. So it is still worth
-asking whether an answer makes sense.</p>
-<p>The types come from <a href="https://djunits.org/manual/">DJUnits</a>, by Alexander Verbraeck
-and colleagues at Delft University of Technology.</p>
 <h2 id="choose-an-exercise">Choose an exercise</h2>
-<p>The ages are a hint, not a rule. <em>Maths</em> is what students need
-besides adding, subtracting, multiplying and dividing. Short on time?
-After the step in the last column, they have a complete result.</p>
+<p><em>Maths</em> is what students need besides adding, subtracting,
+multiplying and dividing. Short on time? After the step in the last
+column, they have a complete result.</p>
 <h3 id="level-1-from-about-13-years-old">Level 1: from about 13 years
 old</h3>
 <p>The exercises go from a program that is almost finished to an empty
@@ -450,33 +431,9 @@ both at 50 km/h. Is that like a wall at 50, or at 100?</li>
 </ul>
 <p>Do you want a contest? In Land on the Moon, students can compete for
 the autopilot that lands safely with the most fuel left.</p>
-<h2 id="the-computers">The computers</h2>
-<p><a href="./getting_started.html">Getting started</a> explains the
-installation step by step. For a school, this is important:</p>
-<ul>
-<li><strong>Installing:</strong> students need IntelliJ IDEA and Java 25
-or newer. Ask in time if they are not allowed to install programs.</li>
-<li><strong>The computer:</strong> Windows, Mac or Linux, with at least
-8 GB of memory. It doesn&#39;t work on a tablet, a phone or a Chromebook
-without Linux.</li>
-<li><strong>Internet:</strong> the first time, the project downloads
-what it needs from Maven Central. Check that your school network allows
-this.</li>
-<li><strong>Accounts:</strong> students don&#39;t need an account to
-download or use Stevin Physics.</li>
-</ul>
-<p>Try it on one of the school computers first: do Getting started, and
-then the first step of The race, with its test. Then you have had all
-the downloads, and you know what your students will see.</p>
-<h2 id="answers-and-solutions">Answers and solutions</h2>
-<p><strong>The answers are on the exercise pages</strong>, folded, where
-every student can open them. So the number at the end says little about
-what somebody understands. Better ask them to explain their program, or
-to change it: what if the tower stood on Mars? The extra challenges are
-useful for this too.</p>
-<p><strong>The complete programs</strong> are on a separate branch on
-GitHub, with the name <code>solutions</code>. It is public, so a curious
-student can find it.</p>
+<h2 id="solutions-and-tests">Solutions and tests</h2>
+<p>The complete programs are on a separate branch on GitHub, with the
+name <code>solutions</code>.</p>
 <ul>
 <li><a href="https://github.com/markhm/stevin-physics/tree/solutions/exercises/src/main/java/stevin/exercises">See
 the solutions</a>, in a folder for each level</li>
@@ -485,25 +442,13 @@ their tests</a></li>
 <li><a href="https://github.com/markhm/stevin-physics/archive/refs/heads/solutions.zip">Download
 everything with the solutions</a>, to run them yourself</li>
 </ul>
-<p>They show one way to do it. A program that looks very different can
-be just as good.</p>
 <p><strong>Tests for students:</strong> The race, Sink or float?,
 Basketball and Mystery metal come with tests that students switch on
 themselves. From The big drop on, they also learn to write their own.
 The tests of the other solutions only fit our own programs, because
 students choose their own names for methods.</p>
-<h2 id="use-and-change-it">Use and change it</h2>
-<p>Everything is free. You may use, change, translate and share it, as
-long as you keep the <a href="https://github.com/markhm/stevin-physics/blob/master/LICENSE">copyright
-notice</a>. Each exercise page is a single file with its pictures
-inside, so you can also save it and hand it out.</p>
-<p>The formulas are simple models, and the exercises say what they leave
-out. <a href="https://github.com/markhm/stevin-physics#what-it-cannot-do">What
-it cannot do</a> lists the most important limits.</p>
-<p>We have not measured how long the exercises take in a class, so try
-one yourself before you plan a lesson. Did you use one? We would love to
-hear how long it took, and where your students got stuck: <a href="https://github.com/markhm/stevin-physics/issues">tell us on
-GitHub</a>. You need a GitHub account for that.</p>
+<p><a href="https://github.com/markhm/stevin-physics#what-it-cannot-do">What
+it cannot do</a> lists the most important limits of the formulas.</p>
 <nav><a class="home" href="../index.html">← Stevin Physics</a></nav>
 </body>
 </html>
