@@ -31,14 +31,14 @@ public class AirMatters {
         SimpleChart chart = new SimpleChart("The same throw, with air");
         balls.forEach((name, ball) -> {
             var flight = Flight.simulate(ball, SPEED, ANGLE, Length.ZERO);
-            flight.forEach(moment -> chart.addPoint(name, moment.distance(), moment.height()));
+            flight.forEach(snapshot -> chart.addPoint(name, snapshot.distance(), snapshot.height()));
             System.out.println(name + ": " + Rounded.text(flight.getLast().distance(), Length.Unit.m));
         });
 
         // Without air, the ball does not care what it is made of
         Flight.simulate(balls.get("Football"), SPEED, ANGLE, Length.ZERO, Density.ZERO,
                         PhysicalConstants.EARTH_GRAVITY)
-                .forEach(moment -> chart.addPoint("Without air", moment.distance(), moment.height()));
+                .forEach(snapshot -> chart.addPoint("Without air", snapshot.distance(), snapshot.height()));
 
         chart.show();
     }

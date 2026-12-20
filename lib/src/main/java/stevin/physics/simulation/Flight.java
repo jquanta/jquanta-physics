@@ -28,7 +28,7 @@ public final class Flight {
     private static final Duration LONGEST_STEP = new Duration(5, Duration.Unit.ms);
 
     /** Where the ball is at one moment, and how fast it goes. A negative speedUp means that it falls. */
-    public record Moment(Duration time, Length distance, Length height, Speed speedForward, Speed speedUp) {
+    public record Snapshot(Duration time, Length distance, Length height, Speed speedForward, Speed speedUp) {
 
         /** The speed in the direction in which the ball flies. */
         public Speed speed() {
@@ -39,17 +39,17 @@ public final class Flight {
     private Flight() {
     }
 
-    /** Throws a ball on Earth. The last moment in the list is the landing. */
-    public static List<Moment> simulate(Ball ball, Speed speed, Angle angle, Length startHeight) {
+    /** Throws a ball on Earth. The last snapshot in the list is the landing. */
+    public static List<Snapshot> simulate(Ball ball, Speed speed, Angle angle, Length startHeight) {
         return simulate(ball, speed, angle, startHeight, Material.AIR.density(), PhysicalConstants.EARTH_GRAVITY);
     }
 
     /**
-     * Throws a ball anywhere. The last moment in the list is the landing.
+     * Throws a ball anywhere. The last snapshot in the list is the landing.
      *
      * @param air the density of the air. On the Moon it is Density.ZERO
      */
-    public static List<Moment> simulate(Ball ball, Speed speed, Angle angle, Length startHeight, Density air,
+    public static List<Snapshot> simulate(Ball ball, Speed speed, Angle angle, Length startHeight, Density air,
                                         Acceleration gravity) {
         if (!gravity.gt0()) {
             throw new IllegalArgumentException("Without gravity, the ball never lands");
@@ -58,13 +58,13 @@ public final class Flight {
             throw new IllegalArgumentException("The ball cannot start below the ground: " + startHeight);
         }
 
-        List<Moment> flight = new ArrayList<>();
-        Moment now = new Moment(Duration.ZERO, Length.ZERO, startHeight,
+        List<Snapshot> flight = new ArrayList<>();
+        Snapshot now = new Snapshot(Duration.ZERO, Length.ZERO, startHeight,
                 Kinematics.horizontalSpeed(speed, angle), Kinematics.verticalSpeed(speed, angle));
         flight.add(now);
 
         while (true) {
-            Moment next = next(now, ball, air, gravity);
+            Snapshot next = next(now, ball, air, gravity);
             if (next.height().lt0()) {
                 flight.add(landing(now, next));
                 return flight;
@@ -75,17 +75,17 @@ public final class Flight {
     }
 
     /**
-     * Calculates the next moment. We first look where the ball is halfway, and use the drag and speed from there for the whole step.
+     * Calculates the next snapshot. We first look where the ball is halfway, and use the drag and speed from there for the whole step.
      * They are closer to the average than those at the start.
      */
-    private static Moment next(Moment now, Ball ball, Density air, Acceleration gravity) {
+    private static Snapshot next(Snapshot now, Ball ball, Density air, Acceleration gravity) {
         Duration step = step(now, ball, air);
-        Moment halfway = move(now, now, step.scaleBy(0.5), ball, air, gravity);
+        Snapshot halfway = move(now, now, step.scaleBy(0.5), ball, air, gravity);
         return move(now, halfway, step, ball, air, gravity);
     }
 
     /** The air stops a light ball, like a balloon, very quickly. Then we take smaller steps, or the answer would be nonsense. */
-    private static Duration step(Moment now, Ball ball, Density air) {
+    private static Duration step(Snapshot now, Ball ball, Density air) {
         Acceleration brake = brake(now, now.speed(), ball, air);
         if (brake.eq0()) {
             return LONGEST_STEP;
@@ -94,11 +94,11 @@ public final class Flight {
         return Quantity.min(LONGEST_STEP, timeToStop.scaleBy(0.1));
     }
 
-    private static Moment move(Moment from, Moment average, Duration step, Ball ball, Density air, Acceleration gravity) {
+    private static Snapshot move(Snapshot from, Snapshot average, Duration step, Ball ball, Density air, Acceleration gravity) {
         Acceleration brakeForward = brake(average, average.speedForward(), ball, air);
         Acceleration brakeUp = brake(average, average.speedUp(), ball, air).add(gravity);
 
-        return new Moment(from.time().add(step),
+        return new Snapshot(from.time().add(step),
                 from.distance().add(average.speedForward().multiply(step)),
                 from.height().add(average.speedUp().multiply(step)),
                 from.speedForward().subtract(brakeForward.multiply(step)),
@@ -106,8 +106,8 @@ public final class Flight {
     }
 
     /** How much the air slows the ball down in one direction. */
-    private static Acceleration brake(Moment moment, Speed direction, Ball ball, Density air) {
-        Speed speed = moment.speed();
+    private static Acceleration brake(Snapshot snapshot, Speed direction, Ball ball, Density air) {
+        Speed speed = snapshot.speed();
         if (speed.eq0()) {
             return Acceleration.ZERO;
         }
@@ -116,10 +116,10 @@ public final class Flight {
     }
 
     /** The last step ends below the ground, so we calculate where in between the ball hits it. */
-    private static Moment landing(Moment above, Moment below) {
+    private static Snapshot landing(Snapshot above, Snapshot below) {
         double part = above.height().divide(above.height().subtract(below.height())).si;
 
-        return new Moment(
+        return new Snapshot(
                 above.time().add(below.time().subtract(above.time()).scaleBy(part)),
                 above.distance().add(below.distance().subtract(above.distance()).scaleBy(part)),
                 Length.ZERO,

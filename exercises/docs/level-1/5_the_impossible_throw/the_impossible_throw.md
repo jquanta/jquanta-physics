@@ -134,10 +134,10 @@ Your formula forgets something: the air slows the ball down. There is no simple 
 
 ```java
 Ball basketball = new Ball(mass, new Length(12, Length.Unit.cm), 0.5);
-List<Flight.Moment> flight = Flight.simulate(basketball, speed, new Angle(90, Angle.Unit.deg), Length.ZERO);
+List<Flight.Snapshot> flight = Flight.simulate(basketball, speed, new Angle(90, Angle.Unit.deg), Length.ZERO);
 ```
 
-0.5 tells how streamlined a ball is. You get a list of moments. Every moment knows its `time()` and its `height()`. Find the highest one, with a loop and an `if`. Your IDE can add the imports for you.
+0.5 tells how streamlined a ball is. You get a list of snapshots. Every snapshot knows its `time()` and its `height()`. Find the highest one, with a loop and an `if`. Your IDE can add the imports for you.
 
 Then draw the height in a chart, with `SimpleChart`.
 
@@ -147,9 +147,9 @@ Then draw the height in a chart, with `SimpleChart`.
 ```java
 Length highest = Length.ZERO;
 
-for (Flight.Moment moment : flight) {
-    if (moment.height().gt(highest)) {
-        highest = moment.height();
+for (Flight.Snapshot snapshot : flight) {
+    if (snapshot.height().gt(highest)) {
+        highest = snapshot.height();
     }
 }
 ```

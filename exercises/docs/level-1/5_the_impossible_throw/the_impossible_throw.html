@@ -297,20 +297,20 @@ also harder to lift. (Throwing it at 50 km/h is the difficult part.)</p>
 no simple formula for that, so the library follows the ball in small
 steps. You did the same in The big drop.</p>
 <div class="sourceCode" id="cb7"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>Ball basketball <span class="op">=</span> <span class="kw">new</span> <span class="fu">Ball</span><span class="op">(</span>mass<span class="op">,</span> <span class="kw">new</span> <span class="fu">Length</span><span class="op">(</span><span class="dv">12</span><span class="op">,</span> Length<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">cm</span><span class="op">),</span> <span class="fl">0.5</span><span class="op">);</span></span>
-<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="bu">List</span><span class="op">&lt;</span>Flight<span class="op">.</span><span class="fu">Moment</span><span class="op">&gt;</span> flight <span class="op">=</span> Flight<span class="op">.</span><span class="fu">simulate</span><span class="op">(</span>basketball<span class="op">,</span> speed<span class="op">,</span> <span class="kw">new</span> <span class="fu">Angle</span><span class="op">(</span><span class="dv">90</span><span class="op">,</span> Angle<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">deg</span><span class="op">),</span> Length<span class="op">.</span><span class="fu">ZERO</span><span class="op">);</span></span></code></pre></div>
-<p>0.5 tells how streamlined a ball is. You get a list of moments. Every
-moment knows its <code>time()</code> and its <code>height()</code>. Find
-the highest one, with a loop and an <code>if</code>. Your IDE can add
-the imports for you.</p>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="bu">List</span><span class="op">&lt;</span>Flight<span class="op">.</span><span class="fu">Snapshot</span><span class="op">&gt;</span> flight <span class="op">=</span> Flight<span class="op">.</span><span class="fu">simulate</span><span class="op">(</span>basketball<span class="op">,</span> speed<span class="op">,</span> <span class="kw">new</span> <span class="fu">Angle</span><span class="op">(</span><span class="dv">90</span><span class="op">,</span> Angle<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">deg</span><span class="op">),</span> Length<span class="op">.</span><span class="fu">ZERO</span><span class="op">);</span></span></code></pre></div>
+<p>0.5 tells how streamlined a ball is. You get a list of snapshots.
+Every snapshot knows its <code>time()</code> and its
+<code>height()</code>. Find the highest one, with a loop and an
+<code>if</code>. Your IDE can add the imports for you.</p>
 <p>Then draw the height in a chart, with <code>SimpleChart</code>.</p>
 <details>
 <summary>Hint</summary>
 
 <div class="sourceCode" id="cb8"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>Length highest <span class="op">=</span> Length<span class="op">.</span><span class="fu">ZERO</span><span class="op">;</span></span>
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> <span class="op">(</span>Flight<span class="op">.</span><span class="fu">Moment</span> moment <span class="op">:</span> flight<span class="op">)</span> <span class="op">{</span></span>
-<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> <span class="op">(</span>moment<span class="op">.</span><span class="fu">height</span><span class="op">().</span><span class="fu">gt</span><span class="op">(</span>highest<span class="op">))</span> <span class="op">{</span></span>
-<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>        highest <span class="op">=</span> moment<span class="op">.</span><span class="fu">height</span><span class="op">();</span></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> <span class="op">(</span>Flight<span class="op">.</span><span class="fu">Snapshot</span> snapshot <span class="op">:</span> flight<span class="op">)</span> <span class="op">{</span></span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> <span class="op">(</span>snapshot<span class="op">.</span><span class="fu">height</span><span class="op">().</span><span class="fu">gt</span><span class="op">(</span>highest<span class="op">))</span> <span class="op">{</span></span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>        highest <span class="op">=</span> snapshot<span class="op">.</span><span class="fu">height</span><span class="op">();</span></span>
 <span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>    <span class="op">}</span></span>
 <span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
 </details>
