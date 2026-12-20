@@ -45,10 +45,12 @@ public class ThrowABallAroundTheEarth {
             return new Moment(time.add(step), x.add(newX.multiply(step)), y.add(newY.multiply(step)), newX, newY);
         }
 
-        /** Step 4: moves with the old speed. Then the ball climbs all by itself. */
-        Moment nextWithOldSpeed(Planet planet, Duration step) {
+        /** Step 4: moves partly with the old speed: 1 is completely, and 0.5 is the average. Then the ball climbs all by itself. */
+        Moment nextWithOldSpeed(Planet planet, Duration step, double partOld) {
             Moment next = next(planet, step);
-            return new Moment(next.time(), x.add(speedX.multiply(step)), y.add(speedY.multiply(step)), next.speedX(), next.speedY());
+            Speed moveX = speedX.scaleBy(partOld).add(next.speedX().scaleBy(1 - partOld));
+            Speed moveY = speedY.scaleBy(partOld).add(next.speedY().scaleBy(1 - partOld));
+            return new Moment(next.time(), x.add(moveX.multiply(step)), y.add(moveY.multiply(step)), next.speedX(), next.speedY());
         }
     }
 
@@ -94,8 +96,10 @@ public class ThrowABallAroundTheEarth {
         print("Round", throwBall(round));
 
         // Step 4
-        Moment wrong = throwWithOldSpeed(round);
-        System.out.printf("With the old speed: %.1f km high after one round%n", km(wrong.height(EARTH)));
+        Duration small = STEP.scaleBy(0.1);
+        System.out.printf("With the old speed: %.1f km high after one round, and %.1f km with small steps%n",
+                km(throwWithOldSpeed(round, STEP, 1, 1).height(EARTH)), km(throwWithOldSpeed(round, small, 1, 1).height(EARTH)));
+        System.out.printf("With the average speed: %.1f km%n", km(throwWithOldSpeed(round, STEP, 0.5, 1).height(EARTH)));
 
         // Step 5
         System.out.printf("Slowest that does not land: %.3f km/s%n", kmPerSecond(slowestRound()));
@@ -164,16 +168,17 @@ public class ThrowABallAroundTheEarth {
         return now.x().lt0() && !next.x().lt0() && next.y().gt0();
     }
 
-    /** Step 4: where the ball is after one round, if you use the old speed to move. */
-    static Moment throwWithOldSpeed(Speed speed) {
+    /** Step 4: where the ball is after some rounds, if you use a part of the old speed to move. */
+    static Moment throwWithOldSpeed(Speed speed, Duration step, double partOld, int rounds) {
         Moment now = new Moment(Duration.ZERO, Length.ZERO, EARTH.radius().add(MOUNTAIN), speed, Speed.ZERO);
-        while (true) {
-            Moment next = now.nextWithOldSpeed(EARTH, STEP);
+        for (int round = 0; round < rounds; ) {
+            Moment next = now.nextWithOldSpeed(EARTH, step, partOld);
             if (isBack(now, next)) {
-                return next;
+                round++;
             }
             now = next;
         }
+        return now;
     }
 
     /** Step 5: halves the range between a throw that lands and one that doesn't, again and again. */

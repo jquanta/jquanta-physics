@@ -47,7 +47,12 @@ public class ThrowABallAroundTheEarthTest {
     @Test
     public void testOnlyTheNewSpeedBringsItBack() {
         assertEquals(400, km(throwBall(ROUND).moments().getLast().height(EARTH)), 0.05);
-        assertEquals(496, km(throwWithOldSpeed(ROUND).height(EARTH)), 0.5);
+        assertEquals(496, km(throwWithOldSpeed(ROUND, STEP, 1, 1).height(EARTH)), 0.5);
+        assertEquals(448, km(throwWithOldSpeed(ROUND, STEP, 0.5, 1).height(EARTH)), 0.5);
+
+        Duration small = STEP.scaleBy(0.1);
+        assertEquals(410, km(throwWithOldSpeed(ROUND, small, 1, 1).height(EARTH)), 0.5);
+        assertEquals(496, km(throwWithOldSpeed(ROUND, small, 1, 10).height(EARTH)), 5);
     }
 
     @Test
