@@ -40,20 +40,20 @@ import javax.swing.*;
  */
 public class PlanetaryAnimation {
 
-    private static final Color SPACE = new Color(0x0B0E1A);
-    private static final Color TEXT = new Color(0xE6E9F2);
-    private static final Color SOFT_TEXT = new Color(0x9AA3B8);
+    static final Color SPACE = new Color(0x0B0E1A);
+    static final Color TEXT = new Color(0xE6E9F2);
+    static final Color SOFT_TEXT = new Color(0x9AA3B8);
     private static final Color GRID = new Color(0x262C40);
-    private static final Color[] COLORS = {new Color(0x5AA9F5), new Color(0xFF8A5C), new Color(0xFFD866),
+    static final Color[] COLORS = {new Color(0x5AA9F5), new Color(0xFF8A5C), new Color(0xFFD866),
             new Color(0x7EE0A8), new Color(0xF58AC0), new Color(0xB79CFF)};
-    private static final int DOT_RADIUS = 7;
+    static final int DOT_RADIUS = 7;
     private static final int SKY_STARS = 170;
-    private static final int MARGIN = 32;
+    static final int MARGIN = 32;
     private static final int TAIL_PIECES = 90;
     private static final int STEPS_PER_PIECE = 20;
     private static final int MOST_GRID_LINES = 12;
-    private static final int MILLISECONDS_PER_PICTURE = 16;
-    private static final DecimalFormat NUMBER =
+    static final int MILLISECONDS_PER_PICTURE = 16;
+    static final DecimalFormat NUMBER =
             new DecimalFormat("#,##0.######", DecimalFormatSymbols.getInstance(Locale.ENGLISH));
 
     private final String title;
@@ -271,13 +271,21 @@ public class PlanetaryAnimation {
         for (String name : bodies.keySet()) {
             drawBody(g, view.pixel(placeAt(name, seconds)), view.radius(name), colors.get(name));
         }
-        drawNames(g, view, seconds);
-        drawClock(g, seconds);
-        drawScale(g, view);
+        drawNames(g, width, bodies.keySet().stream()
+                .map(name -> new Spot(name, colors.get(name), view.pixel(placeAt(name, seconds)), view.radius(name))).toList());
+        double perSecond = end() / playingSeconds;
+        drawClock(g, startDate == null ? Clock.bestFor(end()).text(seconds) : dateText(seconds, perSecond), perSecond);
+        if (squeezed) {
+            g.setColor(SOFT_TEXT);
+            g.setFont(font(Font.PLAIN, 14));
+            g.drawString("The distances are not real", MARGIN, height - MARGIN);
+        } else {
+            drawScale(g, width, height, view.pixelsPerMeter);
+        }
     }
 
     /** The same stars every time, so they stand still. */
-    private static void drawSky(Graphics2D g, int width, int height) {
+    static void drawSky(Graphics2D g, int width, int height) {
         g.setColor(SPACE);
         g.fillRect(0, 0, width, height);
         Random random = new Random(1586);
@@ -345,7 +353,7 @@ public class PlanetaryAnimation {
     }
 
     /** A ball with light on one side, and a glow around it. */
-    private static void drawBody(Graphics2D g, Point2D place, double radius, Color color) {
+    static void drawBody(Graphics2D g, Point2D place, double radius, Color color) {
         double glow = radius + Math.clamp(radius * 0.2, 22, 60);
         float edge = (float) (radius / glow);
         g.setPaint(new RadialGradientPaint(place, (float) glow, new float[] {0, edge, (1 + edge) / 2, 1},
@@ -360,24 +368,23 @@ public class PlanetaryAnimation {
     }
 
     /** Next to a dot, or inside a large body. If there is already another name or dot, it moves up or down. */
-    private void drawNames(Graphics2D g, View view, double seconds) {
+    static void drawNames(Graphics2D g, int width, List<Spot> spots) {
         g.setFont(font(Font.PLAIN, 15));
         FontMetrics metrics = g.getFontMetrics();
         List<Rectangle2D> taken = new ArrayList<>();
-        for (String name : bodies.keySet()) {
-            if (view.radius(name) == DOT_RADIUS) {
-                taken.add(circle(view.pixel(placeAt(name, seconds)), DOT_RADIUS).getBounds2D());
+        for (Spot spot : spots) {
+            if (spot.radius == DOT_RADIUS) {
+                taken.add(circle(spot.place, DOT_RADIUS).getBounds2D());
             }
         }
-        for (String name : bodies.keySet()) {
-            Color color = colors.get(name);
-            Point2D place = view.pixel(placeAt(name, seconds));
-            double radius = view.radius(name);
-            int textWidth = metrics.stringWidth(name);
+        for (Spot spot : spots) {
+            Point2D place = spot.place;
+            double radius = spot.radius;
+            int textWidth = metrics.stringWidth(spot.name);
             int lineHeight = metrics.getHeight();
 
             boolean inside = textWidth < 1.6 * radius;
-            boolean fitsOnTheRight = place.getX() + radius + 8 + textWidth < view.width;
+            boolean fitsOnTheRight = place.getX() + radius + 8 + textWidth < width;
             double x = inside ? place.getX() - textWidth / 2.0
                     : fitsOnTheRight ? place.getX() + radius + 8 : place.getX() - radius - 8 - textWidth;
             double y = place.getY() - lineHeight / 2.0;
@@ -387,8 +394,8 @@ public class PlanetaryAnimation {
                 box = new Rectangle2D.Double(x, y + lines * lineHeight, textWidth, lineHeight);
             }
             taken.add(box);
-            g.setColor(inside ? Color.WHITE : mix(color, Color.WHITE, 0.4));
-            g.drawString(name, (float) x, (float) box.getY() + metrics.getAscent());
+            g.setColor(inside ? Color.WHITE : mix(spot.color, Color.WHITE, 0.4));
+            g.drawString(spot.name, (float) x, (float) box.getY() + metrics.getAscent());
         }
     }
 
@@ -396,11 +403,10 @@ public class PlanetaryAnimation {
         return others.stream().anyMatch(box::intersects);
     }
 
-    private void drawClock(Graphics2D g, double seconds) {
-        double perSecond = end() / playingSeconds;
+    static void drawClock(Graphics2D g, String time, double perSecond) {
         g.setColor(TEXT);
         g.setFont(font(Font.PLAIN, 26));
-        g.drawString(startDate == null ? Clock.bestFor(end()).text(seconds) : dateText(seconds, perSecond), MARGIN, MARGIN + 16);
+        g.drawString(time, MARGIN, MARGIN + 16);
 
         if (perSecond > 0) {
             g.setColor(SOFT_TEXT);
@@ -417,19 +423,13 @@ public class PlanetaryAnimation {
     }
 
     /** A short line in the corner, with its length in reality. */
-    private void drawScale(Graphics2D g, View view) {
-        if (squeezed) {
-            g.setColor(SOFT_TEXT);
-            g.setFont(font(Font.PLAIN, 14));
-            g.drawString("The distances are not real", MARGIN, view.height - MARGIN);
-            return;
-        }
-        double widest = view.width / view.pixelsPerMeter / 4;
+    static void drawScale(Graphics2D g, int width, int height, double pixelsPerMeter) {
+        double widest = width / pixelsPerMeter / 4;
         Distance unit = Distance.bestFor(widest);
         double length = SimpleAnimation.niceStep(widest / unit.meters, 2) * unit.meters;
-        double right = MARGIN + length * view.pixelsPerMeter;
+        double right = MARGIN + length * pixelsPerMeter;
         // Above the numbers of the axes
-        int y = view.height - MARGIN - 8;
+        int y = height - MARGIN - 8;
         g.setColor(SOFT_TEXT);
         g.setStroke(new BasicStroke(1.5f));
         g.draw(new Line2D.Double(MARGIN, y, right, y));
@@ -439,23 +439,27 @@ public class PlanetaryAnimation {
         g.drawString(unit.text(length), MARGIN, y - 12);
     }
 
-    private static Font font(int style, int size) {
+    static Font font(int style, int size) {
         return new Font(Font.SANS_SERIF, style, size);
     }
 
-    private static Shape circle(Point2D middle, double radius) {
+    static Shape circle(Point2D middle, double radius) {
         return new Ellipse2D.Double(middle.getX() - radius, middle.getY() - radius, 2 * radius, 2 * radius);
     }
 
-    private static Color transparent(Color color, int alpha) {
+    static Color transparent(Color color, int alpha) {
         return new Color(color.getRed(), color.getGreen(), color.getBlue(), alpha);
     }
 
     /** A part of the first color, and the rest of the second. */
-    private static Color mix(Color first, Color second, double part) {
+    static Color mix(Color first, Color second, double part) {
         return new Color((int) (first.getRed() * part + second.getRed() * (1 - part)),
                 (int) (first.getGreen() * part + second.getGreen() * (1 - part)),
                 (int) (first.getBlue() * part + second.getBlue() * (1 - part)));
+    }
+
+    /** Where a body is on the screen, and how large it is there. */
+    record Spot(String name, Color color, Point2D place, double radius) {
     }
 
     /** Where a body is at one moment, in seconds and meters. */

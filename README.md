@@ -48,7 +48,7 @@ You need Java 25 or newer, and [Maven](https://maven.apache.org/). For the exerc
 | Folder | What it is |
 |---|---|
 | [`lib`](./lib) | The library. It needs nothing but DJUnits |
-| [`exercises`](./exercises) | The exercises and examples, with `SimpleChart` to draw charts and `SimpleAnimation` and `PlanetaryAnimation` to see things move |
+| [`exercises`](./exercises) | The exercises and examples, with `SimpleChart` to draw charts and `SimpleAnimation`, `PlanetaryAnimation` and `Animation3D` to see things move |
 
 - Run [`EverydayPhysics`](./exercises/src/main/java/stevin/exercises/examples/EverydayPhysics.java) to see what the library can do.
 - Run `mvn test` to check that everything works. A few tests are skipped: they belong to the exercises, and are for you to switch on.
@@ -222,7 +222,7 @@ No single formula gives the answer, so you design the whole program yourself.
 
 ### Good to know
 
-[Drawing a chart](./exercises/docs/drawing_a_chart.md) explains how to show your own results in a chart. With [Making an animation](./exercises/docs/making_an_animation.md), you see them move, and with [Making a planetary animation](./exercises/docs/making_a_planetary_animation.md), you see them move in space.
+[Drawing a chart](./exercises/docs/drawing_a_chart.md) explains how to show your own results in a chart. With [Making an animation](./exercises/docs/making_an_animation.md), you see them move, and with [Making a planetary animation](./exercises/docs/making_a_planetary_animation.md), you see them move in space. With [Making a 3D animation](./exercises/docs/making_a_3d_animation.md), you can look at them from all sides.
 
 The exercises are written in Markdown. After changing one, or a page in `docs`, run `exercises/docs/make-html.sh` to update the `.html` version.
 

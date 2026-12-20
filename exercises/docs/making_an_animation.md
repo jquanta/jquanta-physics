@@ -114,7 +114,7 @@ You used both ways of `addPoint` in one animation. Choose one of them.
 
 ## Do you need planets or satellites?
 
-Then [make a planetary animation](making_a_planetary_animation.md). It has no ground, and it shows days and millions of kilometers.
+Then [make a planetary animation](making_a_planetary_animation.md). It has no ground, and it shows days and millions of kilometers. And if something moves in three directions, [make a 3D animation](making_a_3d_animation.md).
 
 ## Use it in the exercises
 
