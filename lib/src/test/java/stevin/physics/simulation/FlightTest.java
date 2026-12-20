@@ -19,14 +19,14 @@ public class FlightTest {
     @Test
     public void testWithoutAir() {
         // Under 45 degrees with 20 m/s: 40 meters far and 10 meters high, see KinematicsTest
-        List<Flight.Moment> flight = Flight.simulate(BASKETBALL, new Speed(20, Speed.Unit.m_s), new Angle(45, Angle.Unit.deg),
+        List<Flight.Snapshot> flight = Flight.simulate(BASKETBALL, new Speed(20, Speed.Unit.m_s), new Angle(45, Angle.Unit.deg),
                 Length.ZERO, Density.ZERO, TEN);
 
         assertEquals(0, flight.getFirst().time().si, 1e-9);
         assertEquals(40, flight.getLast().distance().si, 0.01);
         assertEquals(0, flight.getLast().height().si, 1e-9);
         assertEquals(20, flight.getLast().speed().si, 0.01);
-        assertEquals(10, flight.stream().mapToDouble(moment -> moment.height().si).max().orElseThrow(), 0.01);
+        assertEquals(10, flight.stream().mapToDouble(snapshot -> snapshot.height().si).max().orElseThrow(), 0.01);
     }
 
     @Test
@@ -36,7 +36,7 @@ public class FlightTest {
         double vmax = Fluids.terminalSpeed(BASKETBALL.mass(), Material.AIR.density(), BASKETBALL.frontalArea(), 0.5).si;
         double expected = vmax * Math.sqrt(1 - Math.exp(-2 * 9.80665 * 50 / (vmax * vmax)));
 
-        Flight.Moment landing = Flight.simulate(BASKETBALL, Speed.ZERO, UP, height).getLast();
+        Flight.Snapshot landing = Flight.simulate(BASKETBALL, Speed.ZERO, UP, height).getLast();
 
         assertEquals(expected, landing.speed().si, 0.01);
         assertTrue(landing.speed().lt(Kinematics.impactSpeed(height)), "the air slows it down");
@@ -49,7 +49,7 @@ public class FlightTest {
         Ball balloon = new Ball(new Mass(3, Mass.Unit.g), new Length(14, Length.Unit.cm), 0.5);
         Speed sinking = Fluids.terminalSpeed(balloon.mass(), Material.AIR.density(), balloon.frontalArea(), 0.5);
 
-        Flight.Moment landing = Flight.simulate(balloon, new Speed(100, Speed.Unit.m_s), new Angle(0, Angle.Unit.deg),
+        Flight.Snapshot landing = Flight.simulate(balloon, new Speed(100, Speed.Unit.m_s), new Angle(0, Angle.Unit.deg),
                 new Length(2, Length.Unit.m)).getLast();
 
         assertEquals(sinking.si, landing.speedUp().si * -1, 0.01);

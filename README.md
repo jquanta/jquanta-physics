@@ -149,7 +149,7 @@ You shoot a basketball, a football and a table tennis ball away at 100 km/h. The
 
 ```java
 Ball football = new Ball(new Mass(430, Mass.Unit.g), new Length(11, Length.Unit.cm), 0.5);
-List<Flight.Moment> flight = Flight.simulate(football, new Speed(100, Speed.Unit.km_h),
+List<Flight.Snapshot> flight = Flight.simulate(football, new Speed(100, Speed.Unit.km_h),
         new Angle(45, Angle.Unit.deg), Length.ZERO);
 Length distance = flight.getLast().distance(); // 33.1 meters
 ```

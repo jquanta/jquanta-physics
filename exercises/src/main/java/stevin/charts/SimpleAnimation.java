@@ -45,7 +45,7 @@ public class SimpleAnimation {
             new DecimalFormat("0.######", DecimalFormatSymbols.getInstance(Locale.ENGLISH));
 
     private final String title;
-    private final Map<String, List<Moment>> balls = new LinkedHashMap<>();
+    private final Map<String, List<Snapshot>> balls = new LinkedHashMap<>();
     private boolean sideways;
     private double pace = 1;
 
@@ -58,7 +58,7 @@ public class SimpleAnimation {
      * new ball is created. The balls are next to each other, so you can compare them.
      */
     public void addPoint(String ballName, Duration time, Length height) {
-        add(ballName, new Moment(time.si, 0, height.si), false);
+        add(ballName, new Snapshot(time.si, 0, height.si), false);
     }
 
     /**
@@ -66,22 +66,22 @@ public class SimpleAnimation {
      * directions, so you see the real shape of its path.
      */
     public void addPoint(String ballName, Duration time, Length distance, Length height) {
-        add(ballName, new Moment(time.si, distance.si, height.si), true);
+        add(ballName, new Snapshot(time.si, distance.si, height.si), true);
     }
 
-    private void add(String ballName, Moment moment, boolean sideways) {
+    private void add(String ballName, Snapshot snapshot, boolean sideways) {
         if (!balls.isEmpty() && this.sideways != sideways) {
             throw new IllegalArgumentException("Give all points of this animation a distance, or none of them.");
         }
         this.sideways = sideways;
 
-        List<Moment> moments = balls.computeIfAbsent(ballName, name -> new ArrayList<>());
-        if (!moments.isEmpty() && moment.seconds < moments.getLast().seconds) {
+        List<Snapshot> snapshots = balls.computeIfAbsent(ballName, name -> new ArrayList<>());
+        if (!snapshots.isEmpty() && snapshot.seconds < snapshots.getLast().seconds) {
             throw new IllegalArgumentException("The time of " + ballName + " goes back from "
-                    + NUMBER.format(moments.getLast().seconds) + " s to " + NUMBER.format(moment.seconds)
+                    + NUMBER.format(snapshots.getLast().seconds) + " s to " + NUMBER.format(snapshot.seconds)
                     + " s. Does another ball have the same name?");
         }
-        moments.add(moment);
+        snapshots.add(snapshot);
     }
 
     /**
@@ -127,7 +127,7 @@ public class SimpleAnimation {
 
     /** When the last ball stops. */
     double end() {
-        return balls.values().stream().mapToDouble(moments -> moments.getLast().seconds).max().orElse(0);
+        return balls.values().stream().mapToDouble(snapshots -> snapshots.getLast().seconds).max().orElse(0);
     }
 
     /** Which moment of the animation to show, if it has been playing for so many nanoseconds. */
@@ -137,16 +137,16 @@ public class SimpleAnimation {
 
     /** Where a ball is at this time, in meters. Between two points, it goes in a straight line from one to the other. */
     Point2D positionAt(String ballName, double seconds) {
-        List<Moment> moments = balls.get(ballName);
-        Moment before = moments.getFirst();
-        for (Moment moment : moments) {
-            if (moment.seconds > seconds) {
-                double part = Math.max(0, (seconds - before.seconds) / (moment.seconds - before.seconds));
-                return moment == before ? before.position() : new Point2D.Double(
-                        before.distance + part * (moment.distance - before.distance),
-                        before.height + part * (moment.height - before.height));
+        List<Snapshot> snapshots = balls.get(ballName);
+        Snapshot before = snapshots.getFirst();
+        for (Snapshot snapshot : snapshots) {
+            if (snapshot.seconds > seconds) {
+                double part = Math.max(0, (seconds - before.seconds) / (snapshot.seconds - before.seconds));
+                return snapshot == before ? before.position() : new Point2D.Double(
+                        before.distance + part * (snapshot.distance - before.distance),
+                        before.height + part * (snapshot.height - before.height));
             }
-            before = moment;
+            before = snapshot;
         }
         return before.position();
     }
@@ -206,11 +206,11 @@ public class SimpleAnimation {
         Path2D trail = new Path2D.Double();
         Point2D start = view.pixel(number, balls.get(name).getFirst().position());
         trail.moveTo(start.getX(), start.getY());
-        for (Moment moment : balls.get(name)) {
-            if (moment.seconds > seconds) {
+        for (Snapshot snapshot : balls.get(name)) {
+            if (snapshot.seconds > seconds) {
                 break;
             }
-            Point2D place = view.pixel(number, moment.position());
+            Point2D place = view.pixel(number, snapshot.position());
             trail.lineTo(place.getX(), place.getY());
         }
         Point2D now = view.pixel(number, positionAt(name, seconds));
@@ -273,7 +273,7 @@ public class SimpleAnimation {
     }
 
     /** Where a ball is at one moment, in seconds and meters. */
-    private record Moment(double seconds, double distance, double height) {
+    private record Snapshot(double seconds, double distance, double height) {
 
         Point2D position() {
             return new Point2D.Double(distance, height);
@@ -294,12 +294,12 @@ public class SimpleAnimation {
         View(int width, int height) {
             this.width = width;
             this.height = height;
-            for (List<Moment> moments : balls.values()) {
-                for (Moment moment : moments) {
-                    left = Math.min(left, moment.distance);
-                    right = Math.max(right, moment.distance);
-                    bottom = Math.min(bottom, moment.height);
-                    top = Math.max(top, moment.height);
+            for (List<Snapshot> snapshots : balls.values()) {
+                for (Snapshot snapshot : snapshots) {
+                    left = Math.min(left, snapshot.distance);
+                    right = Math.max(right, snapshot.distance);
+                    bottom = Math.min(bottom, snapshot.height);
+                    top = Math.max(top, snapshot.height);
                 }
             }
             if (top == bottom) {
