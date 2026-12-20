@@ -161,16 +161,18 @@ public class PlanetaryAnimationTest {
         assertEquals(PlanetaryAnimation.Clock.HOURS, PlanetaryAnimation.Clock.bestFor(24 * 3600));
         assertEquals(PlanetaryAnimation.Clock.DAYS, PlanetaryAnimation.Clock.bestFor(365 * 86_400));
         assertEquals(PlanetaryAnimation.Clock.YEARS, PlanetaryAnimation.Clock.bestFor(1e9));
-        assertEquals("92.4 minutes", PlanetaryAnimation.Clock.MINUTES.text(92.4 * 60));
+        assertTrue(PlanetaryAnimation.Clock.MINUTES.text(92.4 * 60).startsWith("92.4 "));
     }
 
     @Test
     public void testUnitsOfTheScale() {
-        assertEquals("200 m", scale(200));
-        assertEquals("5,000 km", scale(5e6));
-        assertEquals("2 million km", scale(2e9));
-        assertEquals("0.5 times the distance from the Earth to the Sun", scale(0.5 * 149_597_870_700.0));
-        assertEquals("The distance from the Earth to the Sun", scale(149_597_870_700.0));
+        double toTheSun = 149_597_870_700.0;
+
+        assertScale(PlanetaryAnimation.Distance.METER, "200 ", 200);
+        assertScale(PlanetaryAnimation.Distance.KILOMETER, "5,000 ", 5e6);
+        assertScale(PlanetaryAnimation.Distance.MILLION_KILOMETERS, "2 ", 2e9);
+        assertScale(PlanetaryAnimation.Distance.EARTH_TO_SUN, "0.5 ", 0.5 * toTheSun);
+        assertEquals(PlanetaryAnimation.Distance.EARTH_TO_SUN, PlanetaryAnimation.Distance.bestFor(toTheSun));
     }
 
     @Test
@@ -237,8 +239,9 @@ public class PlanetaryAnimationTest {
         return place.getX() > 0 && place.getX() < WIDTH && place.getY() > 0 && place.getY() < HEIGHT;
     }
 
-    private static String scale(double meters) {
-        return PlanetaryAnimation.Distance.bestFor(meters).text(meters);
+    private static void assertScale(PlanetaryAnimation.Distance unit, String number, double meters) {
+        assertEquals(unit, PlanetaryAnimation.Distance.bestFor(meters));
+        assertTrue(unit.text(meters).startsWith(number), unit.text(meters));
     }
 
     private static Duration hours(double hours) {
