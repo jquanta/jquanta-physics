@@ -19,9 +19,11 @@
   <link rel="stylesheet" href="exercises/docs/exercise.css">
   <style>
     body { max-width: 62rem; padding-top: 4rem; position: relative; }
-    .theme { position: absolute; top: 1rem; right: 1.25rem; font: inherit; font-size: .88rem; font-weight: 600; color: var(--accent); background: var(--box); border: 1px solid var(--line); border-radius: 8px; padding: .3rem .8rem; cursor: pointer; }
-    .theme:hover { border-color: var(--accent); }
-    .theme:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    .theme, .up { position: absolute; top: 1rem; font: inherit; font-size: .88rem; font-weight: 600; color: var(--accent); background: var(--box); border: 1px solid var(--line); border-radius: 8px; padding: .3rem .8rem; cursor: pointer; }
+    .theme { right: 1.25rem; }
+    .up { left: 1.25rem; text-decoration: none; }
+    .theme:hover, .up:hover { border-color: var(--accent); }
+    .theme:focus-visible, .up:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
     .theme[hidden] { display: none; }
     .name { position: relative; width: fit-content; }
     .stamp { position: absolute; bottom: calc(100% - .5rem); right: -5.5rem; transform: rotate(12deg); white-space: nowrap; padding: .3rem .8rem; border: 2px solid var(--accent); border-radius: 8px; outline: 1px solid var(--accent); outline-offset: 2px; color: var(--accent); text-align: center; text-decoration: none; font-size: .68rem; line-height: 1.35; }
@@ -79,6 +81,7 @@
   </script>
 </head>
 <body>
+<a class="up" href="https://markhm.github.io/">← All sciences</a>
 <button class="theme" type="button" hidden></button>
 <main>
   <div class="hero">
