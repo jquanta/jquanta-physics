@@ -216,15 +216,15 @@ direction of y?</li>
 <details>
 <summary>Hint: the design</summary>
 
-<div class="sourceCode" id="cb1"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">record</span> <span class="fu">Moment</span><span class="op">(</span><span class="bu">Duration</span> time<span class="op">,</span> Length x<span class="op">,</span> Length y<span class="op">,</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>              Speed speedX<span class="op">,</span> Speed speedY<span class="op">)</span> <span class="op">{</span></span>
+<div class="sourceCode" id="cb1"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">record</span> <span class="fu">Snapshot</span><span class="op">(</span><span class="bu">Duration</span> time<span class="op">,</span> Length x<span class="op">,</span> Length y<span class="op">,</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>                Speed speedX<span class="op">,</span> Speed speedY<span class="op">)</span> <span class="op">{</span></span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>    Length <span class="fu">distance</span><span class="op">()</span> <span class="op">{</span></span>
 <span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> <span class="kw">new</span> <span class="fu">Length</span><span class="op">(</span><span class="bu">Math</span><span class="op">.</span><span class="fu">hypot</span><span class="op">(</span>x<span class="op">.</span><span class="fu">si</span><span class="op">,</span> y<span class="op">.</span><span class="fu">si</span><span class="op">),</span> Length<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">m</span><span class="op">);</span></span>
 <span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>    <span class="op">}</span></span>
 <span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>    Moment <span class="fu">next</span><span class="op">()</span> <span class="op">{</span></span>
-<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>        <span class="co">// Return a new Moment, one second later</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>    Snapshot <span class="fu">next</span><span class="op">()</span> <span class="op">{</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>        <span class="co">// Return a new Snapshot, one second later</span></span>
 <span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>    <span class="op">}</span></span>
 <span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
 </details>

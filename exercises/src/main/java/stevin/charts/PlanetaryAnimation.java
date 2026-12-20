@@ -55,7 +55,7 @@ public class PlanetaryAnimation {
             new DecimalFormat("#,##0.######", DecimalFormatSymbols.getInstance(Locale.ENGLISH));
 
     private final String title;
-    private final Map<String, List<Moment>> bodies = new LinkedHashMap<>();
+    private final Map<String, List<Snapshot>> bodies = new LinkedHashMap<>();
     private final Map<String, Double> radii = new HashMap<>();
     private final Map<String, Color> colors = new HashMap<>();
     private double playingSeconds = 20;
@@ -73,13 +73,13 @@ public class PlanetaryAnimation {
      * stands still.
      */
     public void addPoint(String bodyName, Duration time, Length x, Length y) {
-        List<Moment> moments = bodies.computeIfAbsent(bodyName, name -> new ArrayList<>());
-        if (!moments.isEmpty() && time.si < moments.getLast().seconds) {
+        List<Snapshot> snapshots = bodies.computeIfAbsent(bodyName, name -> new ArrayList<>());
+        if (!snapshots.isEmpty() && time.si < snapshots.getLast().seconds) {
             throw new IllegalArgumentException("The time of " + bodyName + " goes back from "
-                    + NUMBER.format(moments.getLast().seconds) + " s to " + NUMBER.format(time.si)
+                    + NUMBER.format(snapshots.getLast().seconds) + " s to " + NUMBER.format(time.si)
                     + " s. Does another body have the same name?");
         }
-        moments.add(new Moment(time.si, x.si, y.si));
+        snapshots.add(new Snapshot(time.si, x.si, y.si));
         colors.putIfAbsent(bodyName, COLORS[(bodies.size() - 1) % COLORS.length]);
         camera = null;
     }
@@ -159,7 +159,7 @@ public class PlanetaryAnimation {
 
     /** When the last body stops. */
     double end() {
-        return bodies.values().stream().mapToDouble(moments -> moments.getLast().seconds).max().orElse(0);
+        return bodies.values().stream().mapToDouble(snapshots -> snapshots.getLast().seconds).max().orElse(0);
     }
 
     /** Which moment of the animation to show, if it has been playing for so many nanoseconds. */
@@ -169,26 +169,26 @@ public class PlanetaryAnimation {
 
     /** Where a body is at this time, in meters. Between two points, it goes in a straight line from one to the other. */
     Point2D positionAt(String bodyName, double seconds) {
-        List<Moment> moments = bodies.get(bodyName);
-        if (seconds <= moments.getFirst().seconds) {
-            return moments.getFirst().position();
+        List<Snapshot> snapshots = bodies.get(bodyName);
+        if (seconds <= snapshots.getFirst().seconds) {
+            return snapshots.getFirst().position();
         }
-        if (seconds >= moments.getLast().seconds) {
-            return moments.getLast().position();
+        if (seconds >= snapshots.getLast().seconds) {
+            return snapshots.getLast().position();
         }
         // The body is between these two. Look in the middle, and forget the half where it is not
         int before = 0;
-        int after = moments.size() - 1;
+        int after = snapshots.size() - 1;
         while (after - before > 1) {
             int middle = (before + after) / 2;
-            if (moments.get(middle).seconds <= seconds) {
+            if (snapshots.get(middle).seconds <= seconds) {
                 before = middle;
             } else {
                 after = middle;
             }
         }
-        Moment from = moments.get(before);
-        Moment to = moments.get(after);
+        Snapshot from = snapshots.get(before);
+        Snapshot to = snapshots.get(after);
         double part = (seconds - from.seconds) / (to.seconds - from.seconds);
         return new Point2D.Double(from.x + part * (to.x - from.x), from.y + part * (to.y - from.y));
     }
@@ -384,7 +384,7 @@ public class PlanetaryAnimation {
     }
 
     /** Where a body is at one moment, in seconds and meters. */
-    private record Moment(double seconds, double x, double y) {
+    private record Snapshot(double seconds, double x, double y) {
 
         Point2D position() {
             return new Point2D.Double(x, y);
@@ -455,24 +455,24 @@ public class PlanetaryAnimation {
      */
     private class Camera {
 
-        private static final int MOMENTS = 1200;
-        private static final int SMOOTH = MOMENTS / 25;
+        private static final int SAMPLES = 1200;
+        private static final int SMOOTH = SAMPLES / 25;
 
-        private final double[] middleX = new double[MOMENTS + 1];
-        private final double[] middleY = new double[MOMENTS + 1];
-        private final double[] halfWidth = new double[MOMENTS + 1];
-        private final double[] halfHeight = new double[MOMENTS + 1];
+        private final double[] middleX = new double[SAMPLES + 1];
+        private final double[] middleY = new double[SAMPLES + 1];
+        private final double[] halfWidth = new double[SAMPLES + 1];
+        private final double[] halfHeight = new double[SAMPLES + 1];
 
         Camera() {
-            Rectangle2D[] boxes = new Rectangle2D[MOMENTS + 1];
-            for (int i = 0; i <= MOMENTS; i++) {
-                boxes[i] = following ? boxAt(end() * i / MOMENTS) : i == 0 ? boxOfEverything() : boxes[0];
+            Rectangle2D[] boxes = new Rectangle2D[SAMPLES + 1];
+            for (int i = 0; i <= SAMPLES; i++) {
+                boxes[i] = following ? boxAt(end() * i / SAMPLES) : i == 0 ? boxOfEverything() : boxes[0];
                 middleX[i] = boxes[i].getCenterX();
                 middleY[i] = boxes[i].getCenterY();
             }
             smooth(middleX);
             smooth(middleY);
-            for (int i = 0; i <= MOMENTS; i++) {
+            for (int i = 0; i <= SAMPLES; i++) {
                 halfWidth[i] = Math.max(boxes[i].getMaxX() - middleX[i], middleX[i] - boxes[i].getMinX());
                 halfHeight[i] = Math.max(boxes[i].getMaxY() - middleY[i], middleY[i] - boxes[i].getMinY());
             }
@@ -494,8 +494,8 @@ public class PlanetaryAnimation {
         private Rectangle2D boxOfEverything() {
             Rectangle2D box = null;
             for (String name : bodies.keySet()) {
-                for (Moment moment : bodies.get(name)) {
-                    box = union(box, name, moment.position());
+                for (Snapshot snapshot : bodies.get(name)) {
+                    box = union(box, name, snapshot.position());
                 }
             }
             return box;
@@ -509,8 +509,8 @@ public class PlanetaryAnimation {
 
         private static void widest(double[] values) {
             double[] old = values.clone();
-            for (int i = 0; i <= MOMENTS; i++) {
-                for (int j = Math.max(0, i - SMOOTH); j <= Math.min(MOMENTS, i + SMOOTH); j++) {
+            for (int i = 0; i <= SAMPLES; i++) {
+                for (int j = Math.max(0, i - SMOOTH); j <= Math.min(SAMPLES, i + SMOOTH); j++) {
                     values[i] = Math.max(values[i], old[j]);
                 }
             }
@@ -519,12 +519,12 @@ public class PlanetaryAnimation {
         /** Every value becomes the average of the values around it. */
         private static void smooth(double[] values) {
             double[] old = values.clone();
-            for (int i = 0; i <= MOMENTS; i++) {
+            for (int i = 0; i <= SAMPLES; i++) {
                 double sum = 0;
                 double weights = 0;
                 for (int j = -SMOOTH; j <= SMOOTH; j++) {
                     double weight = 1 + Math.cos(Math.PI * j / (SMOOTH + 1));
-                    sum += weight * old[Math.clamp(i + j, 0, MOMENTS)];
+                    sum += weight * old[Math.clamp(i + j, 0, SAMPLES)];
                     weights += weight;
                 }
                 values[i] = sum / weights;
@@ -532,8 +532,8 @@ public class PlanetaryAnimation {
         }
 
         private double at(double[] values, double seconds) {
-            double place = end() == 0 ? 0 : Math.clamp(seconds / end(), 0, 1) * MOMENTS;
-            int before = Math.min(MOMENTS - 1, (int) place);
+            double place = end() == 0 ? 0 : Math.clamp(seconds / end(), 0, 1) * SAMPLES;
+            int before = Math.min(SAMPLES - 1, (int) place);
             return values[before] + (place - before) * (values[before + 1] - values[before]);
         }
     }
