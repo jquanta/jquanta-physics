@@ -175,4 +175,4 @@ Real thunder can still rumble on, because lightning has branches and turns, and 
 
 Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).
 
-**Next:** [How old is the mummy?](../../level-2/1_how_old_is_the_mummy/how_old_is_the_mummy.md), the first exercise of level 2.
+**Next:** [Is your desk bright enough?](../10_is_your_desk_bright_enough/is_your_desk_bright_enough.md)

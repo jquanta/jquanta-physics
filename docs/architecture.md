@@ -9,7 +9,7 @@ There are three layers. A layer never uses the ones above it.
 | Layer | What it knows | Where it lives |
 |---|---|---|
 | **Programs** | The question, such as "How far does a car drive before it stops?" | `stevin.exercises` |
-| **Building blocks** | How it works: the formulas, the data, and how to draw a chart | `stevin.physics`, and `SimpleChart`, `SimpleAnimation` and `PlanetaryAnimation` in `stevin.charts` |
+| **Building blocks** | How it works: the formulas, the data, and how to draw a chart | `stevin.physics`, and `SimpleChart`, `SimpleAnimation`, `PlanetaryAnimation` and `Animation3D` in `stevin.charts` |
 | **Foundation** | What a speed is, and that a distance divided by a time is a speed | The DJUnits library |
 
 The first four exercises of level 1 don't use `stevin.physics`. That is on purpose: finding the formula is the exercise. From The impossible throw on, the exercises use the library.
@@ -79,7 +79,7 @@ Without air, the formula and the simulation must agree. `FlightTest` checks that
 ## Two modules
 
 - **`lib`** is the library. It needs nothing but DJUnits. For Maven, its name is `stevin-physics`.
-- **`exercises`** has the exercises, the examples, `SimpleChart`, `SimpleAnimation` and `PlanetaryAnimation`. It needs the library and JFreeChart.
+- **`exercises`** has the exercises, the examples, `SimpleChart`, `SimpleAnimation`, `PlanetaryAnimation` and `Animation3D`. It needs the library and JFreeChart.
 
 So you can use the formulas in your own program, without getting the charts and the exercises too. That is why these three are not in `lib`.
 

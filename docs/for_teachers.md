@@ -1,6 +1,6 @@
 # For teachers: choose a physics exercise
 
-**Twenty-six exercises in which students discover physics by programming it. This page helps you choose one, prepare it and discuss it.**
+**Twenty-seven exercises in which students discover physics by programming it. This page helps you choose one, prepare it and discuss it.**
 
 **Read first:** [For teachers](https://markhm.github.io/docs/for_teachers.html) tells you what is the same for every subject: how an exercise works, why Java checks the units, and what your school computers need.
 
@@ -30,6 +30,7 @@ The exercises go from a program that is almost finished to an empty file.
 | [7. Jump over a car](../exercises/docs/level-1/7_jump_over_a_car/jump_over_a_car.md) | Energy, escape speed | From an empty file | Volume of a ball, in step 4 | Step 3 |
 | [8. Charge a phone with lemons](../exercises/docs/level-1/8_charge_a_phone_with_lemons/charge_a_phone_with_lemons.md) | Ohm's law, circuits | A loop in a loop | Fractions | Step 3 |
 | [9. How far is the lightning?](../exercises/docs/level-1/9_how_far_is_the_lightning/how_far_is_the_lightning.md) | Speed of sound and light | Own `record`, a list | Pythagoras, in step 5 | Step 4 |
+| [10. Is your desk bright enough?](../exercises/docs/level-1/10_is_your_desk_bright_enough/is_your_desk_bright_enough.md) | Light, the inverse-square law | Own methods, `while`, a chart | Area of a ball, given in a hint | Step 4 |
 
 **Do these first:** The big drop before Basketball. It also helps to do The big drop before The impossible throw, Sink or float? before Mystery metal, and The impossible throw before Jump over a car.
 
@@ -84,6 +85,7 @@ Many answers can be checked with simple things. Comparing a program with a real 
 | The ambulance | Record something that drives past | Phone with an app that shows frequencies |
 | A balloon under the sea | Make a Cartesian diver | Plastic bottle, sachet of ketchup |
 | How far is the lightning? | Film somebody who hits a drum, from 100 meters away, and measure how late the sound is | Phone, drum, tape measure |
+| Is your desk bright enough? | Measure the light at four distances from a lamp, in a dark room | Lamp, tape measure, phone with a light sensor |
 | A finger in the dike | Look which hole has the strongest jet | Plastic bottle with holes at different heights, water |
 | Build the solar system | Be the Earth and Mars: walk around the Sun at the right speed, and point from one to the other | A large floor, chalk |
 
@@ -107,6 +109,7 @@ A program always gives an answer. These are good moments to stop and ask: *can i
 
 And these are questions on which many people guess wrong:
 
+- **Is your desk bright enough?, step 4:** a lampshade gives four times as much light on your desk. How much further away can the lamp be?
 - **The impossible throw, step 5:** does a bowling ball get less high than a basketball, if you throw it just as fast?
 - **Ice in your lemonade, extra challenge:** does water of 0 degrees cool as well as ice?
 - **Jump with a parachute, extra challenge:** must a parachute for two people be twice as wide?
