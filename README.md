@@ -191,6 +191,7 @@ After that, you use the library:
 7. [Jump over a car](./exercises/docs/level-1/7_jump_over_a_car/jump_over_a_car.md) - On which planet can you do it? About energy and gravity, with an empty file.
 8. [Charge a phone with lemons](./exercises/docs/level-1/8_charge_a_phone_with_lemons/charge_a_phone_with_lemons.md) - 5 lemons, 50, or 500? About voltage, resistance, and a loop in a loop.
 9. [How far is the lightning?](./exercises/docs/level-1/9_how_far_is_the_lightning/how_far_is_the_lightning.md) - Is the storm coming closer, and why does thunder rumble? About the speed of sound, and your own `record`.
+10. [Is your desk bright enough?](./exercises/docs/level-1/10_is_your_desk_bright_enough/is_your_desk_bright_enough.md) - Your lamp gives 800 lumen. Is that enough for your homework? About light, and why it gets dark so quickly.
 
 ### Level 2: from about 15 years old
 

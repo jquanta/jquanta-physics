@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#222" role="img" aria-label="A lamp shines on three walls. Twice as far, the light covers four times as much wall. Three times as far, nine times as much">
+<rect width="800" height="420" rx="12" fill="#232a44"/>
+<text x="400" y="42" text-anchor="middle" font-size="24" font-weight="bold" fill="#fff">Twice as far. How much darker?</text>
+<polygon points="150,235 552.1,152.9 647.9,89.1 647.9,317.1 552.1,380.9" fill="#ffd23f" opacity=".16"/>
+<g stroke="#232a44" stroke-width="2"><polygon points="552.1,152.9 647.9,89.1 647.9,317.1 552.1,380.9" fill="#8a7a3c" opacity="0.93"/><path d="M584.0 131.6L584.0 359.6"/><path d="M552.1 228.9L647.9 165.1"/><path d="M616.0 110.4L616.0 338.4"/><path d="M552.1 304.9L647.9 241.1"/></g>
+<g stroke="#232a44" stroke-width="2"><polygon points="418.1,180.3 481.9,137.7 481.9,289.7 418.1,332.3" fill="#c9a93a" opacity="0.93"/><path d="M450.0 159.0L450.0 311.0"/><path d="M418.1 256.3L481.9 213.7"/></g>
+<g stroke="#232a44" stroke-width="2"><polygon points="284.0,207.6 316.0,186.4 316.0,262.4 284.0,283.6" fill="#ffe57a" opacity="1"/></g>
+<circle cx="150" cy="235" r="52" fill="#ffd23f" opacity=".2"/><circle cx="150" cy="235" r="26" fill="#ffd23f"/><rect x="116" y="224" width="20" height="22" rx="4" fill="#9aa3b8"/>
+<text x="300" y="396" text-anchor="middle" fill="#fff" font-weight="bold">1 m</text>
+<text x="450" y="396" text-anchor="middle" fill="#fff" font-weight="bold">2 m</text>
+<text x="600" y="396" text-anchor="middle" fill="#fff" font-weight="bold">3 m</text>
+<text x="150" y="396" text-anchor="middle" fill="#fff">800 lumen</text>
+</svg>
