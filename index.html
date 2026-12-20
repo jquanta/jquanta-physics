@@ -17,66 +17,14 @@
   <meta property="og:image:alt" content="Simon Stevin’s wreath of spheres: a chain of 14 balls around a triangle">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="exercises/docs/exercise.css">
+  <link rel="stylesheet" href="https://markhm.github.io/shared/homepage.css">
+  <script src="https://markhm.github.io/shared/homepage.js" defer></script>
   <style>
-    body { max-width: 62rem; padding-top: 4rem; position: relative; }
-    .theme, .up { position: absolute; top: 1rem; font: inherit; font-size: .88rem; font-weight: 600; color: var(--accent); background: var(--box); border: 1px solid var(--line); border-radius: 8px; padding: .3rem .8rem; cursor: pointer; }
-    .theme { right: 1.25rem; }
-    .up { left: 1.25rem; text-decoration: none; }
-    .theme:hover, .up:hover { border-color: var(--accent); }
-    .theme:focus-visible, .up:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
-    .theme[hidden] { display: none; }
-    .name { position: relative; width: fit-content; }
-    .stamp { position: absolute; bottom: calc(100% - .5rem); right: -5.5rem; transform: rotate(12deg); white-space: nowrap; padding: .3rem .8rem; border: 2px solid var(--accent); border-radius: 8px; outline: 1px solid var(--accent); outline-offset: 2px; color: var(--accent); text-align: center; text-decoration: none; font-size: .68rem; line-height: 1.35; }
-    .stamp strong { display: block; font-size: .82rem; letter-spacing: .08em; text-transform: uppercase; }
-    .stamp:hover { background: var(--box); }
-    .stamp:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
-    .hero { display: grid; grid-template-columns: 1.15fr 1fr; gap: 3rem; align-items: center; min-height: 29rem; }
-    .hero > *, .two > * { min-width: 0; }
-    /* The title starts at the same height on all our sites */
-    .hero > div { align-self: start; margin-top: 6rem; }
-    @media (min-width: 62rem) { .hero { min-height: 32.1rem; } .hero > div { margin-top: 8.3rem; } }
-    .hero h1 { font-size: 3.4rem; letter-spacing: -.02em; margin-bottom: .75rem; }
-    .lead { font-size: 1.25rem; line-height: 1.45; margin: 0 0 1.5rem; }
-    .go { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center; }
-    .go .main { background: var(--accent); color: var(--bg); text-decoration: none; font-weight: 600; padding: .6rem 1.1rem; border-radius: 8px; }
-    figure { margin: 0; }
-    figure svg { display: block; width: 100%; height: auto; }
-    figcaption, .about { color: var(--soft); font-size: .88rem; line-height: 1.5; }
+    /* The colors of the picture. All other styling is shared with our other sites */
     .slope { fill: var(--code); stroke: var(--text); stroke-width: 2; stroke-linejoin: round; }
     .chain { fill: none; stroke: var(--soft); stroke-width: 2; }
     .on { fill: var(--accent); }
     .off { fill: var(--box); stroke: var(--soft); stroke-width: 2; }
-    h2 { font-size: 1.7rem; margin-top: 4.5rem; }
-    .text { max-width: 42rem; }
-    .cards { list-style: none; padding: 0; margin: 1.5rem 0 2.5rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr)); gap: 2rem 1.5rem; }
-    .cards li { margin: 0; }
-    .cards a { text-decoration: none; display: block; }
-    .cards a:hover h3 { text-decoration: underline; }
-    .cards img { width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #f4f7fb; border: 1px solid var(--line); margin: 0 0 .75rem; }
-    .cards h3 { margin: 0 0 .25rem; font-size: 1.1rem; }
-    .cards p { margin: 0 0 .25rem; line-height: 1.45; }
-    .two { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 3rem; }
-    .chart { width: 100%; margin: 1rem 0; border: 1px solid var(--line); }
-    .tabs { display: flex; gap: .25rem; margin: 1.25rem 0 1.75rem; border-bottom: 1px solid var(--line); }
-    .level { scroll-margin-top: 9rem; }
-    .tabs[hidden], .level[hidden] { display: none; }
-    .tabs button { font: inherit; font-weight: 600; color: var(--soft); background: none; border: 1px solid transparent; border-top-width: 3px; border-radius: 8px 8px 0 0; padding: .5rem 1.25rem .6rem; margin-bottom: -1px; cursor: pointer; }
-    .tabs span { font-weight: 400; font-size: .85rem; margin-left: .3rem; }
-    .tabs button:hover { color: var(--accent); }
-    .tabs button[aria-selected="true"] { color: var(--accent); background: var(--bg); border-color: var(--accent) var(--line) var(--bg); }
-    .tabs button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
-    @media (max-width: 40rem) { .tabs button { flex: 1; padding: .4rem .25rem .5rem; } .tabs span { display: block; margin: 0; } }
-    details { border: 1px solid var(--line); border-radius: 10px; padding: .9rem 1.25rem; margin-top: 1.5rem; scroll-margin-top: 1.5rem; }
-    summary { font-weight: 600; color: var(--accent); cursor: pointer; }
-    summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
-    dl { margin: 0; }
-    dt { font-weight: 600; }
-    dd { margin: 0 0 .9rem; color: var(--soft); }
-    footer { margin-top: 5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); color: var(--soft); font-size: .88rem; }
-    @media (max-width: 56rem) { .hero h1 { font-size: 2.6rem; } }
-    @media (max-width: 30rem) { .stamp { right: -1.2rem; bottom: calc(100% + .3rem); } }
-    @media (max-width: 22rem) { .hero h1 { font-size: 2.3rem; } .stamp { right: 0; bottom: calc(100% + .5rem); } }
-    @media (max-width: 48rem) { body { padding-top: 9rem; } .hero { min-height: 0; } .hero > div { margin-top: 0; } .hero, .two { grid-template-columns: 1fr; } .hero figure { max-width: 24rem; } }
   </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -453,69 +401,6 @@ System.out.println(height.format(Length.Unit.m));</code></pre>
 </main>
 <footer>Part of <a href="https://markhm.github.io/">Learn and play with science, in Java</a>, together with <a href="https://markhm.github.io/vant-hoff-chemistry/">Van ’t Hoff Chemistry</a>, <a href="https://markhm.github.io/van-leeuwenhoek-biology/">Van Leeuwenhoek Biology</a> and <a href="https://markhm.github.io/huygens-maths/">Huygens Maths</a>.<br> Made by <a href="https://github.com/markhm">Mark Hissink Muller</a> and <a href="https://claude.com/claude-code">Claude Code</a>, with <a href="https://djunits.org/manual/">DJUnits</a> by Alexander Verbraeck and colleagues, and <a href="https://www.jfree.org/jfreechart/">JFreeChart</a> by David Gilbert and contributors. <a href="docs/credits.html">Thanks and sources</a>.<br> Free to use, change and share under the <a href="https://github.com/markhm/stevin-physics/blob/master/LICENSE">BSD 3-Clause license</a>.</footer>
 <script>
-  // Shows one level at a time. Without JavaScript, all levels are simply below each other
-  const tabs = [...document.querySelectorAll('[role=tab]')];
-
-  function show(tab) {
-    for (const other of tabs) {
-      const chosen = other === tab;
-      other.setAttribute('aria-selected', chosen);
-      other.tabIndex = chosen ? 0 : -1;
-      document.getElementById(other.getAttribute('aria-controls')).hidden = !chosen;
-    }
-  }
-
-  // A link to #level-2 opens that tab
-  function showFromAddress() {
-    const tab = tabs.find(t => '#' + t.getAttribute('aria-controls') === location.hash);
-    if (tab) {
-      show(tab);
-      document.querySelector(location.hash).scrollIntoView();
-    }
-  }
-
-  tabs.forEach((tab, i) => {
-    tab.addEventListener('click', () => show(tab));
-    tab.addEventListener('keydown', event => {
-      const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
-      if (step) {
-        const next = tabs[(i + step + tabs.length) % tabs.length];
-        show(next);
-        next.focus();
-      }
-    });
-  });
-
-  document.querySelector('.tabs').hidden = false;
-  show(tabs[0]);
-  showFromAddress();
-  addEventListener('hashchange', showFromAddress);
-
-  // The button for light or dark. If you choose what your computer uses already, the page follows the computer again
-  const themeButton = document.querySelector('.theme');
-  const computerIsDark = matchMedia('(prefers-color-scheme: dark)');
-
-  function isDark() {
-    const chosen = document.documentElement.dataset.theme;
-    return chosen ? chosen === 'dark' : computerIsDark.matches;
-  }
-
-  function showThemeButton() {
-    themeButton.textContent = isDark() ? '☀ Light' : '☾ Dark';
-    themeButton.setAttribute('aria-label', 'Switch to ' + (isDark() ? 'light' : 'dark') + ' colors');
-  }
-
-  themeButton.addEventListener('click', () => {
-    const dark = !isDark();
-    const theme = dark === computerIsDark.matches ? '' : dark ? 'dark' : 'light';
-    document.documentElement.dataset.theme = theme;
-    try { localStorage.setItem('theme', theme); } catch { /* then only this page changes */ }
-    showThemeButton();
-  });
-  computerIsDark.addEventListener('change', showThemeButton);
-  themeButton.hidden = false;
-  showThemeButton();
-
   // A link to the wreath of spheres also unfolds it
   const wreath = document.getElementById('wreath');
   wreath.open = location.hash === '#wreath';
