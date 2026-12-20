@@ -22,6 +22,8 @@ public class SatellitesIn3D {
         Animation3D animation = new Animation3D("Three satellites");
         animation.addPoint("Earth", Duration.ZERO, Vector3.Col.of(0, 0, 0, Length.Unit.km));
         animation.setRadius("Earth", SolarSystem.EARTH.radius());
+        animation.setMap("Earth", Animation3D.earthMap());
+        animation.setDayLength("Earth", new Duration(1, Duration.Unit.day));
 
         addSatellite(animation, "Above the equator", kilometers(9000), degrees(0));
         addSatellite(animation, "Tilted", kilometers(10_000), degrees(52));

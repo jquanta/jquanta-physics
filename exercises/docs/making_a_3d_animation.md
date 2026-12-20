@@ -62,6 +62,11 @@ Do you want to try it right away? Run [`SatellitesIn3D`](https://github.com/mark
 | See only the last part of the way | `setTail(new Duration(90, Duration.Unit.min))` |
 | Let it take longer | `setPlayingTime(new Duration(1, Duration.Unit.min))` |
 | Draw a line that stands still | `addLine(points)`, with a list of vectors |
+| Give that line its own color | `addLine(points, Color.ORANGE)` |
+| Put the map of the Earth on a body | `setMap("Earth", Animation3D.earthMap())` |
+| Let a body turn around, once a day | `setDayLength("Earth", new Duration(1, Duration.Unit.day))` |
+
+The map of the Earth is made from photos by satellites: the Blue Marble of NASA. The North Pole is on the z-axis, and the x-axis goes through Greenwich, at 0 degrees. Without `setDayLength`, the Earth stands still.
 
 ## Counting with vectors
 

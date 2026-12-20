@@ -42,6 +42,8 @@ None of this software is copied into our code, and each project keeps its own li
 ## Where our numbers come from
 
 - **The Sun, the planets and the Moon:** the [planetary fact sheets](https://nssdc.gsfc.nasa.gov/planetary/factsheet/) of NASA.
+- **The map of the Earth:** the [Blue Marble](https://commons.wikimedia.org/wiki/File:Whole_world_-_land_and_oceans.jpg) of NASA Earth Observatory, made smaller. It is in the public domain.
+- **The magnetic field of the Earth:** 31.2 microtesla at the equator, from the [dipole model](https://en.wikipedia.org/wiki/Dipole_model_of_Earth%27s_magnetic_field) on Wikipedia.
 - **The materials:** values from the tables in [University Physics](https://openstax.org/details/books/university-physics-volume-1) by William Moebs, Samuel J. Ling and Jeff Sanny, published by OpenStax (CC BY-NC-SA 4.0). We also test some of our formulas with the answers from this book. You can read it for free.
 - **The density of air:** the International Standard Atmosphere, at sea level and 15 degrees Celsius.
 - **The constants of Stefan-Boltzmann and Wien:** [NIST](https://physics.nist.gov/cuu/Constants/), CODATA 2022. The other fundamental constants come from DJUnits.

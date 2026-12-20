@@ -238,8 +238,24 @@ three satellites, each with another tilt.</p>
 <td>Draw a line that stands still</td>
 <td><code>addLine(points)</code>, with a list of vectors</td>
 </tr>
+<tr>
+<td>Give that line its own color</td>
+<td><code>addLine(points, Color.ORANGE)</code></td>
+</tr>
+<tr>
+<td>Put the map of the Earth on a body</td>
+<td><code>setMap(&quot;Earth&quot;, Animation3D.earthMap())</code></td>
+</tr>
+<tr>
+<td>Let a body turn around, once a day</td>
+<td><code>setDayLength(&quot;Earth&quot;, new Duration(1, Duration.Unit.day))</code></td>
+</tr>
 </tbody>
 </table>
+<p>The map of the Earth is made from photos by satellites: the Blue
+Marble of NASA. The North Pole is on the z-axis, and the x-axis goes
+through Greenwich, at 0 degrees. Without <code>setDayLength</code>, the
+Earth stands still.</p>
 <h2 id="counting-with-vectors">Counting with vectors</h2>
 <p>DJUnits knows how to count with vectors, and it still checks your
 units. If you multiply every part of a speed by a time, you get a

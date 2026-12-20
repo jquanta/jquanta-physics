@@ -12,12 +12,17 @@ import java.awt.event.WindowAdapter;
 import java.awt.event.WindowEvent;
 import java.awt.geom.Path2D;
 import java.awt.geom.Point2D;
+import java.awt.image.BufferedImage;
+import java.io.IOException;
+import java.io.InputStream;
+import java.io.UncheckedIOException;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import javax.imageio.ImageIO;
 import javax.swing.*;
 
 /**
@@ -31,6 +36,8 @@ import javax.swing.*;
  *
  * The z-axis points up. What is far away is smaller, and things can hide behind each other. The camera slowly goes around, because
  * that's how you see what is in front. You can also drag the picture with your mouse.
+ *
+ * <p>The map of the Earth is a smaller version of the Blue Marble of NASA Earth Observatory. It is in the public domain.
  */
 public class Animation3D {
 
@@ -40,12 +47,19 @@ public class Animation3D {
     /** How far away the camera is. 1 is the edge of everything that you can see. */
     private static final double CAMERA_DISTANCE = 4;
     private static final double DEGREES_PER_PIXEL = 0.4;
+    /**
+     * A map on a ball is drawn at most this many pixels wide, and made larger if the ball is larger. That keeps it fast, and the
+     * map of the Earth has no more detail anyway.
+     */
+    private static final int MOST_MAP_PIXELS = 512;
 
     private final String title;
     private final Map<String, List<Snapshot>> bodies = new LinkedHashMap<>();
     private final Map<String, Double> radii = new HashMap<>();
     private final Map<String, Color> colors = new HashMap<>();
-    private final List<List<Place>> lines = new ArrayList<>();
+    private final List<Line> lines = new ArrayList<>();
+    private final Map<String, BufferedImage> maps = new HashMap<>();
+    private final Map<String, Double> dayLengths = new HashMap<>();
     private double playingSeconds = 20;
     private double tailSeconds = Double.POSITIVE_INFINITY;
     private double around = Math.toRadians(-60);
@@ -75,11 +89,46 @@ public class Animation3D {
 
     /** Draws a thin line that stands still, from point to point. */
     public void addLine(List<Vector3.Col<Length>> points) {
+        addLine(points, LINE);
+    }
+
+    /** Draws a thin line in this color, from point to point. */
+    public void addLine(List<Vector3.Col<Length>> points, Color color) {
         if (points.size() < 2) {
             throw new IllegalArgumentException("A line needs at least 2 points, and not " + points.size() + ".");
         }
-        lines.add(points.stream().map(Place::of).toList());
+        lines.add(new Line(points.stream().map(Place::of).toList(), color));
         scene = null;
+    }
+
+    /**
+     * Draws a map on a body, for example {@link #earthMap()}. The map shows the whole world, from 180 degrees west on the left to
+     * 180 degrees east on the right, and from the North Pole at the top to the South Pole at the bottom. The North Pole is on the
+     * z-axis, and the x-axis goes through 0 degrees.
+     */
+    public void setMap(String bodyName, BufferedImage map) {
+        if (map.getWidth() != 2 * map.getHeight()) {
+            throw new IllegalArgumentException("A map of the whole world is twice as wide as it is high, and not "
+                    + map.getWidth() + " by " + map.getHeight() + " pixels.");
+        }
+        maps.put(bodyName, map);
+    }
+
+    /** Lets a body turn around its z-axis, once in this time. For the Earth, that is one day. Without this, it stands still. */
+    public void setDayLength(String bodyName, Duration oneTurn) {
+        if (!oneTurn.gt0()) {
+            throw new IllegalArgumentException("A day must be longer than 0, and not " + oneTurn + ".");
+        }
+        dayLengths.put(bodyName, oneTurn.si);
+    }
+
+    /** A map of the Earth, made from photos by satellites: the Blue Marble of NASA. */
+    public static BufferedImage earthMap() {
+        try (InputStream file = Animation3D.class.getResourceAsStream("earth.jpg")) {
+            return ImageIO.read(file);
+        } catch (IOException e) {
+            throw new UncheckedIOException("The map of the Earth is missing", e);
+        }
     }
 
     /** Draws a body in this color. Without this, it gets one that the others don't have yet. */
@@ -212,16 +261,21 @@ public class Animation3D {
 
         View view = new View(width, height, seconds);
         List<Piece> pieces = new ArrayList<>();
-        for (List<Place> line : lines) {
-            for (int i = 1; i < line.size(); i++) {
-                pieces.add(stroke(view, List.of(line.get(i - 1), line.get(i)), LINE, 0.6, 1));
+        for (Line line : lines) {
+            for (int i = 1; i < line.places.size(); i++) {
+                pieces.add(stroke(view, List.of(line.places.get(i - 1), line.places.get(i)), line.color, 0.6, 1));
             }
         }
         for (String name : bodies.keySet()) {
             addTail(pieces, view, name, seconds);
             Dot dot = view.dot(positionAt(name, seconds));
             double radius = view.radius(name, dot);
-            pieces.add(new Piece(dot.near, () -> PlanetaryAnimation.drawBody(g, dot.pixel, radius, colors.get(name))));
+            pieces.add(new Piece(dot.near, () -> {
+                PlanetaryAnimation.drawBody(g, dot.pixel, radius, colors.get(name));
+                if (maps.containsKey(name) && radius > PlanetaryAnimation.DOT_RADIUS) {
+                    drawMap(g, view, name, dot.pixel, radius, seconds);
+                }
+            }));
         }
         pieces.sort(Comparator.comparingDouble(Piece::near));
         for (Piece piece : pieces) {
@@ -234,13 +288,67 @@ public class Animation3D {
             }
         }
 
-        PlanetaryAnimation.drawNames(g, width, bodies.keySet().stream().filter(name -> !view.isHidden(name, seconds))
+        // A body with a map needs no name: you see what it is
+        PlanetaryAnimation.drawNames(g, width, bodies.keySet().stream()
+                .filter(name -> !maps.containsKey(name) && !view.isHidden(name, seconds))
                 .map(name -> {
                     Dot dot = view.dot(positionAt(name, seconds));
                     return new PlanetaryAnimation.Spot(name, colors.get(name), dot.pixel, view.radius(name, dot));
                 }).toList());
         PlanetaryAnimation.drawClock(g, PlanetaryAnimation.Clock.bestFor(end()).text(seconds), end() / playingSeconds);
         PlanetaryAnimation.drawScale(g, width, height, view.pixelsPerMeter);
+    }
+
+    /**
+     * Draws the map on the ball, with light from the top left, like {@link PlanetaryAnimation#drawBody}. For every pixel, it
+     * looks up where on the ball it is, and which place on the map that is.
+     */
+    private void drawMap(Graphics2D g, View view, String name, Point2D middle, double radius, double seconds) {
+        BufferedImage map = maps.get(name);
+        int size = (int) Math.min(Math.ceil(2 * radius), MOST_MAP_PIXELS);
+        BufferedImage picture = new BufferedImage(size, size, BufferedImage.TYPE_INT_ARGB);
+        double turned = dayLengths.containsKey(name) ? 2 * Math.PI * seconds / dayLengths.get(name) : 0;
+        double[] right = view.right();
+        double[] up = view.up();
+        double[] toCamera = view.toCamera();
+        for (int row = 0; row < size; row++) {
+            double v = 1 - 2 * (row + 0.5) / size;
+            for (int column = 0; column < size; column++) {
+                double u = 2 * (column + 0.5) / size - 1;
+                double w2 = 1 - u * u - v * v;
+                if (w2 <= 0) {
+                    continue;
+                }
+                double w = Math.sqrt(w2);
+                // The same place, in the directions of x, y and z
+                double x = u * right[0] + v * up[0] + w * toCamera[0];
+                double y = u * right[1] + v * up[1] + w * toCamera[1];
+                double z = u * right[2] + v * up[2] + w * toCamera[2];
+                double longitude = Math.atan2(y, x) - turned;
+                double latitude = Math.asin(Math.clamp(z, -1, 1));
+                int color = mapColor(map, latitude, longitude);
+                // Light from the top left, and the edge fades into the glow
+                double light = Math.clamp(0.25 + 0.95 * (-0.45 * u + 0.45 * v + 0.77 * w), 0.12, 1.1);
+                int alpha = (int) Math.clamp(255 * (1 - Math.sqrt(u * u + v * v)) * 12, 0, 255);
+                picture.setRGB(column, row, alpha << 24 | shade(color >> 16, light) << 16 | shade(color >> 8, light) << 8
+                        | shade(color, light));
+            }
+        }
+        g.setRenderingHint(RenderingHints.KEY_INTERPOLATION, RenderingHints.VALUE_INTERPOLATION_BILINEAR);
+        g.drawImage(picture, (int) Math.round(middle.getX() - radius), (int) Math.round(middle.getY() - radius),
+                (int) Math.round(2 * radius), (int) Math.round(2 * radius), null);
+    }
+
+    /** The color of the map at this latitude and longitude, in radians. */
+    static int mapColor(BufferedImage map, double latitude, double longitude) {
+        double east = (longitude / (2 * Math.PI) + 0.5) % 1;
+        int column = (int) ((east < 0 ? east + 1 : east) * map.getWidth()) % map.getWidth();
+        int row = (int) Math.clamp((0.5 - latitude / Math.PI) * map.getHeight(), 0, map.getHeight() - 1);
+        return map.getRGB(column, row);
+    }
+
+    private static int shade(int color, double light) {
+        return (int) Math.clamp((color & 0xFF) * light, 0, 255);
     }
 
     /** In pieces, from old to new. An old piece is thinner, and you can almost look through it. */
@@ -303,6 +411,9 @@ public class Animation3D {
     private record Snapshot(double seconds, Place place) {
     }
 
+    private record Line(List<Place> places, Color color) {
+    }
+
     /** Where you see a place on the screen, how many meters it is closer than the middle, and how much larger that makes it. */
     record Dot(Point2D pixel, double near, double zoom) {
     }
@@ -321,7 +432,7 @@ public class Animation3D {
 
     private Scene scene() {
         List<Place> all = new ArrayList<>();
-        lines.forEach(all::addAll);
+        lines.forEach(line -> all.addAll(line.places));
         bodies.values().forEach(snapshots -> snapshots.forEach(snapshot -> all.add(snapshot.place)));
         double[] x = all.stream().mapToDouble(Place::x).toArray();
         double[] y = all.stream().mapToDouble(Place::y).toArray();
@@ -381,6 +492,21 @@ public class Animation3D {
             double zoom = CAMERA_DISTANCE / (CAMERA_DISTANCE - near / scene.radius);
             return new Dot(new Point2D.Double(width / 2.0 + right * pixelsPerMeter * zoom,
                     height / 2.0 - up * pixelsPerMeter * zoom), near, zoom);
+        }
+
+        /** The direction to the right on the screen, as x, y and z. */
+        double[] right() {
+            return new double[] {-Math.sin(around), Math.cos(around), 0};
+        }
+
+        /** The direction up on the screen. */
+        double[] up() {
+            return new double[] {-Math.cos(around) * Math.sin(above), -Math.sin(around) * Math.sin(above), Math.cos(above)};
+        }
+
+        /** The direction to the camera. */
+        double[] toCamera() {
+            return new double[] {Math.cos(around) * Math.cos(above), Math.sin(around) * Math.cos(above), Math.sin(above)};
         }
 
         /** How large a body is on the screen. */
