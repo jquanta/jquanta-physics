@@ -1,6 +1,6 @@
 # For teachers: choose a physics exercise
 
-**Twenty-four exercises in which students discover physics by programming it. This page helps you choose one, prepare it and discuss it.**
+**Twenty-six exercises in which students discover physics by programming it. This page helps you choose one, prepare it and discuss it.**
 
 **Read first:** [For teachers](https://markhm.github.io/docs/for_teachers.html) tells you what is the same for every subject: how an exercise works, why Java checks the units, and what your school computers need.
 
@@ -49,6 +49,7 @@ Students combine several formulas, write their own tests, and get fewer hints.
 | [8. A balloon under the sea](../exercises/docs/level-2/8_a_balloon_under_the_sea/a_balloon_under_the_sea.md) | Pressure, Boyle's law | Binary search | | Step 4 |
 | [9. Dry a lake with windmills](../exercises/docs/level-2/9_dry_a_lake_with_windmills/dry_a_lake_with_windmills.md) | Energy, power, wind | A simulation day by day, searching | Area of a circle, third powers | Step 4 |
 | [10. A finger in the dike](../exercises/docs/level-2/10_a_finger_in_the_dike/a_finger_in_the_dike.md) | Pressure, force | Adding up thin layers | Area of a circle | Step 3 |
+| [11. Build the solar system](../exercises/docs/level-2/11_build_the_solar_system/build_the_solar_system.md) | Orbits, what a model leaves out | Dates, `enum`, vectors | Angles. Sine and cosine are given | Step 3 |
 
 **Do these first:** it helps to do The big drop before the parachute and the airbag.
 
@@ -84,6 +85,7 @@ Many answers can be checked with simple things. Comparing a program with a real 
 | A balloon under the sea | Make a Cartesian diver | Plastic bottle, sachet of ketchup |
 | How far is the lightning? | Film somebody who hits a drum, from 100 meters away, and measure how late the sound is | Phone, drum, tape measure |
 | A finger in the dike | Look which hole has the strongest jet | Plastic bottle with holes at different heights, water |
+| Build the solar system | Be the Earth and Mars: walk around the Sun at the right speed, and point from one to the other | A large floor, chalk |
 
 **Take care:** nobody eats the lemon afterwards, or connects it to a phone. Nobody tries the lever with a real car. For the ambulance, stay on the pavement or behind the fence. And nobody goes outside to measure real lightning: that is done from behind a window.
 
@@ -98,6 +100,7 @@ A program always gives an answer. These are good moments to stop and ask: *can i
 - **How old is the mummy?, step 5:** the formula is right, and still more than 400 years off. How is that possible?
 - **A balloon under the sea, the deepest place:** at 11 kilometers, the air would be heavier than water. Where does Boyle's law stop working?
 - **A finger in the dike, step 5:** the dike is 20 times as heavy as the push of the sea, and it still breaks. Which question should you have asked?
+- **Build the solar system, step 4:** Mercury is 23 degrees off, and there is no bug. When is a model good enough?
 - **An Earth without air, step 4:** we chose the number 0.78 because it gives the right answer. What does the program prove then?
 - **Journey to a star, Andromeda:** smaller steps make the answer worse. Why?
 - **Throw a ball around the Earth, step 4:** the code looks right, and the ball still climbs 96 kilometers by itself. How could you have found out?

@@ -7,6 +7,7 @@ import org.junit.jupiter.api.Test;
 import java.awt.*;
 import java.awt.geom.Point2D;
 import java.awt.image.BufferedImage;
+import java.time.LocalDate;
 import java.util.Arrays;
 
 import static org.junit.jupiter.api.Assertions.*;
@@ -137,6 +138,94 @@ public class PlanetaryAnimationTest {
     }
 
     @Test
+    public void testSqueezedDistances() {
+        animation.squeezeDistances();
+        animation.addPoint("Sun", hours(0), km(0), km(0));
+        animation.addPoint("near", hours(0), km(100), km(0));
+        animation.addPoint("far", hours(0), km(0), km(-400));
+
+        Point2D sun = animation.placeAt("Sun", 0);
+        Point2D near = animation.placeAt("near", 0);
+        Point2D far = animation.placeAt("far", 0);
+        assertEquals(2, far.distance(sun) / near.distance(sun), 1e-9, "4 times as far looks 2 times as far");
+        assertEquals(0, near.getY(), 1e-9, "the direction stays the same");
+        assertEquals(0, far.getX(), 1e-9);
+    }
+
+    @Test
+    public void testSqueezedDistancesHaveNoRealSizes() {
+        animation.addPoint("a", hours(0), km(0), km(0));
+        animation.addPoint("b", hours(0), km(1000), km(0));
+        animation.setRadius("a", km(500));
+        double real = animation.new View(WIDTH, HEIGHT, 0).radius("a");
+        animation.squeezeDistances();
+
+        assertTrue(animation.new View(WIDTH, HEIGHT, 0).radius("a") < real / 5);
+    }
+
+    @Test
+    public void testAxesNeedRealDistances() {
+        animation.squeezeDistances();
+        assertThrows(IllegalStateException.class, () -> animation.showAxes());
+
+        PlanetaryAnimation other = new PlanetaryAnimation("test");
+        other.showAxes();
+        assertThrows(IllegalStateException.class, () -> other.squeezeDistances());
+    }
+
+    @Test
+    public void testRepeat() {
+        animation.addPoint("a", hours(0), km(0), km(0));
+        animation.addPoint("a", hours(40), km(1), km(0));
+        animation.repeat();
+
+        assertEquals(20 * 3600, animation.secondsAfter(10_000_000_000L), 1e-6);
+        assertEquals(10 * 3600, animation.secondsAfter(45_000_000_000L), 1e-6, "in the third time");
+    }
+
+    @Test
+    public void testDate() {
+        animation.setStartDate(LocalDate.of(2027, 12, 31));
+        double day = 24 * 3600;
+
+        assertEquals("31 December 2027", animation.dateText(0.9 * day, day));
+        assertEquals("1 January 2028", animation.dateText(day, day));
+        assertEquals("30 December 2027", animation.dateText(-0.1 * day, day));
+        assertEquals("January 2028", animation.dateText(day, 40 * day), "too quick to read the day");
+        assertEquals("2028", animation.dateText(day, 400 * day));
+    }
+
+    @Test
+    public void testTailBeforeTheStart() {
+        animation.addPoint("a", hours(-5), km(-5), km(3));
+        animation.addPoint("a", hours(0), km(0), km(0));
+        animation.addPoint("a", hours(5), km(5), km(3));
+
+        assertPosition(0, 0, 0);
+        assertEquals(0, animation.secondsAfter(0), 1e-9, "it starts at time 0");
+        int[] wholeWay = pixelsAt(0);
+        animation.setTail("a", hours(1));
+        assertFalse(Arrays.equals(wholeWay, pixelsAt(0)), "the part before the start is visible");
+    }
+
+    @Test
+    public void testOwnTail() {
+        throwAway();
+        double late = 0.9 * animation.end();
+        int[] wholeWay = pixelsAt(late);
+        animation.setTail("moon", hours(10));
+        int[] shortMoon = pixelsAt(late);
+        assertFalse(Arrays.equals(wholeWay, shortMoon));
+
+        animation.setTail("fast", hours(10));
+        int[] bothShort = pixelsAt(late);
+        assertFalse(Arrays.equals(shortMoon, bothShort), "the other one still had its whole way");
+
+        animation.setTail(hours(100));
+        assertArrayEquals(bothShort, pixelsAt(late), "the own tail is more important");
+    }
+
+    @Test
     public void testColor() {
         for (boolean before : new boolean[] {true, false}) {
             PlanetaryAnimation sun = new PlanetaryAnimation("test");
@@ -199,6 +288,7 @@ public class PlanetaryAnimationTest {
         for (double wrong : new double[] {0, -1, Double.NaN}) {
             assertThrows(IllegalArgumentException.class, () -> animation.setPlayingTime(hours(wrong)));
             assertThrows(IllegalArgumentException.class, () -> animation.setTail(hours(wrong)));
+            assertThrows(IllegalArgumentException.class, () -> animation.setTail("a", hours(wrong)));
             assertThrows(IllegalArgumentException.class, () -> animation.setRadius("a", km(wrong)));
         }
         assertThrows(IllegalStateException.class, animation::show);
@@ -222,8 +312,12 @@ public class PlanetaryAnimationTest {
 
     /** The picture halfway. */
     private int[] pixels() {
+        return pixelsAt(animation.end() / 2);
+    }
+
+    private int[] pixelsAt(double seconds) {
         BufferedImage image = new BufferedImage(WIDTH, HEIGHT, BufferedImage.TYPE_INT_RGB);
-        animation.draw(image.createGraphics(), WIDTH, HEIGHT, animation.end() / 2);
+        animation.draw(image.createGraphics(), WIDTH, HEIGHT, seconds);
         return image.getRGB(0, 0, WIDTH, HEIGHT, null, 0, WIDTH);
     }
 

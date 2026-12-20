@@ -13,6 +13,8 @@ import java.awt.geom.Point2D;
 import java.awt.geom.Rectangle2D;
 import java.text.DecimalFormat;
 import java.text.DecimalFormatSymbols;
+import java.time.LocalDate;
+import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.LinkedHashMap;
@@ -58,10 +60,14 @@ public class PlanetaryAnimation {
     private final Map<String, List<Snapshot>> bodies = new LinkedHashMap<>();
     private final Map<String, Double> radii = new HashMap<>();
     private final Map<String, Color> colors = new HashMap<>();
+    private final Map<String, Double> tails = new HashMap<>();
     private double playingSeconds = 20;
     private double tailSeconds = Double.POSITIVE_INFINITY;
     private boolean axes;
     private boolean following;
+    private boolean squeezed;
+    private boolean repeating;
+    private LocalDate startDate;
     private Camera camera;
 
     public PlanetaryAnimation(String title) {
@@ -70,7 +76,7 @@ public class PlanetaryAnimation {
 
     /**
      * Adds a moment to the body with this name. The first time you use a name, a new body is created. A body with only one point
-     * stands still.
+     * stands still. The animation starts at time 0. Points before that only give the body a tail at the start.
      */
     public void addPoint(String bodyName, Duration time, Length x, Length y) {
         List<Snapshot> snapshots = bodies.computeIfAbsent(bodyName, name -> new ArrayList<>());
@@ -114,9 +120,44 @@ public class PlanetaryAnimation {
         tailSeconds = tail.si;
     }
 
+    /** Does the same for one body. With the time of one round, you see the whole orbit of a planet. */
+    public void setTail(String bodyName, Duration tail) {
+        if (!tail.gt0()) {
+            throw new IllegalArgumentException("The tail of " + bodyName + " must be more than 0, and not " + tail + ".");
+        }
+        tails.put(bodyName, tail.si);
+    }
+
     /** Shows lines with the distance to the middle. Normally, there is only a small scale in the corner. */
     public void showAxes() {
         axes = true;
+        checkDistances();
+    }
+
+    /**
+     * Draws everything closer to the point (0, 0), and what is far away the most. Something that is 4 times as far, looks only 2
+     * times as far. So you can see all planets at once, but the distances and the sizes are not real anymore.
+     */
+    public void squeezeDistances() {
+        squeezed = true;
+        camera = null;
+        checkDistances();
+    }
+
+    private void checkDistances() {
+        if (axes && squeezed) {
+            throw new IllegalStateException("The axes show real distances, so you can't squeeze the distances as well.");
+        }
+    }
+
+    /** Shows a date instead of a clock. The animation starts at the beginning of this day. */
+    public void setStartDate(LocalDate date) {
+        startDate = date;
+    }
+
+    /** Starts again at the end, until you close the window. */
+    public void repeat() {
+        repeating = true;
     }
 
     /** Zooms in and out, so you see where the bodies are now. Normally, you see everywhere that they will go. */
@@ -164,7 +205,8 @@ public class PlanetaryAnimation {
 
     /** Which moment of the animation to show, if it has been playing for so many nanoseconds. */
     double secondsAfter(long nanoseconds) {
-        return Math.min(1, nanoseconds / 1e9 / playingSeconds) * end();
+        double part = nanoseconds / 1e9 / playingSeconds;
+        return (repeating ? part % 1 : Math.min(1, part)) * end();
     }
 
     /** Where a body is at this time, in meters. Between two points, it goes in a straight line from one to the other. */
@@ -193,6 +235,25 @@ public class PlanetaryAnimation {
         return new Point2D.Double(from.x + part * (to.x - from.x), from.y + part * (to.y - from.y));
     }
 
+    /** Where to draw a body: in its real place, or closer to the middle. */
+    Point2D placeAt(String bodyName, double seconds) {
+        return place(positionAt(bodyName, seconds));
+    }
+
+    /** In meters. If the distances are not real, the size isn't either, and then everything is a dot. */
+    private double realRadius(String bodyName) {
+        return squeezed ? 0 : radii.getOrDefault(bodyName, 0.0);
+    }
+
+    private Point2D place(Point2D position) {
+        double distance = Math.hypot(position.getX(), position.getY());
+        if (!squeezed || distance == 0) {
+            return position;
+        }
+        double part = 1 / Math.sqrt(distance);
+        return new Point2D.Double(position.getX() * part, position.getY() * part);
+    }
+
     /** Draws one moment of the animation. */
     void draw(Graphics2D g, int width, int height, double seconds) {
         g.setRenderingHint(RenderingHints.KEY_ANTIALIASING, RenderingHints.VALUE_ANTIALIAS_ON);
@@ -208,7 +269,7 @@ public class PlanetaryAnimation {
             drawTail(g, view, name, colors.get(name), seconds);
         }
         for (String name : bodies.keySet()) {
-            drawBody(g, view.pixel(positionAt(name, seconds)), view.radius(name), colors.get(name));
+            drawBody(g, view.pixel(placeAt(name, seconds)), view.radius(name), colors.get(name));
         }
         drawNames(g, view, seconds);
         drawClock(g, seconds);
@@ -254,9 +315,11 @@ public class PlanetaryAnimation {
 
     /** In pieces, from old to new. An old piece is thinner, and almost as dark as space. */
     private void drawTail(Graphics2D g, View view, String name, Color color, double seconds) {
-        double start = Math.max(bodies.get(name).getFirst().seconds, seconds - tailSeconds);
+        double tail = tails.getOrDefault(name, tailSeconds);
+        double first = bodies.get(name).getFirst().seconds;
+        double start = Math.max(first, seconds - tail);
         double stop = Math.min(bodies.get(name).getLast().seconds, seconds);
-        double length = Math.min(tailSeconds, end());
+        double length = Math.min(tail, end() - first);
         for (int piece = 0; piece < TAIL_PIECES; piece++) {
             double from = Math.max(start, seconds - length * (TAIL_PIECES - piece) / TAIL_PIECES);
             double to = Math.min(stop, seconds - length * (TAIL_PIECES - piece - 1) / TAIL_PIECES);
@@ -265,7 +328,7 @@ public class PlanetaryAnimation {
             }
             Path2D path = new Path2D.Double();
             for (int i = 0; i <= STEPS_PER_PIECE; i++) {
-                Point2D place = view.pixel(positionAt(name, from + (to - from) * i / STEPS_PER_PIECE));
+                Point2D place = view.pixel(placeAt(name, from + (to - from) * i / STEPS_PER_PIECE));
                 if (i == 0) {
                     path.moveTo(place.getX(), place.getY());
                 } else {
@@ -274,7 +337,7 @@ public class PlanetaryAnimation {
             }
             double young = (piece + 1.0) / TAIL_PIECES;
             // If you want to see the whole way, the oldest part stays visible
-            double oldest = Double.isInfinite(tailSeconds) ? 0.3 : 0;
+            double oldest = Double.isInfinite(tail) ? 0.3 : 0;
             g.setColor(mix(color, SPACE, 0.9 * (oldest + (1 - oldest) * Math.pow(young, 1.4))));
             g.setStroke(new BasicStroke((float) (0.8 + 2.2 * young), BasicStroke.CAP_ROUND, BasicStroke.JOIN_ROUND));
             g.draw(path);
@@ -303,12 +366,12 @@ public class PlanetaryAnimation {
         List<Rectangle2D> taken = new ArrayList<>();
         for (String name : bodies.keySet()) {
             if (view.radius(name) == DOT_RADIUS) {
-                taken.add(circle(view.pixel(positionAt(name, seconds)), DOT_RADIUS).getBounds2D());
+                taken.add(circle(view.pixel(placeAt(name, seconds)), DOT_RADIUS).getBounds2D());
             }
         }
         for (String name : bodies.keySet()) {
             Color color = colors.get(name);
-            Point2D place = view.pixel(positionAt(name, seconds));
+            Point2D place = view.pixel(placeAt(name, seconds));
             double radius = view.radius(name);
             int textWidth = metrics.stringWidth(name);
             int lineHeight = metrics.getHeight();
@@ -334,12 +397,11 @@ public class PlanetaryAnimation {
     }
 
     private void drawClock(Graphics2D g, double seconds) {
-        Clock unit = Clock.bestFor(end());
+        double perSecond = end() / playingSeconds;
         g.setColor(TEXT);
         g.setFont(font(Font.PLAIN, 26));
-        g.drawString(unit.text(seconds), MARGIN, MARGIN + 16);
+        g.drawString(startDate == null ? Clock.bestFor(end()).text(seconds) : dateText(seconds, perSecond), MARGIN, MARGIN + 16);
 
-        double perSecond = end() / playingSeconds;
         if (perSecond > 0) {
             g.setColor(SOFT_TEXT);
             g.setFont(font(Font.PLAIN, 14));
@@ -347,8 +409,21 @@ public class PlanetaryAnimation {
         }
     }
 
+    /** If the days go by too quickly to read, you only see the month, or even only the year. */
+    String dateText(double seconds, double perSecond) {
+        String pattern = perSecond > Clock.YEARS.seconds ? "yyyy" : perSecond > 30 * Clock.DAYS.seconds ? "MMMM yyyy" : "d MMMM yyyy";
+        return startDate.plusDays((long) Math.floor(seconds / Clock.DAYS.seconds))
+                .format(DateTimeFormatter.ofPattern(pattern, Locale.ENGLISH));
+    }
+
     /** A short line in the corner, with its length in reality. */
-    private static void drawScale(Graphics2D g, View view) {
+    private void drawScale(Graphics2D g, View view) {
+        if (squeezed) {
+            g.setColor(SOFT_TEXT);
+            g.setFont(font(Font.PLAIN, 14));
+            g.drawString("The distances are not real", MARGIN, view.height - MARGIN);
+            return;
+        }
         double widest = view.width / view.pixelsPerMeter / 4;
         Distance unit = Distance.bestFor(widest);
         double length = SimpleAnimation.niceStep(widest / unit.meters, 2) * unit.meters;
@@ -486,7 +561,7 @@ public class PlanetaryAnimation {
         private Rectangle2D boxAt(double seconds) {
             Rectangle2D box = null;
             for (String name : bodies.keySet()) {
-                box = union(box, name, positionAt(name, seconds));
+                box = union(box, name, placeAt(name, seconds));
             }
             return box;
         }
@@ -495,14 +570,14 @@ public class PlanetaryAnimation {
             Rectangle2D box = null;
             for (String name : bodies.keySet()) {
                 for (Snapshot snapshot : bodies.get(name)) {
-                    box = union(box, name, snapshot.position());
+                    box = union(box, name, place(snapshot.position()));
                 }
             }
             return box;
         }
 
         private Rectangle2D union(Rectangle2D box, String name, Point2D place) {
-            double radius = radii.getOrDefault(name, 0.0);
+            double radius = realRadius(name);
             Rectangle2D body = new Rectangle2D.Double(place.getX() - radius, place.getY() - radius, 2 * radius, 2 * radius);
             return box == null ? body : box.createUnion(body);
         }
@@ -576,7 +651,7 @@ public class PlanetaryAnimation {
 
         /** How large a body is on the screen. */
         double radius(String name) {
-            return Math.max(DOT_RADIUS, radii.getOrDefault(name, 0.0) * pixelsPerMeter);
+            return Math.max(DOT_RADIUS, realRadius(name) * pixelsPerMeter);
         }
 
         private double left() {
@@ -610,7 +685,7 @@ public class PlanetaryAnimation {
 
         private void next() {
             seconds = secondsAfter(System.nanoTime() - start);
-            if (seconds == end()) {
+            if (seconds == end() && !repeating) {
                 timer.stop();
             }
             repaint();

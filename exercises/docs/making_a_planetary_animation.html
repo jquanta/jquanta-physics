@@ -223,6 +223,8 @@ use a name, a new body appears.</p>
 good place.</li>
 <li>A name with <strong>only one point</strong> stands still, like the
 Sun above.</li>
+<li>The animation starts at <strong>time 0</strong>. Points with a
+negative time only give a body a tail from the start.</li>
 <li>Between two points, a body goes <strong>in a straight line</strong>.
 So add enough points, or your circle gets corners.</li>
 </ul>
@@ -252,6 +254,26 @@ seconds</td>
 <td><code>setTail(new Duration(100, Duration.Unit.day))</code></td>
 <td>You only see where it was in the last 100 days. Normally, you see
 the whole way</td>
+</tr>
+<tr>
+<td><code>setTail(&quot;Mars&quot;, SolarSystem.MARS.orbitalPeriod())</code></td>
+<td>The same for only one body. This is exactly one round, so you see
+its orbit</td>
+</tr>
+<tr>
+<td><code>setStartDate(LocalDate.now())</code></td>
+<td>You see a date instead of a clock. The animation starts on this
+day</td>
+</tr>
+<tr>
+<td><code>squeezeDistances()</code></td>
+<td>What is far away, comes closer to (0, 0). So you can see Mercury and
+Neptune at once, but the distances are not real anymore</td>
+</tr>
+<tr>
+<td><code>repeat()</code></td>
+<td>At the end, it jumps back to the start, until you close the
+window</td>
 </tr>
 <tr>
 <td><code>showAxes()</code></td>
@@ -288,7 +310,7 @@ you give them all the same time?</p>
 
 <p>Something else goes very far away, and the window shows everywhere it
 will go. Stop your simulation earlier, or use
-<code>followBodies()</code>.</p>
+<code>followBodies()</code> or <code>squeezeDistances()</code>.</p>
 </details>
 
 <details>

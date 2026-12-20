@@ -149,9 +149,8 @@ You shoot a basketball, a football and a table tennis ball away at 100 km/h. The
 
 ```java
 Ball football = new Ball(new Mass(430, Mass.Unit.g), new Length(11, Length.Unit.cm), 0.5);
-List<Flight.Snapshot> flight = Flight.simulate(football, new Speed(100, Speed.Unit.km_h),
-        new Angle(45, Angle.Unit.deg), Length.ZERO);
-Length distance = flight.getLast().distance(); // 33.1 meters
+Length distance = Flight.simulate(football, new Speed(100, Speed.Unit.km_h),
+        new Angle(45, Angle.Unit.deg), Length.ZERO).getLast().distance(); // 33.1 meters
 ```
 
 ![The football lands after 33 meters, the table tennis ball after 12. Without air, both would get almost 79 meters far](./docs/air_matters.png)
@@ -207,6 +206,7 @@ You know your way around in Java. You combine several formulas, write your own t
 8. [A balloon under the sea](./exercises/docs/level-2/8_a_balloon_under_the_sea/a_balloon_under_the_sea.md) - At which depth does it sink by itself? About pressure, diving and a clever way to search.
 9. [Dry a lake with windmills](./exercises/docs/level-2/9_dry_a_lake_with_windmills/dry_a_lake_with_windmills.md) - Builders promised to do it with 16. Could that work? About wind, energy, and a simulation day by day.
 10. [A finger in the dike](./exercises/docs/level-2/10_a_finger_in_the_dike/a_finger_in_the_dike.md) - Can you stop the sea with one finger? About pressure, and adding up thin layers.
+11. [Build the solar system](./exercises/docs/level-2/11_build_the_solar_system/build_the_solar_system.md) - Where were the planets when you were born, and why does Mars sometimes go back? About orbits, dates, and looking from another place.
 
 ### Level 3: from about 17 years old
 
