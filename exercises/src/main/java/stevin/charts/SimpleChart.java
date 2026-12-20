@@ -64,6 +64,13 @@ public class SimpleChart {
     }
 
     /**
+     * Adds a point with two plain numbers, so without a unit, to the line with this name.
+     */
+    public void addPoint(String lineName, double x, double y) {
+        addPoint(lineName, Dimensionless.ofSi(x), Dimensionless.ofSi(y));
+    }
+
+    /**
      * Chooses the name and the unit of the horizontal axis, for example "Time" and Duration.Unit.min. You don't have to: without
      * this, the chart uses the standard (SI) unit.
      */
