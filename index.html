@@ -30,8 +30,11 @@
     .stamp strong { display: block; font-size: .82rem; letter-spacing: .08em; text-transform: uppercase; }
     .stamp:hover { background: var(--box); }
     .stamp:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
-    .hero { display: grid; grid-template-columns: 1.15fr 1fr; gap: 3rem; align-items: center; }
+    .hero { display: grid; grid-template-columns: 1.15fr 1fr; gap: 3rem; align-items: center; min-height: 29rem; }
     .hero > *, .two > * { min-width: 0; }
+    /* The title starts at the same height on all our sites */
+    .hero > div { align-self: start; margin-top: 6rem; }
+    @media (min-width: 70rem) { .hero { min-height: 32.1rem; } .hero > div { margin-top: 8.3rem; } }
     .hero h1 { font-size: 3.4rem; letter-spacing: -.02em; margin-bottom: .75rem; }
     .lead { font-size: 1.25rem; line-height: 1.45; margin: 0 0 1.5rem; }
     .go { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center; }
@@ -73,7 +76,7 @@
     @media (max-width: 56rem) { .hero h1 { font-size: 2.6rem; } }
     @media (max-width: 30rem) { .stamp { right: -1.2rem; bottom: calc(100% + .3rem); } }
     @media (max-width: 22rem) { .hero h1 { font-size: 2.3rem; } .stamp { right: 0; bottom: calc(100% + .5rem); } }
-    @media (max-width: 48rem) { body { padding-top: 9rem; } .hero, .two { grid-template-columns: 1fr; } .hero figure { max-width: 24rem; } }
+    @media (max-width: 48rem) { body { padding-top: 9rem; } .hero { min-height: 0; } .hero > div { margin-top: 0; } .hero, .two { grid-template-columns: 1fr; } .hero figure { max-width: 24rem; } }
   </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
