@@ -150,15 +150,15 @@ In real life, the Beemster had about 50 windmills at its peak. Why so many more 
 
 ## Extra challenges
 
-- **A broken dike:** let the lake fill up again after one year. When is it dry now?
+- **A broken dike:** you have 43 windmills. Let the lake fill up again after one year. When is it dry now?
 - **Seasons:** let all the rain fall in the winter half of the year. How many windmills keep the land dry then?
 - **An electric pump** of 100 kW works day and night. Suppose that it uses 70% of its power to lift water. How long does it need for the whole lake?
 
 <details>
 <summary>Some answers</summary>
 
-- 3.6 years after the start: the first year was for nothing.
-- The pump needs about 3 years, if you forget the rain. So 43 windmills together are stronger than that pump, even if they stand still most of the time!
+- **A broken dike:** 3.6 years after the start: the first year was for nothing.
+- **An electric pump:** it needs about 3 years, if you forget the rain. So 43 windmills together are stronger than that pump, even if they stand still most of the time!
 
 </details>
 

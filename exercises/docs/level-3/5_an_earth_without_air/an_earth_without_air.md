@@ -191,6 +191,7 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 
 - **The Sun and the planets:** the fact sheets of NASA about the [Sun](https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html), [Venus](https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html), [Earth](https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html) and [Mars](https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html).
 - **The blanket of 0.78:** [Idealized greenhouse model](https://en.wikipedia.org/wiki/Idealized_greenhouse_model) on Wikipedia.
+- **The Moon:** the [fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html) of NASA.
 - **The frozen Earth:** [Snowball Earth](https://en.wikipedia.org/wiki/Snowball_Earth) on Wikipedia.
 
 **This was the last exercise.** Now it is your turn: what do *you* want to know? Look through [the library](https://github.com/markhm/stevin-physics#what-is-in-the-library), and make up your own question.
