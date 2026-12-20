@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#222" role="img" aria-label="A flash of lightning in the distance. You see it at once, and hear it 6 seconds later">
+<rect width="800" height="420" rx="12" fill="#2b3550"/><path d="M0 340H800V408Q800 420 788 420H12Q0 420 0 408Z" fill="#3d5a3a"/>
+<text x="400" y="46" text-anchor="middle" font-size="24" font-weight="bold" fill="#fff">How far is the lightning?</text>
+<g fill="#8b96ad"><ellipse cx="640" cy="130" rx="120" ry="42"/><ellipse cx="580" cy="112" rx="62" ry="40"/><ellipse cx="660" cy="98" rx="74" ry="46"/></g>
+<path d="M640 166L606 246H636L610 340L672 226H640L668 166Z" fill="#ffd94a" stroke="#b98a00" stroke-width="2" stroke-linejoin="round"/>
+<g fill="none" stroke="#9fc4ff" stroke-width="4" stroke-linecap="round"><path d="M560 250Q536 285 560 320"/><path d="M510 235Q474 285 510 335"/><path d="M460 222Q412 285 460 340"/></g>
+<g stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none"><circle cx="130" cy="256" r="19" fill="#fff"/><path d="M130 276V320M130 320L114 356M130 320L146 356M130 290L108 308M130 290L154 270"/></g>
+<text x="200" y="170" fill="#ffd94a" font-weight="bold">You see it now</text><path d="M200 186H545" stroke="#ffd94a" stroke-width="3" stroke-dasharray="3 8"/>
+<text x="200" y="262" fill="#9fc4ff" font-weight="bold">You hear it after</text><text x="200" y="298" fill="#9fc4ff" font-size="30" font-weight="bold">6 seconds</text>
+</svg>

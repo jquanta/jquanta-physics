@@ -1,6 +1,6 @@
 # For teachers: choose a physics exercise
 
-**Twenty exercises in which students discover physics by programming it. This page helps you choose one, prepare it and discuss it.**
+**Twenty-four exercises in which students discover physics by programming it. This page helps you choose one, prepare it and discuss it.**
 
 **Read first:** [For teachers](https://markhm.github.io/docs/for_teachers.html) tells you what is the same for every subject: how an exercise works, why Java checks the units, and what your school computers need.
 
@@ -29,6 +29,7 @@ The exercises go from a program that is almost finished to an empty file.
 | [6. Mystery metal](../exercises/docs/level-1/6_mystery_metal/mystery_metal.md) | Density | Finding the best in a list | Percentages, in step 5 | Step 3 |
 | [7. Jump over a car](../exercises/docs/level-1/7_jump_over_a_car/jump_over_a_car.md) | Energy, escape speed | From an empty file | Volume of a ball, in step 4 | Step 3 |
 | [8. Charge a phone with lemons](../exercises/docs/level-1/8_charge_a_phone_with_lemons/charge_a_phone_with_lemons.md) | Ohm's law, circuits | A loop in a loop | Fractions | Step 3 |
+| [9. How far is the lightning?](../exercises/docs/level-1/9_how_far_is_the_lightning/how_far_is_the_lightning.md) | Speed of sound and light | Own `record`, a list | Pythagoras, in step 5 | Step 4 |
 
 **Do these first:** The big drop before Basketball. It also helps to do The big drop before The impossible throw, Sink or float? before Mystery metal, and The impossible throw before Jump over a car.
 
@@ -46,6 +47,8 @@ Students combine several formulas, write their own tests, and get fewer hints.
 | [6. The airbag](../exercises/docs/level-2/6_the_airbag/the_airbag.md) | Momentum, force | Two movements at once | Negative speeds, in step 4 | Step 2 |
 | [7. The ambulance](../exercises/docs/level-2/7_the_ambulance/the_ambulance.md) | Sound, Doppler effect | Turning a formula around | Logarithms, two equations, Pythagoras | Step 3 |
 | [8. A balloon under the sea](../exercises/docs/level-2/8_a_balloon_under_the_sea/a_balloon_under_the_sea.md) | Pressure, Boyle's law | Binary search | | Step 4 |
+| [9. Dry a lake with windmills](../exercises/docs/level-2/9_dry_a_lake_with_windmills/dry_a_lake_with_windmills.md) | Energy, power, wind | A simulation day by day, searching | Area of a circle, third powers | Step 4 |
+| [10. A finger in the dike](../exercises/docs/level-2/10_a_finger_in_the_dike/a_finger_in_the_dike.md) | Pressure, force | Adding up thin layers | Area of a circle | Step 3 |
 
 **Do these first:** it helps to do The big drop before the parachute and the airbag.
 
@@ -59,8 +62,9 @@ Students design the whole program themselves.
 | [2. The perfect golf shot](../exercises/docs/level-3/2_the_perfect_golf_shot/the_perfect_golf_shot.md) | Drag and lift | Functions as parameters | Splitting a force with sine and cosine | Step 2 |
 | [3. Journey to a star](../exercises/docs/level-3/3_journey_to_a_star/journey_to_a_star.md) | Relativity | The limits of a `double` | Powers of ten | Step 4 |
 | [4. What a fish sees](../exercises/docs/level-3/4_what_a_fish_sees/what_a_fish_sees.md) | Refraction, Fermat's principle | Two ways to search | Sine, tangent, Pythagoras | Step 2 |
+| [5. An Earth without air](../exercises/docs/level-3/5_an_earth_without_air/an_earth_without_air.md) | Radiation, greenhouse effect, climate | Binary search, simulation | Fourth powers, in the library | Step 4 |
 
-**Do these first:** it helps to do The big drop before Land on the Moon, Basketball and The impossible throw before the golf shot, Land on the Moon before Journey to a star, and the balloon before the fish.
+**Do these first:** it helps to do The big drop before Land on the Moon, Basketball and The impossible throw before the golf shot, Land on the Moon before Journey to a star, and the balloon before the fish and before the Earth without air.
 
 ## Do it for real
 
@@ -77,8 +81,10 @@ Many answers can be checked with simple things. Comparing a program with a real 
 | Measure gravity with a string | Time ten swings | String, something small and heavy, stopwatch |
 | The ambulance | Record something that drives past | Phone with an app that shows frequencies |
 | A balloon under the sea | Make a Cartesian diver | Plastic bottle, sachet of ketchup |
+| How far is the lightning? | Film somebody who hits a drum, from 100 meters away, and measure how late the sound is | Phone, drum, tape measure |
+| A finger in the dike | Look which hole has the strongest jet | Plastic bottle with holes at different heights, water |
 
-**Take care:** nobody eats the lemon afterwards, or connects it to a phone. Nobody tries the lever with a real car. For the ambulance, stay on the pavement or behind the fence.
+**Take care:** nobody eats the lemon afterwards, or connects it to a phone. Nobody tries the lever with a real car. For the ambulance, stay on the pavement or behind the fence. And nobody goes outside to measure real lightning: that is done from behind a window.
 
 Can't measure the swings? There are measurements in the exercise that you can use instead.
 
@@ -90,6 +96,8 @@ A program always gives an answer. These are good moments to stop and ask: *can i
 - **Ice in your lemonade, step 4:** many programs say that eight ice cubes make the drink colder than 0 degrees. What did they forget?
 - **How old is the mummy?, step 5:** the formula is right, and still more than 400 years off. How is that possible?
 - **A balloon under the sea, the deepest place:** at 11 kilometers, the air would be heavier than water. Where does Boyle's law stop working?
+- **A finger in the dike, step 5:** the dike is 20 times as heavy as the push of the sea, and it still breaks. Which question should you have asked?
+- **An Earth without air, step 4:** we chose the number 0.78 because it gives the right answer. What does the program prove then?
 - **Journey to a star, Andromeda:** smaller steps make the answer worse. Why?
 
 And these are questions on which many people guess wrong:
@@ -97,6 +105,7 @@ And these are questions on which many people guess wrong:
 - **The impossible throw, step 5:** does a bowling ball get less high than a basketball, if you throw it just as fast?
 - **Ice in your lemonade, extra challenge:** does water of 0 degrees cool as well as ice?
 - **Jump with a parachute, extra challenge:** must a parachute for two people be twice as wide?
+- **Dry a lake with windmills, step 1:** the wind blows twice as hard. How much more power is that?
 - **The airbag, step 4:** two equal cars crash head-on, both at 50 km/h. Is that like a wall at 50, or at 100?
 
 Do you want a contest? In Land on the Moon, students can compete for the autopilot that lands safely with the most fuel left.

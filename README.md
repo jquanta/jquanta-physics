@@ -191,6 +191,7 @@ After that, you use the library:
 6. [Mystery metal](./exercises/docs/level-1/6_mystery_metal/mystery_metal.md) - Which metal is this, and is the crown of the king made of gold? About density, and searching for the best answer.
 7. [Jump over a car](./exercises/docs/level-1/7_jump_over_a_car/jump_over_a_car.md) - On which planet can you do it? About energy and gravity, with an empty file.
 8. [Charge a phone with lemons](./exercises/docs/level-1/8_charge_a_phone_with_lemons/charge_a_phone_with_lemons.md) - 5 lemons, 50, or 500? About voltage, resistance, and a loop in a loop.
+9. [How far is the lightning?](./exercises/docs/level-1/9_how_far_is_the_lightning/how_far_is_the_lightning.md) - Is the storm coming closer, and why does thunder rumble? About the speed of sound, and your own `record`.
 
 ### Level 2: from about 15 years old
 
@@ -204,6 +205,8 @@ You know your way around in Java. You combine several formulas, write your own t
 6. [The airbag](./exercises/docs/level-2/6_the_airbag/the_airbag.md) - How can a bag of air save your life, and why do you still need a seat belt? About collisions and force.
 7. [The ambulance](./exercises/docs/level-2/7_the_ambulance/the_ambulance.md) - Find out how fast it was, only by listening. About sound and the Doppler effect.
 8. [A balloon under the sea](./exercises/docs/level-2/8_a_balloon_under_the_sea/a_balloon_under_the_sea.md) - At which depth does it sink by itself? About pressure, diving and a clever way to search.
+9. [Dry a lake with windmills](./exercises/docs/level-2/9_dry_a_lake_with_windmills/dry_a_lake_with_windmills.md) - Builders promised to do it with 16. Could that work? About wind, energy, and a simulation day by day.
+10. [A finger in the dike](./exercises/docs/level-2/10_a_finger_in_the_dike/a_finger_in_the_dike.md) - Can you stop the sea with one finger? About pressure, and adding up thin layers.
 
 ### Level 3: from about 17 years old
 
@@ -213,6 +216,7 @@ No single formula gives the answer, so you design the whole program yourself.
 2. [The perfect golf shot](./exercises/docs/level-3/2_the_perfect_golf_shot/the_perfect_golf_shot.md) - Your physics book says 45 degrees. What does the air say? About drag, lift and clever ways to search.
 3. [Journey to a star](./exercises/docs/level-3/3_journey_to_a_star/journey_to_a_star.md) - Your twin stays at home. Who is older when you return? About relativity, and the limits of a `double`.
 4. [What a fish sees](./exercises/docs/level-3/4_what_a_fish_sees/what_a_fish_sees.md) - Where are you in its round window, and how does light know the fastest way? About refraction, and two ways to find the same answer.
+5. [An Earth without air](./exercises/docs/level-3/5_an_earth_without_air/an_earth_without_air.md) - Can the whole Earth freeze, while the Sun shines as always? About radiation, climate and tipping points.
 
 ### Good to know
 
