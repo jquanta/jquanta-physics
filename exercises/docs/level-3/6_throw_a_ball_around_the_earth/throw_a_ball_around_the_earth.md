@@ -32,7 +32,7 @@ Our mountain is 400 kilometers high. No real mountain comes close, but it is abo
 
 Don't throw yet. Let go of the ball at the top of the mountain. How long does it fall, and how fast does it hit the ground?
 
-Work in `src/main/java/stevin/exercises/level3/ThrowABallAroundTheEarth.java`. Take steps of one second. In every step:
+Work in `exercises/src/main/java/stevin/exercises/level3/ThrowABallAroundTheEarth.java`. Take steps of one second. In every step:
 
 1. How far is the ball from the center? That is Pythagoras.
 2. How strong is gravity there? `Gravitation.surfaceGravity` tells you. It doesn't mind if there is no surface at that distance.
