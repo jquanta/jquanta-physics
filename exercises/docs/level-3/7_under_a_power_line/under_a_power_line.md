@@ -262,4 +262,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **200 microtesla:** the [guidelines of ICNIRP](https://www.icnirp.org/cms/upload/publications/ICNIRPLFgdl.pdf) from 2010, table 4. **100 microtesla:** the [advice of the European Union](https://eur-lex.europa.eu/eli/reco/1999/519/oj) from 1999.
 - **The field of the Earth:** [Earth's magnetic field](https://en.wikipedia.org/wiki/Earth%27s_magnetic_field) on Wikipedia.
 
-**This was the last exercise.** Now it is your turn: what do *you* want to know? Look through [the library](https://github.com/jquanta/jquanta-physics#what-is-in-the-library), and make up your own question.
+**Next:** [A proton that cannot escape](../8_a_proton_that_cannot_escape/a_proton_that_cannot_escape.md).
