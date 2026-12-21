@@ -33,11 +33,11 @@ error: incompatible types: SIQuantity cannot be converted to Length
         return energy.divide(mass);
 ```
 
-### Who was Stevin?
+### What did Simon Stevin do for physics?
 
-Simon Stevin (1548-1620) was a scientist and engineer who was born in Bruges and worked in the Netherlands. He explained why water presses harder the deeper you go, he made decimal numbers popular, and he wrote in Dutch instead of Latin, so that everybody could read it. In Delft, he dropped a heavy and a light ball of lead from a church tower, to show that they [fall equally fast](https://en.wikipedia.org/wiki/Delft_tower_experiment). In the exercise The big drop, you drop a ball from a tower yourself.
+Simon Stevin (1548-1620) was an engineer who was born in Bruges and worked in the Netherlands. He showed that you can discover the laws of nature yourself: by thinking, by trying, and by calculating. He dropped a heavy and a light ball of lead from a church tower in Delft, and they [landed at the same time](https://en.wikipedia.org/wiki/Delft_tower_experiment). In the exercise The big drop, you drop a ball from a tower yourself. He also explained why water presses harder the deeper you go, and you need that in A finger in the dike.
 
-Physics for everybody: that is what this library is about as well.
+He wrote in Dutch instead of Latin, so that everybody could read it. Physics for everybody: that is what this library is about as well.
 
 ## Getting started
 
