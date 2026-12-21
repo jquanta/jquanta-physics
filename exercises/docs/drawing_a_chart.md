@@ -10,13 +10,13 @@ A chart often shows you more than a list of numbers. With `SimpleChart` you can 
 
 You walk at 5 km/h and cycle at 15 km/h. How far do you get in 10 minutes?
 
-Make a new class `ChartExample` in `exercises/src/main/java/stevin/exercises`, copy this into it, and run it:
+Make a new class `ChartExample` in `exercises/src/main/java/jquanta/physics/exercises`, copy this into it, and run it:
 
 ```java
-package stevin.exercises;
+package jquanta.physics.exercises;
 
+import jquanta.common.charts.SimpleChart;
 import org.djunits.quantity.*;
-import stevin.charts.SimpleChart;
 
 public class ChartExample {
 
@@ -51,7 +51,7 @@ This window opens:
 
 The program stops when you close the window.
 
-Do you want a chart in another program? Then that program also needs the line `import stevin.charts.SimpleChart;` at the top. IntelliJ can add it for you.
+Do you want a chart in another program? Then that program also needs the line `import jquanta.common.charts.SimpleChart;` at the top. IntelliJ can add it for you.
 
 ## Adding points
 

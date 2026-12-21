@@ -30,7 +30,7 @@ So one number tells you where a planet is: its angle. These were the angles on 1
 
 How many degrees does the Earth move in one day? And where is it on 1 July 2028, at 12 o'clock?
 
-Work in `exercises/src/main/java/stevin/exercises/level2/BuildTheSolarSystem.java`. `SolarSystem.EARTH.orbitalPeriod()` tells you how long one round takes.
+Work in `exercises/src/main/java/jquanta/physics/exercises/level2/BuildTheSolarSystem.java`. `SolarSystem.EARTH.orbitalPeriod()` tells you how long one round takes.
 
 <details>
 <summary>Hint: how many days is that?</summary>

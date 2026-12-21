@@ -50,7 +50,7 @@ You can calculate with them, and DJUnits works out what the answer is:
 
 Is Java not on your computer yet? Then do [Getting started](https://markhm.github.io/docs/getting_started.html) first.
 
-1. Open `exercises/src/main/java/stevin/exercises/level1/TheRace.java` in IntelliJ.
+1. Open `exercises/src/main/java/jquanta/physics/exercises/level1/TheRace.java` in IntelliJ.
 2. Click the green triangle next to `main` to run it.
 
 You see this:
@@ -64,7 +64,7 @@ To finish together, you need a head start of null
 
 `null` means "nothing". The methods don't calculate anything yet. That is your job.
 
-There is also a file with tests: `exercises/src/test/java/stevin/exercises/level1/TheRaceTest.java`. A test checks whether your method gives the right answer. The tests are still switched off.
+There is also a file with tests: `exercises/src/test/java/jquanta/physics/exercises/level1/TheRaceTest.java`. A test checks whether your method gives the right answer. The tests are still switched off.
 
 ## Step 1: how fast is Usain Bolt?
 

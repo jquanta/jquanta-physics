@@ -35,7 +35,7 @@ Your lamp is a bare bulb of 800 lumen. It shines in all directions, equally stro
 
 How many lux is that, if the ball has a radius of 1 meter?
 
-Work in `exercises/src/main/java/stevin/exercises/level1/IsYourDeskBrightEnough.java`.
+Work in `exercises/src/main/java/jquanta/physics/exercises/level1/IsYourDeskBrightEnough.java`.
 
 <details>
 <summary>Hint: the area of a ball</summary>

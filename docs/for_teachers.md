@@ -123,8 +123,8 @@ Do you want a contest? In Land on the Moon, students can compete for the autopil
 
 The complete programs are on a separate branch on GitHub, with the name `solutions`.
 
-- [See the solutions](https://github.com/markhm/stevin-physics/tree/solutions/exercises/src/main/java/stevin/exercises), in a folder for each level
-- [See their tests](https://github.com/markhm/stevin-physics/tree/solutions/exercises/src/test/java/stevin/exercises)
+- [See the solutions](https://github.com/markhm/stevin-physics/tree/solutions/exercises/src/main/java/jquanta/physics/exercises), in a folder for each level
+- [See their tests](https://github.com/markhm/stevin-physics/tree/solutions/exercises/src/test/java/jquanta/physics/exercises)
 - [Download everything with the solutions](https://github.com/markhm/stevin-physics/archive/refs/heads/solutions.zip), to run them yourself
 
 **Tests for students:** The race, Sink or float?, Basketball and Mystery metal come with tests that students switch on themselves. From The big drop on, they also learn to write their own. The tests of the other solutions only fit our own programs, because students choose their own names for methods.

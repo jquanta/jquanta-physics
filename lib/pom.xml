@@ -4,12 +4,12 @@
     <modelVersion>4.0.0</modelVersion>
 
     <parent>
-        <groupId>io.github.markhm</groupId>
-        <artifactId>stevin-physics-parent</artifactId>
+        <groupId>dev.jquanta</groupId>
+        <artifactId>jquanta-physics-parent</artifactId>
         <version>1.0.0-SNAPSHOT</version>
     </parent>
 
-    <artifactId>stevin-physics</artifactId>
+    <artifactId>jquanta-physics</artifactId>
     <name>Stevin Physics - library</name>
     <description>Physics formulas that know their units, on top of DJUnits.</description>
 

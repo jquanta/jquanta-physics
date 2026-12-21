@@ -6,7 +6,7 @@ At sea and in the air, everybody uses other units: knots, nautical miles, feet, 
 
 ![A map. Two radio stations at the coast each draw a line to the yacht. While the helicopter flies there, the yacht drifts further than the crew of the helicopter can see](sea_rescue.svg)
 
-It is our most difficult example, so you don't have to understand every line. The complete program is [`SeaRescue`](https://github.com/markhm/stevin-physics/blob/master/exercises/src/main/java/stevin/exercises/examples/SeaRescue.java).
+It is our most difficult example, so you don't have to understand every line. The complete program is [`SeaRescue`](https://github.com/markhm/stevin-physics/blob/master/exercises/src/main/java/jquanta/physics/exercises/examples/SeaRescue.java).
 
 ## 14:05, the radio call
 

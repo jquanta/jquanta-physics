@@ -21,7 +21,7 @@ Sound needs air to travel through. In warm air it goes a bit faster than in cold
 
 It's a summer evening of 20 °C. You count 6 seconds between the flash and the thunder. How far away was the lightning?
 
-Work in `exercises/src/main/java/stevin/exercises/level1/HowFarIsTheLightning.java`. Write a method `distance`, that gets the time and the temperature of the air.
+Work in `exercises/src/main/java/jquanta/physics/exercises/level1/HowFarIsTheLightning.java`. Write a method `distance`, that gets the time and the temperature of the air.
 
 <details>
 <summary>Hint</summary>

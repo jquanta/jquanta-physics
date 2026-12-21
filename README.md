@@ -48,9 +48,9 @@ You need Java 25 or newer, and [Maven](https://maven.apache.org/). For the exerc
 | Folder | What it is |
 |---|---|
 | [`lib`](./lib) | The library. It needs nothing but DJUnits |
-| [`exercises`](./exercises) | The exercises and examples, with `SimpleChart` to draw charts and `SimpleAnimation`, `PlanetaryAnimation` and `Animation3D` to see things move |
+| [`exercises`](./exercises) | The exercises and examples. They use `SimpleChart` to draw charts, and `SimpleAnimation`, `PlanetaryAnimation` and `Animation3D` to see things move |
 
-- Run [`EverydayPhysics`](./exercises/src/main/java/stevin/exercises/examples/EverydayPhysics.java) to see what the library can do.
+- Run [`EverydayPhysics`](./exercises/src/main/java/jquanta/physics/exercises/examples/EverydayPhysics.java) to see what the library can do.
 - Run `mvn test` to check that everything works. A few tests are skipped: they belong to the exercises, and are for you to switch on.
 - Then start with the first [exercise](#exercises).
 
@@ -58,15 +58,15 @@ To use only the library, in your own program, you don't have to download anythin
 
 ```xml
 <dependency>
-    <groupId>io.github.markhm</groupId>
-    <artifactId>stevin-physics</artifactId>
-    <version>0.9.0</version>
+    <groupId>dev.jquanta</groupId>
+    <artifactId>jquanta-physics</artifactId>
+    <version>1.0.0</version>
 </dependency>
 ```
 
 ## What is in the library
 
-Every subject has its own package in `stevin.physics`. In `mechanics`, for example, you find `stevin.physics.mechanics.Kinematics`.
+Every subject has its own package in `jquanta.physics`. In `mechanics`, for example, you find `jquanta.physics.mechanics.Kinematics`.
 
 | Package | Class | What you can calculate |
 |---|---|---|
@@ -89,7 +89,7 @@ Every subject has its own package in `stevin.physics`. In `mechanics`, for examp
 | | `Decay` | Half-life, and the age of a mummy |
 | `simulation` | `Flight` | The path of a `Ball` through the air, step by step |
 
-`stevin.physics.PhysicalConstants` has the constants that DJUnits does not have.
+`jquanta.physics.PhysicalConstants` has the constants that DJUnits does not have.
 
 ## Concepts
 
@@ -135,7 +135,7 @@ Duration time = Dynamics.timeNeeded(energy, kettle); // 2.43 minutes
 
 ### On another planet
 
-[`SpaceTrip`](./exercises/src/main/java/stevin/exercises/examples/SpaceTrip.java) takes you to other planets:
+[`SpaceTrip`](./exercises/src/main/java/jquanta/physics/exercises/examples/SpaceTrip.java) takes you to other planets:
 
 ```text
 EARTH: you weigh 491 N, jump 39.9 cm high, and leave with a rocket at 11.2 km/s
@@ -156,11 +156,11 @@ Length distance = Flight.simulate(football, new Speed(100, Speed.Unit.km_h),
 
 ![The football lands after 33 meters, the table tennis ball after 12. Without air, both would get almost 79 meters far](./docs/air_matters.png)
 
-This chart comes from [`AirMatters`](./exercises/src/main/java/stevin/exercises/examples/AirMatters.java). It needs only a few lines, because `SimpleChart` does the drawing.
+This chart comes from [`AirMatters`](./exercises/src/main/java/jquanta/physics/exercises/examples/AirMatters.java). It needs only a few lines, because `SimpleChart` does the drawing.
 
 ### What else DJUnits can do
 
-A yacht is in trouble, and a helicopter takes off. The wind is in knots, the distance in nautical miles, the height in feet and the fuel in gallons, pounds and kilograms. [`SeaRescue`](./exercises/src/main/java/stevin/exercises/examples/SeaRescue.java) is our most difficult example. It shows what else is in DJUnits: directions, clocks, vectors, matrices, tables, and units that you make yourself. [Rescue at sea](./docs/sea_rescue.md) tells the story step by step.
+A yacht is in trouble, and a helicopter takes off. The wind is in knots, the distance in nautical miles, the height in feet and the fuel in gallons, pounds and kilograms. [`SeaRescue`](./exercises/src/main/java/jquanta/physics/exercises/examples/SeaRescue.java) is our most difficult example. It shows what else is in DJUnits: directions, clocks, vectors, matrices, tables, and units that you make yourself. [Rescue at sea](./docs/sea_rescue.md) tells the story step by step.
 
 ```text
 The yacht is at 21.7 NM from the southern station
@@ -231,7 +231,7 @@ The exercises are written in Markdown. After changing one, or a page in `docs`, 
 
 [For teachers](./docs/for_teachers.md) helps you to choose an exercise, prepare it and discuss it.
 
-There is a solution for every exercise. To make cheating a bit less easy, they are not in this download, but on a separate branch: [`solutions`](https://github.com/markhm/stevin-physics/tree/solutions/exercises/src/main/java/stevin/exercises).
+There is a solution for every exercise. To make cheating a bit less easy, they are not in this download, but on a separate branch: [`solutions`](https://github.com/markhm/stevin-physics/tree/solutions/exercises/src/main/java/jquanta/physics/exercises).
 
 ## What it cannot do
 
