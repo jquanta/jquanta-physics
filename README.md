@@ -72,7 +72,8 @@ Every subject has its own package in `jquanta.physics`. In `mechanics`, for exam
 | `waves` | `Waves` | The speed of sound, echoes and the Doppler effect |
 | | `Light` | Colors, photons, refraction and lenses |
 | `electricity` | `Electricity` | Ohm's law, power, resistors, batteries, capacitors and charges |
-| | `Magnetism` | How a magnetic field pushes a charge that moves, and the field of the Earth |
+| | `Magnetism` | How a magnetic field pushes a charge that moves, the field around a wire, and the field of the Earth |
+| | `PowerLine` | The current in a power line, and its magnetic field at a distance |
 | `space` | `Gravitation` | The attraction between planets, satellites and escape speed |
 | | `SolarSystem` | Data: the Sun, the planets and the Moon |
 | `modern` | `Relativity` | Slow clocks, E = mc² and black holes |

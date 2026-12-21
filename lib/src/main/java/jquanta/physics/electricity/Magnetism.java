@@ -4,6 +4,7 @@ import jquanta.physics.space.SolarSystem;
 import org.djunits.quantity.Angle;
 import org.djunits.quantity.Duration;
 import org.djunits.quantity.ElectricCharge;
+import org.djunits.quantity.ElectricCurrent;
 import org.djunits.quantity.Force;
 import org.djunits.quantity.Length;
 import org.djunits.quantity.MagneticFluxDensity;
@@ -15,6 +16,8 @@ import org.djunits.vecmat.d3.Vector3;
 
 import java.util.ArrayList;
 import java.util.List;
+
+import static org.djunits.util.Constants.VACUUMPERMEABILITY;
 
 /**
  * A magnetic field pushes a charge that moves, and the Earth itself is a large magnet. DJUnits calls the strength of a magnetic
@@ -29,6 +32,19 @@ public final class Magnetism {
     private static final int POINTS_ON_FIELD_LINE = 100;
 
     private Magnetism() {
+    }
+
+    /**
+     * The magnetic field around a long, straight wire: B = µ0 * I / (2 * pi * r). It goes in circles around the wire. Twice as
+     * far away, it is half as strong.
+     */
+    public static MagneticFluxDensity fieldOfWire(ElectricCurrent current, Length distance) {
+        return VACUUMPERMEABILITY.multiply(current).divide(distance).scaleBy(1 / (2 * Math.PI)).as(MagneticFluxDensity.Unit.T);
+    }
+
+    /** The other way around: how far from a long, straight wire the field is this strong. r = µ0 * I / (2 * pi * B). */
+    public static Length distanceFromWire(ElectricCurrent current, MagneticFluxDensity field) {
+        return VACUUMPERMEABILITY.multiply(current).divide(field).scaleBy(1 / (2 * Math.PI)).as(Length.Unit.m);
     }
 
     /**
