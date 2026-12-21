@@ -154,7 +154,7 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
-    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
@@ -556,7 +556,7 @@ Sun. It is there, but behind the dot of the Earth.</li>
 </details>
 
 <p><strong>What if you have to build it with real wheels?</strong> That
-is another puzzle: a wheel can&#39;t have half a tooth. Try it in <a href="https://maths.jquanta.dev/exercises/docs/level-2/6_how_many_teeth/how_many_teeth.html">How
+is another puzzle: a wheel can&#39;t have half a tooth. Try it in <a href="https://jquanta.dev/maths/exercises/docs/level-2/6_how_many_teeth/how_many_teeth.html">How
 many teeth?</a> of JQuanta Maths.</p>
 <h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
 <ul>

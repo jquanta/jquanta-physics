@@ -19,3 +19,13 @@ jobs:
           java-version: 25
           cache: maven
       - run: mvn -B verify
+
+  publish:
+    # If the tests pass, Cloudflare publishes jquanta.dev again, with the newest pages
+    needs: test
+    if: github.event_name == 'push' && github.ref == 'refs/heads/master' && github.repository_owner == 'jquanta'
+    runs-on: ubuntu-latest
+    steps:
+      - run: curl --fail --silent --show-error --output /dev/null --request POST "$PUBLISH_ADDRESS"
+        env:
+          PUBLISH_ADDRESS: ${{ secrets.PUBLISH_ADDRESS }}
