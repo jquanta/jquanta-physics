@@ -284,7 +284,7 @@ So go outside in February 2027, and look for a bright, orange star that doesn't 
 
 </details>
 
-**What if you have to build it with real wheels?** That is another puzzle: a wheel can't have half a tooth. Try it in [How many teeth?](https://maths.jquanta.dev/exercises/docs/level-2/6_how_many_teeth/how_many_teeth.html) of JQuanta Maths.
+**What if you have to build it with real wheels?** That is another puzzle: a wheel can't have half a tooth. Try it in [How many teeth?](https://jquanta.dev/maths/exercises/docs/level-2/6_how_many_teeth/how_many_teeth.html) of JQuanta Maths.
 
 ## Where the numbers come from
 

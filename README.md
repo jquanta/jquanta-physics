@@ -10,7 +10,7 @@ System.out.println(height.format(Length.Unit.m)); // how high a ball gets that y
 
 The formulas are easy to read, and you can try them in a few lines. They are made for learning.
 
-Part of [Learn and play with science, in Java](https://jquanta.dev/), together with [JQuanta Chemistry](https://chemistry.jquanta.dev/), [JQuanta Biology](https://biology.jquanta.dev/) and [JQuanta Maths](https://maths.jquanta.dev/).
+Part of [Learn and play with science, in Java](https://jquanta.dev/), together with [JQuanta Chemistry](https://jquanta.dev/chemistry/), [JQuanta Biology](https://jquanta.dev/biology/) and [JQuanta Maths](https://jquanta.dev/maths/).
 
 **Contents:** [Background](#background) · [Getting started](#getting-started) · [What is in the library](#what-is-in-the-library) · [Concepts](#concepts) · [Architecture](#architecture) · [Examples](#examples) · [Exercises](#exercises) · [What it cannot do](#what-it-cannot-do)
 
