@@ -174,6 +174,6 @@ The water gets 34 degrees with aluminium, 28 with iron, 27 with copper, and 22 w
 
 </details>
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
 
 **Next:** [Jump over a car](../7_jump_over_a_car/jump_over_a_car.md), on another planet.

@@ -154,11 +154,11 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
-<nav><a class="home" href="../../../../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>
 <h1 id="basketball">Basketball</h1>
 <p><strong>You throw a basketball from 8 meters away. How fast must it
 go to fall through the hoop? And what if you choose another
@@ -482,10 +482,10 @@ but with many more angles and speeds.</li>
 </details>
 
 <p>Finished, or really stuck? There is a solution as well. Ask your
-parent or teacher: <a href="https://github.com/markhm/stevin-physics#for-parents-and-teachers">this
+parent or teacher: <a href="https://github.com/jquanta/jquanta-physics#for-parents-and-teachers">this
 is where they find it</a>.</p>
 <p><strong>Next:</strong> <a href="../5_the_impossible_throw/the_impossible_throw.html">The
 impossible throw</a>, about a program that makes a mistake.</p>
-<nav><a class="home" href="../../../../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>
 </body>
 </html>

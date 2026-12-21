@@ -186,6 +186,6 @@ You see the number of half-lives. After 50,000 years, there is almost nothing le
 
 </details>
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
 
 **Next:** [Ice in your lemonade](../2_ice_in_your_lemonade/ice_in_your_lemonade.md).

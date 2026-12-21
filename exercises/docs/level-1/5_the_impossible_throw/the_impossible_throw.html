@@ -154,11 +154,11 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
-<nav><a class="home" href="../../../../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>
 <h1 id="the-impossible-throw">The impossible throw</h1>
 <p><strong>You throw a ball straight up at 50 km/h. A program says that
 it gets 96 meters high. Can that be right?</strong></p>
@@ -346,10 +346,10 @@ big drop. Use numbers that you can calculate by hand.</li>
 </details>
 
 <p>Finished, or really stuck? There is a solution as well. Ask your
-parent or teacher: <a href="https://github.com/markhm/stevin-physics#for-parents-and-teachers">this
+parent or teacher: <a href="https://github.com/jquanta/jquanta-physics#for-parents-and-teachers">this
 is where they find it</a>.</p>
 <p><strong>Next:</strong> <a href="../6_mystery_metal/mystery_metal.html">Mystery metal</a>, about a
 king who doesn&#39;t trust his crown.</p>
-<nav><a class="home" href="../../../../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>
 </body>
 </html>

@@ -155,6 +155,6 @@ Your calculation was correct, but it answered the wrong question. That happens t
 - **How dikes break:** [Levee breach](https://en.wikipedia.org/wiki/Levee_breach) on Wikipedia.
 - **Our choice:** the size of the hole, its depth, and the shape and the sand of the dike.
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
 
 **Next:** [Build the solar system](../11_build_the_solar_system/build_the_solar_system.md).

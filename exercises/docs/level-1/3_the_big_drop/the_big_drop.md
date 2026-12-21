@@ -26,7 +26,7 @@ When you let go of a ball, it doesn't fall at the same speed all the time. Gravi
 
 Speeding up like this is called *acceleration*. You write it as 9.8 m/s²: "9.8 meters per second, every second".
 
-Does a heavy ball fall faster than a light one? For almost 2000 years, most people thought so. But in 1586, Simon Stevin and his friend Jan Cornets de Groot dropped two balls of lead from a church tower in Delft. One was ten times as heavy as the other, and they landed at the same time. Our library is named after him.
+Does a heavy ball fall faster than a light one? For almost 2000 years, most people thought so. But in 1586, Simon Stevin and his friend Jan Cornets de Groot dropped two balls of lead from a church tower in Delft. One was ten times as heavy as the other, and they landed at the same time.
 
 In 1971, the astronaut David Scott did it again on the Moon, with a hammer and a feather. They landed at the same time as well. On Earth, the air slows the feather down. We leave out the air in this exercise.
 
@@ -262,6 +262,6 @@ In every half second, the ball falls further than in the one before. That is wha
 - How high must a tower be, if the ball should fall for exactly 5 seconds on Earth? Try different heights, or let a loop search for you.
 - What if you don't drop the ball, but throw it *up* at 10 m/s first? You only have to change one line in your loop method. What speed does the ball start with?
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
 
 **You now know everything you need for the big one:** the [basketball exercise](../4_basketball/basketball.md). That is also a ball that falls, but this time it flies forward as well.

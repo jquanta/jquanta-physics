@@ -8,9 +8,9 @@
     <version>1.0.0-SNAPSHOT</version>
     <packaging>pom</packaging>
 
-    <name>Stevin Physics</name>
+    <name>JQuanta Physics</name>
     <description>Learn and play with physics, in Java. Exercises to discover physics and programming, and a library of formulas.</description>
-    <url>https://github.com/markhm/stevin-physics</url>
+    <url>https://github.com/jquanta/jquanta-physics</url>
 
     <licenses>
         <license>
@@ -28,8 +28,8 @@
     </developers>
 
     <scm>
-        <url>https://github.com/markhm/stevin-physics</url>
-        <connection>scm:git:https://github.com/markhm/stevin-physics.git</connection>
+        <url>https://github.com/jquanta/jquanta-physics</url>
+        <connection>scm:git:https://github.com/jquanta/jquanta-physics.git</connection>
     </scm>
 
     <modules>

@@ -274,7 +274,7 @@ With air as thick as on the ground, all of this would be impossible. A basketbal
 
 </details>
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
 
 ## Where the numbers come from
 
@@ -285,4 +285,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **Sputnik:** [Sputnik 1](https://en.wikipedia.org/wiki/Sputnik_1) on Wikipedia.
 - **The moons:** [Orbit of the Moon](https://en.wikipedia.org/wiki/Orbit_of_the_Moon) and [Deimos](https://en.wikipedia.org/wiki/Deimos_(moon)) on Wikipedia.
 
-**This was the last exercise.** Now it is your turn: what do *you* want to know? Look through [the library](https://github.com/markhm/stevin-physics#what-is-in-the-library), and make up your own question.
+**This was the last exercise.** Now it is your turn: what do *you* want to know? Look through [the library](https://github.com/jquanta/jquanta-physics#what-is-in-the-library), and make up your own question.

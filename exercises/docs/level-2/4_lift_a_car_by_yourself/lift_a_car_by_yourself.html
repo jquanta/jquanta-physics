@@ -89,11 +89,11 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
-<nav><a class="home" href="../../../../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>
 <h1 id="lift-a-car-by-yourself">Lift a car by yourself</h1>
 <p><strong>A car weighs 1200 kilograms, and you weigh 50. Can you lift
 it all alone? Yes, if you are clever.</strong></p>
@@ -122,9 +122,8 @@ Together they are called the <em>torque</em>:</p>
 <p><strong>torque = force × distance</strong></p>
 <p>If both sides have the same torque, the lever is in balance. So you
 can be 24 times as light as a car, if you are 24 times as far away.</p>
-<p>Simon Stevin, after whom our library is named, wrote a whole book
-about things like this in 1586: <em>The Principles of the Art of
-Weighing</em>.</p>
+<p>Simon Stevin wrote a whole book about things like this in 1586:
+<em>The Principles of the Art of Weighing</em>.</p>
 <h2 id="step-1-the-car">Step 1: the car</h2>
 <p>The whole car rests on one end of the lever, 30 centimeters from the
 fixed point. What is its torque? Look in the class <code>Rotation</code>
@@ -271,10 +270,10 @@ harder than the weight in your hand.</li>
 </details>
 
 <p>Finished, or really stuck? There is a solution as well. Ask your
-parent or teacher: <a href="https://github.com/markhm/stevin-physics#for-parents-and-teachers">this
+parent or teacher: <a href="https://github.com/jquanta/jquanta-physics#for-parents-and-teachers">this
 is where they find it</a>.</p>
 <p><strong>Next:</strong> <a href="../5_measure_gravity_with_a_string/measure_gravity_with_a_string.html">Measure
 gravity with a string</a>.</p>
-<nav><a class="home" href="../../../../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>
 </body>
 </html>

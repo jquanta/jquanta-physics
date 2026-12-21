@@ -154,11 +154,11 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
-<nav><a class="home" href="../../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../../index.html">← JQuanta Physics</a></nav>
 <h1 id="drawing-a-chart">Drawing a chart</h1>
 <p>A chart often shows you more than a list of numbers. With
 <code>SimpleChart</code> you can draw one in three steps:</p>
@@ -337,6 +337,6 @@ to a star</a></li>
 <li><a href="level-3/4_what_a_fish_sees/what_a_fish_sees.html">What a
 fish sees</a></li>
 </ul>
-<nav><a class="home" href="../../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../../index.html">← JQuanta Physics</a></nav>
 </body>
 </html>

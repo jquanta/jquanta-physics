@@ -89,11 +89,11 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
-<nav><a class="home" href="../../../../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>
 <h1 id="how-old-is-the-mummy">How old is the mummy?</h1>
 <p><strong>Somebody wants to sell three mummies to a museum. &quot;All from
 the time of Tutankhamun,&quot; the seller says. Can you find out which ones
@@ -372,10 +372,10 @@ because it is chance.</li>
 </details>
 
 <p>Finished, or really stuck? There is a solution as well. Ask your
-parent or teacher: <a href="https://github.com/markhm/stevin-physics#for-parents-and-teachers">this
+parent or teacher: <a href="https://github.com/jquanta/jquanta-physics#for-parents-and-teachers">this
 is where they find it</a>.</p>
 <p><strong>Next:</strong> <a href="../2_ice_in_your_lemonade/ice_in_your_lemonade.html">Ice in your
 lemonade</a>.</p>
-<nav><a class="home" href="../../../../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>
 </body>
 </html>

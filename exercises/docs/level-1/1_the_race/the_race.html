@@ -154,11 +154,11 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
-<nav><a class="home" href="../../../../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>
 <h1 id="the-race">The race</h1>
 <p><strong>How much of a head start do you need to beat Usain Bolt over
 100 meters?</strong></p>
@@ -244,8 +244,8 @@ is:</p>
 </tbody>
 </table>
 <h2 id="before-you-start">Before you start</h2>
-<p>Is Java not on your computer yet? Then do <a href="https://markhm.github.io/docs/getting_started.html">Getting
-started</a> first.</p>
+<p>Is Java not on your computer yet? Then do <a href="https://jquanta.dev/docs/getting_started.html">Getting started</a>
+first.</p>
 <ol type="1">
 <li>Open
 <code>exercises/src/main/java/jquanta/physics/exercises/level1/TheRace.java</code>
@@ -371,10 +371,10 @@ Bolt need? You don&#39;t need a new method for this.</li>
 need on a bike?</li>
 </ul>
 <p>Finished, or really stuck? There is a solution as well. Ask your
-parent or teacher: <a href="https://github.com/markhm/stevin-physics#for-parents-and-teachers">this
+parent or teacher: <a href="https://github.com/jquanta/jquanta-physics#for-parents-and-teachers">this
 is where they find it</a>.</p>
 <p>Next exercise: <a href="../2_sink_or_float/sink_or_float.html">Sink
 or float?</a></p>
-<nav><a class="home" href="../../../../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>
 </body>
 </html>

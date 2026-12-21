@@ -154,11 +154,11 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
-<nav><a class="home" href="../../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../../index.html">← JQuanta Physics</a></nav>
 <h1 id="making-an-animation">Making an animation</h1>
 <p>With <code>SimpleAnimation</code>, you see things move. It works just
 like <a href="drawing_a_chart.html"><code>SimpleChart</code></a>, in
@@ -308,6 +308,6 @@ the Moon</a></li>
 <li><a href="level-3/2_the_perfect_golf_shot/the_perfect_golf_shot.html">The
 perfect golf shot</a></li>
 </ul>
-<nav><a class="home" href="../../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../../index.html">← JQuanta Physics</a></nav>
 </body>
 </html>

@@ -234,6 +234,6 @@ And how many lux do you have on your own desk?
 - **The candle:** [Candela](https://en.wikipedia.org/wiki/Candela) on Wikipedia.
 - **Our choice:** 500 lux, the lampshade that uses a quarter of all directions, and the spotlight of 345 candela.
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
 
 **Next:** [How old is the mummy?](../../level-2/1_how_old_is_the_mummy/how_old_is_the_mummy.md), the first exercise of level 2.

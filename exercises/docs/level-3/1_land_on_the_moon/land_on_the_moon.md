@@ -248,6 +248,6 @@ Now play it at normal speed, and look only at the brave one. Would you stay calm
 
 </details>
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
 
 **Next:** [The perfect golf shot](../2_the_perfect_golf_shot/the_perfect_golf_shot.md).

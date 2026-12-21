@@ -154,11 +154,11 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
-<nav><a class="home" href="../../../../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>
 <h1 id="build-the-solar-system">Build the solar system</h1>
 <p><strong>Where are the planets today, and where were they on the day
 you were born? Build a model that knows it for every date.</strong></p>
@@ -556,8 +556,8 @@ Sun. It is there, but behind the dot of the Earth.</li>
 </details>
 
 <p><strong>What if you have to build it with real wheels?</strong> That
-is another puzzle: a wheel can&#39;t have half a tooth. Try it in <a href="https://markhm.github.io/huygens-maths/exercises/docs/level-2/6_how_many_teeth/how_many_teeth.html">How
-many teeth?</a> of Huygens Maths.</p>
+is another puzzle: a wheel can&#39;t have half a tooth. Try it in <a href="https://maths.jquanta.dev/exercises/docs/level-2/6_how_many_teeth/how_many_teeth.html">How
+many teeth?</a> of JQuanta Maths.</p>
 <h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
 <ul>
 <li><strong>The angles at the start:</strong> <a href="https://ssd.jpl.nasa.gov/planets/approx_pos.html">Approximate
@@ -577,10 +577,10 @@ on Wikipedia.</li>
 retrograde motion</a> on Wikipedia.</li>
 </ul>
 <p>Finished, or really stuck? There is a solution as well. Ask your
-parent or teacher: <a href="https://github.com/markhm/stevin-physics#for-parents-and-teachers">this
+parent or teacher: <a href="https://github.com/jquanta/jquanta-physics#for-parents-and-teachers">this
 is where they find it</a>.</p>
 <p><strong>Next:</strong> <a href="../../level-3/1_land_on_the_moon/land_on_the_moon.html">Land on
 the Moon</a>, the first exercise of level 3.</p>
-<nav><a class="home" href="../../../../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>
 </body>
 </html>

@@ -48,7 +48,7 @@ You can calculate with them, and DJUnits works out what the answer is:
 
 ## Before you start
 
-Is Java not on your computer yet? Then do [Getting started](https://markhm.github.io/docs/getting_started.html) first.
+Is Java not on your computer yet? Then do [Getting started](https://jquanta.dev/docs/getting_started.html) first.
 
 1. Open `exercises/src/main/java/jquanta/physics/exercises/level1/TheRace.java` in IntelliJ.
 2. Click the green triangle next to `main` to run it.
@@ -181,6 +181,6 @@ Remove the line again when you are done.
 - A cheetah runs about 100 km/h. How much of a head start does Usain Bolt need? You don't need a new method for this.
 - You can cycle faster than you can run. How much head start do you need on a bike?
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
 
 Next exercise: [Sink or float?](../2_sink_or_float/sink_or_float.md)

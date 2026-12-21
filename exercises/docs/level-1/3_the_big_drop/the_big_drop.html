@@ -154,11 +154,11 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
-<nav><a class="home" href="../../../../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>
 <h1 id="the-big-drop">The big drop</h1>
 <p><strong>You drop a ball from the top of the Rundetaarn in Copenhagen.
 How long does it fall, and how fast does it hit the ground? And what if
@@ -213,7 +213,7 @@ as 9.8 m/s²: &quot;9.8 meters per second, every second&quot;.</p>
 years, most people thought so. But in 1586, Simon Stevin and his friend
 Jan Cornets de Groot dropped two balls of lead from a church tower in
 Delft. One was ten times as heavy as the other, and they landed at the
-same time. Our library is named after him.</p>
+same time.</p>
 <p>In 1971, the astronaut David Scott did it again on the Moon, with a
 hammer and a feather. They landed at the same time as well. On Earth,
 the air slows the feather down. We leave out the air in this
@@ -501,12 +501,12 @@ first? You only have to change one line in your loop method. What speed
 does the ball start with?</li>
 </ul>
 <p>Finished, or really stuck? There is a solution as well. Ask your
-parent or teacher: <a href="https://github.com/markhm/stevin-physics#for-parents-and-teachers">this
+parent or teacher: <a href="https://github.com/jquanta/jquanta-physics#for-parents-and-teachers">this
 is where they find it</a>.</p>
 <p><strong>You now know everything you need for the big one:</strong>
 the <a href="../4_basketball/basketball.html">basketball exercise</a>.
 That is also a ball that falls, but this time it flies forward as
 well.</p>
-<nav><a class="home" href="../../../../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>
 </body>
 </html>

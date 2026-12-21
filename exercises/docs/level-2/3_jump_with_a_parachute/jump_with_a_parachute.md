@@ -169,6 +169,6 @@ The speed doesn't change anymore: this is the terminal speed, now with a parachu
 
 </details>
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
 
 **Next:** [Lift a car by yourself](../4_lift_a_car_by_yourself/lift_a_car_by_yourself.md).

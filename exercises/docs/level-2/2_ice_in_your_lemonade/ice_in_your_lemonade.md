@@ -184,6 +184,6 @@ That is probably because of what we forgot: the glass was warm too, and so is th
 
 </details>
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
 
 **Next:** [Jump with a parachute](../3_jump_with_a_parachute/jump_with_a_parachute.md).

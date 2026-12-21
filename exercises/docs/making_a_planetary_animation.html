@@ -154,11 +154,11 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
-<nav><a class="home" href="../../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../../index.html">← JQuanta Physics</a></nav>
 <h1 id="making-a-planetary-animation">Making a planetary animation</h1>
 <p>With <code>PlanetaryAnimation</code>, you see planets, moons and
 satellites move. It works just like <a href="making_an_animation.html"><code>SimpleAnimation</code></a>, but
@@ -319,6 +319,6 @@ will go. Stop your simulation earlier, or use
 <p>The program adds the points of one body in order, so the time can
 only go up. Maybe you used the same name twice.</p>
 </details>
-<nav><a class="home" href="../../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../../index.html">← JQuanta Physics</a></nav>
 </body>
 </html>

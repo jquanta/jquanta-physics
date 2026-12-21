@@ -89,19 +89,19 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
-<nav><a class="home" href="../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../index.html">← JQuanta Physics</a></nav>
 <h1 id="for-teachers-choose-a-physics-exercise">For teachers: choose a
 physics exercise</h1>
 <p><strong>Twenty-seven exercises in which students discover physics by
 programming it. This page helps you choose one, prepare it and discuss
 it.</strong></p>
-<p><strong>Read first:</strong> <a href="https://markhm.github.io/docs/for_teachers.html">For teachers</a>
-tells you what is the same for every subject: how an exercise works, why
-Java checks the units, and what your school computers need.</p>
+<p><strong>Read first:</strong> <a href="https://jquanta.dev/docs/for_teachers.html">For teachers</a> tells
+you what is the same for every subject: how an exercise works, why Java
+checks the units, and what your school computers need.</p>
 <p><strong>On this page:</strong> <a href="#where-to-start">Where to
 start</a> · <a href="#choose-an-exercise">Choose an exercise</a> · <a href="#do-it-for-real">Do it for real</a> · <a href="#questions-to-discuss">Questions to discuss</a> · <a href="#solutions-and-tests">Solutions and tests</a></p>
 <h2 id="where-to-start">Where to start</h2>
@@ -534,11 +534,11 @@ the autopilot that lands safely with the most fuel left.</p>
 <p>The complete programs are on a separate branch on GitHub, with the
 name <code>solutions</code>.</p>
 <ul>
-<li><a href="https://github.com/markhm/stevin-physics/tree/solutions/exercises/src/main/java/jquanta/physics/exercises">See
+<li><a href="https://github.com/jquanta/jquanta-physics/tree/solutions/exercises/src/main/java/jquanta/physics/exercises">See
 the solutions</a>, in a folder for each level</li>
-<li><a href="https://github.com/markhm/stevin-physics/tree/solutions/exercises/src/test/java/jquanta/physics/exercises">See
+<li><a href="https://github.com/jquanta/jquanta-physics/tree/solutions/exercises/src/test/java/jquanta/physics/exercises">See
 their tests</a></li>
-<li><a href="https://github.com/markhm/stevin-physics/archive/refs/heads/solutions.zip">Download
+<li><a href="https://github.com/jquanta/jquanta-physics/archive/refs/heads/solutions.zip">Download
 everything with the solutions</a>, to run them yourself</li>
 </ul>
 <p><strong>Tests for students:</strong> The race, Sink or float?,
@@ -546,8 +546,8 @@ Basketball and Mystery metal come with tests that students switch on
 themselves. From The big drop on, they also learn to write their own.
 The tests of the other solutions only fit our own programs, because
 students choose their own names for methods.</p>
-<p><a href="https://github.com/markhm/stevin-physics#what-it-cannot-do">What
+<p><a href="https://github.com/jquanta/jquanta-physics#what-it-cannot-do">What
 it cannot do</a> lists the most important limits of the formulas.</p>
-<nav><a class="home" href="../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../index.html">← JQuanta Physics</a></nav>
 </body>
 </html>

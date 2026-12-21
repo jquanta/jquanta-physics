@@ -121,6 +121,6 @@ You jump with 2.8 m/s, or 10 km/h. That is enough for an asteroid with a radius 
 
 </details>
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
 
 **Next:** [Charge a phone with lemons](../8_charge_a_phone_with_lemons/charge_a_phone_with_lemons.md).

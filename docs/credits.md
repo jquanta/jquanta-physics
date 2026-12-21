@@ -1,6 +1,6 @@
 # Thanks and sources
 
-Stevin Physics stands on the work of others. These are the people and projects that we thank, and the sources that we used.
+JQuanta Physics stands on the work of others. These are the people and projects that we thank, and the sources that we used.
 
 ## Who made it
 
@@ -10,7 +10,7 @@ Made by [Mark Hissink Muller](https://github.com/markhm) and [Claude Code](https
 
 **By [Alexander Verbraeck](https://github.com/averbraeck), Peter Knoppers and Wouter Schakel, at Delft University of Technology.**
 
-Without DJUnits, there would be no Stevin Physics. It knows what a speed is, how many meters go in a mile, and that a distance divided by a time is a speed. All our formulas calculate with it, and it is the reason that Java can check our physics.
+Without DJUnits, there would be no JQuanta Physics. It knows what a speed is, how many meters go in a mile, and that a distance divided by a time is a speed. All our formulas calculate with it, and it is the reason that Java can check our physics.
 
 - Website: [djunits.org](https://djunits.org/manual/)
 - Code: [github.com/averbraeck/djunits](https://github.com/averbraeck/djunits)
@@ -59,6 +59,6 @@ None of this software is copied into our code, and each project keeps its own li
 - **What a fish sees:** [Snell's window](https://en.wikipedia.org/wiki/Snell%27s_window), the [archerfish](https://en.wikipedia.org/wiki/Archerfish), the [principle of Fermat](https://en.wikipedia.org/wiki/Fermat%27s_principle), and the refractive index for [red and violet light](https://en.wikipedia.org/wiki/Optical_properties_of_water_and_ice).
 - **The parachute and the Moon lander:** rounded numbers that we chose ourselves, so that the exercises work out well.
 
-## Our name
+## Simon Stevin
 
 Simon Stevin (1548-1620) explained physics in a language that everybody could read. Read more about [his life](https://en.wikipedia.org/wiki/Simon_Stevin) and [his experiment in Delft](https://en.wikipedia.org/wiki/Delft_tower_experiment).
