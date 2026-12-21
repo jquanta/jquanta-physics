@@ -76,7 +76,7 @@ In `main`, make variables for the height of the tower, the gravity on Earth, and
 <summary>Hint</summary>
 
 ```java
-package stevin.exercises.level1;
+package jquanta.physics.exercises.level1;
 
 import org.djunits.quantity.*;
 
@@ -158,7 +158,7 @@ How do you know that your method is right? In the other exercises you got a test
 
 For a good test, you need an answer that you know for sure. Here is one: on Earth, a ball falls 4.9 meters in exactly 1 second.
 
-Make a new class `TheBigDropTest` in `exercises/src/test/java/stevin/exercises/level1`. Look at `TheRaceTest` for an example. You need these three parts:
+Make a new class `TheBigDropTest` in `exercises/src/test/java/jquanta/physics/exercises/level1`. Look at `TheRaceTest` for an example. You need these three parts:
 
 1. Call `fallTime` with 4.9 meters and the gravity on Earth.
 2. Compare the answer with 1 second, using `Assertions.assertEquals(expected, actual, allowedDifference)`.
@@ -170,7 +170,7 @@ Your simulation takes steps, so it can be a tiny bit off. Allow a difference of 
 <summary>Hint</summary>
 
 ```java
-package stevin.exercises.level1;
+package jquanta.physics.exercises.level1;
 
 import org.djunits.quantity.*;
 import org.junit.jupiter.api.Assertions;

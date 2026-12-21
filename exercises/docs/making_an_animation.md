@@ -10,13 +10,13 @@ With `SimpleAnimation`, you see things move. It works just like [`SimpleChart`](
 
 You want to go up to 12 meters high. You can take the stairs right away, or wait 15 seconds for the elevator, which is three times as fast. What do you do?
 
-Make a new class `AnimationExample` in `exercises/src/main/java/stevin/exercises`, copy this into it, and run it:
+Make a new class `AnimationExample` in `exercises/src/main/java/jquanta/physics/exercises`, copy this into it, and run it:
 
 ```java
-package stevin.exercises;
+package jquanta.physics.exercises;
 
+import jquanta.common.charts.SimpleAnimation;
 import org.djunits.quantity.*;
-import stevin.charts.SimpleAnimation;
 
 public class AnimationExample {
 

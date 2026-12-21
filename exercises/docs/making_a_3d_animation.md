@@ -7,11 +7,11 @@ With `Animation3D`, you see things move in three directions. It works just like 
 This is the whole program:
 
 ```java
+import jquanta.common.charts.Animation3D;
+import jquanta.physics.space.SolarSystem;
 import org.djunits.quantity.Duration;
 import org.djunits.quantity.Length;
 import org.djunits.vecmat.d3.Vector3;
-import stevin.charts.Animation3D;
-import stevin.physics.space.SolarSystem;
 
 public class MyFirst3DAnimation {
 
@@ -51,7 +51,7 @@ animation.turnCamera(new Angle(360, Angle.Unit.deg));
 
 The first angle goes around the z-axis, and the second tells how high the camera is. With 90 degrees, you look straight down. `turnCamera` tells how far the camera goes around during the animation. With 0 degrees, it stands still.
 
-Do you want to try it right away? Run [`SatellitesIn3D`](https://github.com/markhm/stevin-physics/blob/master/exercises/src/main/java/stevin/exercises/examples/SatellitesIn3D.java): three satellites, each with another tilt.
+Do you want to try it right away? Run [`SatellitesIn3D`](https://github.com/markhm/stevin-physics/blob/master/exercises/src/main/java/jquanta/physics/exercises/examples/SatellitesIn3D.java): three satellites, each with another tilt.
 
 ## Make it nicer
 

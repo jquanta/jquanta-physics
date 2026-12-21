@@ -10,14 +10,14 @@ With `PlanetaryAnimation`, you see planets, moons and satellites move. It works 
 
 The Earth needs a year to go around the Sun. Mars needs almost two. When are they close to each other?
 
-Make a new class `PlanetsExample` in `exercises/src/main/java/stevin/exercises`, copy this into it, and run it:
+Make a new class `PlanetsExample` in `exercises/src/main/java/jquanta/physics/exercises`, copy this into it, and run it:
 
 ```java
-package stevin.exercises;
+package jquanta.physics.exercises;
 
+import jquanta.common.charts.PlanetaryAnimation;
+import jquanta.physics.space.SolarSystem;
 import org.djunits.quantity.*;
-import stevin.charts.PlanetaryAnimation;
-import stevin.physics.space.SolarSystem;
 
 public class PlanetsExample {
 

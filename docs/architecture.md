@@ -8,11 +8,11 @@ There are three layers. A layer never uses the ones above it.
 
 | Layer | What it knows | Where it lives |
 |---|---|---|
-| **Programs** | The question, such as "How far does a car drive before it stops?" | `stevin.exercises` |
-| **Building blocks** | How it works: the formulas, the data, and how to draw a chart | `stevin.physics`, and `SimpleChart`, `SimpleAnimation`, `PlanetaryAnimation` and `Animation3D` in `stevin.charts` |
+| **Programs** | The question, such as "How far does a car drive before it stops?" | `jquanta.physics.exercises` |
+| **Building blocks** | How it works: the formulas, the data, and how to draw a chart | `jquanta.physics`, and `SimpleChart`, `SimpleAnimation`, `PlanetaryAnimation` and `Animation3D` in `jquanta.common.charts` |
 | **Foundation** | What a speed is, and that a distance divided by a time is a speed | The DJUnits library |
 
-The first four exercises of level 1 don't use `stevin.physics`. That is on purpose: finding the formula is the exercise. From The impossible throw on, the exercises use the library.
+The first four exercises of level 1 don't use `jquanta.physics`. That is on purpose: finding the formula is the exercise. From The impossible throw on, the exercises use the library.
 
 ## From question to answer
 
@@ -71,17 +71,19 @@ Without air, the formula and the simulation must agree. `FlightTest` checks that
 
 ## Adding a formula
 
-1. Choose the class it belongs to, or make a new one in a package of `stevin.physics`.
+1. Choose the class it belongs to, or make a new one in a package of `jquanta.physics`.
 2. Let it take quantities and return a quantity.
 3. Write the formula in the comment, and say when it does not work. The formulas in `Kinematics`, for example, know nothing about air drag.
 4. Test it with an answer that you calculated by hand or looked up.
 
 ## Two modules
 
-- **`lib`** is the library. It needs nothing but DJUnits. For Maven, its name is `stevin-physics`.
-- **`exercises`** has the exercises, the examples, `SimpleChart`, `SimpleAnimation`, `PlanetaryAnimation` and `Animation3D`. It needs the library and JFreeChart.
+- **`lib`** is the library. It needs nothing but DJUnits. For Maven, its name is `jquanta-physics`.
+- **`exercises`** has the exercises and the examples. It needs the library and `jquanta-common`.
 
-So you can use the formulas in your own program, without getting the charts and the exercises too. That is why these three are not in `lib`.
+`SimpleChart`, `SimpleAnimation`, `PlanetaryAnimation` and `Animation3D` are not in this project. They are in `jquanta-common`, so that all subjects can use them. JFreeChart comes with it, and Maven downloads both.
+
+So you can use the formulas in your own program, without getting the charts and the exercises too. That is why `lib` does not use `jquanta-common`.
 
 The `pom.xml` in the root has the versions and settings for both. The ones in the modules only say what they are and what they need.
 

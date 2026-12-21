@@ -83,7 +83,7 @@ incompatible types: SIQuantity cannot be converted to Length
 What did the method forget? Read the physics again. You need one more ingredient, and you find it in the library:
 
 ```java
-import stevin.physics.PhysicalConstants;
+import jquanta.physics.PhysicalConstants;
 ```
 
 `PhysicalConstants.EARTH_GRAVITY` is an `Acceleration`. And `mass.multiply(acceleration)` gives you a `Force`.
