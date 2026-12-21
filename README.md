@@ -107,7 +107,7 @@ There are three layers: programs ask the question, building blocks know how it w
 
 ![Programs at the top, the physics library and SimpleChart in the middle, and DJUnits as the foundation](./docs/architecture.svg)
 
-The library needs nothing but DJUnits. [The architecture page](./docs/architecture.md) tells you more: how the layers work together, where constants live, and how to add a formula.
+The library needs nothing but DJUnits. [Inside the physics library](./docs/architecture.md) tells you more: how a formula works, where constants live, and when we simulate. [The architecture](https://jquanta.dev/docs/architecture.html) of all subjects is on our website, with how to add a formula.
 
 ## Examples
 
