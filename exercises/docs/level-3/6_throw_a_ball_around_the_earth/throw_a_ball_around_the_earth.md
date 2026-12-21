@@ -285,4 +285,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **Sputnik:** [Sputnik 1](https://en.wikipedia.org/wiki/Sputnik_1) on Wikipedia.
 - **The moons:** [Orbit of the Moon](https://en.wikipedia.org/wiki/Orbit_of_the_Moon) and [Deimos](https://en.wikipedia.org/wiki/Deimos_(moon)) on Wikipedia.
 
-**This was the last exercise.** Now it is your turn: what do *you* want to know? Look through [the library](https://github.com/jquanta/jquanta-physics#what-is-in-the-library), and make up your own question.
+**Next:** [Under a power line](../7_under_a_power_line/under_a_power_line.md).

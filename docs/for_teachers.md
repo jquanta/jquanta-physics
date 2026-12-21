@@ -1,6 +1,6 @@
 # For teachers: choose a physics exercise
 
-**Twenty-seven exercises in which students discover physics by programming it. This page helps you choose one, prepare it and discuss it.**
+**Twenty-eight exercises in which students discover physics by programming it. This page helps you choose one, prepare it and discuss it.**
 
 **Read first:** [For teachers](https://jquanta.dev/docs/for_teachers.html) tells you what is the same for every subject: how an exercise works, why Java checks the units, and what your school computers need.
 
@@ -66,8 +66,9 @@ Students design the whole program themselves.
 | [4. What a fish sees](../exercises/docs/level-3/4_what_a_fish_sees/what_a_fish_sees.md) | Refraction, Fermat's principle | Two ways to search | Sine, tangent, Pythagoras | Step 2 |
 | [5. An Earth without air](../exercises/docs/level-3/5_an_earth_without_air/an_earth_without_air.md) | Radiation, greenhouse effect, climate | Binary search, simulation | Fourth powers, in the library | Step 4 |
 | [6. Throw a ball around the Earth](../exercises/docs/level-3/6_throw_a_ball_around_the_earth/throw_a_ball_around_the_earth.md) | Gravity, orbits, Kepler's laws | The order of two lines in a simulation, binary search | Pythagoras, angles, third powers | Step 4 |
+| [7. Under a power line](../exercises/docs/level-3/7_under_a_power_line/under_a_power_line.md) | Magnetic field of a current, three-phase power | A function as a parameter, a map | Pythagoras, sine, adding arrows | Step 3 |
 
-**Do these first:** it helps to do The big drop before Land on the Moon, Basketball and The impossible throw before the golf shot, Land on the Moon before Journey to a star and before the ball around the Earth, and the balloon before the fish and before the Earth without air.
+**Do these first:** it helps to do The big drop before Land on the Moon, Basketball and The impossible throw before the golf shot, Land on the Moon before Journey to a star and before the ball around the Earth, the balloon before the fish and before the Earth without air, and the fish before the power line.
 
 ## Do it for real
 
@@ -91,6 +92,8 @@ Many answers can be checked with simple things. Comparing a program with a real 
 
 **Take care:** nobody eats the lemon afterwards, or connects it to a phone. Nobody tries the lever with a real car. For the ambulance, stay on the pavement or behind the fence. And nobody goes outside to measure real lightning: that is done from behind a window.
 
+**The power line needs some care.** The exercise mentions a disease of children, leukemia, and explains why nobody knows if the field has anything to do with it. Perhaps a student lives near a power line, or knows somebody who is ill. Read that part first, and keep the map for physics.
+
 Can't measure the swings? There are measurements in the exercise that you can use instead.
 
 ## Questions to discuss
@@ -106,6 +109,7 @@ A program always gives an answer. These are good moments to stop and ask: *can i
 - **An Earth without air, step 4:** we chose the number 0.78 because it gives the right answer. What does the program prove then?
 - **Journey to a star, Andromeda:** smaller steps make the answer worse. Why?
 - **Throw a ball around the Earth, step 4:** the code looks right, and the ball still climbs 96 kilometers by itself. How could you have found out?
+- **Under a power line, the map:** the zone looks very exact. Which numbers behind it did we make up? And what would you need to know, before you say something about a real house?
 
 And these are questions on which many people guess wrong:
 
@@ -115,6 +119,7 @@ And these are questions on which many people guess wrong:
 - **Jump with a parachute, extra challenge:** must a parachute for two people be twice as wide?
 - **Dry a lake with windmills, step 1:** the wind blows twice as hard. How much more power is that?
 - **Throw a ball around the Earth, step 3:** is there gravity in the space station?
+- **Under a power line, step 3:** three wires instead of one, each with the same current. Does the field reach further, or less far?
 - **The airbag, step 4:** two equal cars crash head-on, both at 50 km/h. Is that like a wall at 50, or at 100?
 
 Do you want a contest? In Land on the Moon, students can compete for the autopilot that lands safely with the most fuel left.

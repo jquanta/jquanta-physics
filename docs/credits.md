@@ -33,6 +33,7 @@ JFreeChart draws all our charts. Our own `SimpleChart` is only a small layer on 
 | Project | What it does for us | License |
 |---|---|---|
 | [JUnit](https://junit.org/) | Runs all our tests | EPL 2.0 |
+| [JXMapViewer2](https://github.com/msteiger/jxmapviewer2) | Moves and zooms our maps | GNU LGPL |
 | [pandoc](https://pandoc.org/) | Makes the web pages of the exercises | GPL 2.0 or later |
 
 DJUnits brings a few libraries of its own: DJUtils (BSD 3-Clause), SLF4J (MIT), Logback (EPL 1.0 or LGPL 2.1) and Jakarta Annotations (EPL 2.0 or GPL 2.0 with the Classpath Exception).
@@ -57,6 +58,8 @@ None of this software is copied into our code, and each project keeps its own li
 - **The ambulance:** the story of Buys Ballot comes from the [KNMI](https://www.knmi.nl/over-het-knmi/nieuws/doppler-experiment-buys-ballot-160-jaar-geleden), which he founded, and from [Physics Today](https://physicstoday.aip.org/features/the-fall-and-rise-of-the-doppler-effect).
 - **The balloon under the sea:** the [density of seawater](https://en.wikipedia.org/wiki/Seawater). The numbers for the diving bottle are rounded.
 - **What a fish sees:** [Snell's window](https://en.wikipedia.org/wiki/Snell%27s_window), the [archerfish](https://en.wikipedia.org/wiki/Archerfish), the [principle of Fermat](https://en.wikipedia.org/wiki/Fermat%27s_principle), and the refractive index for [red and violet light](https://en.wikipedia.org/wiki/Optical_properties_of_water_and_ice).
+- **The power line:** the nine wires, the current and the 80 meters that we test our formula with come from the [official calculation](https://rvo.nl/sites/default/files/2022-08/Magneetvelden-Zuid-West-380-kV-Oost-fase-1.pdf) of DNV for the line from Geertruidenberg to Eindhoven (2022, in Dutch). It follows the [guide of the RIVM](https://www.rivm.nl/sites/default/files/2023-04/Handreiking%20voor%20het%20berekenen%20van%20de%20magneetveldzone%20bij%20bovengrondse%20hoogspanningslijnen%2C%20versie%205.0%2C%2021%20april%202023.pdf). The limits come from the [RIVM](https://www.rivm.nl/hoogspanningslijnen/herijkt-voorzorgbeleid), [ICNIRP](https://www.icnirp.org/cms/upload/publications/ICNIRPLFgdl.pdf), the [European Union](https://eur-lex.europa.eu/eli/reco/1999/519/oj) and the [World Health Organization](https://web.archive.org/web/2020/https://www.who.int/peh-emf/publications/facts/fs322/en/).
+- **The routes of the power lines:** © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). The files in `exercises/src/main/resources/corridors` have their own license, the [Open Database License](https://opendatacommons.org/licenses/odbl/). You may use and change them, if you name OpenStreetMap and share your changed data in the same way.
 - **The parachute and the Moon lander:** rounded numbers that we chose ourselves, so that the exercises work out well.
 
 ## Simon Stevin

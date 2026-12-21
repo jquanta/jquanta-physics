@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#222" role="img" aria-label="Three wires hang from a pylon. Circles around the wires show the magnetic field. Somebody walks away from the power line with a meter in the hand">
+<rect width="800" height="420" rx="12" fill="#f4f7fb"/>
+<path d="M0 350H800V408Q800 420 788 420H12Q0 420 0 408Z" fill="#cfe3c8"/><path d="M0 350H800" stroke="#3f7d4e" stroke-width="5"/>
+<text x="400" y="46" font-size="24" font-weight="bold" text-anchor="middle">How far does its magnetic field reach?</text>
+<g fill="none" stroke="#1f5fa8" stroke-width="2.5" stroke-dasharray="7 7"><g opacity=".75"><circle cx="110" cy="172" r="26"/><circle cx="200" cy="172" r="26"/><circle cx="290" cy="172" r="26"/></g><g opacity=".4"><circle cx="110" cy="172" r="46"/><circle cx="200" cy="172" r="46"/><circle cx="290" cy="172" r="46"/></g></g>
+<g fill="none" stroke="#57606a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M160 350L188 100H212L240 350M94 128H306M94 128L188 104M306 128L212 104"/><path d="M185 128L219 170L176 212L230 262L164 308L238 336M215 128L181 170L224 212L170 262L236 308L162 336" stroke-width="2.5"/></g>
+<g stroke="#8a5a2b" stroke-width="5"><path d="M110 130V164M290 130V164M200 130V164"/></g>
+<g fill="#c8452f" stroke="#7c2415" stroke-width="2.5"><circle cx="110" cy="172" r="8"/><circle cx="200" cy="172" r="8"/><circle cx="290" cy="172" r="8"/></g>
+<g stroke="#222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M640 262V306L624 346M640 306L658 346M640 274L616 292L594 280M640 274L660 300"/></g><circle cx="640" cy="240" r="18" fill="#f3c9a5" stroke="#222" stroke-width="3"/>
+<rect x="572" y="258" width="24" height="34" rx="4" fill="#fff" stroke="#222" stroke-width="3"/><path d="M578 280L590 268" stroke="#c8452f" stroke-width="3"/>
+<text x="584" y="212" text-anchor="middle" font-weight="bold" fill="#7c2415">0.4 microtesla?</text><path d="M584 220V250" stroke="#7c2415" stroke-width="2.5"/>
+<path d="M200 384H584M200 372V396M584 372V396" stroke="#1f5fa8" stroke-width="3"/><text x="392" y="410" text-anchor="middle" font-weight="bold" fill="#123a66">? meters</text>
+<g font-weight="bold" fill="#123a66"><text x="352" y="142">380,000 volts,</text><text x="352" y="166">in three wires</text></g>
+</svg>
