@@ -31,6 +31,15 @@ public class MagnetismTest {
     }
 
     @Test
+    public void testFieldOfAWire() {
+        // 100 A at 10 m: 2e-7 * 100 / 10 = 2 microtesla. And the other way around
+        ElectricCurrent current = new ElectricCurrent(100, ElectricCurrent.Unit.A);
+        MagneticFluxDensity field = Magnetism.fieldOfWire(current, new Length(10, Length.Unit.m));
+        assertEquals(2e-6, field.si, 1e-12);
+        assertEquals(10, Magnetism.distanceFromWire(current, field).si, 1e-9);
+    }
+
+    @Test
     public void testCircle() {
         // r = m * v / (q * B) = 1.6726e-27 * 1e7 / 1.602e-19 = 0.1044 m, and T = 2 * pi * m / (q * B) = 65.6 ns
         Speed speed = new Speed(1e7, Speed.Unit.m_s);
