@@ -212,6 +212,7 @@ No single formula gives the answer, so you design the whole program yourself.
 5. [An Earth without air](./exercises/docs/level-3/5_an_earth_without_air/an_earth_without_air.md) - Can the whole Earth freeze, while the Sun shines as always? About radiation, climate and tipping points.
 6. [Throw a ball around the Earth](./exercises/docs/level-3/6_throw_a_ball_around_the_earth/throw_a_ball_around_the_earth.md) - How hard must you throw, so that it never comes down? About orbits, Kepler's laws, and a bug that you can't see in the code.
 7. [Under a power line](./exercises/docs/level-3/7_under_a_power_line/under_a_power_line.md) - How far does its magnetic field reach, and why do the wires come in threes? About currents that take turns, and a real map.
+8. [A proton that cannot escape](./exercises/docs/level-3/8_a_proton_that_cannot_escape/a_proton_that_cannot_escape.md) - It flies at a third of the speed of light, and nothing holds it. Why can't it get away? About magnetic fields, the Van Allen belt, and a simulation that breaks a law of nature.
 
 ### Good to know
 
