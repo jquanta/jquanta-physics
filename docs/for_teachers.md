@@ -2,7 +2,7 @@
 
 **Twenty-seven exercises in which students discover physics by programming it. This page helps you choose one, prepare it and discuss it.**
 
-**Read first:** [For teachers](https://markhm.github.io/docs/for_teachers.html) tells you what is the same for every subject: how an exercise works, why Java checks the units, and what your school computers need.
+**Read first:** [For teachers](https://jquanta.dev/docs/for_teachers.html) tells you what is the same for every subject: how an exercise works, why Java checks the units, and what your school computers need.
 
 **On this page:** [Where to start](#where-to-start) · [Choose an exercise](#choose-an-exercise) · [Do it for real](#do-it-for-real) · [Questions to discuss](#questions-to-discuss) · [Solutions and tests](#solutions-and-tests)
 
@@ -123,10 +123,10 @@ Do you want a contest? In Land on the Moon, students can compete for the autopil
 
 The complete programs are on a separate branch on GitHub, with the name `solutions`.
 
-- [See the solutions](https://github.com/markhm/stevin-physics/tree/solutions/exercises/src/main/java/jquanta/physics/exercises), in a folder for each level
-- [See their tests](https://github.com/markhm/stevin-physics/tree/solutions/exercises/src/test/java/jquanta/physics/exercises)
-- [Download everything with the solutions](https://github.com/markhm/stevin-physics/archive/refs/heads/solutions.zip), to run them yourself
+- [See the solutions](https://github.com/jquanta/jquanta-physics/tree/solutions/exercises/src/main/java/jquanta/physics/exercises), in a folder for each level
+- [See their tests](https://github.com/jquanta/jquanta-physics/tree/solutions/exercises/src/test/java/jquanta/physics/exercises)
+- [Download everything with the solutions](https://github.com/jquanta/jquanta-physics/archive/refs/heads/solutions.zip), to run them yourself
 
 **Tests for students:** The race, Sink or float?, Basketball and Mystery metal come with tests that students switch on themselves. From The big drop on, they also learn to write their own. The tests of the other solutions only fit our own programs, because students choose their own names for methods.
 
-[What it cannot do](https://github.com/markhm/stevin-physics#what-it-cannot-do) lists the most important limits of the formulas.
+[What it cannot do](https://github.com/jquanta/jquanta-physics#what-it-cannot-do) lists the most important limits of the formulas.

@@ -3,22 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Stevin Physics</title>
+  <title>JQuanta Physics</title>
   <meta name="description" content="Learn and play with physics, in Java. Exercises to discover physics and programming, and a library of formulas.">
   <!-- How a link to this page looks on LinkedIn, WhatsApp and so on -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://markhm.github.io/stevin-physics/">
-  <meta property="og:site_name" content="Stevin Physics">
-  <meta property="og:title" content="Stevin Physics: learn and play with physics, in Java">
+  <meta property="og:url" content="https://physics.jquanta.dev/">
+  <meta property="og:site_name" content="JQuanta Physics">
+  <meta property="og:title" content="JQuanta Physics: learn and play with physics, in Java">
   <meta property="og:description" content="Exercises to discover physics and programming, and a library of formulas. Free for everybody.">
-  <meta property="og:image" content="https://markhm.github.io/stevin-physics/docs/preview.png">
+  <meta property="og:image" content="https://physics.jquanta.dev/docs/preview.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="627">
   <meta property="og:image:alt" content="Simon Stevin’s wreath of spheres: a chain of 14 balls around a triangle">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="exercises/docs/exercise.css">
-  <link rel="stylesheet" href="https://markhm.github.io/shared/homepage.css">
-  <script src="https://markhm.github.io/shared/homepage.js" defer></script>
+  <link rel="stylesheet" href="https://jquanta.dev/shared/homepage.css">
+  <script src="https://jquanta.dev/shared/homepage.js" defer></script>
   <style>
     /* The colors of the picture. All other styling is shared with our other sites */
     .slope { fill: var(--code); stroke: var(--text); stroke-width: 2; stroke-linejoin: round; }
@@ -28,21 +28,21 @@
   </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
-<a class="up" href="https://markhm.github.io/">← All sciences</a>
+<a class="up" href="https://jquanta.dev/">← All sciences</a>
 <button class="theme" type="button" hidden></button>
 <main>
   <div class="hero">
     <div>
       <div class="name">
-        <h1>Stevin Physics</h1>
+        <h1>JQuanta Physics</h1>
         <a class="stamp" href="#types"><strong>Strongly typed</strong> built on DJUnits</a>
       </div>
       <p class="lead"><strong>Learn and play with physics, in Java.</strong> Exercises to discover physics and programming, and a library of formulas that know a speed from a distance.</p>
-      <p class="go"><a class="main" href="exercises/docs/level-1/1_the_race/the_race.html">Start with exercise 1</a> <a href="https://github.com/markhm/stevin-physics">See the code on GitHub</a></p>
+      <p class="go"><a class="main" href="exercises/docs/level-1/1_the_race/the_race.html">Start with exercise 1</a> <a href="https://github.com/jquanta/jquanta-physics">See the code on GitHub</a></p>
     </div>
     <figure>
       <svg viewBox="0 0 286 292" role="img" aria-labelledby="w"><title id="w">A chain of 14 balls around a triangle: four balls lie on the long slope, two on the short slope, and eight hang below</title><polygon class="slope" points="64.2,134.3 196.5,68.1 229.6,134.3"/><polyline class="chain" points="60.6,116.0 101.7,95.4 142.9,74.9 184.0,54.3 214.9,64.6 235.4,105.7 239.1,148.3 222.7,191.3 199.8,231.1 165.2,260.6 120.5,260.6 85.9,231.1 63.0,191.3 46.7,148.3 60.6,116.0"/><circle class="on" cx="60.6" cy="116.0" r="17"/><circle class="on" cx="101.7" cy="95.4" r="17"/><circle class="on" cx="142.9" cy="74.9" r="17"/><circle class="on" cx="184.0" cy="54.3" r="17"/><circle class="on" cx="214.9" cy="64.6" r="17"/><circle class="on" cx="235.4" cy="105.7" r="17"/><circle class="off" cx="46.7" cy="148.3" r="17"/><circle class="off" cx="63.0" cy="191.3" r="17"/><circle class="off" cx="85.9" cy="231.1" r="17"/><circle class="off" cx="120.5" cy="260.6" r="17"/><circle class="off" cx="165.2" cy="260.6" r="17"/><circle class="off" cx="199.8" cy="231.1" r="17"/><circle class="off" cx="222.7" cy="191.3" r="17"/><circle class="off" cx="239.1" cy="148.3" r="17"/></svg>
@@ -69,7 +69,7 @@
     <div>
       <p>In most programs, a speed is just a number. If you add 5 meters to 3 seconds, the computer says 8, and doesn’t complain.</p>
       <p>Here, <strong>every quantity has its own type</strong>, such as <code>Length</code>, <code>Duration</code>, <code>Speed</code> and <code>Energy</code>. Programmers call that <em>strongly typed</em>. If you mix them up, your program doesn’t start, and Java shows you where to look.</p>
-      <p>This is the work of <a href="https://djunits.org/manual/">DJUnits</a>, by Alexander Verbraeck and colleagues at Delft University of Technology. Stevin Physics is built on it, and adds the formulas and the exercises.</p>
+      <p>This is the work of <a href="https://djunits.org/manual/">DJUnits</a>, by Alexander Verbraeck and colleagues at Delft University of Technology. JQuanta Physics is built on it, and adds the formulas and the exercises.</p>
     </div>
     <pre><code>Length distance = new Length(100, Length.Unit.m);
 Duration time = new Duration(9.58, Duration.Unit.s);
@@ -348,8 +348,8 @@ chart.show();</code></pre>
 
   <h2 id="start">Getting started</h2>
   <div class="text">
-    <p>All you need is a computer, and everything is free. <a href="https://markhm.github.io/docs/getting_started.html">Getting started</a> shows you step by step how to install Java and run your first program.</p>
-    <p>Do you have Java 25 already? <a href="https://github.com/markhm/stevin-physics/archive/refs/heads/master.zip">Download everything</a> and begin with <a href="exercises/docs/level-1/1_the_race/the_race.html">The race</a>.</p>
+    <p>All you need is a computer, and everything is free. <a href="https://jquanta.dev/docs/getting_started.html">Getting started</a> shows you step by step how to install Java and run your first program.</p>
+    <p>Do you have Java 25 already? <a href="https://github.com/jquanta/jquanta-physics/archive/refs/heads/master.zip">Download everything</a> and begin with <a href="exercises/docs/level-1/1_the_race/the_race.html">The race</a>.</p>
   </div>
 
   <h2 id="library">The library</h2>
@@ -399,7 +399,7 @@ System.out.println(height.format(Length.Unit.m));</code></pre>
     </details>
   </div>
 </main>
-<footer>Part of <a href="https://markhm.github.io/">Learn and play with science, in Java</a>, together with <a href="https://markhm.github.io/vant-hoff-chemistry/">Van ’t Hoff Chemistry</a>, <a href="https://markhm.github.io/van-leeuwenhoek-biology/">Van Leeuwenhoek Biology</a> and <a href="https://markhm.github.io/huygens-maths/">Huygens Maths</a>.<br> Made by <a href="https://github.com/markhm">Mark Hissink Muller</a> and <a href="https://claude.com/claude-code">Claude Code</a>, with <a href="https://djunits.org/manual/">DJUnits</a> by Alexander Verbraeck and colleagues, and <a href="https://www.jfree.org/jfreechart/">JFreeChart</a> by David Gilbert and contributors. <a href="docs/credits.html">Thanks and sources</a>.<br> Free to use, change and share under the <a href="https://github.com/markhm/stevin-physics/blob/master/LICENSE">BSD 3-Clause license</a>.</footer>
+<footer>Part of <a href="https://jquanta.dev/">Learn and play with science, in Java</a>, together with <a href="https://chemistry.jquanta.dev/">JQuanta Chemistry</a>, <a href="https://biology.jquanta.dev/">JQuanta Biology</a> and <a href="https://maths.jquanta.dev/">JQuanta Maths</a>.<br> Made by <a href="https://github.com/markhm">Mark Hissink Muller</a> and <a href="https://claude.com/claude-code">Claude Code</a>, with <a href="https://djunits.org/manual/">DJUnits</a> by Alexander Verbraeck and colleagues, and <a href="https://www.jfree.org/jfreechart/">JFreeChart</a> by David Gilbert and contributors. <a href="docs/credits.html">Thanks and sources</a>.<br> Free to use, change and share under the <a href="https://github.com/jquanta/jquanta-physics/blob/master/LICENSE">BSD 3-Clause license</a>.</footer>
 <script>
   // A link to the wreath of spheres also unfolds it
   const wreath = document.getElementById('wreath');

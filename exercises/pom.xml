@@ -10,7 +10,7 @@
     </parent>
 
     <artifactId>jquanta-physics-exercises</artifactId>
-    <name>Stevin Physics - exercises</name>
+    <name>JQuanta Physics - exercises</name>
     <description>Exercises and examples to discover physics and Java.</description>
 
     <dependencies>

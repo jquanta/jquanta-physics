@@ -175,6 +175,6 @@ The lowest 10 degrees get only 1.0 degree, at the very edge of the window. The h
 
 </details>
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
 
 **Next:** [An Earth without air](../5_an_earth_without_air/an_earth_without_air.md).

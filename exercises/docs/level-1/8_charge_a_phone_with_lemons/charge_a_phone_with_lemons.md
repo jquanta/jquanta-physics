@@ -165,6 +165,6 @@ You can build one yourself: a zinc-coated nail, a copper coin, a lemon and a vol
 
 </details>
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
 
 **Next:** [How far is the lightning?](../9_how_far_is_the_lightning/how_far_is_the_lightning.md), about a storm that comes closer.

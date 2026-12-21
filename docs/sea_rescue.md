@@ -6,7 +6,7 @@ At sea and in the air, everybody uses other units: knots, nautical miles, feet, 
 
 ![A map. Two radio stations at the coast each draw a line to the yacht. While the helicopter flies there, the yacht drifts further than the crew of the helicopter can see](sea_rescue.svg)
 
-It is our most difficult example, so you don't have to understand every line. The complete program is [`SeaRescue`](https://github.com/markhm/stevin-physics/blob/master/exercises/src/main/java/jquanta/physics/exercises/examples/SeaRescue.java).
+It is our most difficult example, so you don't have to understand every line. The complete program is [`SeaRescue`](https://github.com/jquanta/jquanta-physics/blob/master/exercises/src/main/java/jquanta/physics/exercises/examples/SeaRescue.java).
 
 ## 14:05, the radio call
 
@@ -179,7 +179,7 @@ The way home is against the wind. How many minutes does it take? The program fil
 
 ## Try it yourself
 
-Open `SeaRescue` and change the numbers at the top of `main`. Don't have Java yet? [Getting started](https://markhm.github.io/docs/getting_started.html) helps you.
+Open `SeaRescue` and change the numbers at the top of `main`. Don't have Java yet? [Getting started](https://jquanta.dev/docs/getting_started.html) helps you.
 
 1. Make it calm: a wind of 0 knots. Does the helicopter need more fuel, or less?
 2. How hard can the wind blow, before the helicopter has to stay at home?
@@ -198,4 +198,4 @@ At 98 knots, you need 558 kg, and the tank holds 562 kg. At 99 knots, it is not 
 
 </details>
 
-**More examples:** you find them in the [README](https://github.com/markhm/stevin-physics#examples) on GitHub.
+**More examples:** you find them in the [README](https://github.com/jquanta/jquanta-physics#examples) on GitHub.

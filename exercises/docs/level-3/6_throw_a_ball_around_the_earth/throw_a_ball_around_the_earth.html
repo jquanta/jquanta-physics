@@ -154,11 +154,11 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
-<nav><a class="home" href="../../../../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>
 <h1 id="throw-a-ball-around-the-earth">Throw a ball around the
 Earth</h1>
 <p><strong>You throw a ball, and it falls. You throw harder, and it
@@ -526,7 +526,7 @@ late. To catch up, you must slow down.</li>
 </details>
 
 <p>Finished, or really stuck? There is a solution as well. Ask your
-parent or teacher: <a href="https://github.com/markhm/stevin-physics#for-parents-and-teachers">this
+parent or teacher: <a href="https://github.com/jquanta/jquanta-physics#for-parents-and-teachers">this
 is where they find it</a>.</p>
 <h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
 <ul>
@@ -545,8 +545,8 @@ Moon</a> and <a href="https://en.wikipedia.org/wiki/Deimos_(moon)">Deimos</a> on
 Wikipedia.</li>
 </ul>
 <p><strong>This was the last exercise.</strong> Now it is your turn:
-what do <em>you</em> want to know? Look through <a href="https://github.com/markhm/stevin-physics#what-is-in-the-library">the
+what do <em>you</em> want to know? Look through <a href="https://github.com/jquanta/jquanta-physics#what-is-in-the-library">the
 library</a>, and make up your own question.</p>
-<nav><a class="home" href="../../../../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>
 </body>
 </html>

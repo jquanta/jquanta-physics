@@ -160,6 +160,6 @@ The same 15 liters hold more air when you are deeper. Real divers stay even shor
 
 </details>
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
 
 **Next:** [Dry a lake with windmills](../9_dry_a_lake_with_windmills/dry_a_lake_with_windmills.md).

@@ -154,11 +154,11 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
-<nav><a class="home" href="../../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../../index.html">← JQuanta Physics</a></nav>
 <h1 id="making-a-3d-animation">Making a 3D animation</h1>
 <p>With <code>Animation3D</code>, you see things move in three
 directions. It works just like <a href="making_a_planetary_animation.html"><code>PlanetaryAnimation</code></a>,
@@ -209,7 +209,7 @@ can also choose where the camera starts in your program:</p>
 the camera is. With 90 degrees, you look straight down.
 <code>turnCamera</code> tells how far the camera goes around during the
 animation. With 0 degrees, it stands still.</p>
-<p>Do you want to try it right away? Run <a href="https://github.com/markhm/stevin-physics/blob/master/exercises/src/main/java/jquanta/physics/exercises/examples/SatellitesIn3D.java"><code>SatellitesIn3D</code></a>:
+<p>Do you want to try it right away? Run <a href="https://github.com/jquanta/jquanta-physics/blob/master/exercises/src/main/java/jquanta/physics/exercises/examples/SatellitesIn3D.java"><code>SatellitesIn3D</code></a>:
 three satellites, each with another tilt.</p>
 <h2 id="make-it-nicer">Make it nicer</h2>
 <table>
@@ -269,6 +269,6 @@ distance:</p>
 <span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>        <span class="op">.</span><span class="fu">as</span><span class="op">(</span>Length<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">m</span><span class="op">);</span></span>
 <span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>Length distance <span class="op">=</span> moved<span class="op">.</span><span class="fu">norm</span><span class="op">();</span></span></code></pre></div>
 <p><code>norm()</code> is the length of the arrow: 50 meters.</p>
-<nav><a class="home" href="../../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../../index.html">← JQuanta Physics</a></nav>
 </body>
 </html>

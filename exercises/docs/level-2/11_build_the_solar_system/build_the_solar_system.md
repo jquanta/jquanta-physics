@@ -284,7 +284,7 @@ So go outside in February 2027, and look for a bright, orange star that doesn't 
 
 </details>
 
-**What if you have to build it with real wheels?** That is another puzzle: a wheel can't have half a tooth. Try it in [How many teeth?](https://markhm.github.io/huygens-maths/exercises/docs/level-2/6_how_many_teeth/how_many_teeth.html) of Huygens Maths.
+**What if you have to build it with real wheels?** That is another puzzle: a wheel can't have half a tooth. Try it in [How many teeth?](https://maths.jquanta.dev/exercises/docs/level-2/6_how_many_teeth/how_many_teeth.html) of JQuanta Maths.
 
 ## Where the numbers come from
 
@@ -295,6 +295,6 @@ So go outside in February 2027, and look for a bright, orange star that doesn't 
 - **The ellipse:** [Johannes Kepler](https://en.wikipedia.org/wiki/Johannes_Kepler) on Wikipedia.
 - **The loops:** [Apparent retrograde motion](https://en.wikipedia.org/wiki/Apparent_retrograde_motion) on Wikipedia.
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
 
 **Next:** [Land on the Moon](../../level-3/1_land_on_the_moon/land_on_the_moon.md), the first exercise of level 3.

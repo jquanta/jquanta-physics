@@ -173,6 +173,6 @@ Real thunder can still rumble on, because lightning has branches and turns, and 
 - **When to go inside:** [Lightning safety](https://www.weather.gov/safety/lightning-tips) of the American weather service.
 - **Our choice:** the four flashes of the storm, and a flash that begins 5 kilometers high. An average thundercloud is about [12 kilometers](https://en.wikipedia.org/wiki/Cumulonimbus_cloud) high.
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
 
 **Next:** [Is your desk bright enough?](../10_is_your_desk_bright_enough/is_your_desk_bright_enough.md)

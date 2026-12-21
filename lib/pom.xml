@@ -10,7 +10,7 @@
     </parent>
 
     <artifactId>jquanta-physics</artifactId>
-    <name>Stevin Physics - library</name>
+    <name>JQuanta Physics - library</name>
     <description>Physics formulas that know their units, on top of DJUnits.</description>
 
     <dependencies>

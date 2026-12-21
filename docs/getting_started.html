@@ -89,15 +89,15 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
-<nav><a class="home" href="../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../index.html">← JQuanta Physics</a></nav>
 <h1 id="getting-started">Getting started</h1>
 <p>This page has moved. There is now one page for all subjects:
-<strong><a href="https://markhm.github.io/docs/getting_started.html">Getting
+<strong><a href="https://jquanta.dev/docs/getting_started.html">Getting
 started</a></strong>.</p>
-<nav><a class="home" href="../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../index.html">← JQuanta Physics</a></nav>
 </body>
 </html>

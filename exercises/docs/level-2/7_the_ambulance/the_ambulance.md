@@ -181,6 +181,6 @@ The closer you stand, the more sudden it is. And when the ambulance is right nex
 
 </details>
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
 
 **Next:** [A balloon under the sea](../8_a_balloon_under_the_sea/a_balloon_under_the_sea.md).

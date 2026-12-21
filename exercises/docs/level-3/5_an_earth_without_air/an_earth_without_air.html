@@ -89,11 +89,11 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
-<nav><a class="home" href="../../../../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>
 <h1 id="an-earth-without-air">An Earth without air</h1>
 <p><strong>How cold would the Earth be without air? And can the whole
 Earth freeze, while the Sun shines as always?</strong></p>
@@ -361,7 +361,7 @@ depends a lot on how deep the heat goes into the ground.</li>
 </details>
 
 <p>Finished, or really stuck? There is a solution as well. Ask your
-parent or teacher: <a href="https://github.com/markhm/stevin-physics#for-parents-and-teachers">this
+parent or teacher: <a href="https://github.com/jquanta/jquanta-physics#for-parents-and-teachers">this
 is where they find it</a>.</p>
 <h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
 <ul>
@@ -379,6 +379,6 @@ on Wikipedia.</li>
 </ul>
 <p><strong>Next:</strong> <a href="../6_throw_a_ball_around_the_earth/throw_a_ball_around_the_earth.html">Throw
 a ball around the Earth</a>.</p>
-<nav><a class="home" href="../../../../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>
 </body>
 </html>

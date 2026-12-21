@@ -1,4 +1,4 @@
-# Stevin Physics
+# JQuanta Physics
 
 **Learn and play with physics, in Java.** Exercises to discover physics and programming, and a library of formulas that know a speed from a distance.
 
@@ -10,7 +10,7 @@ System.out.println(height.format(Length.Unit.m)); // how high a ball gets that y
 
 The formulas are easy to read, and you can try them in a few lines. They are made for learning.
 
-Part of [Learn and play with science, in Java](https://markhm.github.io/), together with [Van 't Hoff Chemistry](https://markhm.github.io/vant-hoff-chemistry/), [Van Leeuwenhoek Biology](https://markhm.github.io/van-leeuwenhoek-biology/) and [Huygens Maths](https://markhm.github.io/huygens-maths/).
+Part of [Learn and play with science, in Java](https://jquanta.dev/), together with [JQuanta Chemistry](https://chemistry.jquanta.dev/), [JQuanta Biology](https://biology.jquanta.dev/) and [JQuanta Maths](https://maths.jquanta.dev/).
 
 **Contents:** [Background](#background) · [Getting started](#getting-started) · [What is in the library](#what-is-in-the-library) · [Concepts](#concepts) · [Architecture](#architecture) · [Examples](#examples) · [Exercises](#exercises) · [What it cannot do](#what-it-cannot-do)
 
@@ -33,7 +33,7 @@ error: incompatible types: SIQuantity cannot be converted to Length
         return energy.divide(mass);
 ```
 
-### Why Stevin?
+### Who was Stevin?
 
 Simon Stevin (1548-1620) was a scientist and engineer who was born in Bruges and worked in the Netherlands. He explained why water presses harder the deeper you go, he made decimal numbers popular, and he wrote in Dutch instead of Latin, so that everybody could read it. In Delft, he dropped a heavy and a light ball of lead from a church tower, to show that they [fall equally fast](https://en.wikipedia.org/wiki/Delft_tower_experiment). In the exercise The big drop, you drop a ball from a tower yourself.
 
@@ -41,7 +41,7 @@ Physics for everybody: that is what this library is about as well.
 
 ## Getting started
 
-**New to Java?** [Getting started](https://markhm.github.io/docs/getting_started.html) shows you step by step how to install everything and run your first program.
+**New to Java?** [Getting started](https://jquanta.dev/docs/getting_started.html) shows you step by step how to install everything and run your first program.
 
 You need Java 25 or newer, and [Maven](https://maven.apache.org/). For the exercises, download this repository and open it in your IDE, for example IntelliJ IDEA. There are two parts:
 
@@ -231,7 +231,7 @@ The exercises are written in Markdown. After changing one, or a page in `docs`, 
 
 [For teachers](./docs/for_teachers.md) helps you to choose an exercise, prepare it and discuss it.
 
-There is a solution for every exercise. To make cheating a bit less easy, they are not in this download, but on a separate branch: [`solutions`](https://github.com/markhm/stevin-physics/tree/solutions/exercises/src/main/java/jquanta/physics/exercises).
+There is a solution for every exercise. To make cheating a bit less easy, they are not in this download, but on a separate branch: [`solutions`](https://github.com/jquanta/jquanta-physics/tree/solutions/exercises/src/main/java/jquanta/physics/exercises).
 
 ## What it cannot do
 
@@ -245,7 +245,7 @@ There is a solution for every exercise. To make cheating a bit less easy, they a
 
 Made by [Mark Hissink Muller](https://github.com/markhm) and [Claude Code](https://claude.com/claude-code).
 
-Stevin Physics is built on [DJUnits](https://djunits.org/manual/) by Alexander Verbraeck, Peter Knoppers and Wouter Schakel, and draws its charts with [JFreeChart](https://www.jfree.org/jfreechart/) by David Gilbert and contributors. [Thanks and sources](./docs/credits.md) has everything we use, with the licenses, and tells you where our numbers come from.
+JQuanta Physics is built on [DJUnits](https://djunits.org/manual/) by Alexander Verbraeck, Peter Knoppers and Wouter Schakel, and draws its charts with [JFreeChart](https://www.jfree.org/jfreechart/) by David Gilbert and contributors. [Thanks and sources](./docs/credits.md) has everything we use, with the licenses, and tells you where our numbers come from.
 
 ## License
 

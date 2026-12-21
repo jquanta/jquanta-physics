@@ -62,7 +62,7 @@ The wind then brings **8 times** as much power. There is twice as much air, and 
 
 At the end, the water must go up 4.5 meters: 3.5 meters of lake, and 1 meter more to the canal. But one windmill can lift it only 1.5 meters.
 
-The solution is to put them in a row. The first windmill lifts the water to a small basin. The second one lifts it from there, and so on. The man who thought of this was **Simon Stevin**, after whom this website is named.
+The solution is to put them in a row. The first windmill lifts the water to a small basin. The second one lifts it from there, and so on. The man who thought of this was the engineer **Simon Stevin**.
 
 So three windmills in a row move just as much water as one. They only lift it higher.
 
@@ -162,7 +162,7 @@ In real life, the Beemster had about 50 windmills at its peak. Why so many more 
 
 </details>
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
 
 ## Where the numbers come from
 

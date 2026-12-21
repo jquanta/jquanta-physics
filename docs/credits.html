@@ -89,14 +89,14 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
-<nav><a class="home" href="../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../index.html">← JQuanta Physics</a></nav>
 <h1 id="thanks-and-sources">Thanks and sources</h1>
-<p>Stevin Physics stands on the work of others. These are the people and
-projects that we thank, and the sources that we used.</p>
+<p>JQuanta Physics stands on the work of others. These are the people
+and projects that we thank, and the sources that we used.</p>
 <h2 id="who-made-it">Who made it</h2>
 <p>Made by <a href="https://github.com/markhm">Mark Hissink Muller</a>
 and <a href="https://claude.com/claude-code">Claude Code</a>, an AI
@@ -105,7 +105,7 @@ assistant that writes programs and texts.</p>
 <p><strong>By <a href="https://github.com/averbraeck">Alexander
 Verbraeck</a>, Peter Knoppers and Wouter Schakel, at Delft University of
 Technology.</strong></p>
-<p>Without DJUnits, there would be no Stevin Physics. It knows what a
+<p>Without DJUnits, there would be no JQuanta Physics. It knows what a
 speed is, how many meters go in a mile, and that a distance divided by a
 time is a speed. All our formulas calculate with it, and it is the
 reason that Java can check our physics.</p>
@@ -209,10 +209,10 @@ and violet light</a>.</li>
 <li><strong>The parachute and the Moon lander:</strong> rounded numbers
 that we chose ourselves, so that the exercises work out well.</li>
 </ul>
-<h2 id="our-name">Our name</h2>
+<h2 id="simon-stevin">Simon Stevin</h2>
 <p>Simon Stevin (1548-1620) explained physics in a language that
 everybody could read. Read more about <a href="https://en.wikipedia.org/wiki/Simon_Stevin">his life</a> and <a href="https://en.wikipedia.org/wiki/Delft_tower_experiment">his
 experiment in Delft</a>.</p>
-<nav><a class="home" href="../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../index.html">← JQuanta Physics</a></nav>
 </body>
 </html>

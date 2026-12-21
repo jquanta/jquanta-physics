@@ -21,7 +21,7 @@ A lever turns around a fixed point. How hard something turns it, depends on two 
 
 If both sides have the same torque, the lever is in balance. So you can be 24 times as light as a car, if you are 24 times as far away.
 
-Simon Stevin, after whom our library is named, wrote a whole book about things like this in 1586: *The Principles of the Art of Weighing*.
+Simon Stevin wrote a whole book about things like this in 1586: *The Principles of the Art of Weighing*.
 
 ## Step 1: the car
 
@@ -144,6 +144,6 @@ They cross at 7.2 meters: your answer of step 2.
 
 </details>
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/markhm/stevin-physics#for-parents-and-teachers).
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
 
 **Next:** [Measure gravity with a string](../5_measure_gravity_with_a_string/measure_gravity_with_a_string.md).

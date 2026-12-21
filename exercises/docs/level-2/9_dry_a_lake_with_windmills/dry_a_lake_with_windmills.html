@@ -89,11 +89,11 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
-<nav><a class="home" href="../../../../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>
 <h1 id="dry-a-lake-with-windmills">Dry a lake with windmills</h1>
 <p><strong>Around 1608, builders promised to dry a whole lake with 16
 windmills. Could that work?</strong></p>
@@ -180,8 +180,8 @@ twice as much air, and every kilogram has 4 times as much energy.</p>
 meters.</p>
 <p>The solution is to put them in a row. The first windmill lifts the
 water to a small basin. The second one lifts it from there, and so on.
-The man who thought of this was <strong>Simon Stevin</strong>, after
-whom this website is named.</p>
+The man who thought of this was the engineer <strong>Simon
+Stevin</strong>.</p>
 <p>So three windmills in a row move just as much water as one. They only
 lift it higher.</p>
 <p>Suppose that all windmills stand in rows of three. How many years
@@ -304,7 +304,7 @@ even if they stand still most of the time!</li>
 </details>
 
 <p>Finished, or really stuck? There is a solution as well. Ask your
-parent or teacher: <a href="https://github.com/markhm/stevin-physics#for-parents-and-teachers">this
+parent or teacher: <a href="https://github.com/jquanta/jquanta-physics#for-parents-and-teachers">this
 is where they find it</a>.</p>
 <h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
 <ul>
@@ -322,6 +322,6 @@ Wikipedia.</li>
 </ul>
 <p><strong>Next:</strong> <a href="../10_a_finger_in_the_dike/a_finger_in_the_dike.html">A finger in
 the dike</a>.</p>
-<nav><a class="home" href="../../../../index.html">← Stevin Physics</a></nav>
+<nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>
 </body>
 </html>
