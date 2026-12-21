@@ -1,0 +1,147 @@
+package jquanta.physics.exercises.level3;
+
+import jquanta.physics.electricity.Magnetism;
+import jquanta.physics.modern.Relativity;
+import org.djunits.quantity.*;
+import org.djunits.util.Constants;
+import org.djunits.vecmat.d3.Vector3;
+import org.junit.jupiter.api.Test;
+
+import static jquanta.physics.exercises.level3.AProtonThatCannotEscape.*;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNull;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+/**
+ * Checks the solution, and the answers that the assignment mentions.
+ */
+public class AProtonThatCannotEscapeTest {
+
+    private static final Trip THIRTY = follow(30, FOLLOW);
+
+    @Test
+    public void testSpeedAndField() {
+        assertEquals(94150, SPEED.si / 1000, 0.5);
+        assertEquals(0.314, SPEED.divide(Constants.LIGHTSPEED).si, 0.0005);
+        Vector3.Col<MagneticFluxDensity> field = Magnetism.earthField(startPlace(START_IN_EARTH_RADII));
+        assertEquals(3.90, field.z().si * 1e6, 0.005);
+        assertEquals(0, field.x().si, 1e-12);
+        assertEquals(0, field.y().si, 1e-12);
+        assertEquals(6371, start(30).height().si / 1000, 0.5);
+    }
+
+    @Test
+    public void testMagnetismWinsFromGravity() {
+        assertEquals(5.883e-17, magneticForce().si, 0.0005e-17);
+        assertEquals(4.106e-27, gravityOnProton().si, 0.0005e-27);
+        assertEquals(1.43e10, magneticForce().divide(gravityOnProton()).si, 0.005e10);
+    }
+
+    @Test
+    public void testCircle() {
+        assertEquals(252, circle().si / 1000, 0.5);
+        assertEquals(16.8, circleTime().si * 1000, 0.05);
+        assertEquals(59, 1 / circleTime().si, 0.5);
+    }
+
+    @Test
+    public void testSimpleStepsGoFasterThanLight() {
+        double[][] table = {{1, 160.7, 0.020}, {0.1, 10.9, 0.190}, {0.01, 1.0, 1.900}};
+        for (double[] row : table) {
+            Duration step = milliseconds(row[0]);
+            assertEquals(row[1], 100 * (simpleAfterOneCircle(step).speed().divide(SPEED).si - 1), 0.05);
+            assertEquals(row[2], fasterThanLight(step).si, 0.0005);
+        }
+    }
+
+    @Test
+    public void testExactTurnsKeepTheSpeed() {
+        assertEquals(SPEED.si, THIRTY.last().speed().si, 1e-6 * SPEED.si);
+    }
+
+    @Test
+    public void testThirtyDegrees() {
+        assertEquals(End.STAYS, THIRTY.end());
+        assertEquals(31.3, THIRTY.northernmost(), 0.05);
+        assertEquals(3039, THIRTY.lowest().si / 1000, 0.5);
+        assertEquals(0.53, THIRTY.upAndDown().si, 0.005);
+        assertEquals(32.8, THIRTY.around().si, 0.05);
+        assertTrue(THIRTY.turned() < 0, "protons drift to the west");
+        assertTrue(THIRTY.last().time().ge(FOLLOW));
+    }
+
+    @Test
+    public void testOtherAngles() {
+        Trip ten = follow(10, FOLLOW);
+        assertEquals(End.HITS_THE_AIR, ten.end());
+        assertEquals(0.13, ten.last().time().si, 0.005);
+        assertEquals(44.5, ten.last().latitude(), 0.05);
+        assertNull(ten.around());
+
+        double[][] table = {{15, 43.2, 465, 0.60, 35.7}, {20, 38.8, 1455, 0.58, 34.7}, {45, 22.1, 4680, 0.48, 30.7},
+                {60, 14.2, 5678, 0.44, 29.2}};
+        for (double[] row : table) {
+            Trip trip = follow(row[0], FOLLOW);
+            assertEquals(End.STAYS, trip.end());
+            assertEquals(row[1], trip.northernmost(), 0.05);
+            assertEquals(row[2], trip.lowest().si / 1000, 0.5);
+            assertEquals(row[3], trip.upAndDown().si, 0.005);
+            assertEquals(row[4], trip.around().si, 0.05);
+        }
+    }
+
+    @Test
+    public void testSmallestAngle() {
+        double angle = smallestAngleThatStays();
+        assertEquals(13.3, angle, 0.05);
+        assertEquals(End.HITS_THE_AIR, follow(angle - 0.1, new Duration(2, Duration.Unit.s)).end());
+        assertEquals(End.STAYS, follow(angle + 0.1, new Duration(2, Duration.Unit.s)).end());
+    }
+
+    @Test
+    public void testHowSureIsThis() {
+        assertEquals(1.0533, Relativity.lorentzFactor(SPEED), 0.00005);
+    }
+
+    @Test
+    public void testExtraChallenges() {
+        MagneticFluxDensity strength = Magnetism.earthField(startPlace(START_IN_EARTH_RADII)).normL2();
+        Mass electron = Constants.ELECTRONMASS;
+        assertEquals(137, Magnetism.circleRadius(electron, SPEED, CHARGE.negate(), strength).si, 0.5);
+        assertEquals(9.16, Magnetism.timeForCircle(electron, CHARGE.negate(), strength).si * 1e6, 0.005);
+
+        Trip three = follow(90, 3, FOLLOW);
+        assertEquals(End.STAYS, three.end());
+        assertEquals(18.1, three.around().si, 0.05);
+        Trip four = follow(90, 4, FOLLOW);
+        assertEquals(End.STAYS, four.end());
+        assertEquals(12.9, four.around().si, 0.05);
+        Trip five = follow(90, 5, FOLLOW);
+        assertEquals(End.STAYS, five.end());
+        assertEquals(9.7, five.around().si, 0.05);
+        Trip six = follow(90, 6, FOLLOW);
+        assertEquals(End.GETS_AWAY, six.end());
+        assertEquals(2.1, six.last().time().si, 0.05);
+    }
+
+    @Test
+    public void testSteps() {
+        assertEquals(0.1, STEP.si * 1000, 1e-12);
+        assertEquals(100, AIR.si / 1000, 1e-12);
+        // Steps of 1 ms put the lowest point 48 km too low, smaller steps than 0.1 ms change nothing
+        Duration second = new Duration(1, Duration.Unit.s);
+        Trip coarse = follow(15, START_IN_EARTH_RADII, second, milliseconds(1));
+        Trip fine = follow(15, START_IN_EARTH_RADII, second, milliseconds(0.03));
+        assertEquals(417, coarse.lowest().si / 1000, 0.5);
+        assertEquals(465, fine.lowest().si / 1000, 0.5);
+        assertEquals(43.2, fine.northernmost(), 0.05);
+    }
+
+    @Test
+    public void testFieldAtTheGround() {
+        MagneticFluxDensity ground = Magnetism.earthField(startPlace(1)).normL2();
+        MagneticFluxDensity start = Magnetism.earthField(startPlace(2)).normL2();
+        assertEquals(8, ground.divide(start).si, 1e-9);
+        assertEquals(1836, Constants.PROTONMASS.divide(Constants.ELECTRONMASS).si, 0.5);
+    }
+}
