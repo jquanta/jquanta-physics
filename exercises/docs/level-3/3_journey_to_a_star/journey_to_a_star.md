@@ -86,7 +86,8 @@ You fly at 80% of the speed of light, and launch a rocket forward at 80% of the 
 <summary>Hint</summary>
 
 ```java
-record Ship(Duration onBoard, Duration onEarth, Length distance, Speed speed) {
+record Ship(Duration onBoard, Duration onEarth, Length distance,
+        Speed speed) {
 
     Ship next(Acceleration acceleration, Duration step) {
         // One step later

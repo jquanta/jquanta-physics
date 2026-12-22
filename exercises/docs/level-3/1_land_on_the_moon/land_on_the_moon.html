@@ -335,9 +335,10 @@ Does it land safely?</p>
 <details>
 <summary>Hint for the power</summary>
 
-<div class="sourceCode" id="cb3"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="dt">double</span> hover <span class="op">=</span> Dynamics<span class="op">.</span><span class="fu">weight</span><span class="op">(</span>lander<span class="op">.</span><span class="fu">mass</span><span class="op">(),</span> GRAVITY<span class="op">).</span><span class="fu">divide</span><span class="op">(</span>FULL_POWER<span class="op">).</span><span class="fu">si</span><span class="op">;</span></span>
-<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="dt">double</span> tooFast <span class="op">=</span> <span class="kw">...</span><span class="op">;</span>   <span class="co">// how many m/s faster than you want</span></span>
-<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="cf">return</span> hover <span class="op">+</span> tooFast<span class="op">;</span></span></code></pre></div>
+<div class="sourceCode" id="cb3"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="dt">double</span> hover <span class="op">=</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>        Dynamics<span class="op">.</span><span class="fu">weight</span><span class="op">(</span>lander<span class="op">.</span><span class="fu">mass</span><span class="op">(),</span> GRAVITY<span class="op">).</span><span class="fu">divide</span><span class="op">(</span>FULL_POWER<span class="op">).</span><span class="fu">si</span><span class="op">;</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="dt">double</span> tooFast <span class="op">=</span> <span class="kw">...</span><span class="op">;</span>   <span class="co">// how many m/s faster than you want</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="cf">return</span> hover <span class="op">+</span> tooFast<span class="op">;</span></span></code></pre></div>
 <p>The result can be more than 1 or less than 0, but the engine can&#39;t do
 that. <code>Math.clamp(throttle, 0, 1)</code> solves it.</p>
 </details>

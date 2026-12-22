@@ -174,7 +174,8 @@ is how the layers work together:</p>
 <li><p><strong>The program</strong> asks the question, with quantities
 from DJUnits:</p>
 <div class="sourceCode" id="cb1"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>Speed ball <span class="op">=</span> <span class="kw">new</span> <span class="fu">Speed</span><span class="op">(</span><span class="dv">50</span><span class="op">,</span> Speed<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">km_h</span><span class="op">);</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>Length height <span class="op">=</span> Kinematics<span class="op">.</span><span class="fu">highestPoint</span><span class="op">(</span>ball<span class="op">,</span> <span class="kw">new</span> <span class="fu">Angle</span><span class="op">(</span><span class="dv">90</span><span class="op">,</span> Angle<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">deg</span><span class="op">));</span></span></code></pre></div></li>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>Length height <span class="op">=</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>        Kinematics<span class="op">.</span><span class="fu">highestPoint</span><span class="op">(</span>ball<span class="op">,</span> <span class="kw">new</span> <span class="fu">Angle</span><span class="op">(</span><span class="dv">90</span><span class="op">,</span> Angle<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">deg</span><span class="op">));</span></span></code></pre></div></li>
 <li><p><strong>The building block</strong> <code>Kinematics</code> knows
 how it works. Gravity is the brake of the ball, so this is the same
 formula as for a car that brakes:</p>
@@ -190,8 +191,9 @@ the sine and cosine of an angle and the square root need the number
 itself. That way, Java can see whether a formula makes sense. Suppose
 that you forget gravity when you calculate how high something gets:</p>
 <div class="sourceCode" id="cb3"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="kw">public</span> <span class="dt">static</span> Length <span class="fu">heightFromEnergy</span><span class="op">(</span>Energy energy<span class="op">,</span> Mass mass<span class="op">)</span> <span class="op">{</span></span>
-<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> energy<span class="op">.</span><span class="fu">divide</span><span class="op">(</span>mass<span class="op">);</span> <span class="co">// does not compile: this is not a Length</span></span>
-<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">// does not compile: this is not a Length</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> energy<span class="op">.</span><span class="fu">divide</span><span class="op">(</span>mass<span class="op">);</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
 <p>Java can&#39;t catch everything:</p>
 <ul>
 <li><strong>Plain numbers</strong> have no unit. If you forget the 1/2

@@ -129,7 +129,8 @@ Lightning is kilometers long. Suppose a flash begins 5 kilometers high in a clou
 You, the bottom and the top are the corners of a triangle with a right angle. That's what Pythagoras is for. Java can do it for you:
 
 ```java
-Length toTop = new Length(Math.hypot(toFoot.si, height.si), Length.Unit.m);
+Length toTop =
+        new Length(Math.hypot(toFoot.si, height.si), Length.Unit.m);
 ```
 
 </details>

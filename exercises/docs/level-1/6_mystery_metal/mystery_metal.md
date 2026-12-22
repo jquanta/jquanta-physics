@@ -89,7 +89,8 @@ How would you do it yourself? You go through the list, and remember the best one
 Material closest = METALS.getFirst();
 
 for (Material metal : METALS) {
-    // Is the difference with this metal less than the difference with the closest one?
+    // Is the difference with this metal less than
+    // the difference with the closest one?
     // Then this metal is the closest one
 }
 

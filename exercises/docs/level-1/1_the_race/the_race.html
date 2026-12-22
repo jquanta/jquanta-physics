@@ -293,7 +293,8 @@ table for how to divide.</p>
 
 <p>The answer is in meters per second. Would you like to see it in
 kilometers per hour? Change the line in <code>main</code> to:</p>
-<div class="sourceCode" id="cb4"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">&quot;Usain Bolt runs at &quot;</span> <span class="op">+</span> boltSpeed<span class="op">.</span><span class="fu">format</span><span class="op">(</span>Speed<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">km_h</span><span class="op">));</span></span></code></pre></div>
+<div class="sourceCode" id="cb4"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">&quot;Usain Bolt runs at &quot;</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>        <span class="op">+</span> boltSpeed<span class="op">.</span><span class="fu">format</span><span class="op">(</span>Speed<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">km_h</span><span class="op">));</span></span></code></pre></div>
 <p>Is that faster than you can cycle?</p>
 <h2 id="step-2-how-long-do-you-need">Step 2: how long do you need?</h2>
 <p>Now finish <code>timeToFinish</code>. Do the same as before: switch

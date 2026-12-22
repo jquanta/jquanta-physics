@@ -29,7 +29,8 @@ Make the class in `JumpOverACar.java`. Calculate the energy of your jump. The li
 <summary>Hint</summary>
 
 ```java
-Energy jump = Dynamics.potentialEnergy(you, new Length(40, Length.Unit.cm));
+Energy jump =
+        Dynamics.potentialEnergy(you, new Length(40, Length.Unit.cm));
 ```
 
 `you` is your mass. For 50 kg, you need about 196 joule.
@@ -94,7 +95,8 @@ Then let your program search. Start with a small asteroid, and make it larger an
 The volume of a ball is 4/3 × π × radius × radius × radius:
 
 ```java
-Volume volume = radius.multiply(radius).multiply(radius).scaleBy(4.0 / 3 * Math.PI);
+Volume volume = radius.multiply(radius).multiply(radius)
+        .scaleBy(4.0 / 3 * Math.PI);
 ```
 
 Keep going as long as the escape speed is less than the speed of your jump.
