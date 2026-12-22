@@ -43,7 +43,7 @@
         <maven.compiler.release>25</maven.compiler.release>
 
         <!-- The charts and animations. JFreeChart comes with them -->
-        <jquanta-common.version>0.2.0-SNAPSHOT</jquanta-common.version>
+        <jquanta-common.version>0.2.0</jquanta-common.version>
         <!-- docs/credits.md mentions the version of DJUnits as well -->
         <djunits.version>6.1.0</djunits.version>
         <junit.version>6.1.3</junit.version>
