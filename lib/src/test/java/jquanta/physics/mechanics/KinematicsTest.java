@@ -70,6 +70,17 @@ public class KinematicsTest {
         assertEquals(40, Kinematics.lengthOfThrow(SPEED, new Angle(45, Angle.Unit.deg), TEN).si, 1e-9);
     }
 
+    @Test
+    public void testThrowOnEarth() {
+        // Up with 9.80665 m/s: after 1 second the speed is gone, and the ball is half of 9.80665 meters high
+        Speed speed = new Speed(9.80665, Speed.Unit.m_s);
+        Duration second = new Duration(1, Duration.Unit.s);
+        assertEquals(4.903325, Kinematics.heightOfThrow(speed, new Angle(90, Angle.Unit.deg), second).si, 1e-9);
+
+        // Under 45 degrees, a throw gets v * v / g far: 9.80665 * 9.80665 / 9.80665 = 9.80665 meters
+        assertEquals(9.80665, Kinematics.lengthOfThrow(speed, new Angle(45, Angle.Unit.deg)).si, 1e-9);
+    }
+
     /**
      * Energy and motion are two ways to look at the same throw, so they must agree.
      */
