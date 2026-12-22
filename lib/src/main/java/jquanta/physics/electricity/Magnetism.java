@@ -19,13 +19,26 @@ import java.util.List;
 
 import static org.djunits.util.Constants.VACUUMPERMEABILITY;
 
-/**
- * A magnetic field pushes a charge that moves, and the Earth itself is a large magnet. DJUnits calls the strength of a magnetic
- * field a "magnetic flux density", in tesla.
- */
+/// A magnetic field pushes a charge that moves, and the Earth itself is a large magnet. DJUnits calls the strength of a magnetic
+/// field a "magnetic flux density", in tesla.
+///
+/// The letters in the formulas:
+///
+/// | Letter | What it is | Unit |
+/// |---|---|---|
+/// | B | strength of the magnetic field | T |
+/// | µ₀ | the magnetic constant, 1.257 · 10⁻⁶ | N/A² |
+/// | I | current | A |
+/// | r | distance, or radius of the circle | m |
+/// | F | force | N |
+/// | q | charge | C |
+/// | v | velocity | m/s |
+/// | m | mass | kg |
+/// | T | time for one circle | s |
+/// | t | time | s |
 public final class Magnetism {
 
-    /** How strong the field of the Earth is at the magnetic equator, at the ground. */
+    /// How strong the field of the Earth is at the magnetic equator, at the ground.
     public static final MagneticFluxDensity EARTH_FIELD_AT_EQUATOR = new MagneticFluxDensity(31.2, MagneticFluxDensity.Unit.muT);
 
     private static final Length EARTH_RADIUS = SolarSystem.EARTH.radius();
@@ -34,46 +47,38 @@ public final class Magnetism {
     private Magnetism() {
     }
 
-    /**
-     * The magnetic field around a long, straight wire: B = µ0 * I / (2 * pi * r). It goes in circles around the wire. Twice as
-     * far away, it is half as strong.
-     */
+    /// The magnetic field around a long, straight wire: B = µ₀ · I / (2 · π · r). It goes in circles around the wire. Twice as
+    /// far away, it is half as strong.
     public static MagneticFluxDensity fieldOfWire(ElectricCurrent current, Length distance) {
         return VACUUMPERMEABILITY.multiply(current).divide(distance).scaleBy(1 / (2 * Math.PI)).as(MagneticFluxDensity.Unit.T);
     }
 
-    /** The other way around: how far from a long, straight wire the field is this strong. r = µ0 * I / (2 * pi * B). */
+    /// The other way around: how far from a long, straight wire the field is this strong. r = µ₀ · I / (2 · π · B).
     public static Length distanceFromWire(ElectricCurrent current, MagneticFluxDensity field) {
         return VACUUMPERMEABILITY.multiply(current).divide(field).scaleBy(1 / (2 * Math.PI)).as(Length.Unit.m);
     }
 
-    /**
-     * How hard a magnetic field pushes a charge that moves: F = q * (v x B). The force is always at right angles to the
-     * direction in which the charge moves, and to the field. A charge that stands still, or moves along the field, feels nothing.
-     */
+    /// How hard a magnetic field pushes a charge that moves: F = q · (v × B). The force is always at right angles to the
+    /// direction in which the charge moves, and to the field. A charge that stands still, or moves along the field, feels nothing.
     public static Vector3.Col<Force> forceOnCharge(ElectricCharge charge, Vector3.Col<Speed> velocity,
             Vector3.Col<MagneticFluxDensity> field) {
         return cross(velocity, field).multiplyEntries(charge).as(Force.Unit.N);
     }
 
-    /**
-     * The radius of the circle that a charge makes if it moves at right angles to a field: r = m * v / (q * B). A faster or
-     * heavier charge makes a larger circle, a stronger field a smaller one.
-     */
+    /// The radius of the circle that a charge makes if it moves at right angles to a field: r = m · v / (q · B). A faster or
+    /// heavier charge makes a larger circle, a stronger field a smaller one.
     public static Length circleRadius(Mass mass, Speed speed, ElectricCharge charge, MagneticFluxDensity field) {
         return mass.multiply(speed).divide(charge.multiply(field).abs()).as(Length.Unit.m);
     }
 
-    /** How long one circle takes: T = 2 * pi * m / (q * B). The speed doesn't matter: a larger circle is just as fast. */
+    /// How long one circle takes: T = 2 · π · m / (q · B). The speed doesn't matter: a larger circle is just as fast.
     public static Duration timeForCircle(Mass mass, ElectricCharge charge, MagneticFluxDensity field) {
         return mass.divide(charge.multiply(field).abs()).as(Duration.Unit.s).scaleBy(2 * Math.PI);
     }
 
-    /**
-     * How a charge moves on after a small step in time. The field doesn't make it faster or slower: it only turns the velocity
-     * around the direction of the field, by the angle q * B * t / m. The part of the velocity along the field stays the same.
-     * Adding force / mass * time to the velocity instead would make it a bit faster at every step.
-     */
+    /// How a charge moves on after a small step in time. The field doesn't make it faster or slower: it only turns the velocity
+    /// around the direction of the field, by the angle q · B · t / m. The part of the velocity along the field stays the same.
+    /// Adding force / mass · time to the velocity instead would make it a bit faster at every step.
     public static Vector3.Col<Speed> turnInField(Vector3.Col<Speed> velocity, Vector3.Col<MagneticFluxDensity> field,
             ElectricCharge charge, Mass mass, Duration step) {
         MagneticFluxDensity strength = field.normL2();
@@ -95,14 +100,12 @@ public final class Magnetism {
         return alongField.add(turned);
     }
 
-    /**
-     * The magnetic field of the Earth at a place, with the middle of the Earth at (0, 0, 0) and the North Pole on the z-axis.
-     * The Earth is a magnet whose south pole is in the north. So outside the Earth, the field goes from the south to the north,
-     * and above the equator it points to the north. It gets 8 times weaker if you go twice as far away.
-     *
-     * <p>This is the field of one straight magnet in the middle of the Earth. The real magnet is about 11 degrees tilted, and
-     * the Sun pushes the field out of shape far away.
-     */
+    /// The magnetic field of the Earth at a place, with the middle of the Earth at (0, 0, 0) and the North Pole on the z-axis.
+    /// The Earth is a magnet whose south pole is in the north. So outside the Earth, the field goes from the south to the north,
+    /// and above the equator it points to the north. It gets 8 times weaker if you go twice as far away.
+    ///
+    /// This is the field of one straight magnet in the middle of the Earth. The real magnet is about 11 degrees tilted, and
+    /// the Sun pushes the field out of shape far away.
     public static Vector3.Col<MagneticFluxDensity> earthField(Vector3.Col<Length> place) {
         Length distance = place.normL2();
         MagneticFluxDensity strength = EARTH_FIELD_AT_EQUATOR.scaleBy(Math.pow(EARTH_RADIUS.divide(distance).si, 3));
@@ -113,11 +116,9 @@ public final class Magnetism {
         return north.subtract(outward.scaleBy(3 * up));
     }
 
-    /**
-     * A field line of the Earth: the way that the field points, from the ground in the south, over the equator, to the ground
-     * in the north. It crosses the equator at this distance from the middle of the Earth, above this longitude. Every line has
-     * the shape r = distance * cos^2(latitude).
-     */
+    /// A field line of the Earth: the way that the field points, from the ground in the south, over the equator, to the ground
+    /// in the north. It crosses the equator at this distance from the middle of the Earth, above this longitude. Every line has
+    /// the shape r = distance · cos²(latitude).
     public static List<Vector3.Col<Length>> earthFieldLine(Length distanceAtEquator, Angle longitude) {
         if (!distanceAtEquator.gt(EARTH_RADIUS)) {
             throw new IllegalArgumentException("A field line must cross the equator above the ground, and not at "
@@ -136,10 +137,8 @@ public final class Magnetism {
         return line;
     }
 
-    /**
-     * v x B. DJUnits has no cross product for vectors yet, but it can multiply a matrix by a vector. With the field in this
-     * matrix, that gives the same. The answer is in tesla times meters per second.
-     */
+    /// v × B. DJUnits has no cross product for vectors yet, but it can multiply a matrix by a vector. With the field in this
+    /// matrix, that gives the same. The answer is in tesla times meters per second.
     private static Vector3.Col<SIQuantity> cross(Vector3.Col<Speed> velocity, Vector3.Col<MagneticFluxDensity> field) {
         MagneticFluxDensity x = field.x();
         MagneticFluxDensity y = field.y();
@@ -149,7 +148,7 @@ public final class Magnetism {
                 .multiply(velocity);
     }
 
-    /** v . B: how much of the velocity goes along the field, times the field. DJUnits has no dot product for vectors yet. */
+    /// v · B: how much of the velocity goes along the field, times the field. DJUnits has no dot product for vectors yet.
     private static SIQuantity dot(Vector3.Col<Speed> velocity, Vector3.Col<MagneticFluxDensity> field) {
         return velocity.x().multiply(field.x()).add(velocity.y().multiply(field.y())).add(velocity.z().multiply(field.z()));
     }
