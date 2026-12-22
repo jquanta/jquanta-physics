@@ -122,6 +122,14 @@ public class ThrowABallAroundTheEarthTest {
         assertEquals(170, km(ROUND.multiply(late)), 8);
     }
 
+    @Test
+    public void testFasterThanEscapeNeverComesBack() {
+        // 12 km/s is more than the escape speed of 10.85 km/s. Steps of a minute, so that 60 days take only 86,400 steps
+        Speed fast = kmPerSecond(12);
+        assertTrue(fast.gt(Gravitation.escapeSpeed(EARTH.mass(), START)));
+        assertThrows(IllegalStateException.class, () -> throwBall(EARTH, MOUNTAIN, fast, new Duration(1, Duration.Unit.min)));
+    }
+
     private static void assertLanding(double speed, double minutes, double kilometers) {
         Orbit orbit = throwBall(kmPerSecond(speed));
         assertTrue(orbit.landed());

@@ -79,6 +79,9 @@ public class SolutionsTest {
         Assertions.assertEquals(Material.IRON, metal(halfKilo, 564));
         Assertions.assertEquals(Material.LEAD, metal(halfKilo, 544));
         Assertions.assertEquals(87, MysteryMetal.percentageOfGold(new Mass(1, Mass.Unit.kg), new Volume(60, Volume.Unit.cm3)));
+
+        // Pure gold is the smallest that 1 kg can be: 1000 / 19.3 = 51.8 cm3. A crown that is even smaller stops at 100% gold
+        Assertions.assertEquals(100, MysteryMetal.percentageOfGold(new Mass(1, Mass.Unit.kg), new Volume(40, Volume.Unit.cm3)));
     }
 
     private static Material metal(Mass mass, double waterAfter) {

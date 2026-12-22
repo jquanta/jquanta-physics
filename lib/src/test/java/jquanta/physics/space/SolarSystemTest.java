@@ -39,6 +39,15 @@ public class SolarSystemTest {
     }
 
     @Test
+    public void testOrbitOfTheEarth() {
+        // NASA: 149.598 million km from the Sun, at 29.78 km/s on average
+        assertEquals(149.598e9, SolarSystem.EARTH.orbitRadius().si, 1);
+        assertEquals(29.78, SolarSystem.EARTH.orbitalSpeed().getInUnit(Speed.Unit.km_s), 0.01);
+        assertEquals(1.022, SolarSystem.MOON.orbitalSpeed().getInUnit(Speed.Unit.km_s), 0.01);
+        assertThrows(IllegalStateException.class, SolarSystem.SUN::orbitalSpeed);
+    }
+
+    @Test
     public void testSunOrbitsNothing() {
         assertEquals(274, SolarSystem.SUN.gravity().si, 0.5);
         assertThrows(IllegalStateException.class, SolarSystem.SUN::center);

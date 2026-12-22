@@ -7,8 +7,13 @@ import org.djunits.util.Constants;
 import org.djunits.vecmat.d3.Vector3;
 import org.junit.jupiter.api.Test;
 
+import java.io.ByteArrayOutputStream;
+import java.io.PrintStream;
+import java.nio.charset.StandardCharsets;
+
 import static jquanta.physics.exercises.level3.AProtonThatCannotEscape.*;
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
@@ -143,5 +148,39 @@ public class AProtonThatCannotEscapeTest {
         MagneticFluxDensity start = Magnetism.earthField(startPlace(2)).normL2();
         assertEquals(8, ground.divide(start).si, 1e-9);
         assertEquals(1836, Constants.PROTONMASS.divide(Constants.ELECTRONMASS).si, 0.5);
+    }
+
+    @Test
+    public void testPrintShowsHowTheTripEnded() {
+        // Six radii of the Earth away, the field is too weak: the proton gets away
+        Trip six = follow(90, 6, FOLLOW);
+        String away = printed("six", six);
+        assertTrue(away.startsWith("six: "));
+        assertTrue(away.contains(String.format("%.1f", six.last().time().si)), away);
+        assertTrue(away.contains(String.format("%.0f", six.lowest().si / 1000)), away);
+
+        // After 1 ms the proton has not been up and down, nor around the Earth, and it still goes east
+        Trip firstMillisecond = follow(30, milliseconds(1));
+        assertEquals(End.STAYS, firstMillisecond.end());
+        assertNull(firstMillisecond.upAndDown());
+        assertNull(firstMillisecond.around());
+        assertFalse(firstMillisecond.turned() < 0);
+        String stays = printed("1 ms", firstMillisecond);
+        assertTrue(stays.startsWith("1 ms: "));
+        assertTrue(stays.contains(String.format("%.1f", firstMillisecond.northernmost())), stays);
+        assertTrue(stays.contains(String.format("%.0f", firstMillisecond.highest().si / 1000)), stays);
+    }
+
+    /** What print shows for this trip. */
+    private static String printed(String name, Trip trip) {
+        ByteArrayOutputStream text = new ByteArrayOutputStream();
+        PrintStream screen = System.out;
+        System.setOut(new PrintStream(text, true, StandardCharsets.UTF_8));
+        try {
+            print(name, trip);
+        } finally {
+            System.setOut(screen);
+        }
+        return text.toString(StandardCharsets.UTF_8);
     }
 }

@@ -67,6 +67,31 @@ public class MagnetismTest {
     }
 
     @Test
+    public void testAnElectronTurnsTheOtherWay() {
+        // An electron has the same charge with a minus. A quarter of a circle later it goes to plus y, not to minus y
+        ElectricCharge electron = Constants.PROTONCHARGE.negate();
+        Vector3.Col<Speed> velocity = Vector3.Col.of(1e7, 0, 0, Speed.Unit.m_s);
+        Duration quarter = Magnetism.timeForCircle(Constants.ELECTRONMASS, electron,
+                new MagneticFluxDensity(1, MagneticFluxDensity.Unit.T)).scaleBy(0.25);
+        Vector3.Col<Speed> turned = Magnetism.turnInField(velocity, ONE_TESLA_UP, electron, Constants.ELECTRONMASS, quarter);
+
+        assertEquals(0, turned.x().si, 1e-3);
+        assertEquals(1e7, turned.y().si, 1e-3);
+        assertEquals(0, turned.z().si, 1e-6);
+    }
+
+    @Test
+    public void testWithoutAFieldNothingTurns() {
+        Vector3.Col<Speed> velocity = Vector3.Col.of(1e7, 2e6, 3e6, Speed.Unit.m_s);
+        Vector3.Col<Speed> same = Magnetism.turnInField(velocity, Vector3.Col.of(0, 0, 0, MagneticFluxDensity.Unit.T),
+                Constants.PROTONCHARGE, Constants.PROTONMASS, new Duration(1, Duration.Unit.s));
+
+        assertEquals(1e7, same.x().si, 1e-9);
+        assertEquals(2e6, same.y().si, 1e-9);
+        assertEquals(3e6, same.z().si, 1e-9);
+    }
+
+    @Test
     public void testFieldOfTheEarth() {
         // Above the equator the field points north, and is 31.2 microtesla at the ground
         Vector3.Col<MagneticFluxDensity> equator = Magnetism.earthField(Vector3.Col.of(EARTH, 0, 0, Length.Unit.m));
