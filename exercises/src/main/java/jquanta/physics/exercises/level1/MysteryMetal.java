@@ -13,7 +13,7 @@ import java.util.List;
 public class MysteryMetal {
 
     private static final List<Material> METALS =
-            List.of(Material.ALUMINIUM, Material.COPPER, Material.GOLD, Material.IRON, Material.LEAD);
+            List.of(Material.ALUMINUM, Material.COPPER, Material.GOLD, Material.IRON, Material.LEAD);
 
     public static void main(String[] args) {
         // Your program starts here

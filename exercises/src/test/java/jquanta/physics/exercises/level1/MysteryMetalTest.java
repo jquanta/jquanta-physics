@@ -25,11 +25,11 @@ public class MysteryMetalTest {
     @Disabled("Step 3: remove this line")
     @Test
     public void testClosestMetal() {
-        Assertions.assertEquals(Material.ALUMINIUM, MysteryMetal.closestMetal(new Density(2650, Density.Unit.kg_m3)));
+        Assertions.assertEquals(Material.ALUMINUM, MysteryMetal.closestMetal(new Density(2650, Density.Unit.kg_m3)));
         Assertions.assertEquals(Material.LEAD, MysteryMetal.closestMetal(new Density(11_000, Density.Unit.kg_m3)));
 
         // Lighter than all of them, and heavier than all of them
-        Assertions.assertEquals(Material.ALUMINIUM, MysteryMetal.closestMetal(new Density(1, Density.Unit.kg_m3)));
+        Assertions.assertEquals(Material.ALUMINUM, MysteryMetal.closestMetal(new Density(1, Density.Unit.kg_m3)));
         Assertions.assertEquals(Material.GOLD, MysteryMetal.closestMetal(new Density(30_000, Density.Unit.kg_m3)));
     }
 }

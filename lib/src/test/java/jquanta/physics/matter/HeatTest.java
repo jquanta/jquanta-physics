@@ -14,7 +14,7 @@ public class HeatTest {
     public void testPanOfWater() {
         // OpenStax, University Physics volume 2, example 1.5: a pan with water on the stove
         Energy water = Heat.energyToWarm(new Mass(250, Mass.Unit.g), Material.WATER, warmer(60));
-        Energy pan = Heat.energyToWarm(new Mass(500, Mass.Unit.g), Material.ALUMINIUM, warmer(60));
+        Energy pan = Heat.energyToWarm(new Mass(500, Mass.Unit.g), Material.ALUMINUM, warmer(60));
 
         assertEquals(62.8, water.getInUnit(Energy.Unit.kJ), 0.05);
         assertEquals(27.0, pan.getInUnit(Energy.Unit.kJ), 0.05);
@@ -24,7 +24,7 @@ public class HeatTest {
     @Test
     public void testMixedTemperature() {
         // The same book: cold water in a hot pan ends up at 59.1 degrees
-        Temperature mixed = Heat.mixedTemperature(new Mass(500, Mass.Unit.g), Material.ALUMINIUM, celsius(150),
+        Temperature mixed = Heat.mixedTemperature(new Mass(500, Mass.Unit.g), Material.ALUMINUM, celsius(150),
                 new Mass(250, Mass.Unit.g), Material.WATER, celsius(20));
         assertEquals(59.1, mixed.getInUnit(), 0.05);
         assertEquals(Temperature.Reference.CELSIUS, mixed.getReference());

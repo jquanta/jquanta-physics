@@ -18,7 +18,7 @@ public enum Material {
 
     // density in kg/m3, specific heat in J/(kg K), expansion in 1/K, heat conduction in W/(m K),
     // melting heat in J/kg, boiling heat in J/kg. NaN means that it is not in our sources
-    ALUMINIUM(2700, 900, 25e-6, 220, 380e3, 11_400e3),
+    ALUMINUM(2700, 900, 25e-6, 220, 380e3, 11_400e3),
     COPPER(8920, 387, 17e-6, 390, 134e3, 5069e3),
     GOLD(19_300, 129, 14e-6, 318, 64.5e3, 1578e3),
     IRON(7860, 452, 12e-6, 80, NaN, NaN),
