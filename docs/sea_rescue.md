@@ -16,7 +16,8 @@ A **knot** is one nautical mile per hour, and a **nautical mile** is 1852 meters
 
 ```java
 static final Length.Unit CABLE =
-        Length.Unit.NM.deriveUnit("cables", "cable length", 0.1, UnitSystem.OTHER);
+        Length.Unit.NM.deriveUnit(
+                "cables", "cable length", 0.1, UnitSystem.OTHER);
 ```
 
 From now on, DJUnits even understands it in a text:
@@ -70,7 +71,8 @@ The helicopter flies at 140 knots. Can it just fly to the place where the yacht 
 The wind, the current and the flight all have a size *and* a direction. That is a **vector**: an arrow. You can add arrows by putting one behind the other, and DJUnits can do that too.
 
 ```java
-Meeting rescue = meet(SOUTH_STATION, atTakeOff, current, wind, airspeed);
+Meeting rescue =
+        meet(SOUTH_STATION, atTakeOff, current, wind, airspeed);
 ```
 
 ```text
@@ -119,7 +121,8 @@ static final Time.Reference COPENHAGEN =
 The helicopter hangs 80 feet above the sea. The top of the waves is 1.5 meters above the average sea, and the deck of the yacht is 1 meter above that. How far must the winch pull?
 
 ```java
-Position helicopter = new Position(new Length(80, Length.Unit.ft), SEA_LEVEL);
+Position helicopter =
+        new Position(new Length(80, Length.Unit.ft), SEA_LEVEL);
 Position deck = new Position(new Length(1, Length.Unit.m), WAVE_TOP);
 Length height = helicopter.subtract(deck);
 ```
@@ -147,7 +150,9 @@ The four parts are rounded. That is why they seem to be 449 kg together.
 The tank holds 562 kg, so it's a go! DJUnits calculates the whole row at once: every time is multiplied by the fuel per hour and by the density.
 
 ```java
-return parts.multiplyEntries(engine).multiplyEntries(JET_FUEL).as(Mass.Unit.kg);
+return parts.multiplyEntries(engine)
+        .multiplyEntries(JET_FUEL)
+        .as(Mass.Unit.kg);
 ```
 
 ### The plane that became a glider
@@ -162,7 +167,8 @@ With plain numbers, 1.77 is just 1.77. With DJUnits, the unit belongs to the num
 
 ```java
 static final Density JET_FUEL =
-        new Mass(1.77, Mass.Unit.lb).divide(new Volume(1, Volume.Unit.L));
+        new Mass(1.77, Mass.Unit.lb)
+                .divide(new Volume(1, Volume.Unit.L));
 ```
 
 Our helicopter would have made the same mistake with plain numbers: 700 × 1.77 = 1239, and that looks like a lot of kilograms. There are only 562.

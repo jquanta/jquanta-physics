@@ -92,7 +92,8 @@ return distance.divide(time);
 The answer is in meters per second. Would you like to see it in kilometers per hour? Change the line in `main` to:
 
 ```java
-System.out.println("Usain Bolt runs at " + boltSpeed.format(Speed.Unit.km_h));
+System.out.println("Usain Bolt runs at "
+        + boltSpeed.format(Speed.Unit.km_h));
 ```
 
 Is that faster than you can cycle?

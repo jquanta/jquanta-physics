@@ -105,7 +105,8 @@ Java is happy now. Run it. Do you believe this answer?
 The library can also calculate this, in a completely different way. It doesn't look at energy, but at how long gravity needs to stop the ball:
 
 ```java
-Length check = Kinematics.highestPoint(speed, new Angle(90, Angle.Unit.deg));
+Length check =
+        Kinematics.highestPoint(speed, new Angle(90, Angle.Unit.deg));
 ```
 
 If two different ways give the same answer, it is probably right.
@@ -134,7 +135,8 @@ Your formula forgets something: the air slows the ball down. There is no simple 
 
 ```java
 Ball basketball = new Ball(mass, new Length(12, Length.Unit.cm), 0.5);
-List<Flight.Snapshot> flight = Flight.simulate(basketball, speed, new Angle(90, Angle.Unit.deg), Length.ZERO);
+List<Flight.Snapshot> flight = Flight.simulate(basketball, speed,
+        new Angle(90, Angle.Unit.deg), Length.ZERO);
 ```
 
 0.5 tells how streamlined a ball is. You get a list of snapshots. Every snapshot knows its `time()` and its `height()`. Find the highest one, with a loop and an `if`. Your IDE can add the imports for you.

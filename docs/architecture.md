@@ -14,7 +14,8 @@ How high does a ball get that you throw straight up at 50 km/h? This is how the 
 
    ```java
    Speed ball = new Speed(50, Speed.Unit.km_h);
-   Length height = Kinematics.highestPoint(ball, new Angle(90, Angle.Unit.deg));
+   Length height =
+           Kinematics.highestPoint(ball, new Angle(90, Angle.Unit.deg));
    ```
 
 2. **The building block** `Kinematics` knows how it works. Gravity is the brake of the ball, so this is the same formula as for a car that brakes:
@@ -32,7 +33,8 @@ The formulas calculate with quantities instead of plain numbers. Only the sine a
 
 ```java
 public static Length heightFromEnergy(Energy energy, Mass mass) {
-    return energy.divide(mass); // does not compile: this is not a Length
+    // does not compile: this is not a Length
+    return energy.divide(mass);
 }
 ```
 

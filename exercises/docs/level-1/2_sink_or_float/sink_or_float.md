@@ -107,7 +107,8 @@ Write `4.0 / 3` instead. Now one of them is not a whole number, and Java calcula
 You can put the steps behind each other:
 
 ```java
-return radius.multiply(radius).multiply(radius).scaleBy(4.0 / 3 * Math.PI);
+return radius.multiply(radius).multiply(radius)
+        .scaleBy(4.0 / 3 * Math.PI);
 ```
 
 </details>
@@ -148,8 +149,10 @@ Now you can make a list in `main`. Put `import java.util.List;` at the top of th
 
 ```java
 List<Thing> things = List.of(
-        new Thing("Basketball", new Mass(0.62, Mass.Unit.kg), sphereVolume(new Length(12, Length.Unit.cm))),
-        new Thing("Golf ball", new Mass(46, Mass.Unit.g), sphereVolume(new Length(2.13, Length.Unit.cm))));
+        new Thing("Basketball", new Mass(0.62, Mass.Unit.kg),
+                sphereVolume(new Length(12, Length.Unit.cm))),
+        new Thing("Golf ball", new Mass(46, Mass.Unit.g),
+                sphereVolume(new Length(2.13, Length.Unit.cm))));
 
 for (Thing thing : things) {
     System.out.println(thing.name());

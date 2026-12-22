@@ -84,7 +84,8 @@ public class TheBigDrop {
 
     public static void main(String[] args) {
         Length height = new Length(34.8, Length.Unit.m);
-        Acceleration gravity = new Acceleration(9.8, Acceleration.Unit.m_s2);
+        Acceleration gravity =
+                new Acceleration(9.8, Acceleration.Unit.m_s2);
         Duration step = new Duration(1, Duration.Unit.s);
 
         System.out.println("The ball starts at " + height);
@@ -147,7 +148,8 @@ Tip: print only the last time, after the loop. Otherwise you get hundreds of lin
 You will need this loop again for the Moon. Don't copy it. Move it to a method, so you can use it as often as you like:
 
 ```java
-public static Duration fallTime(Length startHeight, Acceleration gravity) {
+public static Duration fallTime(Length startHeight,
+        Acceleration gravity) {
 ```
 
 It gets the height and the gravity, and returns how long the ball falls. Use steps of 0.01 seconds. In `main`, you can now call `fallTime` and print the result.
@@ -181,7 +183,8 @@ public class TheBigDropTest {
     @Test
     public void testFallTime() {
         Length height = new Length(4.9, Length.Unit.m);
-        Acceleration earth = new Acceleration(9.8, Acceleration.Unit.m_s2);
+        Acceleration earth =
+                new Acceleration(9.8, Acceleration.Unit.m_s2);
 
         Duration time = TheBigDrop.fallTime(height, earth);
 

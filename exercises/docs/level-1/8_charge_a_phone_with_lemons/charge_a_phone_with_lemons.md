@@ -40,7 +40,8 @@ Your phone wants 5 V and 1 A. Which resistance does the phone have?
 <summary>Hint</summary>
 
 ```java
-ElectricPotential lemon = new ElectricPotential(0.9, ElectricPotential.Unit.V);
+ElectricPotential lemon =
+        new ElectricPotential(0.9, ElectricPotential.Unit.V);
 ElectricCurrent most = new ElectricCurrent(1, ElectricCurrent.Unit.mA);
 ```
 

@@ -190,7 +190,8 @@ energy of your jump. The library can help you: look at the methods in
 <details>
 <summary>Hint</summary>
 
-<div class="sourceCode" id="cb1"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>Energy jump <span class="op">=</span> Dynamics<span class="op">.</span><span class="fu">potentialEnergy</span><span class="op">(</span>you<span class="op">,</span> <span class="kw">new</span> <span class="fu">Length</span><span class="op">(</span><span class="dv">40</span><span class="op">,</span> Length<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">cm</span><span class="op">));</span></span></code></pre></div>
+<div class="sourceCode" id="cb1"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>Energy jump <span class="op">=</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>        Dynamics<span class="op">.</span><span class="fu">potentialEnergy</span><span class="op">(</span>you<span class="op">,</span> <span class="kw">new</span> <span class="fu">Length</span><span class="op">(</span><span class="dv">40</span><span class="op">,</span> Length<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">cm</span><span class="op">));</span></span></code></pre></div>
 <p><code>you</code> is your mass. For 50 kg, you need about 196
 joule.</p>
 </details>
@@ -291,7 +292,8 @@ it larger and larger. When do you have to stop?</p>
 <summary>Hint</summary>
 
 <p>The volume of a ball is 4/3 × π × radius × radius × radius:</p>
-<div class="sourceCode" id="cb2"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>Volume volume <span class="op">=</span> radius<span class="op">.</span><span class="fu">multiply</span><span class="op">(</span>radius<span class="op">).</span><span class="fu">multiply</span><span class="op">(</span>radius<span class="op">).</span><span class="fu">scaleBy</span><span class="op">(</span><span class="fl">4.0</span> <span class="op">/</span> <span class="dv">3</span> <span class="op">*</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">PI</span><span class="op">);</span></span></code></pre></div>
+<div class="sourceCode" id="cb2"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>Volume volume <span class="op">=</span> radius<span class="op">.</span><span class="fu">multiply</span><span class="op">(</span>radius<span class="op">).</span><span class="fu">multiply</span><span class="op">(</span>radius<span class="op">)</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>        <span class="op">.</span><span class="fu">scaleBy</span><span class="op">(</span><span class="fl">4.0</span> <span class="op">/</span> <span class="dv">3</span> <span class="op">*</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">PI</span><span class="op">);</span></span></code></pre></div>
 <p>Keep going as long as the escape speed is less than the speed of your
 jump.</p>
 </details>

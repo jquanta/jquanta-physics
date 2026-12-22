@@ -23,7 +23,8 @@ public class PlanetsExample {
 
     public static void main(String[] args) {
         // 1. Create the animation
-        PlanetaryAnimation animation = new PlanetaryAnimation("Planets");
+        PlanetaryAnimation animation =
+                new PlanetaryAnimation("Planets");
 
         // 2. Add points: when is it where?
         for (int day = 0; day <= 780; day++) {
@@ -31,14 +32,15 @@ public class PlanetsExample {
             addPlanet(animation, "Earth", SolarSystem.EARTH, time);
             addPlanet(animation, "Mars", SolarSystem.MARS, time);
         }
-        animation.addPoint("Sun", Duration.ZERO, Length.ZERO, Length.ZERO);
+        animation.addPoint("Sun", Duration.ZERO,
+                Length.ZERO, Length.ZERO);
 
         // 3. Show the animation
         animation.show();
     }
 
-    private static void addPlanet(PlanetaryAnimation animation, String name,
-                                  SolarSystem planet, Duration time) {
+    private static void addPlanet(PlanetaryAnimation animation,
+            String name, SolarSystem planet, Duration time) {
         double rounds = time.divide(planet.orbitalPeriod()).si;
         double angle = 2 * Math.PI * rounds;
         Length x = planet.orbitRadius().scaleBy(Math.cos(angle));

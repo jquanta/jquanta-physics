@@ -145,7 +145,8 @@ Begin with a careful pilot: it wants to fall at *height ÷ 15 + 1*. So 21 m/s at
 <summary>Hint for the power</summary>
 
 ```java
-double hover = Dynamics.weight(lander.mass(), GRAVITY).divide(FULL_POWER).si;
+double hover =
+        Dynamics.weight(lander.mass(), GRAVITY).divide(FULL_POWER).si;
 double tooFast = ...;   // how many m/s faster than you want
 return hover + tooFast;
 ```

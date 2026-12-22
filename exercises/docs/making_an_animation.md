@@ -27,7 +27,8 @@ public class AnimationExample {
         Duration waiting = new Duration(15, Duration.Unit.s);
 
         // 1. Create the animation
-        SimpleAnimation animation = new SimpleAnimation("Stairs or elevator?");
+        SimpleAnimation animation =
+                new SimpleAnimation("Stairs or elevator?");
 
         // 2. Add points: when is it where?
         animation.addPoint("Stairs", Duration.ZERO, Length.ZERO);
