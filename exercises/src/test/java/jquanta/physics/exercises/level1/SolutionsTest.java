@@ -75,7 +75,7 @@ public class SolutionsTest {
     public void testMysteryMetal() {
         Mass halfKilo = new Mass(500, Mass.Unit.g);
 
-        Assertions.assertEquals(Material.ALUMINIUM, metal(halfKilo, 685));
+        Assertions.assertEquals(Material.ALUMINUM, metal(halfKilo, 685));
         Assertions.assertEquals(Material.IRON, metal(halfKilo, 564));
         Assertions.assertEquals(Material.LEAD, metal(halfKilo, 544));
         Assertions.assertEquals(87, MysteryMetal.percentageOfGold(new Mass(1, Mass.Unit.kg), new Volume(60, Volume.Unit.cm3)));

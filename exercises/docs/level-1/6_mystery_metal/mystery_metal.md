@@ -114,7 +114,7 @@ private static Density difference(Material metal, Density density) {
 <details>
 <summary>The answer</summary>
 
-Block A is aluminium, block B is iron, and block C is lead.
+Block A is aluminum, block B is iron, and block C is lead.
 
 </details>
 
@@ -163,14 +163,14 @@ while (percentage < 100 && volumeOfMix(crown, percentage).gt(volume)) {
 
 ## Extra challenges
 
-- There is another way to recognise a metal. Heat the block to 100 degrees, and drop it in 500 grams of water of 20 degrees. How warm does the water get? `Heat.mixedTemperature` calculates it. Which metals can you tell apart like this, and which ones not?
+- There is another way to recognize a metal. Heat the block to 100 degrees, and drop it in 500 grams of water of 20 degrees. How warm does the water get? `Heat.mixedTemperature` calculates it. Which metals can you tell apart like this, and which ones not?
 - Add silver to your search. It is not in the library, so you have to look up its density, and find your own way to compare it.
 - Find something small of metal at home, such as a key or a spoon. Measure it with a kitchen scale and a measuring jug. What does your program say?
 
 <details>
 <summary>The answer of the first one</summary>
 
-The water gets 34 degrees with aluminium, 28 with iron, 27 with copper, and 22 with gold or lead. So you can't tell gold and lead apart like this. With their density, that is easy.
+The water gets 34 degrees with aluminum, 28 with iron, 27 with copper, and 22 with gold or lead. So you can't tell gold and lead apart like this. With their density, that is easy.
 
 </details>
 
