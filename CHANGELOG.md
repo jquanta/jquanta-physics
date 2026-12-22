@@ -23,7 +23,7 @@ The first version of JQuanta Physics.
 
 ### Uses
 
-- Java 25, DJUnits 6.1.0, and JQuanta Common 0.2.0 for the charts and maps of the exercises.
+- Java 25, DJUnits 6.1.0, and JQuanta Common 0.3.0 for the charts and maps of the exercises.
 
 ### Before
 
