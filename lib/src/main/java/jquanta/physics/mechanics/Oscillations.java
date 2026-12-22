@@ -11,46 +11,55 @@ import org.djunits.quantity.SIQuantity;
 
 import static jquanta.physics.PhysicalConstants.EARTH_GRAVITY;
 
-/**
- * Things that swing and bounce: pendulums and springs.
- *
- * DJUnits has no name for the stiffness of a spring, in N/m. It is a SIQuantity here, so its unit is checked when the program
- * runs. The easiest way to get one is {@link #stiffness}.
- */
+/// Things that swing and bounce: pendulums and springs.
+///
+/// DJUnits has no name for the stiffness of a spring, in N/m. It is a SIQuantity here, so its unit is checked when the program
+/// runs. The easiest way to get one is [#stiffness].
+///
+/// The letters in the formulas:
+///
+/// | Letter | What it is | Unit |
+/// |---|---|---|
+/// | T | time to swing or bounce back and forth once | s |
+/// | l | length of the pendulum | m |
+/// | g | gravity, 9.81 on Earth | m/s² |
+/// | k | stiffness of the spring | N/m |
+/// | F | force | N |
+/// | x | how much longer the spring got | m |
+/// | E | energy | J |
+/// | m | mass | kg |
 public final class Oscillations {
 
     private Oscillations() {
     }
 
-    /** How long a pendulum on Earth takes to swing back and forth. */
+    /// How long a pendulum on Earth takes to swing back and forth.
     public static Duration pendulumPeriod(Length length) {
         return pendulumPeriod(length, EARTH_GRAVITY);
     }
 
-    /**
-     * How long a pendulum takes to swing back and forth: T = 2 * pi * square root of (l / g). The mass makes no difference.
-     * This only works for small swings, up to about 20 degrees.
-     */
+    /// How long a pendulum takes to swing back and forth: T = 2 · π · √(l / g). The mass makes no difference.
+    /// This only works for small swings, up to about 20 degrees.
     public static Duration pendulumPeriod(Length length, Acceleration gravity) {
         return Root.square(length.divide(gravity), Duration.Unit.s).scaleBy(2 * Math.PI);
     }
 
-    /** The stiffness of a spring that gets this much longer from this force: k = F / x. */
+    /// The stiffness of a spring that gets this much longer from this force: k = F / x.
     public static SIQuantity stiffness(Force force, Length stretch) {
         return force.divide(stretch);
     }
 
-    /** How hard a spring pulls back: F = k * x. This is Hooke's law. It works until you bend the spring. */
+    /// How hard a spring pulls back: F = k · x. This is Hooke's law. It works until you bend the spring.
     public static Force springForce(SIQuantity stiffness, Length stretch) {
         return stiffness.multiply(stretch).as(Force.Unit.N);
     }
 
-    /** The energy in a stretched spring: E = 1/2 * k * x^2. */
+    /// The energy in a stretched spring: E = ½ · k · x².
     public static Energy springEnergy(SIQuantity stiffness, Length stretch) {
         return springForce(stiffness, stretch).multiply(stretch).scaleBy(0.5);
     }
 
-    /** How long a mass on a spring takes to bounce up and down: T = 2 * pi * square root of (m / k). */
+    /// How long a mass on a spring takes to bounce up and down: T = 2 · π · √(m / k).
     public static Duration springPeriod(Mass mass, SIQuantity stiffness) {
         return Root.square(mass.divide(stiffness), Duration.Unit.s).scaleBy(2 * Math.PI);
     }

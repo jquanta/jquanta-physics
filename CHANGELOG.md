@@ -18,6 +18,8 @@ The first version of JQuanta Physics.
 
 - The library `dev.jquanta:jquanta-physics`, on Maven Central: mechanics, matter, electricity and magnetism, waves, space, modern physics, and a simple simulation of flight.
 - It doesn't need JQuanta Common, so you can use the formulas without the charts.
+- A comment on every public part in the Javadoc, with the formulas written as at school, such as E = ½ · m · v². Each topic has a table of the letters in its formulas, with their units.
+- The Javadoc links to the DJUnits types, and leaves out the helpers that are only for the library itself.
 
 ### Uses
 
