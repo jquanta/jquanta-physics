@@ -1,0 +1,28 @@
+# What changed
+
+Every version of JQuanta Physics, newest first. The version on top, with "Not released yet", is the one that is being made: add a line there for every change that you notice when you use it.
+
+## 0.1.0
+
+Not released yet.
+
+The first version of JQuanta Physics.
+
+### The exercises
+
+- 29 exercises: 10 in level 1 (from about 13 years old), 11 in level 2 (from about 15) and 8 in level 3 (from about 17).
+- The newest: Under a power line, with the routes of three real power lines, and A proton that cannot escape.
+- The answers and their tests are on the branch `solutions`.
+
+### The formulas
+
+- The library `dev.jquanta:jquanta-physics`, on Maven Central: mechanics, matter, electricity and magnetism, waves, space, modern physics, and a simple simulation of flight.
+- It doesn't need JQuanta Common, so you can use the formulas without the charts.
+
+### Uses
+
+- Java 25, DJUnits 6.1.0, and JQuanta Common 0.2.0 for the charts and maps of the exercises.
+
+### Before
+
+- Under the old name Stevin Physics, there was a version 0.9.0 (19 December 2026). JQuanta Physics starts again at 0.1.0, with new package names: `jquanta.physics`.
