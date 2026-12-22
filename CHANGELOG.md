@@ -10,8 +10,8 @@ The first version of JQuanta Physics.
 
 ### The exercises
 
-- 29 exercises: 10 in level 1 (from about 13 years old), 11 in level 2 (from about 15) and 8 in level 3 (from about 17).
-- The newest: Under a power line, with the routes of three real power lines, and A proton that cannot escape.
+- 30 exercises: 10 in level 1 (from about 13 years old), 12 in level 2 (from about 15) and 8 in level 3 (from about 17).
+- The newest: Why so many volts?, Under a power line, with the routes of three real power lines, and A proton that cannot escape.
 - The answers and their tests are on the branch `solutions`.
 
 ### The formulas

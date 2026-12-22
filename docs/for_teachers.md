@@ -1,6 +1,6 @@
 # For teachers: choose a physics exercise
 
-**Twenty-nine exercises in which students discover physics by programming it. This page helps you choose one, prepare it and discuss it.**
+**Thirty exercises in which students discover physics by programming it. This page helps you choose one, prepare it and discuss it.**
 
 **Read first:** [For teachers](https://jquanta.dev/docs/for_teachers.html) tells you what is the same for every subject: how an exercise works, why Java checks the units, and what your school computers need.
 
@@ -51,6 +51,7 @@ Students combine several formulas, write their own tests, and get fewer hints.
 | [9. Dry a lake with windmills](../exercises/docs/level-2/9_dry_a_lake_with_windmills/dry_a_lake_with_windmills.md) | Energy, power, wind | A simulation day by day, searching | Area of a circle, third powers | Step 4 |
 | [10. A finger in the dike](../exercises/docs/level-2/10_a_finger_in_the_dike/a_finger_in_the_dike.md) | Pressure, force | Adding up thin layers | Area of a circle | Step 3 |
 | [11. Build the solar system](../exercises/docs/level-2/11_build_the_solar_system/build_the_solar_system.md) | Orbits, what a model leaves out | Dates, `enum`, vectors | Angles. Sine and cosine are given | Step 3 |
+| [12. Why so many volts?](../exercises/docs/level-2/12_why_so_many_volts/why_so_many_volts.md) | Power, current, heat in a wire | An array, small methods, a chart, searching | Squares, percentages. The √3 is in the library | Step 4 |
 
 **Do these first:** it helps to do The big drop before the parachute and the airbag.
 
@@ -90,6 +91,7 @@ Many answers can be checked with simple things. Comparing a program with a real 
 | Is your desk bright enough? | Measure the light at four distances from a lamp, in a dark room | Lamp, tape measure, phone with a light sensor |
 | A finger in the dike | Look which hole has the strongest jet | Plastic bottle with holes at different heights, water |
 | Build the solar system | Be the Earth and Mars: walk around the Sun at the right speed, and point from one to the other | A large floor, chalk |
+| Why so many volts? | Find the power lines near you on a map, with their voltage. Then look at a real pylon from the road: how many wires hang together in a bundle? | [Open Infrastructure Map](https://openinframap.org/), binoculars |
 
 **Take care:** nobody eats the lemon afterwards, or connects it to a phone. Nobody tries the lever with a real car. For the ambulance, stay on the pavement or behind the fence. And nobody goes outside to measure real lightning: that is done from behind a window.
 
@@ -107,6 +109,7 @@ A program always gives an answer. These are good moments to stop and ask: *can i
 - **A balloon under the sea, the deepest place:** at 11 kilometers, the air would be heavier than water. Where does Boyle's law stop working?
 - **A finger in the dike, step 5:** the dike is 20 times as heavy as the push of the sea, and it still breaks. Which question should you have asked?
 - **Build the solar system, step 4:** Mercury is 23 degrees off, and there is no bug. When is a model good enough?
+- **Why so many volts?, step 4:** at 110 kV, the program calculates the heat without any problem. Why can't the line carry 600 MW at all?
 - **An Earth without air, step 4:** we chose the number 0.78 because it gives the right answer. What does the program prove then?
 - **Journey to a star, Andromeda:** smaller steps make the answer worse. Why?
 - **Throw a ball around the Earth, step 4:** the code looks right, and the ball still climbs 96 kilometers by itself. How could you have found out?
@@ -120,6 +123,7 @@ And these are questions on which many people guess wrong:
 - **Ice in your lemonade, extra challenge:** does water of 0 degrees cool as well as ice?
 - **Jump with a parachute, extra challenge:** must a parachute for two people be twice as wide?
 - **Dry a lake with windmills, step 1:** the wind blows twice as hard. How much more power is that?
+- **Why so many volts?, step 5:** a power line gets twice the voltage. How much less heat does it lose?
 - **Throw a ball around the Earth, step 3:** is there gravity in the space station?
 - **Under a power line, step 3:** three wires instead of one, each with the same current. Does the field reach further, or less far?
 - **A proton that cannot escape, step 3:** a faster proton makes a larger circle. Does it also take longer?

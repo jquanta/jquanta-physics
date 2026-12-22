@@ -200,6 +200,7 @@ You know your way around in Java. You combine several formulas, write your own t
 9. [Dry a lake with windmills](./exercises/docs/level-2/9_dry_a_lake_with_windmills/dry_a_lake_with_windmills.md) - Builders promised to do it with 16. Could that work? About wind, energy, and a simulation day by day.
 10. [A finger in the dike](./exercises/docs/level-2/10_a_finger_in_the_dike/a_finger_in_the_dike.md) - Can you stop the sea with one finger? About pressure, and adding up thin layers.
 11. [Build the solar system](./exercises/docs/level-2/11_build_the_solar_system/build_the_solar_system.md) - Where were the planets when you were born, and why does Mars sometimes go back? About orbits, dates, and looking from another place.
+12. [Why so many volts?](./exercises/docs/level-2/12_why_so_many_volts/why_so_many_volts.md) - A socket gives 230 volts. Why does a big power line need 380,000? About current, heat, and a chart that explains it.
 
 ### Level 3: from about 17 years old
 

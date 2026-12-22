@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#222" role="img" aria-label="A wind farm sends 600 megawatts through a power line of 100 kilometers to a city. On the way, the wires get warm, and part of the power is lost">
+<rect width="800" height="420" rx="12" fill="#f4f7fb"/>
+<path d="M0 340H800V408Q800 420 788 420H12Q0 420 0 408Z" fill="#cfe3c8"/><path d="M0 340H800" stroke="#3f7d4e" stroke-width="5"/>
+<text x="400" y="46" font-size="24" font-weight="bold" text-anchor="middle">Why do power lines have such a high voltage?</text>
+<g stroke="#57606a" stroke-width="5" stroke-linecap="round"><path d="M95 340V170M160 340V190"/></g>
+<g fill="#fff" stroke="#57606a" stroke-width="3" stroke-linejoin="round"><g transform="translate(95 170)"><path d="M0 0L-8 -66L8 -66Z" transform="rotate(15)"/><path d="M0 0L-8 -66L8 -66Z" transform="rotate(135)"/><path d="M0 0L-8 -66L8 -66Z" transform="rotate(255)"/></g><g transform="translate(160 190)"><path d="M0 0L-7 -56L7 -56Z" transform="rotate(50)"/><path d="M0 0L-7 -56L7 -56Z" transform="rotate(170)"/><path d="M0 0L-7 -56L7 -56Z" transform="rotate(290)"/></g></g>
+<circle cx="95" cy="170" r="6" fill="#57606a"/><circle cx="160" cy="190" r="6" fill="#57606a"/>
+<g fill="none" stroke="#57606a" stroke-width="4" stroke-linejoin="round"><path d="M285 340L305 150H325L345 340M265 170H365"/><path d="M455 340L475 150H495L515 340M435 170H535"/></g>
+<g fill="none" stroke-width="4" stroke-linecap="round"><path d="M200 215Q240 240 285 172" stroke="#57606a"/><path d="M365 172Q415 214 435 172" stroke="#c8452f"/><path d="M535 172Q590 214 640 200" stroke="#57606a"/></g>
+<g fill="none" stroke="#d98200" stroke-width="3" stroke-linecap="round"><path d="M380 214q-8 -10 0 -20t0 -20"/><path d="M400 222q-8 -10 0 -20t0 -20"/><path d="M420 214q-8 -10 0 -20t0 -20"/></g>
+<text x="400" y="128" text-anchor="middle" font-weight="bold" fill="#7c2415">The wires get warm</text>
+<g fill="#8c96a3" stroke="#57606a" stroke-width="3" stroke-linejoin="round"><path d="M640 340V220H680V340Z"/><path d="M690 340V180H730V340Z"/><path d="M740 340V240H775V340Z"/></g>
+<g fill="#fff3c4"><rect x="650" y="235" width="10" height="12"/><rect x="665" y="260" width="10" height="12"/><rect x="700" y="200" width="10" height="12"/><rect x="712" y="250" width="10" height="12"/><rect x="750" y="260" width="10" height="12"/></g>
+<g font-weight="bold" fill="#123a66" text-anchor="middle"><text x="128" y="370">600 MW</text><text x="707" y="370">? MW</text></g>
+<path d="M170 395H630M170 383V407M630 383V407" stroke="#1f5fa8" stroke-width="3"/><text x="400" y="384" text-anchor="middle" font-weight="bold" fill="#123a66">100 km</text>
+</svg>
