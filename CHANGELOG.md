@@ -28,3 +28,14 @@ The first version of JQuanta Physics.
 ### Before
 
 - Under the old name Stevin Physics, there was a version 0.9.0 (19 December 2026). JQuanta Physics starts again at 0.1.0, with new package names: `jquanta.physics`.
+
+Did you use Stevin Physics 0.9.0? Then change these four things, and your program works again:
+
+| In 0.9.0 | Now |
+|---|---|
+| `io.github.markhm:stevin-physics` in your pom.xml | `dev.jquanta:jquanta-physics` |
+| `import stevin.physics...` | `import jquanta.physics...`: the same packages, with a new first part |
+| `Flight.Moment` | `Flight.Snapshot` |
+| `Material.ALUMINIUM` | `Material.ALUMINUM` |
+
+All other classes and methods kept their names.
