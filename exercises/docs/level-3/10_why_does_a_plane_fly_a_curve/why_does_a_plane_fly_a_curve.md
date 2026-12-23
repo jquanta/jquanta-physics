@@ -219,7 +219,7 @@ On the great circle, the course changes all the time, by about 116° in total. T
 
 ## Step 5: what the long way costs
 
-Take a Boeing 787-9. It flies at Mach 0.85, which is 903 km/h. On a long flight, it uses 5.85 kg of fuel per kilometer. And burning 1 tonne of fuel makes 3.157 tonnes of CO₂.
+Take an Airbus A330-300. It flies at Mach 0.82, which is 871 km/h. On a long flight, it uses 6.81 kg of fuel per kilometer. And burning 1 tonne of fuel makes 3.157 tonnes of CO₂.
 
 1. How long does each route take, and how much fuel does it need?
 2. What does the straight line on the map cost extra: in time, in fuel and in CO₂?
@@ -230,7 +230,7 @@ Take a Boeing 787-9. It flies at Mach 0.85, which is 903 km/h. On a long flight,
 `Speed.Unit.km_h` is a kilometer per hour. Fuel per kilometer is a `LinearDensity`: a mass per length. DJUnits only knows it in kg per meter, so make it like this:
 
 ```java
-LinearDensity fuelPerKm = new Mass(5.85, Mass.Unit.kg)
+LinearDensity fuelPerKm = new Mass(6.81, Mass.Unit.kg)
         .divide(new Length(1, Length.Unit.km))
         .as(LinearDensity.Unit.kg_m);
 ```
@@ -242,8 +242,8 @@ Then `fuelPerKm.multiply(distance)` gives a `Mass`, and `distance.divide(speed)`
 <details>
 <summary>The answer</summary>
 
-1. The great circle takes 8 h 32 min and 45.1 tonnes of fuel. The straight line on the map takes 9 h 58 min and 52.7 tonnes.
-2. 1 h 26 min, 7.6 tonnes of fuel and 23.9 tonnes of CO₂. For one flight, in one direction.
+1. The great circle takes 8 h 51 min and 52.5 tonnes of fuel. The straight line on the map takes 10 h 20 min and 61.3 tonnes.
+2. 1 h 29 min, 8.8 tonnes of fuel and 27.9 tonnes of CO₂. For one flight, in one direction.
 
 </details>
 
@@ -277,8 +277,8 @@ On the map, the curve looks much longer than the straight line. That is because 
 
 ## How sure is this?
 
-- **From real sources:** the places of the airports, the radius of the Earth, the speed of the Boeing 787, its fuel per kilometer, and the CO₂ from one tonne of fuel.
-- **Our choice:** a Boeing 787-9. Not every flight on this route uses that plane. The fuel of 5.85 kg per km is for a flight of 8,610 km, with 294 seats. We use it for both routes.
+- **From real sources:** the places of the airports, the radius of the Earth, the speed of the Airbus A330, its fuel per kilometer, and the CO₂ from one tonne of fuel.
+- **Our choice:** an Airbus A330-300. In December 2026, KLM flies this route with the A330-200 and the A330-300. The fuel of 6.81 kg per km is for a flight of 10,275 km, with 274 seats. That is a longer flight than ours. We use it for both routes.
 - **Our choice:** cruising speed all the way, from start to landing, and 1000 pieces for each route.
 - **Left out:** the wind. High up, the *jet stream* blows from west to east. Airlines try to fly with the jet stream, because that saves time and fuel. So a real flight is often not exactly a great circle, and the way back can take a different time.
 - **Left out:** climbing, landing, waiting in the air, and the routes and countries that a plane may not fly over. ICAO, the organization of the United Nations for flying, adds 125 km to the great circle for flights longer than 5,500 km, for things like that.
@@ -310,7 +310,7 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **The radius of the Earth:** the mean radius of 6,371.0088 km of the IUGG, from [Earth radius](https://en.wikipedia.org/wiki/Earth_radius) on Wikipedia. The maps use the same one.
 - **The formulas:** [Great-circle navigation](https://en.wikipedia.org/wiki/Great-circle_navigation), [Haversine formula](https://en.wikipedia.org/wiki/Haversine_formula) (also for the 0.5%) and [Rhumb line](https://en.wikipedia.org/wiki/Rhumb_line) on Wikipedia, and [Calculate distance, bearing and more between latitude/longitude points](https://www.movable-type.co.uk/scripts/latlong.html) by Chris Veness, Movable Type Scripts.
 - **The Mercator map:** [Mercator projection](https://en.wikipedia.org/wiki/Mercator_projection) on Wikipedia, for the stretch, the straight rhumb lines, and Greenland and Africa, and [Web Mercator projection](https://en.wikipedia.org/wiki/Web_Mercator_projection) for the maps on the web.
-- **The Boeing 787-9:** Mach 0.85 from [Boeing 787 Dreamliner](https://en.wikipedia.org/wiki/Boeing_787_Dreamliner) on Wikipedia. The 5.85 kg per km on a flight of 4,650 nautical miles (8,610 km) is in the table of long flights in [Fuel economy in aircraft](https://en.wikipedia.org/wiki/Fuel_economy_in_aircraft) on Wikipedia, from Airways News (2016).
+- **The Airbus A330-300:** Mach 0.82 from [Airbus A330](https://en.wikipedia.org/wiki/Airbus_A330) on Wikipedia. The 6.81 kg per km on a flight of 5,548 nautical miles (10,275 km) is in the table of long flights in [Fuel economy in aircraft](https://en.wikipedia.org/wiki/Fuel_economy_in_aircraft) on Wikipedia, from Aircraft Commerce (December 2018).
 - **CO₂ and the 125 km:** [ICAO Carbon Emissions Calculator Methodology](https://www.icao.int/sites/default/files/sp-files/environmental-protection/CarbonOffset/Documents/ICAO%20MethodologyV3.pdf), version 3, 2010.
 - **The wind:** [Jet stream](https://en.wikipedia.org/wiki/Jet_stream) on Wikipedia.
 - **The map:** © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), downloaded on 23 December 2026.
