@@ -35,4 +35,23 @@ public class GravitationTest {
         Duration period = new Duration(23 * 3600 + 56 * 60 + 4, Duration.Unit.s);
         assertEquals(42_164, Gravitation.orbitRadius(EARTH, period).getInUnit(Length.Unit.km), 5);
     }
+
+    @Test
+    public void testCentralMass() {
+        // Io goes around Jupiter at 421,800 km in 1.769138 days. Jupiter is 1898.13 * 10^24 kg. Source: the fact sheets of
+        // NASA, https://nssdc.gsfc.nasa.gov/planetary/factsheet/joviansatfact.html and jupiterfact.html
+        Length io = new Length(421_800, Length.Unit.km);
+        Duration round = new Duration(1.769138, Duration.Unit.day);
+        assertEquals(1898.13e24, Gravitation.centralMass(io, round).si, 0.002 * 1898.13e24);
+
+        // The Earth goes around the Sun at 149.598 * 10^6 km in 365.256 days. The Sun is 1,988,400 * 10^24 kg. Source: the
+        // fact sheets of NASA, earthfact.html and sunfact.html
+        Length earth = new Length(149.598e6, Length.Unit.km);
+        Duration year = new Duration(365.256, Duration.Unit.day);
+        assertEquals(1.9884e30, Gravitation.centralMass(earth, year).si, 0.001 * 1.9884e30);
+
+        // It is the inverse of orbitRadius
+        Duration day = new Duration(1, Duration.Unit.day);
+        assertEquals(EARTH.si, Gravitation.centralMass(Gravitation.orbitRadius(EARTH, day), day).si, 1e-9 * EARTH.si);
+    }
 }
