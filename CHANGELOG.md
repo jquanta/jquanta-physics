@@ -8,7 +8,7 @@ Not released yet.
 
 ## 0.1.0 (23 December 2026)
 
-The first version of JQuanta Physics.
+The first version: 30 exercises, and the formulas on Maven Central.
 
 ### The exercises
 
