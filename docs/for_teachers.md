@@ -1,6 +1,6 @@
 # For teachers: choose a physics exercise
 
-**Thirty-three exercises in which students discover physics by programming it. This page helps you choose one, prepare it and discuss it.**
+**Thirty-six exercises in which students discover physics by programming it. This page helps you choose one, prepare it and discuss it.**
 
 **Read first:** [For teachers](https://jquanta.dev/docs/for_teachers.html) tells you what is the same for every subject: how an exercise works, why Java checks the units, and what your school computers need.
 
@@ -33,6 +33,7 @@ The exercises go from a program that is almost finished to an empty file.
 | [10. Is your desk bright enough?](../exercises/docs/level-1/10_is_your_desk_bright_enough/is_your_desk_bright_enough.md) | Light, the inverse-square law | Own methods, `while`, a chart | Area of a ball, given in a hint | Step 4 |
 | [11. Why is your bike light dim?](../exercises/docs/level-1/11_why_is_your_bike_light_dim/why_is_your_bike_light_dim.md) | Induction, Faraday's law, power | Own methods, arrays of measurements, a chart | Percentages. The formula is in the library | Step 4 |
 | [12. How many bananas is an X-ray?](../exercises/docs/level-1/12_how_many_bananas_is_an_x_ray/how_many_bananas_is_an_x_ray.md) | Radiation dose: gray, sievert, becquerel | Own `record`, a list, a chart, `while` | Dividing very big and very small numbers | Step 3 |
+| [13. How far away is a star?](../exercises/docs/level-1/13_how_far_away_is_a_star/how_far_away_is_a_star.md) | Parallax, the astronomical unit, light-year and parsec | Own methods, a `record`, a list, `while`, a chart | Proportions: a part of a circle is the same part of 360 degrees. No trigonometry | Step 2 |
 
 **Do these first:** The big drop before Basketball. It also helps to do The big drop before The impossible throw, Sink or float? before Mystery metal, and The impossible throw before Jump over a car.
 
@@ -55,8 +56,9 @@ Students combine several formulas, write their own tests, and get fewer hints.
 | [11. Build the solar system](../exercises/docs/level-2/11_build_the_solar_system/build_the_solar_system.md) | Orbits, what a model leaves out | Dates, `enum`, vectors | Angles. Sine and cosine are given | Step 3 |
 | [12. Why so many volts?](../exercises/docs/level-2/12_why_so_many_volts/why_so_many_volts.md) | Power, current, heat in a wire | An array, small methods, a chart, searching | Squares, percentages. The √3 is in the library | Step 4 |
 | [13. Make your own sundial](../exercises/docs/level-2/13_make_your_own_sundial/make_your_own_sundial.md) | The turning Earth, angles, time zones | Directions, times of the day, small methods, a chart | Sine, cosine and tangent. The formula is given, and it is in the library | Step 3 |
+| [14. Weigh Jupiter](../exercises/docs/level-2/14_weigh_jupiter/weigh_jupiter.md) | Gravity, orbits, Kepler's third law, how a measuring error grows | Own `record` with a method, a list, a chart with dots and a line | Powers of ten, squares and cubes, turning a formula around. The formula is in the library | Step 3 |
 
-**Do these first:** it helps to do The big drop before the parachute and the airbag.
+**Do these first:** it helps to do The big drop before the parachute and the airbag, and Build the solar system before Weigh Jupiter.
 
 ### Level 3: from about 17 years old
 
@@ -72,8 +74,9 @@ Students design the whole program themselves.
 | [6. Throw a ball around the Earth](../exercises/docs/level-3/6_throw_a_ball_around_the_earth/throw_a_ball_around_the_earth.md) | Gravity, orbits, Kepler's laws | The order of two lines in a simulation, binary search | Pythagoras, angles, third powers | Step 4 |
 | [7. Under a power line](../exercises/docs/level-3/7_under_a_power_line/under_a_power_line.md) | Magnetic field of a current, three-phase power | A function as a parameter, a map | Pythagoras, sine, adding arrows | Step 3 |
 | [8. A proton that cannot escape](../exercises/docs/level-3/8_a_proton_that_cannot_escape/a_proton_that_cannot_escape.md) | Magnetic force on a moving charge, magnetic mirror, Van Allen belt | Vectors in three directions, a simulation that breaks a law, binary search | Cross product, sine and cosine, latitude | Step 5 |
+| [9. Three stars that pull at each other](../exercises/docs/level-3/9_three_stars_that_pull_at_each_other/three_stars_that_pull_at_each_other.md) | Gravity between several stars, energy that must stay the same, chaos | Your own simulation with records and vectors, two kinds of steps, steps that change their size | Adding arrows, square roots, Kepler's third law | Step 4 |
 
-**Do these first:** it helps to do The big drop before Land on the Moon, Basketball and The impossible throw before the golf shot, Land on the Moon before Journey to a star and before the ball around the Earth, the balloon before the fish and before the Earth without air, the fish before the power line, and the ball around the Earth before the proton.
+**Do these first:** it helps to do The big drop before Land on the Moon, Basketball and The impossible throw before the golf shot, Land on the Moon before Journey to a star and before the ball around the Earth, the balloon before the fish and before the Earth without air, the fish before the power line, the ball around the Earth before the proton, and the ball around the Earth and the proton before the three stars.
 
 ## Do it for real
 
@@ -98,8 +101,11 @@ Many answers can be checked with simple things. Comparing a program with a real 
 | Why is your bike light dim? | Roll a bike one turn of the wheel and measure how far it goes. Then turn the wheel of a bike with a dynamo light, slowly and fast, and look at the light | A bike with a dynamo, chalk, tape measure |
 | How many bananas is an X-ray? | Look up the dose of a flight that you or your family made, with a flight-dose calculator, and turn it into bananas | A computer |
 | Make your own sundial | Put a stick in the ground that points north, as steep as your latitude. Mark the shadow when the clock says 12:00, 13:00 and 14:00, and compare it with the table of step 3 | Cardboard, a stick, a protractor, a compass app |
+| How far away is a star? | Stand 5 meters from a wall, hold up your thumb, and let a friend put a sticky note behind it for each eye. Measure the distance between the notes, your eyes and your arm | Sticky notes, tape measure, ruler, mirror |
+| Weigh Jupiter | Find Jupiter in the evening sky, and look at its moons on a few nights in a row. Draw where they are, like Galileo did | Binoculars, held still against a wall or on a tripod, and a sky app |
+| Three stars that pull at each other | Hang a magnet on a string above three magnets on the table. Let it go five times from almost the same place: above which magnet does it stop? | String, four magnets, tape |
 
-**Take care:** nobody eats the lemon afterwards, or connects it to a phone. Nobody tries the lever with a real car. For the ambulance, stay on the pavement or behind the fence. And nobody goes outside to measure real lightning: that is done from behind a window. Turn the wheel of a bike that stands upside down or on a stand, and keep fingers out of the spokes. For the sundial, nobody looks straight into the Sun: look at the shadow.
+**Take care:** nobody eats the lemon afterwards, or connects it to a phone. Nobody tries the lever with a real car. For the ambulance, stay on the pavement or behind the fence. And nobody goes outside to measure real lightning: that is done from behind a window. Turn the wheel of a bike that stands upside down or on a stand, and keep fingers out of the spokes. For the sundial, nobody looks straight into the Sun: look at the shadow. The same goes for the thumb and the star. For Jupiter, look only after sunset, and nobody points binoculars anywhere near the Sun. For the three stars, strong magnets can snap together and pinch fingers: keep them away from phones and bank cards.
 
 **The X-ray needs some care.** How many bananas is an X-ray? is only about numbers: no real X-ray devices or radioactive sources in class. Some students may worry about a scan that they or somebody in their family had. Listen calmly, and tell them that the dose of a normal X-ray is small, like a few days of natural radiation, and that a doctor only makes a scan when it helps more than it harms. Don't guess about the risk for one person: that question is for their own doctor.
 
@@ -114,6 +120,7 @@ A program always gives an answer. These are good moments to stop and ask: *can i
 - **Mystery metal, step 4:** the program says that the crown is made of gold. Why is that wrong?
 - **Why is your bike light dim?, step 3:** the dynamo is made for 6 volts, and the program says 14.6 volts at 15 km/h. Why does the lamp get much less?
 - **How many bananas is an X-ray?, step 3:** `as()` turns 1 milligray of alpha particles into 1 millisievert, 20 times too little. Why does Java accept that, but refuse to add a gray to a sievert?
+- **How far away is a star?, step 1:** the program says that your thumb is 68 centimeters away, and the tape measure says 60. The formula is right. What did we forget?
 - **Ice in your lemonade, step 4:** many programs say that eight ice cubes make the drink colder than 0 degrees. What did they forget?
 - **How old is the mummy?, step 5:** the formula is right, and still more than 400 years off. How is that possible?
 - **A balloon under the sea, the deepest place:** at 11 kilometers, the air would be heavier than water. Where does Boyle's law stop working?
@@ -121,11 +128,13 @@ A program always gives an answer. These are good moments to stop and ask: *can i
 - **Build the solar system, step 4:** Mercury is 23 degrees off, and there is no bug. When is a model good enough?
 - **Why so many volts?, step 4:** at 110 kV, the program calculates the heat without any problem. Why can't the line carry 600 MW at all?
 - **Make your own sundial, step 4:** the Sun turns exactly 15 degrees every hour. Why are the hour lines on the dial not 15 degrees apart?
+- **Weigh Jupiter, step 2:** four moons give four slightly different masses of Jupiter. Which one is right, and how much difference is too much?
 - **An Earth without air, step 4:** we chose the number 0.78 because it gives the right answer. What does the program prove then?
 - **Journey to a star, Andromeda:** smaller steps make the answer worse. Why?
 - **Throw a ball around the Earth, step 4:** the code looks right, and the ball still climbs 96 kilometers by itself. How could you have found out?
 - **Under a power line, the map:** the zone looks very exact. Which numbers behind it did we make up? And what would you need to know, before you say something about a real house?
 - **A proton that cannot escape, step 4:** the proton goes faster than light. Each step is small and looks right. Which law of nature does the program break, and how could a test have caught it?
+- **Three stars that pull at each other, step 5:** moving one star by 1 meter changes which star is thrown out. Is the program wrong? How can the energy help you decide?
 
 And these are questions on which many people guess wrong:
 
@@ -133,14 +142,17 @@ And these are questions on which many people guess wrong:
 - **The impossible throw, step 5:** does a bowling ball get less high than a basketball, if you throw it just as fast?
 - **Why is your bike light dim?, step 4:** you ride twice as fast. What happens to the voltage of the dynamo?
 - **How many bananas is an X-ray?, step 4:** do you get more radiation if you eat more bananas?
+- **How far away is a star?, the guess:** how many times as far away as the Sun is the nearest star?
 - **Ice in your lemonade, extra challenge:** does water of 0 degrees cool as well as ice?
 - **Jump with a parachute, extra challenge:** must a parachute for two people be twice as wide?
 - **Dry a lake with windmills, step 1:** the wind blows twice as hard. How much more power is that?
 - **Why so many volts?, step 5:** a power line gets twice the voltage. How much less heat does it lose?
 - **Make your own sundial, step 5:** in summer, your clock says 12:00. What does a sundial in Utrecht say?
+- **Weigh Jupiter, the guess:** Callisto is 4.5 times as far from Jupiter as Io. How many times as long does one round take?
 - **Throw a ball around the Earth, step 3:** is there gravity in the space station?
 - **Under a power line, step 3:** three wires instead of one, each with the same current. Does the field reach further, or less far?
 - **A proton that cannot escape, step 3:** a faster proton makes a larger circle. Does it also take longer?
+- **Three stars that pull at each other, extra challenge:** steps 7 times smaller. How much better does leapfrog get, and how much better do simple steps get?
 - **The airbag, step 4:** two equal cars crash head-on, both at 50 km/h. Is that like a wall at 50, or at 100?
 
 Do you want a contest? In Land on the Moon, students can compete for the autopilot that lands safely with the most fuel left.
