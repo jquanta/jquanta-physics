@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#222" role="img" aria-label="An X-ray of the lungs on the left, a pile of bananas on the right, and an equals sign with a question mark between them">
+<defs><g id="b"><path d="M0 0Q42 44 90 8Q96 4 92 -4Q48 26 8 -14Q-2 -10 0 0Z" fill="#f2c230" stroke="#a87a00" stroke-width="2.5" stroke-linejoin="round"/><path d="M0 0L-6 -10" stroke="#6b4a12" stroke-width="5" stroke-linecap="round"/></g></defs>
+<rect width="800" height="420" rx="12" fill="#f4f7fb"/>
+<text x="400" y="46" font-size="24" font-weight="bold" text-anchor="middle">How many bananas is an X-ray?</text>
+<rect x="70" y="80" width="230" height="270" rx="10" fill="#1b2433" stroke="#57606a" stroke-width="4"/>
+<g fill="#5d6f86" opacity=".9"><path d="M178 115C150 112 118 150 112 220C108 270 116 300 132 306C150 310 168 296 176 278Z"/><path d="M192 115C220 112 252 150 258 220C262 270 254 300 238 306C220 310 202 296 194 278Z"/></g>
+<path d="M185 100V320" stroke="#dfe6ef" stroke-width="8" stroke-linecap="round" stroke-dasharray="10 5"/>
+<g fill="none" stroke="#dfe6ef" stroke-width="3" stroke-linecap="round" opacity=".85"><path d="M178 135Q130 130 112 165M192 135Q240 130 258 165"/><path d="M178 165Q126 160 108 198M192 165Q244 160 262 198"/><path d="M178 195Q124 190 106 230M192 195Q246 190 264 230"/><path d="M178 225Q126 222 110 262M192 225Q244 222 260 262"/><path d="M178 255Q132 254 120 290M192 255Q238 254 250 290"/></g>
+<g font-weight="bold" fill="#123a66" text-anchor="middle"><text x="185" y="385">One X-ray of your lungs</text><text x="600" y="385">Bananas: 0.1 µSv each</text></g>
+<g stroke="#1f5fa8" stroke-width="8" stroke-linecap="round"><path d="M345 200H405M345 228H405"/></g>
+<text x="375" y="170" font-size="40" font-weight="bold" text-anchor="middle" fill="#c8452f">?</text>
+<g><use href="#b" transform="translate(429 340) rotate(-6)"/><use href="#b" transform="translate(513 340) rotate(4)"/><use href="#b" transform="translate(597 340) rotate(-3)"/><use href="#b" transform="translate(681 340) rotate(7)"/><use href="#b" transform="translate(471 305) rotate(-6)"/><use href="#b" transform="translate(555 305) rotate(4)"/><use href="#b" transform="translate(639 305) rotate(-3)"/><use href="#b" transform="translate(513 270) rotate(-6)"/><use href="#b" transform="translate(597 270) rotate(4)"/><use href="#b" transform="translate(555 235) rotate(-6)"/></g>
+<text x="600" y="190" font-size="28" font-weight="bold" text-anchor="middle" fill="#123a66">× ?</text>
+</svg>
