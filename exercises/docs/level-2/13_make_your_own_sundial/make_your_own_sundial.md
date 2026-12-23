@@ -254,4 +254,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **Noon in Utrecht, 16% of the time, and why a sundial is behind:** [Wat zijn de nadelen van een zonnewijzer?](https://hemel.waarnemen.com/FAQ/Zon/012.html) on Hemel.waarnemen.com (in Dutch). It says that the Sun is in the south of Utrecht at about 12:39 in winter.
 - **Sunrise and noon in Utrecht in 2027:** [timeanddate.com](https://www.timeanddate.com/sun/netherlands/utrecht?month=6&year=2027), for [February](https://www.timeanddate.com/sun/netherlands/utrecht?month=2&year=2027), [June](https://www.timeanddate.com/sun/netherlands/utrecht?month=6&year=2027) and [November](https://www.timeanddate.com/sun/netherlands/utrecht?month=11&year=2027).
 
-**Next:** [Land on the Moon](../../level-3/1_land_on_the_moon/land_on_the_moon.md), the first exercise of level 3.
+**Next:** [Weigh Jupiter](../14_weigh_jupiter/weigh_jupiter.md)

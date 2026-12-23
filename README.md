@@ -74,9 +74,11 @@ Every subject has its own package in `jquanta.physics`. In `mechanics`, for exam
 | `electricity` | `Electricity` | Ohm's law, power, resistors, batteries, capacitors and charges |
 | | `Magnetism` | How a magnetic field pushes a charge that moves, the field around a wire, the field of the Earth, and the voltage of a dynamo |
 | | `PowerLine` | The current in a power line, and its magnetic field at a distance |
-| `space` | `Gravitation` | The attraction between planets, satellites and escape speed |
+| `space` | `Gravitation` | The attraction between planets, satellites and escape speed, and the mass of a planet from the orbit of its moon |
 | | `SolarSystem` | Data: the Sun, the planets and the Moon |
 | | `Sundial` | The hour lines of a garden sundial, and the equation of time |
+| | `Parallax` | The distance to a star from its parallax |
+| | `Body` | Stars and planets that pull at each other, for your own simulation |
 | `modern` | `Relativity` | Slow clocks, E = mc² and black holes |
 | | `Decay` | Half-life, and the age of a mummy |
 | | `Radiation` | Absorbed and equivalent dose: gray, sievert and the weighting factor |
@@ -188,6 +190,7 @@ After that, you use the library:
 10. [Is your desk bright enough?](./exercises/docs/level-1/10_is_your_desk_bright_enough/is_your_desk_bright_enough.md) - Your lamp gives 800 lumen. Is that enough for your homework? About light, and why it gets dark so quickly.
 11. [Why is your bike light dim?](./exercises/docs/level-1/11_why_is_your_bike_light_dim/why_is_your_bike_light_dim.md) - Your dynamo makes light from turning. Why is it weak when you ride slowly? About magnets, coils, and how turning makes a voltage.
 12. [How many bananas is an X-ray?](./exercises/docs/level-1/12_how_many_bananas_is_an_x_ray/how_many_bananas_is_an_x_ray.md) - A banana is a tiny bit radioactive. So how many bananas is an X-ray of your lungs? About radiation dose, gray and sievert.
+13. [How far away is a star?](./exercises/docs/level-1/13_how_far_away_is_a_star/how_far_away_is_a_star.md) - Nobody has ever been to a star. So how do we know how far away it is? About parallax: from your thumb to Proxima Centauri.
 
 ### Level 2: from about 15 years old
 
@@ -206,6 +209,7 @@ You know your way around in Java. You combine several formulas, write your own t
 11. [Build the solar system](./exercises/docs/level-2/11_build_the_solar_system/build_the_solar_system.md) - Where were the planets when you were born, and why does Mars sometimes go back? About orbits, dates, and looking from another place.
 12. [Why so many volts?](./exercises/docs/level-2/12_why_so_many_volts/why_so_many_volts.md) - A socket gives 230 volts. Why does a big power line need 380,000? About current, heat, and a chart that explains it.
 13. [Make your own sundial](./exercises/docs/level-2/13_make_your_own_sundial/make_your_own_sundial.md) - A stick, a piece of cardboard and the Sun make a clock. But why is it 40 minutes behind your phone? About the turning Earth, angles, and time zones.
+14. [Weigh Jupiter](./exercises/docs/level-2/14_weigh_jupiter/weigh_jupiter.md) - You can't put a planet on a scale. But its moons tell you how heavy it is. About gravity, orbits, and Kepler's third law.
 
 ### Level 3: from about 17 years old
 
@@ -219,6 +223,7 @@ No single formula gives the answer, so you design the whole program yourself.
 6. [Throw a ball around the Earth](./exercises/docs/level-3/6_throw_a_ball_around_the_earth/throw_a_ball_around_the_earth.md) - How hard must you throw, so that it never comes down? About orbits, Kepler's laws, and a bug that you can't see in the code.
 7. [Under a power line](./exercises/docs/level-3/7_under_a_power_line/under_a_power_line.md) - How far does its magnetic field reach, and why do the wires come in threes? About currents that take turns, and a real map.
 8. [A proton that cannot escape](./exercises/docs/level-3/8_a_proton_that_cannot_escape/a_proton_that_cannot_escape.md) - It flies at a third of the speed of light, and nothing holds it. Why can't it get away? About magnetic fields, the Van Allen belt, and a simulation that breaks a law of nature.
+9. [Three stars that pull at each other](./exercises/docs/level-3/9_three_stars_that_pull_at_each_other/three_stars_that_pull_at_each_other.md) - Two stars go around each other forever. What happens when there are three? About gravity between several stars, energy that must stay the same, and chaos.
 
 ### Good to know
 

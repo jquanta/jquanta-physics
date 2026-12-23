@@ -64,6 +64,23 @@ public final class Gravitation {
         return Root.cube(G.multiply(center).multiply(scaledPeriod).multiply(scaledPeriod), Length.Unit.m);
     }
 
+    /// How heavy the center must be for an orbit of this size, in which one round takes this long:
+    /// m = (2 · π)² · r³ / (G · T²). This is Kepler's third law in the form of Newton, turned around. It is how astronomers
+    /// weigh a planet or a star: from the orbit of something that goes around it.
+    ///
+    /// Strictly, the answer is the mass of the center and of what goes around it together. For a small moon or a satellite,
+    /// that is almost the same. See
+    /// [Kepler's laws of planetary motion](https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion) on Wikipedia.
+    ///
+    /// @param orbitRadius the distance from center to center
+    /// @param period      how long one round takes
+    /// @return the mass of the center
+    public static Mass centralMass(Length orbitRadius, Duration period) {
+        Duration scaledPeriod = period.scaleBy(1 / (2 * Math.PI));
+        return orbitRadius.multiply(orbitRadius).multiply(orbitRadius).divide(G).divide(scaledPeriod).divide(scaledPeriod)
+                .as(Mass.Unit.kg);
+    }
+
     private static SIQuantity pull(Mass mass, Length distance) {
         return G.multiply(mass).divide(distance);
     }
