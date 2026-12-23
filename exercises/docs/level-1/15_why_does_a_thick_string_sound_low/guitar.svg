@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#222" role="img" aria-label="The six strings of a guitar run from the nut to the bridge. They are just as long, but the thin string at the top plays E4 at 330 Hz and the thick string at the bottom plays E2 at 82 Hz. A wave runs along the thick string to the bridge and back">
+<rect width="800" height="420" rx="12" fill="#f4f7fb"/>
+<text x="400" y="36" font-size="24" font-weight="bold" text-anchor="middle">Just as long, but not the same note</text>
+<rect x="450" y="84" width="270" height="212" rx="40" fill="#d9a066"/>
+<rect x="160" y="104" width="290" height="172" fill="#6b4a32"/>
+<g fill="#e9e4d8"><circle cx="240" cy="190" r="6"/><circle cx="289" cy="190" r="6"/><circle cx="333" cy="190" r="6"/><circle cx="372" cy="190" r="6"/><circle cx="422" cy="162" r="6"/><circle cx="422" cy="218" r="6"/></g>
+<g stroke="#c9ccd1" stroke-width="3"><path d="M199 104V276M227 104V276M253 104V276M277 104V276M301 104V276M322 104V276M343 104V276M363 104V276M381 104V276M398 104V276M415 104V276"/></g>
+<path d="M430 104V276" stroke="#1f5fa8" stroke-width="4"/>
+<rect x="160" y="104" width="10" height="172" fill="#f1ead8"/>
+<rect x="680" y="108" width="14" height="164" fill="#3b2a1e"/>
+<g stroke="#e6e9ed"><path d="M170 120H687" stroke-width="1.5"/><path d="M170 148H687" stroke-width="2"/><path d="M170 176H687" stroke-width="2.6"/></g>
+<g stroke="#b9bfc6"><path d="M170 204H687" stroke-width="3.4"/><path d="M170 232H687" stroke-width="4.4"/><path d="M170 260H687" stroke-width="5.6"/></g>
+<path d="M170 260Q428 224 687 260" fill="none" stroke="#c8452f" stroke-width="3"/>
+<path d="M170 260Q428 296 687 260" fill="none" stroke="#c8452f" stroke-width="3" stroke-dasharray="7 6"/>
+<g font-size="16" text-anchor="middle" fill="#57606a"><text x="165" y="74">nut</text><text x="430" y="74" fill="#1f5fa8" font-weight="bold">fret 12</text><text x="687" y="74">bridge</text></g>
+<g text-anchor="end" font-weight="bold"><text x="148" y="126">thin E4</text><text x="148" y="266" fill="#c8452f">thick E2</text></g>
+<g font-weight="bold"><text x="704" y="126">330 Hz</text><text x="704" y="266" fill="#c8452f">82 Hz</text></g>
+<g stroke="#57606a" stroke-width="2"><path d="M176 318H676"/><path d="M181 340H681"/></g>
+<g fill="#57606a"><path d="M686 318l-12-6v12ZM171 340l12-6v12Z"/></g>
+<text x="428" y="372" text-anchor="middle">The wave runs to the bridge and back: 2 × 64.77 cm</text>
+<text x="400" y="402" text-anchor="middle" font-size="16" fill="#57606a">Thin string: 0.4 gram per meter. Thick string: 6.6 grams per meter. Pulled with 72 N and 75 N</text>
+</svg>
