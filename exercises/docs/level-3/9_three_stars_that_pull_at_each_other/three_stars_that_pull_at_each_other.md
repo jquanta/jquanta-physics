@@ -290,4 +290,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **The Pythagorean problem:** Szebehely and Peters (1967), [Complete solution of a general problem of three bodies](https://doi.org/10.1086/110355), The Astronomical Journal 72, 876. And [Three-body problem](https://en.wikipedia.org/wiki/Three-body_problem) on Wikipedia, also for "no general formula" and the small stable region of the figure eight.
 - **The Sun:** the [NASA Sun fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html), as in `SolarSystem`.
 
-**This was the last exercise.** Now it is your turn: what do *you* want to know? Look through [the library](https://github.com/jquanta/jquanta-physics#what-is-in-the-library), and make up your own question.
+**Next:** [Why does a plane fly a curve?](../10_why_does_a_plane_fly_a_curve/why_does_a_plane_fly_a_curve.md)

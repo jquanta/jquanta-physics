@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#222" role="img" aria-label="You stand on the beach on the left. The sea bends away from you. Your line of sight just touches the sea at your horizon and then goes over the bend. A wind turbine far out at sea on the right: you see the blades and the top of the tower, but the bottom of the tower is hidden behind the bend">
+<rect width="800" height="420" rx="12" fill="#f4f7fb"/>
+<text x="400" y="36" font-size="24" font-weight="bold" text-anchor="middle">Why the sea hides the bottom of a turbine</text>
+<path d="M40 360.6A1100 1100 0 0 1 760 360.6V408H40Z" fill="#3d7fc4"/>
+<path d="M40 360.6A1100 1100 0 0 1 140 331.2L150 408H40Z" fill="#e8d3a0"/>
+<g stroke="#57606a" stroke-width="2" stroke-dasharray="6 5"><path d="M90 323.8L700 268.1"/></g>
+<circle cx="300" cy="304.6" r="6" fill="#ffd23f" stroke="#222" stroke-width="2"/>
+<text x="300" y="286" text-anchor="middle" font-weight="bold">your horizon</text>
+<g stroke="#8a5a3c" stroke-width="3" stroke-linecap="round"><path d="M90 330V338M90 338l-4 6.6M90 338l4 6.6M90 332.5l-7 3M90 332.5l7 3"/></g>
+<circle cx="90" cy="323.8" r="5.5" fill="#e8b48a" stroke="#8a5a3c" stroke-width="2"/>
+<text x="90" y="300" text-anchor="middle" font-weight="bold">You</text>
+<path d="M636 326.5L637 273.6H643L644 326.5Z" fill="#fff" stroke="#9aa3b8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M637 273.6L638 170H642L643 273.6Z" fill="#fff" stroke="#57606a" stroke-width="2"/>
+<g fill="#fff" stroke="#57606a" stroke-width="2" stroke-linejoin="round"><path d="M637 168L640 100L643 168Z"/><path d="M638 173L579 205L642 168Z"/><path d="M642 173L701 205L638 168Z"/></g>
+<circle cx="640" cy="170" r="6" fill="#fff" stroke="#57606a" stroke-width="2"/>
+<g stroke="#c8452f" stroke-width="3" fill="none"><path d="M712 274H720V326H712"/></g>
+<g stroke="#2f8f4e" stroke-width="3" fill="none"><path d="M712 100H720V270H712"/></g>
+<text x="728" y="306" fill="#c8452f" font-weight="bold">hidden</text>
+<text x="728" y="190" fill="#2f8f4e" font-weight="bold">you</text>
+<text x="728" y="212" fill="#2f8f4e" font-weight="bold">see it</text>
+<text x="400" y="396" fill="#fff" text-anchor="middle">The bend of the sea is much bigger here than in real life</text>
+</svg>
