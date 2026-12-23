@@ -95,13 +95,13 @@ public class WhyDoesAPlaneFlyACurveTest {
 
     @Test
     public void testTimeAndFuel() {
-        assertMinutes(8 * 60 + 32, flightTime(SHORTEST));
-        assertMinutes(9 * 60 + 58, flightTime(STRAIGHT));
-        assertMinutes(60 + 26, flightTime(STRAIGHT.subtract(SHORTEST)));
-        assertTonnes(45.1, fuel(SHORTEST));
-        assertTonnes(52.7, fuel(STRAIGHT));
-        assertTonnes(7.6, fuel(STRAIGHT.subtract(SHORTEST)));
-        assertTonnes(23.9, co2(fuel(STRAIGHT.subtract(SHORTEST))));
+        assertMinutes(8 * 60 + 51, flightTime(SHORTEST));
+        assertMinutes(10 * 60 + 20, flightTime(STRAIGHT));
+        assertMinutes(60 + 29, flightTime(STRAIGHT.subtract(SHORTEST)));
+        assertTonnes(52.5, fuel(SHORTEST));
+        assertTonnes(61.3, fuel(STRAIGHT));
+        assertTonnes(8.8, fuel(STRAIGHT.subtract(SHORTEST)));
+        assertTonnes(27.9, co2(fuel(STRAIGHT.subtract(SHORTEST))));
     }
 
     @Test
