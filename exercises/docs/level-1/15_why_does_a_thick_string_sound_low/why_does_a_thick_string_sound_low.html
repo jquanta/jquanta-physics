@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.15" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Why does a thick string sound low?</title>
+  <style>
+
+span.smallcaps{font-variant: small-caps;}
+em, em em em, em em em em em {
+font-style: italic;
+}
+em em, em em em em {
+font-style: normal;
+}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+{ counter-reset: source-line 0; }
+pre.numberSource code > span
+{ position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+{ content: counter(source-line);
+position: relative; left: -1em; text-align: right; vertical-align: baseline;
+border: none; display: inline-block;
+-webkit-touch-callout: none; -webkit-user-select: none;
+-khtml-user-select: none; -moz-user-select: none;
+-ms-user-select: none; user-select: none;
+padding: 0 4px; width: 4em;
+color: #aaaaaa;
+}
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa; padding-left: 4px; }
+div.sourceCode, :not(pre) > code.sourceCode
+{ }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } 
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.at { color: #7d9029; } 
+code span.bn { color: #40a070; } 
+code span.bu { color: #008000; } 
+code span.cf { color: #007020; font-weight: bold; } 
+code span.ch { color: #4070a0; } 
+code span.cn { color: #880000; } 
+code span.co { color: #60a0b0; font-style: italic; } 
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.do { color: #ba2121; font-style: italic; } 
+code span.dt { color: #902000; } 
+code span.dv { color: #40a070; } 
+code span.er { color: #ff0000; font-weight: bold; } 
+code span.ex { } 
+code span.fl { color: #40a070; } 
+code span.fu { color: #06287e; } 
+code span.im { color: #008000; font-weight: bold; } 
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.kw { color: #007020; font-weight: bold; } 
+code span.op { color: #666666; } 
+code span.ot { color: #007020; } 
+code span.pp { color: #bc7a00; } 
+code span.sc { color: #4070a0; } 
+code span.ss { color: #bb6688; } 
+code span.st { color: #4070a0; } 
+code span.va { color: #19177c; } 
+code span.vs { color: #4070a0; } 
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } 
+</style>
+  <style type="text/css">
+:root { color-scheme: light dark; --bg: light-dark(#fbfaf7, #1b1d21); --text: light-dark(#24292f, #e4e6ea); --soft: light-dark(#57606a, #a5adb8); --line: light-dark(#d9d6cf, #3b4048); --box: light-dark(#ffffff, #24272c); --accent: light-dark(#b8431f, #ff9a6b); --code: light-dark(#f3f1ea, #2b2f36); }
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+* { box-sizing: border-box; }
+html { font-size: 18px; background: var(--bg); color: var(--text); }
+body { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 5rem; font-family: system-ui, "Segoe UI", Helvetica, Arial, sans-serif; line-height: 1.6; overflow-wrap: break-word; }
+header { display: none; }
+.home { display: inline-block; padding: .35rem .9rem; border: 1px solid var(--line); border-radius: 8px; background: var(--box); font-weight: 600; text-decoration: none; }
+.home:hover { border-color: var(--accent); }
+nav:first-of-type { margin-bottom: 1.75rem; }
+nav:last-of-type { margin-top: 3rem; }
+h1 { font-size: 2.4rem; line-height: 1.15; margin: 0 0 1rem; }
+h2 { font-size: 1.45rem; line-height: 1.25; margin: 2.75rem 0 .75rem; }
+a { color: var(--accent); }
+img { display: block; max-width: 100%; height: auto; margin: 1.5rem 0; border-radius: 10px; }
+table { border-collapse: collapse; margin: 1.25rem 0; width: 100%; display: table; }
+th, td { text-align: left; padding: .5rem .75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--soft); font-weight: 600; }
+code, pre { font-family: ui-monospace, "Cascadia Code", Consolas, Menlo, monospace; font-size: .88em; }
+:not(pre) > code { background: var(--code); padding: .12em .35em; border-radius: 4px; }
+pre { background: var(--code); padding: 1rem; border-radius: 8px; overflow-x: auto; line-height: 1.5; }
+pre code { font-size: .95em; }
+li { margin: .3rem 0; }
+details { background: var(--box); border: 1px solid var(--line); border-radius: 8px; margin: 1rem 0; padding: 0 1rem; }
+details[open] { padding-bottom: .5rem; }
+summary { cursor: pointer; padding: .7rem 0; font-weight: 600; color: var(--accent); }
+summary:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+code span.fu, code span.va, code span.ot, code span.op, code span.cn, code span.pp, code span.ex { color: var(--text); }
+code span.kw, code span.cf { color: light-dark(#a3327c, #f08cc8); font-weight: 600; }
+code span.dt, code span.bu, code span.im { color: light-dark(#1f5fa8, #82b7f5); }
+code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
+code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
+code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
+@media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+</style>
+  <script>
+    // Light or dark, if you have chosen one on the homepage
+    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+  </script>
+</head>
+<body>
+<nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>
+<h1 id="why-does-a-thick-string-sound-low">Why does a thick string sound
+low?</h1>
+<p><strong>The six strings of a guitar are just as long, and pulled
+about as hard. So why does the thick one sound so low? And how hard must
+you pull a string to tune it?</strong></p>
+<p><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDIwIiBmb250LWZhbWlseT0iSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzIyMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJUaGUgc2l4IHN0cmluZ3Mgb2YgYSBndWl0YXIgcnVuIGZyb20gdGhlIG51dCB0byB0aGUgYnJpZGdlLiBUaGV5IGFyZSBqdXN0IGFzIGxvbmcsIGJ1dCB0aGUgdGhpbiBzdHJpbmcgYXQgdGhlIHRvcCBwbGF5cyBFNCBhdCAzMzAgSHogYW5kIHRoZSB0aGljayBzdHJpbmcgYXQgdGhlIGJvdHRvbSBwbGF5cyBFMiBhdCA4MiBIei4gQSB3YXZlIHJ1bnMgYWxvbmcgdGhlIHRoaWNrIHN0cmluZyB0byB0aGUgYnJpZGdlIGFuZCBiYWNrIj4KPHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI0MjAiIHJ4PSIxMiIgZmlsbD0iI2Y0ZjdmYiIvPgo8dGV4dCB4PSI0MDAiIHk9IjM2IiBmb250LXNpemU9IjI0IiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+SnVzdCBhcyBsb25nLCBidXQgbm90IHRoZSBzYW1lIG5vdGU8L3RleHQ+CjxyZWN0IHg9IjQ1MCIgeT0iODQiIHdpZHRoPSIyNzAiIGhlaWdodD0iMjEyIiByeD0iNDAiIGZpbGw9IiNkOWEwNjYiLz4KPHJlY3QgeD0iMTYwIiB5PSIxMDQiIHdpZHRoPSIyOTAiIGhlaWdodD0iMTcyIiBmaWxsPSIjNmI0YTMyIi8+CjxnIGZpbGw9IiNlOWU0ZDgiPjxjaXJjbGUgY3g9IjI0MCIgY3k9IjE5MCIgcj0iNiIvPjxjaXJjbGUgY3g9IjI4OSIgY3k9IjE5MCIgcj0iNiIvPjxjaXJjbGUgY3g9IjMzMyIgY3k9IjE5MCIgcj0iNiIvPjxjaXJjbGUgY3g9IjM3MiIgY3k9IjE5MCIgcj0iNiIvPjxjaXJjbGUgY3g9IjQyMiIgY3k9IjE2MiIgcj0iNiIvPjxjaXJjbGUgY3g9IjQyMiIgY3k9IjIxOCIgcj0iNiIvPjwvZz4KPGcgc3Ryb2tlPSIjYzljY2QxIiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik0xOTkgMTA0VjI3Nk0yMjcgMTA0VjI3Nk0yNTMgMTA0VjI3Nk0yNzcgMTA0VjI3Nk0zMDEgMTA0VjI3Nk0zMjIgMTA0VjI3Nk0zNDMgMTA0VjI3Nk0zNjMgMTA0VjI3Nk0zODEgMTA0VjI3Nk0zOTggMTA0VjI3Nk00MTUgMTA0VjI3NiIvPjwvZz4KPHBhdGggZD0iTTQzMCAxMDRWMjc2IiBzdHJva2U9IiMxZjVmYTgiIHN0cm9rZS13aWR0aD0iNCIvPgo8cmVjdCB4PSIxNjAiIHk9IjEwNCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjE3MiIgZmlsbD0iI2YxZWFkOCIvPgo8cmVjdCB4PSI2ODAiIHk9IjEwOCIgd2lkdGg9IjE0IiBoZWlnaHQ9IjE2NCIgZmlsbD0iIzNiMmExZSIvPgo8ZyBzdHJva2U9IiNlNmU5ZWQiPjxwYXRoIGQ9Ik0xNzAgMTIwSDY4NyIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cGF0aCBkPSJNMTcwIDE0OEg2ODciIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0xNzAgMTc2SDY4NyIgc3Ryb2tlLXdpZHRoPSIyLjYiLz48L2c+CjxnIHN0cm9rZT0iI2I5YmZjNiI+PHBhdGggZD0iTTE3MCAyMDRINjg3IiBzdHJva2Utd2lkdGg9IjMuNCIvPjxwYXRoIGQ9Ik0xNzAgMjMySDY4NyIgc3Ryb2tlLXdpZHRoPSI0LjQiLz48cGF0aCBkPSJNMTcwIDI2MEg2ODciIHN0cm9rZS13aWR0aD0iNS42Ii8+PC9nPgo8cGF0aCBkPSJNMTcwIDI2MFE0MjggMjI0IDY4NyAyNjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2M4NDUyZiIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxwYXRoIGQ9Ik0xNzAgMjYwUTQyOCAyOTYgNjg3IDI2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzg0NTJmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1kYXNoYXJyYXk9IjcgNiIvPgo8ZyBmb250LXNpemU9IjE2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjNTc2MDZhIj48dGV4dCB4PSIxNjUiIHk9Ijc0Ij5udXQ8L3RleHQ+PHRleHQgeD0iNDMwIiB5PSI3NCIgZmlsbD0iIzFmNWZhOCIgZm9udC13ZWlnaHQ9ImJvbGQiPmZyZXQgMTI8L3RleHQ+PHRleHQgeD0iNjg3IiB5PSI3NCI+YnJpZGdlPC90ZXh0PjwvZz4KPGcgdGV4dC1hbmNob3I9ImVuZCIgZm9udC13ZWlnaHQ9ImJvbGQiPjx0ZXh0IHg9IjE0OCIgeT0iMTI2Ij50aGluIEU0PC90ZXh0Pjx0ZXh0IHg9IjE0OCIgeT0iMjY2IiBmaWxsPSIjYzg0NTJmIj50aGljayBFMjwvdGV4dD48L2c+CjxnIGZvbnQtd2VpZ2h0PSJib2xkIj48dGV4dCB4PSI3MDQiIHk9IjEyNiI+MzMwIEh6PC90ZXh0Pjx0ZXh0IHg9IjcwNCIgeT0iMjY2IiBmaWxsPSIjYzg0NTJmIj44MiBIejwvdGV4dD48L2c+CjxnIHN0cm9rZT0iIzU3NjA2YSIgc3Ryb2tlLXdpZHRoPSIyIj48cGF0aCBkPSJNMTc2IDMxOEg2NzYiLz48cGF0aCBkPSJNMTgxIDM0MEg2ODEiLz48L2c+CjxnIGZpbGw9IiM1NzYwNmEiPjxwYXRoIGQ9Ik02ODYgMzE4bC0xMi02djEyWk0xNzEgMzQwbDEyLTZ2MTJaIi8+PC9nPgo8dGV4dCB4PSI0MjgiIHk9IjM3MiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+VGhlIHdhdmUgcnVucyB0byB0aGUgYnJpZGdlIGFuZCBiYWNrOiAyIMOXIDY0Ljc3IGNtPC90ZXh0Pgo8dGV4dCB4PSI0MDAiIHk9IjQwMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZmlsbD0iIzU3NjA2YSI+VGhpbiBzdHJpbmc6IDAuNCBncmFtIHBlciBtZXRlci4gVGhpY2sgc3RyaW5nOiA2LjYgZ3JhbXMgcGVyIG1ldGVyLiBQdWxsZWQgd2l0aCA3MiBOIGFuZCA3NSBOPC90ZXh0Pgo8L3N2Zz4K" alt="The six strings of a guitar run from the nut to the bridge. They are just as long, but the thin string at the top plays E4 at 330 Hz and the thick string at the bottom plays E2 at 82 Hz. A wave runs along the thick string to the bridge and back" /></p>
+<p>Pluck the thick string of a guitar, and then the thin one. The thick
+string hums low, the thin one sings high: two octaves higher. Yet both
+strings run from the same nut to the same bridge. And when you turn the
+tuning pegs, you pull them about as hard.</p>
+<p>The difference is in the mass. Pluck a string, and a wave runs along
+it to the end, bounces back, and comes back again. A heavy string is
+slow, so that trip takes longer, and the note is lower. In this exercise
+you find out how much heavier the thick string is, how fast the waves
+run, and how hard you must pull a string to play exactly the right note.
+You use the real numbers of a real set of strings.</p>
+<ul>
+<li><strong>Level:</strong> 1, from about 13 years old</li>
+<li><strong>Physics:</strong> waves on a string, tension, mass per
+meter, and the frequency of a note</li>
+<li><strong>Java:</strong> your own methods, a <code>record</code>, a
+list, a <code>for</code> loop and a chart</li>
+<li><strong>You get:</strong> an empty file</li>
+</ul>
+<p>Guess first: one meter of the thin string has a mass of less than
+half a gram. How much heavier is one meter of the thick string? 2 times?
+4 times? 16 times?</p>
+<h2 id="the-physics-a-wave-that-goes-there-and-back">The physics: a wave
+that goes there and back</h2>
+<p>When you pluck a string, you make a little bump in it. The bump runs
+along the string as a <strong>wave</strong>. How fast it runs depends on
+two things:</p>
+<ul>
+<li>the <strong>tension</strong> <em>T</em>: how hard the string is
+pulled, in newtons. A tighter string pulls the bump back faster.</li>
+<li>the <strong>mass per meter</strong> <em>μ</em> (the Greek letter
+&quot;mu&quot;): how many kilograms one meter of string has. A heavier string is
+slower to get moving.</li>
+</ul>
+<p>The speed of the wave is:</p>
+<p><strong>v = √(T ÷ μ)</strong></p>
+<p>The wave runs to the bridge, bounces back, and returns to the nut.
+Then the string is back where it started, and it begins again. That&#39;s
+one vibration. The wave travels twice the length <em>L</em> of the
+string in that time, so the number of vibrations per second, the
+<strong>frequency</strong> of the note, is:</p>
+<p><strong>f = v ÷ (2 × L)</strong></p>
+<p>A frequency is in hertz (Hz): 1 Hz is one vibration per second. In
+Java a mass per meter is a <code>LinearDensity</code>, with the unit
+<code>LinearDensity.Unit.kg_m</code>. The tension is a
+<code>Force</code>, and the note a <code>Frequency</code>.</p>
+<h2 id="step-1-from-pounds-and-inches-to-grams-and-newtons">Step 1: from
+pounds and inches to grams and newtons</h2>
+<p>We use the strings of a <strong>D&#39;Addario EXL110</strong> set, a
+common set for an electric guitar. D&#39;Addario gives its numbers in pounds
+and inches. The mass per length is the mass of one inch of string, in
+pounds. The tension is in pounds as well: a pound of tension pulls as
+hard as gravity pulls on a mass of one pound. That&#39;s a
+<em>pound-force</em>, <code>Force.Unit.lbf</code> in Java.</p>
+<table>
+<thead>
+<tr>
+<th>String</th>
+<th>Note</th>
+<th>Name at D&#39;Addario</th>
+<th>Mass per length (lb/in)</th>
+<th>Tension (lbs)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>6, the thick one</td>
+<td>E2</td>
+<td>NW046</td>
+<td>0.0003696856</td>
+<td>16.9</td>
+</tr>
+<tr>
+<td>5</td>
+<td>A2</td>
+<td>NW036</td>
+<td>0.0002335926</td>
+<td>19.0</td>
+</tr>
+<tr>
+<td>4</td>
+<td>D3</td>
+<td>NW026</td>
+<td>0.0001265761</td>
+<td>18.4</td>
+</tr>
+<tr>
+<td>3</td>
+<td>G3</td>
+<td>PL017</td>
+<td>0.0000640538</td>
+<td>16.6</td>
+</tr>
+<tr>
+<td>2</td>
+<td>B3</td>
+<td>PL013</td>
+<td>0.0000374571</td>
+<td>15.4</td>
+</tr>
+<tr>
+<td>1, the thin one</td>
+<td>E4</td>
+<td>PL010</td>
+<td>0.0000221639</td>
+<td>16.2</td>
+</tr>
+</tbody>
+</table>
+<p>The three thin strings (PL) are plain steel wire. The three thick
+ones (NW) have a nickel-plated steel wire wound around a steel core, to
+make them heavier.</p>
+<ol type="1">
+<li>Turn the mass per length of the thin E4 string and the thick E2
+string into kilograms per meter. What is the mass of one meter of each
+string, in grams?</li>
+<li>Turn their tensions into newtons.</li>
+<li>How many times as heavy is the thick string? And how many times as
+hard is it pulled?</li>
+<li>How hard do all six strings pull together, in pounds and in newtons?
+What mass would gravity pull down just as hard?</li>
+</ol>
+<p>Work in
+<code>exercises/src/main/java/jquanta/physics/exercises/level1/WhyDoesAThickStringSoundLow.java</code>.
+Make a <code>record</code> for a string, with its note, its frequency,
+its mass per meter and its tension, and put the six strings in a list.
+You need the frequencies of the notes in step 3.</p>
+<details>
+<summary>Hint: from pounds per inch to kilograms per meter</summary>
+
+<p>Make a mass of the pounds, and divide it by one inch. Then ask
+DJUnits to give the answer as a mass per meter:</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>Mass oneInch <span class="op">=</span> <span class="kw">new</span> <span class="fu">Mass</span><span class="op">(</span><span class="fl">0.0000221639</span><span class="op">,</span> Mass<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">lb</span><span class="op">);</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>LinearDensity thin <span class="op">=</span> oneInch<span class="op">.</span><span class="fu">divide</span><span class="op">(</span><span class="kw">new</span> <span class="fu">Length</span><span class="op">(</span><span class="dv">1</span><span class="op">,</span> Length<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">in</span><span class="op">)).</span><span class="fu">as</span><span class="op">(</span>LinearDensity<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">kg_m</span><span class="op">);</span></span></code></pre></div>
+<p>By hand: a pound is 0.45359237 kilograms and an inch is 0.0254
+meters. So multiply by 0.45359237 and divide by 0.0254. That&#39;s 17.858
+times the number of pounds per inch. Check that your program agrees.</p>
+<p>For the mass of one meter, multiply the mass per meter by a
+<code>Length</code> of one meter. That gives a <code>Mass</code>, and
+<code>Mass.Unit.g</code> is grams.</p>
+</details>
+
+<details>
+<summary>Hint: the tension, and the mass that pulls as hard</summary>
+
+<div class="sourceCode" id="cb2"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>Force tension <span class="op">=</span> <span class="kw">new</span> <span class="fu">Force</span><span class="op">(</span><span class="fl">16.2</span><span class="op">,</span> Force<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">lbf</span><span class="op">);</span></span></code></pre></div>
+<p><code>tension.si</code> gives you the newtons. Add the six tensions
+with <code>add</code>, starting at <code>Force.ZERO</code>. For the
+mass, divide the force by gravity:
+<code>total.divide(PhysicalConstants.EARTH_GRAVITY)</code> gives a
+<code>Mass</code>.</p>
+</details>
+
+<details>
+<summary>The answer</summary>
+
+<ol type="1">
+<li>The thin string: 0.000396 kilograms per meter, so one meter has
+<strong>0.396 grams</strong>. The thick string: 0.006602 kilograms per
+meter, so one meter has <strong>6.602 grams</strong>.</li>
+<li>The thin string is pulled with 72.1 N, the thick string with 75.2
+N.</li>
+<li>The thick string is <strong>16.68 times as heavy</strong>, but it is
+pulled only 1.043 times as hard. Did you guess that much?</li>
+<li>102.5 pounds, or 456 N. That&#39;s as hard as a mass of <strong>46.5
+kilograms</strong> hanging from the neck of the guitar, all the
+time.</li>
+</ol>
+</details>
+
+<h2 id="step-2-how-fast-is-the-wave">Step 2: how fast is the wave?</h2>
+<p>Use <code>VibratingString.waveSpeed(tension, massPerMeter)</code>
+from the library to work out v = √(T ÷ μ). How fast does the wave run
+along the thin string, and along the thick string? Compare it with the
+speed of sound in the air: <code>Waves.speedOfSound(temperature)</code>,
+in a room of 20 °C.</p>
+<details>
+<summary>Hint</summary>
+
+<div class="sourceCode" id="cb3"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>Speed speed <span class="op">=</span> VibratingString<span class="op">.</span><span class="fu">waveSpeed</span><span class="op">(</span>tension<span class="op">,</span> thin<span class="op">);</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>Speed sound <span class="op">=</span> Waves<span class="op">.</span><span class="fu">speedOfSound</span><span class="op">(</span><span class="kw">new</span> <span class="fu">Temperature</span><span class="op">(</span><span class="dv">20</span><span class="op">,</span> Temperature<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">degC</span><span class="op">));</span></span></code></pre></div>
+<p><code>speed.getInUnit(Speed.Unit.m_s)</code> gives the meters per
+second.</p>
+</details>
+
+<details>
+<summary>The answer</summary>
+
+<ul>
+<li>The thin string: <strong>427 m/s</strong>. That&#39;s faster than sound
+in the air, which is 343 m/s!</li>
+<li>The thick string: <strong>107 m/s</strong>.</li>
+</ul>
+<p>The wave on the thin string is 4.0 times as fast. Look: the thick
+string is 16.68 times as heavy, and pulled 1.043 times as hard. 16.68 ÷
+1.043 is 16, and the square root of 16 is 4.</p>
+</details>
+
+<h2 id="step-3-the-note">Step 3: the note</h2>
+<p>A Fender Stratocaster has a <strong>scale length</strong> of 25.5
+inches: that&#39;s the length of the strings, from the nut to the
+bridge.</p>
+<ol type="1">
+<li>How many centimeters is that?</li>
+<li>Work out f = v ÷ (2 × L) for all six strings, with their own
+tension. Compare your notes with the real notes of a guitar in
+tune:</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Note</th>
+<th>E2</th>
+<th>A2</th>
+<th>D3</th>
+<th>G3</th>
+<th>B3</th>
+<th>E4</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Frequency (Hz)</td>
+<td>82.40689</td>
+<td>110.0000</td>
+<td>146.8324</td>
+<td>195.9977</td>
+<td>246.9417</td>
+<td>329.6276</td>
+</tr>
+</tbody>
+</table>
+<details>
+<summary>Hint</summary>
+
+<div class="sourceCode" id="cb4"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>Length scaleLength <span class="op">=</span> <span class="kw">new</span> <span class="fu">Length</span><span class="op">(</span><span class="fl">25.5</span><span class="op">,</span> Length<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">in</span><span class="op">);</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>Frequency note <span class="op">=</span> speed<span class="op">.</span><span class="fu">divide</span><span class="op">(</span>scaleLength<span class="op">.</span><span class="fu">scaleBy</span><span class="op">(</span><span class="dv">2</span><span class="op">));</span></span></code></pre></div>
+<p>The library knows this as well:
+<code>VibratingString.frequency(length, tension, massPerMeter)</code>.
+Use a <code>for</code> loop over your list of strings.</p>
+</details>
+
+<details>
+<summary>The answer</summary>
+
+<ol type="1">
+<li>25.5 inches is 64.77 centimeters.</li>
+<li>The notes of your program:</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Note</th>
+<th>Your program (Hz)</th>
+<th>The real note (Hz)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>E2</td>
+<td>82.4</td>
+<td>82.4</td>
+</tr>
+<tr>
+<td>A2</td>
+<td>109.9</td>
+<td>110.0</td>
+</tr>
+<tr>
+<td>D3</td>
+<td>146.9</td>
+<td>146.8</td>
+</tr>
+<tr>
+<td>G3</td>
+<td>196.1</td>
+<td>196.0</td>
+</tr>
+<tr>
+<td>B3</td>
+<td>247.0</td>
+<td>246.9</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>329.4</td>
+<td>329.6</td>
+</tr>
+</tbody>
+</table>
+<p>Almost exactly right! The small differences are because D&#39;Addario
+rounds the tensions to a tenth of a pound. A guitar with these strings,
+pulled this hard, is in tune.</p>
+</details>
+
+<h2 id="step-4-tune-it">Step 4: tune it</h2>
+<p>Now turn it around. When you tune a guitar, you turn the peg until
+the string plays the right note. How hard must you pull then? Turn f =
+√(T ÷ μ) ÷ (2 × L) around, and you get:</p>
+<p><strong>T = μ × (2 × L × f)²</strong></p>
+<ol type="1">
+<li>How hard must you pull each string, to play the real note exactly?
+Give it in newtons and in pounds. Compare it with the tension of
+D&#39;Addario in step 1.</li>
+<li>Some songs use <strong>drop D</strong> tuning: the thick string
+plays a D2 of 73.41619 Hz instead of the E2. How hard is that string
+pulled then?</li>
+</ol>
+<details>
+<summary>Hint</summary>
+
+<p>Use
+<code>VibratingString.tension(frequency, length, massPerMeter)</code>
+from the library. <code>tension.getInUnit(Force.Unit.lbf)</code> gives
+the pounds.</p>
+<p>Or work it out yourself:
+<code>frequency.multiply(length.scaleBy(2))</code> is the speed of the
+wave. Then T = μ × v × v.</p>
+</details>
+
+<details>
+<summary>The answer</summary>
+
+<ol type="1">
+<li>The tension for each note:</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Note</th>
+<th>Newtons</th>
+<th>Pounds</th>
+<th>D&#39;Addario</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>E2</td>
+<td>75.2</td>
+<td>16.91</td>
+<td>16.9</td>
+</tr>
+<tr>
+<td>A2</td>
+<td>84.7</td>
+<td>19.04</td>
+<td>19.0</td>
+</tr>
+<tr>
+<td>D3</td>
+<td>81.8</td>
+<td>18.38</td>
+<td>18.4</td>
+</tr>
+<tr>
+<td>G3</td>
+<td>73.7</td>
+<td>16.58</td>
+<td>16.6</td>
+</tr>
+<tr>
+<td>B3</td>
+<td>68.4</td>
+<td>15.39</td>
+<td>15.4</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>72.2</td>
+<td>16.22</td>
+<td>16.2</td>
+</tr>
+</tbody>
+</table>
+<p>That&#39;s how D&#39;Addario works out its tensions: from the mass per
+length, the scale length and the note.</p>
+<ol start="2" type="1">
+<li><strong>59.7 N, or 13.42 pounds.</strong> That&#39;s 15.5 N less. A
+small turn of the peg, and the whole string sounds a step lower.</li>
+</ol>
+</details>
+
+<h2 id="step-5-press-a-fret">Step 5: press a fret</h2>
+<p>When you press a string down behind a fret, only the part from that
+fret to the bridge vibrates. A shorter string plays a higher note. The
+frets are placed so that each one makes the string 2^(1/12) = 1.0595
+times shorter. After 12 frets, it is 2^(12/12) = 2 times shorter.</p>
+<p>Press the thick E2 string at the frets 0 to 12, with the tension of
+step 4. For each fret: how long is the part that vibrates, and what is
+the note? Which fret plays the note of the next string, the open A2? And
+what does the 12th fret do?</p>
+<details>
+<summary>Hint</summary>
+
+<p>At fret <code>n</code>, the length is the scale length divided by
+2^(n/12):</p>
+<div class="sourceCode" id="cb5"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>Length length <span class="op">=</span> scaleLength<span class="op">.</span><span class="fu">scaleBy</span><span class="op">(</span><span class="dv">1</span> <span class="op">/</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">pow</span><span class="op">(</span><span class="dv">2</span><span class="op">,</span> fret <span class="op">/</span> <span class="fl">12.0</span><span class="op">));</span></span></code></pre></div>
+<p>Write <code>12.0</code>, not <code>12</code>. In Java,
+<code>5 / 12</code> is 0, because both are whole numbers.</p>
+</details>
+
+<details>
+<summary>The answer</summary>
+
+<table>
+<thead>
+<tr>
+<th>Fret</th>
+<th>Length (cm)</th>
+<th>Note (Hz)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>64.77</td>
+<td>82.4</td>
+</tr>
+<tr>
+<td>1</td>
+<td>61.13</td>
+<td>87.3</td>
+</tr>
+<tr>
+<td>2</td>
+<td>57.70</td>
+<td>92.5</td>
+</tr>
+<tr>
+<td>3</td>
+<td>54.46</td>
+<td>98.0</td>
+</tr>
+<tr>
+<td>4</td>
+<td>51.41</td>
+<td>103.8</td>
+</tr>
+<tr>
+<td>5</td>
+<td>48.52</td>
+<td><strong>110.0</strong></td>
+</tr>
+<tr>
+<td>6</td>
+<td>45.80</td>
+<td>116.5</td>
+</tr>
+<tr>
+<td>7</td>
+<td>43.23</td>
+<td>123.5</td>
+</tr>
+<tr>
+<td>8</td>
+<td>40.80</td>
+<td>130.8</td>
+</tr>
+<tr>
+<td>9</td>
+<td>38.51</td>
+<td>138.6</td>
+</tr>
+<tr>
+<td>10</td>
+<td>36.35</td>
+<td>146.8</td>
+</tr>
+<tr>
+<td>11</td>
+<td>34.31</td>
+<td>155.6</td>
+</tr>
+<tr>
+<td>12</td>
+<td>32.39</td>
+<td><strong>164.8</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The <strong>5th fret</strong> plays 110.0 Hz: the open A2 string. So
+you can tune the A string by ear: press the thick string at the 5th
+fret, and turn the peg of the A string until both sound the same.</p>
+<p>The <strong>12th fret</strong> is exactly in the middle of the
+string. Half the length gives twice the frequency: 164.8 Hz is E3, one
+octave higher than the open string.</p>
+</details>
+
+<h2 id="step-6-a-chart">Step 6: a chart</h2>
+<p>Draw a <a href="../../drawing_a_chart.html">chart</a> of the note
+against the mass of one meter of string, from 0.2 to 7 grams. Use the
+scale length of 25.5 inches and a tension of 75 N for all of them. Put
+the six real strings in it as well, each as a dot at its own
+tension.</p>
+<ol type="1">
+<li>What happens to the note when a string is four times as heavy?</li>
+<li>Two octaves higher is four times the frequency. How many times as
+heavy must a string be to play two octaves lower, at the same tension?
+Why is the real thick string a bit heavier than that?</li>
+</ol>
+<details>
+<summary>Hint</summary>
+
+<div class="sourceCode" id="cb6"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>chart<span class="op">.</span><span class="fu">setXAxis</span><span class="op">(</span><span class="st">&quot;Mass of one meter of string&quot;</span><span class="op">,</span> Mass<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">g</span><span class="op">);</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>chart<span class="op">.</span><span class="fu">setYAxis</span><span class="op">(</span><span class="st">&quot;Note&quot;</span><span class="op">,</span> Frequency<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">Hz</span><span class="op">);</span></span></code></pre></div>
+<p>Count in small steps of 0.05 grams, with a <code>for</code> loop over
+whole numbers. A line with only one point is drawn as a dot. So give
+every string its own name.</p>
+</details>
+
+<details>
+<summary>What the chart should look like</summary>
+
+<p><img src="data:image/png;base64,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" alt="A line that goes down from about 470 Hz at 0.2 grams per meter to 80 Hz at 7 grams per meter, steeply at first and then slowly. The dots of the six strings lie close to the line, A2 a bit above it and B3 a bit below it" /></p>
+</details>
+
+<details>
+<summary>The answer</summary>
+
+<ol type="1">
+<li>A string of 1 gram per meter plays 211 Hz, and a string of 4 grams
+per meter 106 Hz. <strong>Four times as heavy gives half the
+note.</strong> That&#39;s the square root in v = √(T ÷ μ).</li>
+<li><strong>16 times as heavy:</strong> 4 × 4. The real thick string is
+pulled 1.043 times as hard as the thin one, and a tighter string plays
+higher. To make up for that, it must be 16 × 1.043 = 16.69 times as
+heavy. That&#39;s the 16.68 of step 1.</li>
+</ol>
+<p>The dot of A2 is above the line, because that string is pulled harder
+than 75 N: 84.7 N. The dot of B3 is below it, with 68.4 N.</p>
+</details>
+
+<h2 id="how-sure-is-this">How sure is this?</h2>
+<ul>
+<li><strong>From real sources:</strong> the mass per length and the
+tension of every string of the D&#39;Addario EXL110 set, the scale length of
+25.5 inches of Fender and of 24.75 inches of Gibson, the frequencies of
+the notes, the rule of 2^(1/12) for the frets, the formulas for a
+vibrating string, and the speed of sound.</li>
+<li><strong>Our choice:</strong> the EXL110 set. D&#39;Addario calls its XL
+Nickel Wound strings its most popular guitar strings, but there are many
+other sets. Also our choice: the 75 N in the chart, and the 20 °C of the
+room in step 2.</li>
+<li><strong>Left out:</strong>
+<ul>
+<li>A string doesn&#39;t only play its note. It also vibrates in 2, 3 or
+more pieces at the same time, a bit softer. These <em>overtones</em>
+give a guitar its own sound. We only worked out the lowest note.</li>
+<li>When you press a string down to a fret, it pulls a little harder, so
+it plays a tiny bit higher. That&#39;s why the bridge is moved a little, so
+that the 12th fret plays exactly in tune.</li>
+<li>A wound string is also a bit stiff, and a real string stretches when
+you tune it. Our formulas are for a perfectly flexible string.</li>
+<li>D&#39;Addario rounds its tensions to a tenth of a pound, so step 3 is a
+little off. Its online calculator gives more digits.</li>
+</ul></li>
+</ul>
+<h2 id="extra-challenges">Extra challenges</h2>
+<ul>
+<li><strong>The odd one:</strong> on which fret of the G3 string do you
+play the open B3? Let your program try one fret at a time, until the
+note is high enough. On the other strings, it&#39;s the 5th fret. Why is
+this one different?</li>
+<li><strong>Swap the strings:</strong> put the thin E4 string where the
+thick one goes, and tune it to E2. How hard is it pulled now? And the
+thick string, tuned to E4?</li>
+<li><strong>A Gibson:</strong> a Gibson Les Paul has a scale length of
+24.75 inches. With the same thick string, tuned to E2, how hard is it
+pulled? How many times as hard as on the Fender?</li>
+</ul>
+<details>
+<summary>Some answers</summary>
+
+<ul>
+<li><strong>The odd one:</strong> the <strong>4th fret</strong>. B3 ÷ G3
+is 246.9417 ÷ 195.9977 = 1.2599, and that&#39;s 2^(4/12). From E to A, from
+A to D, from D to G and from B to E it&#39;s five frets, but from G to B
+only four.</li>
+<li><strong>Swap the strings:</strong> the thin string at E2 is pulled
+with only 4.5 N, or 1.01 pounds. It would be very slack. The thick
+string at E4 needs 1204 N, or 271 pounds: as hard as gravity pulls on
+123 kilograms. That&#39;s 16 times the normal tension. Don&#39;t try it!</li>
+<li><strong>A Gibson:</strong> 70.9 N, or 15.93 pounds. That&#39;s 0.942
+times as hard: 24.75 ÷ 25.5, squared. With the same strings and notes,
+the strings of a shorter guitar are pulled less hard.</li>
+</ul>
+</details>
+
+<p>Finished, or really stuck? There is a solution as well. Ask your
+parent or teacher: <a href="https://github.com/jquanta/jquanta-physics#for-parents-and-teachers">this
+is where they find it</a>.</p>
+<h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
+<ul>
+<li><strong>The tensions of the EXL110 set:</strong> the String Tension
+Chart on <a href="https://www.daddario.com/products/exl110-xl-nickel-wound-electric-guitar-strings-regular-light-10-46">EXL110
+XL Nickel Wound Electric Guitar Strings, Regular Light, 10-46</a> of
+D&#39;Addario, for a scale length of 25.5 inches. That page also says that
+the XL Nickel Wound strings are D&#39;Addario&#39;s most popular guitar strings,
+made of nickel-plated steel wound onto a steel core.</li>
+<li><strong>The mass per length of each string:</strong> the <a href="https://www.daddario.com/pages/string-tension-pro-string-tension-calculator">String
+Tension Pro</a> calculator of D&#39;Addario, which uses the mass per length
+of each string, in pounds per inch. It gives the same tensions with more
+digits: 16.913 pounds for the NW046 string at E2, and 16.224 pounds for
+the PL010 string at E4. Your program in step 4 agrees.</li>
+<li><strong>The scale lengths:</strong> <a href="https://en.wikipedia.org/wiki/Scale_length_(string_instruments)">Scale
+length (string instruments)</a> on Wikipedia: 25.5 inches for the Fender
+Stratocaster and Telecaster, and 24 3/4 inches for most Gibson electric
+guitars, such as the Les Paul.</li>
+<li><strong>The notes:</strong> <a href="https://en.wikipedia.org/wiki/Piano_key_frequencies">Piano key
+frequencies</a> on Wikipedia, for E2, A2, D3, G3, B3, E4, and for D2 and
+E3. Standard tuning E A D G B E: <a href="https://en.wikipedia.org/wiki/Guitar_tunings">Guitar tunings</a>
+on Wikipedia. Drop D: <a href="https://en.wikipedia.org/wiki/Drop_D_tuning">Drop D tuning</a> on
+Wikipedia.</li>
+<li><strong>The frets:</strong> <a href="https://en.wikipedia.org/wiki/Fret">Fret</a> on Wikipedia: each
+fret is 2^(1/12) times closer to the bridge, the 12th fret is in the
+middle, pressing a string to a fret makes it pull harder, and the bridge
+is moved a little so that the 12th fret plays in tune.</li>
+<li><strong>The formulas:</strong> <a href="https://en.wikipedia.org/wiki/String_vibration">String
+vibration</a> on Wikipedia: v = √(T ÷ μ) and f = v ÷ (2 × L).</li>
+<li><strong>The pound and the inch:</strong> a pound is exactly
+0.45359237 kilograms, and an inch exactly 0.0254 meters, on <a href="https://en.wikipedia.org/wiki/Pound_(mass)">Pound (mass)</a> and
+<a href="https://en.wikipedia.org/wiki/Inch">Inch</a> on Wikipedia.
+DJUnits uses the same numbers.</li>
+<li><strong>The speed of sound:</strong> 331 m/s at 0 °C and 343 m/s at
+20 °C, from OpenStax, <a href="https://openstax.org/books/university-physics-volume-1/pages/17-2-speed-of-sound">University
+Physics, volume 1, section 17.2</a>.</li>
+</ul>
+<p><strong>Next:</strong> <a href="../../level-2/1_how_old_is_the_mummy/how_old_is_the_mummy.html">How
+old is the mummy?</a>, the first exercise of level 2.</p>
+<nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>
+</body>
+</html>
