@@ -6,7 +6,7 @@
 
     <groupId>dev.jquanta</groupId>
     <artifactId>jquanta-physics-parent</artifactId>
-    <version>0.1.0</version>
+    <version>0.2.0-SNAPSHOT</version>
     <packaging>pom</packaging>
 
     <name>JQuanta Physics</name>
@@ -33,6 +33,7 @@
          child.scm.url.inherit.append.path="false">
         <url>https://github.com/jquanta/jquanta-physics</url>
         <connection>scm:git:https://github.com/jquanta/jquanta-physics.git</connection>
+        <developerConnection>scm:git:https://github.com/jquanta/jquanta-physics.git</developerConnection>
     </scm>
 
     <modules>
