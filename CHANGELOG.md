@@ -1,6 +1,6 @@
 # What changed
 
-Every version of JQuanta Physics, newest first. The version on top, with "Not released yet", is the one that is being made: add a line there for every change that you notice when you use it.
+Every version of JQuanta Physics, newest first. The version on top, with "Not released yet", is the one that is being made: add a line there for every change that you notice when you use it. Start a version with one sentence that sums it up: the page Development shows it on the line of that version.
 
 ## 0.2.0
 
