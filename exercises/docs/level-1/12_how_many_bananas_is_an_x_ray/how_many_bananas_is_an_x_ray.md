@@ -258,4 +258,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **The potassium in a banana:** 358 milligrams in 100 grams, and a medium banana weighs 118 grams, from [FoodData Central](https://fdc.nal.usda.gov/food-details/173944/nutrients) of the American Department of Agriculture.
 - **The becquerels of potassium and of a grown-up:** [Are our bodies naturally radioactive?](https://hps.org/ate_faq/faqradbods/) of the Health Physics Society. It gives 4200 Bq, and in another place 5000 Bq. The [ORAU museum of health physics](https://www.orau.org/health-physics-museum/collection/consumer/food/no-salt.html) gives about 3700 Bq. We chose 4200.
 
-**Next:** [How old is the mummy?](../../level-2/1_how_old_is_the_mummy/how_old_is_the_mummy.md), the first exercise of level 2.
+**Next:** [How far away is a star?](../13_how_far_away_is_a_star/how_far_away_is_a_star.md)

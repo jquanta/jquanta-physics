@@ -268,4 +268,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **The field of the Earth:** the [dipole model](https://en.wikipedia.org/wiki/Dipole_model_of_Earth%27s_magnetic_field) on Wikipedia.
 - **The map of the Earth:** the Blue Marble of NASA. See [the credits](../../../../docs/credits.md).
 
-**This was the last exercise.** Now it is your turn: what do *you* want to know? Look through [the library](https://github.com/jquanta/jquanta-physics#what-is-in-the-library), and make up your own question.
+**Next:** [Three stars that pull at each other](../9_three_stars_that_pull_at_each_other/three_stars_that_pull_at_each_other.md)

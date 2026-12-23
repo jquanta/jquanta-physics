@@ -11,12 +11,18 @@ Not released yet.
 - New in level 1: Why is your bike light dim?, about a bike dynamo, Faraday's law, and why the light is weak at walking speed.
 - New in level 1: How many bananas is an X-ray?, about radiation dose, gray and sievert, with every dose from a source.
 - New in level 2: Make your own sundial, about the hour lines of a garden sundial in Utrecht, and why it doesn't agree with your clock.
+- New in level 1: How far away is a star?, about parallax, from the jump of your thumb to Proxima Centauri, with real parallaxes of Gaia and Hipparcos.
+- New in level 2: Weigh Jupiter, about the mass of Jupiter from the orbits of its four Galilean moons, and how a small measuring error grows.
+- New in level 3: Three stars that pull at each other, about the three-body problem, Alpha Centauri, a figure eight of stars, and chaos.
 
 ### The formulas
 
 - `Magnetism.inducedVoltage`: the voltage of a coil when the magnetic flux through it changes (Faraday's law).
 - `Radiation`, new: the equivalent dose H = w · D, with the radiation weighting factors of ICRP 103.
 - `Sundial`, new: the hour lines of a garden sundial, and the equation of time.
+- `Gravitation.centralMass`: the mass of a planet or star from the radius and the time of one round of something that orbits it (Kepler's third law, turned around).
+- `Parallax`, new: the distance from a jump and a baseline, and the distance to a star from its parallax, and back.
+- `Body`, new: a star or planet with a mass, a position and a velocity, the pull of other bodies on it, and the total energy of a group.
 
 ## 0.1.0 (23 December 2026)
 
