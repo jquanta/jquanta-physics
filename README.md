@@ -65,12 +65,14 @@ Every subject has its own package in `jquanta.physics`. In `mechanics`, for exam
 | | `Collisions` | Objects that stick together or bounce, and what an airbag does |
 | | `Rotation` | Curves, merry-go-rounds, levers and seesaws |
 | | `Oscillations` | Pendulums and springs |
+| | `AngularMotion` | Spinning faster or slower: angular acceleration, torque and the energy of a spinning object |
 | `matter` | `Fluids` | Floating, pressure under water, air drag and terminal speed |
 | | `Gases` | Balloons, tires and diving bottles |
 | | `Heat` | Warming up, melting, boiling, expanding, insulating and radiating |
 | | `Material` | Data: density, specific heat and more, for 20 materials |
 | `waves` | `Waves` | The speed of sound, echoes and the Doppler effect |
 | | `Light` | Colors, photons, refraction and lenses |
+| | `VibratingString` | The speed of a wave on a string, its note, and the tension to tune it |
 | `electricity` | `Electricity` | Ohm's law, power, resistors, batteries, capacitors and charges |
 | | `Magnetism` | How a magnetic field pushes a charge that moves, the field around a wire, the field of the Earth, and the voltage of a dynamo |
 | | `PowerLine` | The current in a power line, and its magnetic field at a distance |
@@ -79,6 +81,9 @@ Every subject has its own package in `jquanta.physics`. In `mechanics`, for exam
 | | `Sundial` | The hour lines of a garden sundial, and the equation of time |
 | | `Parallax` | The distance to a star from its parallax |
 | | `Body` | Stars and planets that pull at each other, for your own simulation |
+| `earth` | `Horizon` | How far you can see on a round Earth, and how much of a far tower is hidden |
+| | `Earthquake` | The distance to an earthquake from the time between its P and S waves |
+| | `Navigation` | The shortest way over the Earth (a great circle) and the way with one compass course (a rhumb line): lengths and courses |
 | `modern` | `Relativity` | Slow clocks, E = mc² and black holes |
 | | `Decay` | Half-life, and the age of a mummy |
 | | `Radiation` | Absorbed and equivalent dose: gray, sievert and the weighting factor |
@@ -191,6 +196,8 @@ After that, you use the library:
 11. [Why is your bike light dim?](./exercises/docs/level-1/11_why_is_your_bike_light_dim/why_is_your_bike_light_dim.md) - Your dynamo makes light from turning. Why is it weak when you ride slowly? About magnets, coils, and how turning makes a voltage.
 12. [How many bananas is an X-ray?](./exercises/docs/level-1/12_how_many_bananas_is_an_x_ray/how_many_bananas_is_an_x_ray.md) - A banana is a tiny bit radioactive. So how many bananas is an X-ray of your lungs? About radiation dose, gray and sievert.
 13. [How far away is a star?](./exercises/docs/level-1/13_how_far_away_is_a_star/how_far_away_is_a_star.md) - Nobody has ever been to a star. So how do we know how far away it is? About parallax: from your thumb to Proxima Centauri.
+14. [How far can you see a wind turbine at sea?](./exercises/docs/level-1/14_how_far_can_you_see_a_wind_turbine/how_far_can_you_see_a_wind_turbine.md) - On a clear day, you see wind turbines far out at sea from a Dutch beach. Of some of them, you only see the top. Where is the rest? About the horizon: Pythagoras on a round Earth, with a real wind farm on a real map.
+15. [Why does a thick string sound low?](./exercises/docs/level-1/15_why_does_a_thick_string_sound_low/why_does_a_thick_string_sound_low.md) - The six strings of a guitar are just as long, and pulled about as hard. So why does the thick one sound so low? About waves on a string, tension and mass per meter, with a real set of strings.
 
 ### Level 2: from about 15 years old
 
@@ -210,6 +217,8 @@ You know your way around in Java. You combine several formulas, write your own t
 12. [Why so many volts?](./exercises/docs/level-2/12_why_so_many_volts/why_so_many_volts.md) - A socket gives 230 volts. Why does a big power line need 380,000? About current, heat, and a chart that explains it.
 13. [Make your own sundial](./exercises/docs/level-2/13_make_your_own_sundial/make_your_own_sundial.md) - A stick, a piece of cardboard and the Sun make a clock. But why is it 40 minutes behind your phone? About the turning Earth, angles, and time zones.
 14. [Weigh Jupiter](./exercises/docs/level-2/14_weigh_jupiter/weigh_jupiter.md) - You can't put a planet on a scale. But its moons tell you how heavy it is. About gravity, orbits, and Kepler's third law.
+15. [Where was the earthquake?](./exercises/docs/level-2/15_where_was_the_earthquake/where_was_the_earthquake.md) - Three seismometers felt the same earthquake, a few seconds apart. Where was it? About P and S waves, distance from a time difference, and a real map.
+16. [Why does a fidget spinner stop?](./exercises/docs/level-2/16_why_does_a_fidget_spinner_stop/why_does_a_fidget_spinner_stop.md) - One flick, and it hums for a minute and a half. Then it stops. Where did its spin go? About rotation, angular acceleration, torque, and rotational energy.
 
 ### Level 3: from about 17 years old
 
@@ -224,6 +233,7 @@ No single formula gives the answer, so you design the whole program yourself.
 7. [Under a power line](./exercises/docs/level-3/7_under_a_power_line/under_a_power_line.md) - How far does its magnetic field reach, and why do the wires come in threes? About currents that take turns, and a real map.
 8. [A proton that cannot escape](./exercises/docs/level-3/8_a_proton_that_cannot_escape/a_proton_that_cannot_escape.md) - It flies at a third of the speed of light, and nothing holds it. Why can't it get away? About magnetic fields, the Van Allen belt, and a simulation that breaks a law of nature.
 9. [Three stars that pull at each other](./exercises/docs/level-3/9_three_stars_that_pull_at_each_other/three_stars_that_pull_at_each_other.md) - Two stars go around each other forever. What happens when there are three? About gravity between several stars, energy that must stay the same, and chaos.
+10. [Why does a plane fly a curve?](./exercises/docs/level-3/10_why_does_a_plane_fly_a_curve/why_does_a_plane_fly_a_curve.md) - On a map, the flight from Amsterdam to Vancouver makes a big curve to the north. Isn't a straight line shorter? About great circles, compass courses, and a map that can't tell the truth.
 
 ### Good to know
 

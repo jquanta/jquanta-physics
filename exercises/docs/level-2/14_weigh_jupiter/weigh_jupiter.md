@@ -230,4 +230,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **Kepler and Newton:** [Kepler's laws of planetary motion](https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion) on Wikipedia.
 - **Rømer and the shadow of Jupiter:** [Rømer's determination of the speed of light](https://en.wikipedia.org/wiki/R%C3%B8mer%27s_determination_of_the_speed_of_light) on Wikipedia.
 
-**Next:** [Land on the Moon](../../level-3/1_land_on_the_moon/land_on_the_moon.md), the first exercise of level 3.
+**Next:** [Where was the earthquake?](../15_where_was_the_earthquake/where_was_the_earthquake.md)

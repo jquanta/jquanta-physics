@@ -264,4 +264,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **The eye distance of grown-ups:** 61.7 millimeters for women and 64.0 for men on average, from a large measurement of American soldiers in 2012, on [Pupillary distance](https://en.wikipedia.org/wiki/Pupillary_distance) on Wikipedia.
 - **The center of the Milky Way:** about 26,000 light-years, on [Galactic Center](https://en.wikipedia.org/wiki/Galactic_Center) on Wikipedia.
 
-**Next:** [How old is the mummy?](../../level-2/1_how_old_is_the_mummy/how_old_is_the_mummy.md), the first exercise of level 2.
+**Next:** [How far can you see a wind turbine at sea?](../14_how_far_can_you_see_a_wind_turbine/how_far_can_you_see_a_wind_turbine.md)

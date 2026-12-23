@@ -14,7 +14,12 @@ Not released yet.
 - New in level 1: How far away is a star?, about parallax, from the jump of your thumb to Proxima Centauri, with real parallaxes of Gaia and Hipparcos.
 - New in level 2: Weigh Jupiter, about the mass of Jupiter from the orbits of its four Galilean moons, and how a small measuring error grows.
 - New in level 3: Three stars that pull at each other, about the three-body problem, Alpha Centauri, a figure eight of stars, and chaos.
-- On the homepage, six topic buttons, such as Space and Electricity and magnetism, show the exercises about one topic from all levels together.
+- New in level 1: How far can you see a wind turbine at sea?, about the horizon on a round Earth, with the real wind farm Hollandse Kust Zuid on a real map.
+- New in level 1: Why does a thick string sound low?, about waves on a string, with the real strings of a D'Addario EXL110 set: from pounds per inch to the note, the tension to tune it, and the frets.
+- New in level 2: Where was the earthquake?, about finding the epicenter of the earthquake of Roermond (1992) from the real P and S waves at three seismometers, with a real map.
+- New in level 2: Why does a fidget spinner stop?, about angular velocity, angular acceleration, torque and rotational energy, and a spin-down model with friction and air drag next to a real measurement.
+- New in level 3: Why does a plane fly a curve?, about the great circle from Amsterdam to Vancouver, the straight line on a Mercator map that is 1,296 km longer, and a real map.
+- On the homepage, seven topic buttons, such as Space, The Earth and Electricity and magnetism, show the exercises about one topic from all levels together.
 
 ### The formulas
 
@@ -24,6 +29,11 @@ Not released yet.
 - `Gravitation.centralMass`: the mass of a planet or star from the radius and the time of one round of something that orbits it (Kepler's third law, turned around).
 - `Parallax`, new: the distance from a jump and a baseline, and the distance to a star from its parallax, and back.
 - `Body`, new: a star or planet with a mass, a position and a velocity, the pull of other bodies on it, and the total energy of a group.
+- `Horizon`, new in the package `earth`: the distance to the horizon, how far away you can still see the top of something, and how much of a far tower is hidden behind the round Earth, also with another radius for bending light.
+- `VibratingString`, new: the speed of a wave on a string, the note of a string, and the tension that a note needs.
+- `Earthquake`, new in the package `earth`: the distance to an earthquake from the time between its P and S waves, and back.
+- `AngularMotion`, new: rotation that speeds up or slows down, with angular acceleration, the time to stop, the rounds, the moment of inertia of a small weight (in kg·m², because DJUnits has no quantity for it), torque, rotational energy and work.
+- `Navigation`, new in the package `earth`: the great circle between two places (distance, start and end course, points on the way) and the rhumb line (distance and course).
 
 ## 0.1.0 (23 December 2026)
 

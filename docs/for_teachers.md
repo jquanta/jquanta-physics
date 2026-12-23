@@ -1,6 +1,6 @@
 # For teachers: choose a physics exercise
 
-**Thirty-six exercises in which students discover physics by programming it. This page helps you choose one, prepare it and discuss it.**
+**Forty-one exercises in which students discover physics by programming it. This page helps you choose one, prepare it and discuss it.**
 
 **Read first:** [For teachers](https://jquanta.dev/docs/for_teachers.html) tells you what is the same for every subject: how an exercise works, why Java checks the units, and what your school computers need.
 
@@ -34,6 +34,8 @@ The exercises go from a program that is almost finished to an empty file.
 | [11. Why is your bike light dim?](../exercises/docs/level-1/11_why_is_your_bike_light_dim/why_is_your_bike_light_dim.md) | Induction, Faraday's law, power | Own methods, arrays of measurements, a chart | Percentages. The formula is in the library | Step 4 |
 | [12. How many bananas is an X-ray?](../exercises/docs/level-1/12_how_many_bananas_is_an_x_ray/how_many_bananas_is_an_x_ray.md) | Radiation dose: gray, sievert, becquerel | Own `record`, a list, a chart, `while` | Dividing very big and very small numbers | Step 3 |
 | [13. How far away is a star?](../exercises/docs/level-1/13_how_far_away_is_a_star/how_far_away_is_a_star.md) | Parallax, the astronomical unit, light-year and parsec | Own methods, a `record`, a list, `while`, a chart | Proportions: a part of a circle is the same part of 360 degrees. No trigonometry | Step 2 |
+| [14. How far can you see a wind turbine at sea?](../exercises/docs/level-1/14_how_far_can_you_see_a_wind_turbine/how_far_can_you_see_a_wind_turbine.md) | The horizon, how far you can see on a round Earth | Own methods, `while`, a chart, a map | Pythagoras and a square root, (R + h)² worked out | Step 4 |
+| [15. Why does a thick string sound low?](../exercises/docs/level-1/15_why_does_a_thick_string_sound_low/why_does_a_thick_string_sound_low.md) | Waves on a string, tension, mass per meter, frequency, octaves and frets | Own methods, a `record`, a list, `for`, a chart | Converting units (pounds per inch to kilograms per meter), square roots, powers of 2^(1/12) | Step 4 |
 
 **Do these first:** The big drop before Basketball. It also helps to do The big drop before The impossible throw, Sink or float? before Mystery metal, and The impossible throw before Jump over a car.
 
@@ -57,8 +59,10 @@ Students combine several formulas, write their own tests, and get fewer hints.
 | [12. Why so many volts?](../exercises/docs/level-2/12_why_so_many_volts/why_so_many_volts.md) | Power, current, heat in a wire | An array, small methods, a chart, searching | Squares, percentages. The √3 is in the library | Step 4 |
 | [13. Make your own sundial](../exercises/docs/level-2/13_make_your_own_sundial/make_your_own_sundial.md) | The turning Earth, angles, time zones | Directions, times of the day, small methods, a chart | Sine, cosine and tangent. The formula is given, and it is in the library | Step 3 |
 | [14. Weigh Jupiter](../exercises/docs/level-2/14_weigh_jupiter/weigh_jupiter.md) | Gravity, orbits, Kepler's third law, how a measuring error grows | Own `record` with a method, a list, a chart with dots and a line | Powers of ten, squares and cubes, turning a formula around. The formula is in the library | Step 3 |
+| [15. Where was the earthquake?](../exercises/docs/level-2/15_where_was_the_earthquake/where_was_the_earthquake.md) | P and S waves, distance from a time difference, how a reading error moves the answer | Own `record` with methods, a list, a search over a grid, a chart and a real map | Turning a formula around, squares, Pythagoras in an extra challenge. The formula is in the library | Step 4 |
+| [16. Why does a fidget spinner stop?](../exercises/docs/level-2/16_why_does_a_fidget_spinner_stop/why_does_a_fidget_spinner_stop.md) | Rotation: angular velocity, angular acceleration, moment of inertia, torque, rotational energy, air drag | `AngularVelocity`, `AngularAcceleration`, `Angle` and `Torque`, an own `record`, a loop with small time steps, a chart with three lines | Radians, averages, squares, very small numbers (10⁻⁵). The formulas are in the library | Step 6 |
 
-**Do these first:** it helps to do The big drop before the parachute and the airbag, and Build the solar system before Weigh Jupiter.
+**Do these first:** it helps to do The big drop before the parachute and the airbag, Build the solar system before Weigh Jupiter, and How far is the lightning? before Where was the earthquake?
 
 ### Level 3: from about 17 years old
 
@@ -75,8 +79,9 @@ Students design the whole program themselves.
 | [7. Under a power line](../exercises/docs/level-3/7_under_a_power_line/under_a_power_line.md) | Magnetic field of a current, three-phase power | A function as a parameter, a map | Pythagoras, sine, adding arrows | Step 3 |
 | [8. A proton that cannot escape](../exercises/docs/level-3/8_a_proton_that_cannot_escape/a_proton_that_cannot_escape.md) | Magnetic force on a moving charge, magnetic mirror, Van Allen belt | Vectors in three directions, a simulation that breaks a law, binary search | Cross product, sine and cosine, latitude | Step 5 |
 | [9. Three stars that pull at each other](../exercises/docs/level-3/9_three_stars_that_pull_at_each_other/three_stars_that_pull_at_each_other.md) | Gravity between several stars, energy that must stay the same, chaos | Your own simulation with records and vectors, two kinds of steps, steps that change their size | Adding arrows, square roots, Kepler's third law | Step 4 |
+| [10. Why does a plane fly a curve?](../exercises/docs/level-3/10_why_does_a_plane_fly_a_curve/why_does_a_plane_fly_a_curve.md) | Great circles, rhumb lines, compass courses, the Mercator map | Records for places and 3D arrows, routes as lists of a thousand pieces, a chart and a real map | Dot and cross products, sine and cosine, atan2, ln tan | Step 3 |
 
-**Do these first:** it helps to do The big drop before Land on the Moon, Basketball and The impossible throw before the golf shot, Land on the Moon before Journey to a star and before the ball around the Earth, the balloon before the fish and before the Earth without air, the fish before the power line, the ball around the Earth before the proton, and the ball around the Earth and the proton before the three stars.
+**Do these first:** it helps to do The big drop before Land on the Moon, Basketball and The impossible throw before the golf shot, Land on the Moon before Journey to a star and before the ball around the Earth, the balloon before the fish and before the Earth without air, the fish before the power line, the ball around the Earth before the proton, the ball around the Earth and the proton before the three stars, and the power line before the plane that flies a curve.
 
 ## Do it for real
 
@@ -103,9 +108,14 @@ Many answers can be checked with simple things. Comparing a program with a real 
 | Make your own sundial | Put a stick in the ground that points north, as steep as your latitude. Mark the shadow when the clock says 12:00, 13:00 and 14:00, and compare it with the table of step 3 | Cardboard, a stick, a protractor, a compass app |
 | How far away is a star? | Stand 5 meters from a wall, hold up your thumb, and let a friend put a sticky note behind it for each eye. Measure the distance between the notes, your eyes and your arm | Sticky notes, tape measure, ruler, mirror |
 | Weigh Jupiter | Find Jupiter in the evening sky, and look at its moons on a few nights in a row. Draw where they are, like Galileo did | Binoculars, held still against a wall or on a tripod, and a sky app |
+| How far can you see a wind turbine at sea? | At the sea or a big lake, watch a boat sail away: does the bottom disappear first? On a clear day on the coast of South or North Holland, count which part of the wind turbines you see | Binoculars (optional) |
+| Why does a thick string sound low? | Tune a guitar with a tuner app, and look up the gauges of its strings. Press the 12th fret and measure that it is in the middle. Tune the 6th string by ear with the 5th fret | A guitar, a tuner app, a tape measure |
+| Where was the earthquake? | Put a phone with an app that shows acceleration on one end of a long table, and knock on the other end: the phone feels it. Then find a recent earthquake on the website of the KNMI or the Royal Observatory of Belgium, and look for the P and S waves on a real seismogram | A phone with an app such as phyphox, a long table, a computer |
+| Why does a fidget spinner stop? | Put a piece of tape on one arm, film the spinner from above in slow motion, and count the frames for 5 rounds every 10 seconds. Make your own table and compare it with step 5 | A fidget spinner, a phone with slow motion video (120 or 240 frames per second), tape |
 | Three stars that pull at each other | Hang a magnet on a string above three magnets on the table. Let it go five times from almost the same place: above which magnet does it stop? | String, four magnets, tape |
+| Why does a plane fly a curve? | Pull a string tight on a globe from Amsterdam to Vancouver, and see where it goes. Then follow the straight line of a flat world map on the globe with a second string. Which string is longer? | A globe, two strings, a flat world map, a ruler |
 
-**Take care:** nobody eats the lemon afterwards, or connects it to a phone. Nobody tries the lever with a real car. For the ambulance, stay on the pavement or behind the fence. And nobody goes outside to measure real lightning: that is done from behind a window. Turn the wheel of a bike that stands upside down or on a stand, and keep fingers out of the spokes. For the sundial, nobody looks straight into the Sun: look at the shadow. The same goes for the thumb and the star. For Jupiter, look only after sunset, and nobody points binoculars anywhere near the Sun. For the three stars, strong magnets can snap together and pinch fingers: keep them away from phones and bank cards.
+**Take care:** nobody eats the lemon afterwards, or connects it to a phone. Nobody tries the lever with a real car. For the ambulance, stay on the pavement or behind the fence. And nobody goes outside to measure real lightning: that is done from behind a window. Turn the wheel of a bike that stands upside down or on a stand, and keep fingers out of the spokes. For the sundial, nobody looks straight into the Sun: look at the shadow. The same goes for the thumb and the star. For Jupiter, look only after sunset, and nobody points binoculars anywhere near the Sun. For the three stars, strong magnets can snap together and pinch fingers: keep them away from phones and bank cards. For the wind turbines, stay on the beach and out of the water, and nobody looks toward the Sun with binoculars. For the guitar, only compute the swapped strings in the extra challenge: a string tuned far too high can break and snap back. When you film the fidget spinner, hold it by its middle or lay it on a table, and keep your face away from it.
 
 **The X-ray needs some care.** How many bananas is an X-ray? is only about numbers: no real X-ray devices or radioactive sources in class. Some students may worry about a scan that they or somebody in their family had. Listen calmly, and tell them that the dose of a normal X-ray is small, like a few days of natural radiation, and that a doctor only makes a scan when it helps more than it harms. Don't guess about the risk for one person: that question is for their own doctor.
 
@@ -129,12 +139,17 @@ A program always gives an answer. These are good moments to stop and ask: *can i
 - **Why so many volts?, step 4:** at 110 kV, the program calculates the heat without any problem. Why can't the line carry 600 MW at all?
 - **Make your own sundial, step 4:** the Sun turns exactly 15 degrees every hour. Why are the hour lines on the dial not 15 degrees apart?
 - **Weigh Jupiter, step 2:** four moons give four slightly different masses of Jupiter. Which one is right, and how much difference is too much?
+- **How far can you see a wind turbine at sea?, step 4:** the turbine is 37 kilometers away, and your horizon is only 4.65 kilometers. Why can you still see the turbine at all?
+- **Why does a thick string sound low?, step 2:** the thick string is almost 17 times as heavy, but its wave is only 4 times as slow. Where does the 4 come from?
+- **Where was the earthquake?, step 4:** the times were really measured, and still the three circles don't meet in one point. What is wrong: the times, the speeds, or the formula?
+- **Why does a fidget spinner stop?, step 5:** one measurement looked fairly even, but another spinner slows down five times faster at the start than near the end. Who is right, and what could be different about the two spinners?
 - **An Earth without air, step 4:** we chose the number 0.78 because it gives the right answer. What does the program prove then?
 - **Journey to a star, Andromeda:** smaller steps make the answer worse. Why?
 - **Throw a ball around the Earth, step 4:** the code looks right, and the ball still climbs 96 kilometers by itself. How could you have found out?
 - **Under a power line, the map:** the zone looks very exact. Which numbers behind it did we make up? And what would you need to know, before you say something about a real house?
 - **A proton that cannot escape, step 4:** the proton goes faster than light. Each step is small and looks right. Which law of nature does the program break, and how could a test have caught it?
 - **Three stars that pull at each other, step 5:** moving one star by 1 meter changes which star is thrown out. Is the program wrong? How can the energy help you decide?
+- **Why does a plane fly a curve?, step 2:** a `GeoCorridor` of only the two airports draws a straight line on the map, but says it is 7,708 km long. With 1000 pieces, it says 9,004 km. Which one is right, and what does the corridor measure between two of its places?
 
 And these are questions on which many people guess wrong:
 
@@ -149,10 +164,15 @@ And these are questions on which many people guess wrong:
 - **Why so many volts?, step 5:** a power line gets twice the voltage. How much less heat does it lose?
 - **Make your own sundial, step 5:** in summer, your clock says 12:00. What does a sundial in Utrecht say?
 - **Weigh Jupiter, the guess:** Callisto is 4.5 times as far from Jupiter as Io. How many times as long does one round take?
+- **How far can you see a wind turbine at sea?, the guess:** how much of the 126 meters of the farthest turbine, 37 kilometers away, is hidden behind the sea?
+- **Why does a thick string sound low?, the guess:** how many times as heavy is one meter of the thick string as one meter of the thin one?
+- **Where was the earthquake?, extra challenge:** the earthquake started 19 km deep. If you take that into account, does the answer get closer to the real place?
+- **Why does a fidget spinner stop?, the guess:** how many rounds does it make from one flick until it stops: 100, 1000 or 10,000?
 - **Throw a ball around the Earth, step 3:** is there gravity in the space station?
 - **Under a power line, step 3:** three wires instead of one, each with the same current. Does the field reach further, or less far?
 - **A proton that cannot escape, step 3:** a faster proton makes a larger circle. Does it also take longer?
 - **Three stars that pull at each other, extra challenge:** steps 7 times smaller. How much better does leapfrog get, and how much better do simple steps get?
+- **Why does a plane fly a curve?, guess first:** is the straight line on the map shorter than the curve?
 - **The airbag, step 4:** two equal cars crash head-on, both at 50 km/h. Is that like a wall at 50, or at 100?
 
 Do you want a contest? In Land on the Moon, students can compete for the autopilot that lands safely with the most fuel left.
