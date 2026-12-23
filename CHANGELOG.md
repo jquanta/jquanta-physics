@@ -18,6 +18,7 @@ Not released yet.
 - New in level 1: Why does a thick string sound low?, about waves on a string, with the real strings of a D'Addario EXL110 set: from pounds per inch to the note, the tension to tune it, and the frets.
 - New in level 2: Where was the earthquake?, about finding the epicenter of the earthquake of Roermond (1992) from the real P and S waves at three seismometers, with a real map.
 - New in level 2: Why does a fidget spinner stop?, about angular velocity, angular acceleration, torque and rotational energy, and a spin-down model with friction and air drag next to a real measurement.
+- New in level 2: Why does induction not heat an aluminum pan?, about a coil and a capacitor in resonance, the skin effect, and why steel gets 40 times as much heat as aluminum. It is the first exercise with `ElectricalInductance`.
 - New in level 3: Why does a plane fly a curve?, about the great circle from Amsterdam to Vancouver, the straight line on a Mercator map that is 1,296 km longer, and a real map.
 - On the homepage, seven topic buttons, such as Space, The Earth and Electricity and magnetism, show the exercises about one topic from all levels together.
 
@@ -34,6 +35,7 @@ Not released yet.
 - `Earthquake`, new in the package `earth`: the distance to an earthquake from the time between its P and S waves, and back.
 - `AngularMotion`, new: rotation that speeds up or slows down, with angular acceleration, the time to stop, the rounds, the moment of inertia of a small weight (in kg·m², because DJUnits has no quantity for it), torque, rotational energy and work.
 - `Navigation`, new in the package `earth`: the great circle between two places (distance, start and end course, points on the way) and the rhumb line (distance and course).
+- `AlternatingCurrent`, new: the frequency of a coil and a capacitor in resonance, f = 1 / (2π √(L C)), how deep an alternating current goes into a metal (the skin depth), and the resistance of that skin. The resistivity is an `SIQuantity` in Ω·m, because DJUnits has no quantity for it.
 
 ## 0.1.0 (23 December 2026)
 
