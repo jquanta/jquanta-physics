@@ -14,6 +14,7 @@ Not released yet.
 - New in level 1: How far away is a star?, about parallax, from the jump of your thumb to Proxima Centauri, with real parallaxes of Gaia and Hipparcos.
 - New in level 2: Weigh Jupiter, about the mass of Jupiter from the orbits of its four Galilean moons, and how a small measuring error grows.
 - New in level 3: Three stars that pull at each other, about the three-body problem, Alpha Centauri, a figure eight of stars, and chaos.
+- On the homepage, six topic buttons, such as Space and Electricity and magnetism, show the exercises about one topic from all levels together.
 
 ### The formulas
 

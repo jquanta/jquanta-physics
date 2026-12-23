@@ -25,6 +25,23 @@
     .chain { fill: none; stroke: var(--soft); stroke-width: 2; }
     .on { fill: var(--accent); }
     .off { fill: var(--box); stroke: var(--soft); stroke-width: 2; }
+    /* The topics: one button per topic, and a small label on every card */
+    .topics { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: 1rem 0 0; }
+    .topics[hidden] { display: none; }
+    .topics span { color: var(--soft); font-size: .9rem; margin-right: .25rem; }
+    .topics button { font: inherit; font-size: .88rem; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 999px; padding: .3rem .85rem; cursor: pointer; }
+    .topics button small { color: var(--soft); margin-left: .3rem; }
+    .topics button:hover { border-color: var(--accent); color: var(--accent); }
+    .topics button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+    .topics button[aria-pressed="true"] small { color: inherit; }
+    .topics button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+    .cards .topic { display: inline-block; font-size: .75rem; color: var(--soft); border: 1px solid var(--line); border-radius: 999px; padding: 0 .5rem; margin: .25rem .25rem 0 0; }
+    /* With a topic chosen, the exercises of all levels form one list, and each card says its level */
+    .by-topic .levels { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr)); gap: 2rem 1.5rem; margin: 1.5rem 0 2.5rem; }
+    .by-topic .levels .level, .by-topic .levels .cards { display: contents; }
+    .by-topic .cards li:not(.match), .by-topic .level > p.text { display: none; }
+    .cards .level-tag { display: none; }
+    .by-topic .cards .level-tag { display: inline-block; color: var(--accent); border-color: var(--accent); }
   </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -82,17 +99,27 @@ SIQuantity cannot be converted to Speed</code></pre>
   </div>
 
   <h2 id="exercises">The exercises</h2>
+  <div class="topics" role="group" aria-labelledby="topics-label" hidden>
+    <span id="topics-label">Pick a level below, or a topic:</span>
+    <button type="button" data-topic="space">Space</button>
+    <button type="button" data-topic="motion">Motion and forces</button>
+    <button type="button" data-topic="matter">Matter and water</button>
+    <button type="button" data-topic="electricity">Electricity and magnetism</button>
+    <button type="button" data-topic="sound">Sound and light</button>
+    <button type="button" data-topic="radiation">Radiation and time</button>
+  </div>
   <div class="tabs" role="tablist" aria-label="Levels" hidden>
     <button role="tab" id="tab-1" aria-controls="level-1">Level 1 <span>age 13+</span></button>
     <button role="tab" id="tab-2" aria-controls="level-2">Level 2 <span>age 15+</span></button>
     <button role="tab" id="tab-3" aria-controls="level-3">Level 3 <span>age 17+</span></button>
   </div>
 
+  <div class="levels">
   <section class="level" id="level-1" role="tabpanel" aria-labelledby="tab-1">
   <p class="text"><strong>Level 1.</strong> You need to know what a speed is, and a little bit of Java, or somebody who can help you start. The age is only a hint: if you are curious, just try.</p>
-  <p class="text">These ten exercises start with a program that is almost finished, and end with an empty file. In the first four, you find the formulas yourself.</p>
+  <p class="text">These thirteen exercises start with a program that is almost finished, and end with an empty file. In the first four, you find the formulas yourself.</p>
   <ol class="cards">
-    <li>
+    <li data-topic="motion">
       <a href="exercises/docs/level-1/1_the_race/the_race.html">
         <img src="exercises/docs/level-1/1_the_race/race.svg" alt="" loading="lazy">
         <h3>1. The race</h3>
@@ -100,7 +127,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>How much of a head start do you need to beat Usain Bolt over 100 meters?</p>
       <p class="about">About speed, variables and methods</p>
     </li>
-    <li>
+    <li data-topic="matter">
       <a href="exercises/docs/level-1/2_sink_or_float/sink_or_float.html">
         <img src="exercises/docs/level-1/2_sink_or_float/float.svg" alt="" loading="lazy">
         <h3>2. Sink or float?</h3>
@@ -108,7 +135,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>A basketball floats, of course. But what about a bowling ball?</p>
       <p class="about">About density, lists and loops</p>
     </li>
-    <li>
+    <li data-topic="motion">
       <a href="exercises/docs/level-1/3_the_big_drop/the_big_drop.html">
         <img src="exercises/docs/level-1/3_the_big_drop/drop.svg" alt="" loading="lazy">
         <h3>3. The big drop</h3>
@@ -116,7 +143,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>How long does a ball fall from a tower? And what if the tower stood on the Moon?</p>
       <p class="about">About gravity, simulation and your own test</p>
     </li>
-    <li>
+    <li data-topic="motion">
       <a href="exercises/docs/level-1/4_basketball/basketball.html">
         <img src="exercises/docs/level-1/4_basketball/hoop.svg" alt="" loading="lazy">
         <h3>4. Basketball</h3>
@@ -127,7 +154,7 @@ SIQuantity cannot be converted to Speed</code></pre>
   </ol>
   <p class="text">After that, you use the library.</p>
   <ol class="cards" start="5">
-    <li>
+    <li data-topic="motion">
       <a href="exercises/docs/level-1/5_the_impossible_throw/the_impossible_throw.html">
         <img src="exercises/docs/level-1/5_the_impossible_throw/throw.svg" alt="" loading="lazy">
         <h3>5. The impossible throw</h3>
@@ -135,7 +162,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>A program says that your ball gets 96 meters high. Can that be right?</p>
       <p class="about">About energy, types and bugs</p>
     </li>
-    <li>
+    <li data-topic="matter">
       <a href="exercises/docs/level-1/6_mystery_metal/mystery_metal.html">
         <img src="exercises/docs/level-1/6_mystery_metal/metal.svg" alt="" loading="lazy">
         <h3>6. Mystery metal</h3>
@@ -143,7 +170,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>Three painted blocks. Which metal is it, and is the crown of the king made of gold?</p>
       <p class="about">About density, and finding the best answer</p>
     </li>
-    <li>
+    <li data-topic="motion">
       <a href="exercises/docs/level-1/7_jump_over_a_car/jump_over_a_car.html">
         <img src="exercises/docs/level-1/7_jump_over_a_car/jump.svg" alt="" loading="lazy">
         <h3>7. Jump over a car</h3>
@@ -151,7 +178,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>You can’t do it on Earth. On which planet can you?</p>
       <p class="about">About energy and gravity, from an empty file</p>
     </li>
-    <li>
+    <li data-topic="electricity">
       <a href="exercises/docs/level-1/8_charge_a_phone_with_lemons/charge_a_phone_with_lemons.html">
         <img src="exercises/docs/level-1/8_charge_a_phone_with_lemons/lemons.svg" alt="" loading="lazy">
         <h3>8. Charge a phone with lemons</h3>
@@ -159,7 +186,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>A lemon with a nail and a coin is a battery. How many do you need?</p>
       <p class="about">About voltage, resistance, and a loop in a loop</p>
     </li>
-    <li>
+    <li data-topic="sound">
       <a href="exercises/docs/level-1/9_how_far_is_the_lightning/how_far_is_the_lightning.html">
         <img src="exercises/docs/level-1/9_how_far_is_the_lightning/lightning.svg" alt="" loading="lazy">
         <h3>9. How far is the lightning?</h3>
@@ -167,7 +194,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>Count the seconds, and you know. But is the storm coming closer?</p>
       <p class="about">About the speed of sound, and your own types</p>
     </li>
-    <li>
+    <li data-topic="sound">
       <a href="exercises/docs/level-1/10_is_your_desk_bright_enough/is_your_desk_bright_enough.html">
         <img src="exercises/docs/level-1/10_is_your_desk_bright_enough/light.svg" alt="" loading="lazy">
         <h3>10. Is your desk bright enough?</h3>
@@ -175,7 +202,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>Your lamp gives 800 lumen. Is that enough for your homework?</p>
       <p class="about">About light, and why it gets dark so quickly</p>
     </li>
-    <li>
+    <li data-topic="electricity">
       <a href="exercises/docs/level-1/11_why_is_your_bike_light_dim/why_is_your_bike_light_dim.html">
         <img src="exercises/docs/level-1/11_why_is_your_bike_light_dim/dynamo.svg" alt="" loading="lazy">
         <h3>11. Why is your bike light dim?</h3>
@@ -183,7 +210,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>Why is your dynamo light weak when you ride slowly?</p>
       <p class="about">About magnets, coils, and how turning makes a voltage</p>
     </li>
-    <li>
+    <li data-topic="radiation">
       <a href="exercises/docs/level-1/12_how_many_bananas_is_an_x_ray/how_many_bananas_is_an_x_ray.html">
         <img src="exercises/docs/level-1/12_how_many_bananas_is_an_x_ray/x_ray_and_bananas.svg" alt="" loading="lazy">
         <h3>12. How many bananas is an X-ray?</h3>
@@ -191,7 +218,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>A banana is a tiny bit radioactive. So how many bananas is an X-ray of your lungs?</p>
       <p class="about">About radiation dose, and why the banana is a joke unit</p>
     </li>
-    <li>
+    <li data-topic="space">
       <a href="exercises/docs/level-1/13_how_far_away_is_a_star/how_far_away_is_a_star.html">
         <img src="exercises/docs/level-1/13_how_far_away_is_a_star/parallax.svg" alt="" loading="lazy">
         <h3>13. How far away is a star?</h3>
@@ -205,7 +232,7 @@ SIQuantity cannot be converted to Speed</code></pre>
   <section class="level" id="level-2" role="tabpanel" aria-labelledby="tab-2">
   <p class="text"><strong>Level 2.</strong> You combine several formulas from the library, and you get fewer hints.</p>
   <ol class="cards">
-    <li>
+    <li data-topic="radiation">
       <a href="exercises/docs/level-2/1_how_old_is_the_mummy/how_old_is_the_mummy.html">
         <img src="exercises/docs/level-2/1_how_old_is_the_mummy/mummy.svg" alt="" loading="lazy">
         <h3>1. How old is the mummy?</h3>
@@ -213,7 +240,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>Three mummies are for sale. Which ones are real, and how sure can you be?</p>
       <p class="about">About radioactivity and measuring</p>
     </li>
-    <li>
+    <li data-topic="matter">
       <a href="exercises/docs/level-2/2_ice_in_your_lemonade/ice_in_your_lemonade.html">
         <img src="exercises/docs/level-2/2_ice_in_your_lemonade/lemonade.svg" alt="" loading="lazy">
         <h3>2. Ice in your lemonade</h3>
@@ -221,7 +248,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>How many ice cubes make it cold? And does it help to add even more?</p>
       <p class="about">About heat and melting</p>
     </li>
-    <li>
+    <li data-topic="motion">
       <a href="exercises/docs/level-2/3_jump_with_a_parachute/jump_with_a_parachute.html">
         <img src="exercises/docs/level-2/3_jump_with_a_parachute/parachute.svg" alt="" loading="lazy">
         <h3>3. Jump with a parachute</h3>
@@ -229,7 +256,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>How big must it be? And how long can you wait before you open it?</p>
       <p class="about">About air drag and simulation</p>
     </li>
-    <li>
+    <li data-topic="motion">
       <a href="exercises/docs/level-2/4_lift_a_car_by_yourself/lift_a_car_by_yourself.html">
         <img src="exercises/docs/level-2/4_lift_a_car_by_yourself/lever.svg" alt="" loading="lazy">
         <h3>4. Lift a car by yourself</h3>
@@ -237,7 +264,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>You are 24 times as light as the car. Can you still lift it?</p>
       <p class="about">About levers and pressure</p>
     </li>
-    <li>
+    <li data-topic="motion">
       <a href="exercises/docs/level-2/5_measure_gravity_with_a_string/measure_gravity_with_a_string.html">
         <img src="exercises/docs/level-2/5_measure_gravity_with_a_string/string.svg" alt="" loading="lazy">
         <h3>5. Measure gravity with a string</h3>
@@ -245,7 +272,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>All you need is a string, a stone and the stopwatch on your phone.</p>
       <p class="about">About pendulums and measuring</p>
     </li>
-    <li>
+    <li data-topic="motion">
       <a href="exercises/docs/level-2/6_the_airbag/the_airbag.html">
         <img src="exercises/docs/level-2/6_the_airbag/airbag.svg" alt="" loading="lazy">
         <h3>6. The airbag</h3>
@@ -253,7 +280,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>How can a bag of air save your life? And why do you still need a seat belt?</p>
       <p class="about">About collisions, force and a race against time</p>
     </li>
-    <li>
+    <li data-topic="sound">
       <a href="exercises/docs/level-2/7_the_ambulance/the_ambulance.html">
         <img src="exercises/docs/level-2/7_the_ambulance/ambulance.svg" alt="" loading="lazy">
         <h3>7. The ambulance</h3>
@@ -261,7 +288,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>Its siren sounds lower when it has passed you. How fast was it?</p>
       <p class="about">About sound and the Doppler effect</p>
     </li>
-    <li>
+    <li data-topic="matter">
       <a href="exercises/docs/level-2/8_a_balloon_under_the_sea/a_balloon_under_the_sea.html">
         <img src="exercises/docs/level-2/8_a_balloon_under_the_sea/balloon.svg" alt="" loading="lazy">
         <h3>8. A balloon under the sea</h3>
@@ -269,7 +296,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>At which depth does it sink by itself?</p>
       <p class="about">About pressure, diving and a clever search</p>
     </li>
-    <li>
+    <li data-topic="matter">
       <a href="exercises/docs/level-2/9_dry_a_lake_with_windmills/dry_a_lake_with_windmills.html">
         <img src="exercises/docs/level-2/9_dry_a_lake_with_windmills/windmills.svg" alt="" loading="lazy">
         <h3>9. Dry a lake with windmills</h3>
@@ -277,7 +304,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>Builders promised to do it with 16. Could that work?</p>
       <p class="about">About wind, energy and rain</p>
     </li>
-    <li>
+    <li data-topic="matter">
       <a href="exercises/docs/level-2/10_a_finger_in_the_dike/a_finger_in_the_dike.html">
         <img src="exercises/docs/level-2/10_a_finger_in_the_dike/dike.svg" alt="" loading="lazy">
         <h3>10. A finger in the dike</h3>
@@ -285,7 +312,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>Can a boy stop the sea with one finger?</p>
       <p class="about">About water pressure, and the flood of 1953</p>
     </li>
-    <li>
+    <li data-topic="space">
       <a href="exercises/docs/level-2/11_build_the_solar_system/build_the_solar_system.html">
         <img src="exercises/docs/level-2/11_build_the_solar_system/solar_system.svg" alt="" loading="lazy">
         <h3>11. Build the solar system</h3>
@@ -293,7 +320,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>Where were the planets on the day you were born?</p>
       <p class="about">About orbits, and why Mars sometimes goes back</p>
     </li>
-    <li>
+    <li data-topic="electricity">
       <a href="exercises/docs/level-2/12_why_so_many_volts/why_so_many_volts.html">
         <img src="exercises/docs/level-2/12_why_so_many_volts/power_on_the_way.svg" alt="" loading="lazy">
         <h3>12. Why so many volts?</h3>
@@ -301,7 +328,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>Why does a big power line need 380,000 volts?</p>
       <p class="about">About current, and the heat that you lose on the way</p>
     </li>
-    <li>
+    <li data-topic="space">
       <a href="exercises/docs/level-2/13_make_your_own_sundial/make_your_own_sundial.html">
         <img src="exercises/docs/level-2/13_make_your_own_sundial/sundial.svg" alt="" loading="lazy">
         <h3>13. Make your own sundial</h3>
@@ -309,7 +336,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>Why is a sundial 40 minutes behind your phone?</p>
       <p class="about">About the turning Earth, angles, and time zones</p>
     </li>
-    <li>
+    <li data-topic="space">
       <a href="exercises/docs/level-2/14_weigh_jupiter/weigh_jupiter.html">
         <img src="exercises/docs/level-2/14_weigh_jupiter/weigh_jupiter.svg" alt="" loading="lazy">
         <h3>14. Weigh Jupiter</h3>
@@ -323,7 +350,7 @@ SIQuantity cannot be converted to Speed</code></pre>
   <section class="level" id="level-3" role="tabpanel" aria-labelledby="tab-3">
   <p class="text"><strong>Level 3.</strong> No single formula gives the answer. You design the whole program yourself.</p>
   <ol class="cards">
-    <li>
+    <li data-topic="space">
       <a href="exercises/docs/level-3/1_land_on_the_moon/land_on_the_moon.html">
         <img src="exercises/docs/level-3/1_land_on_the_moon/lander.svg" alt="" loading="lazy">
         <h3>1. Land on the Moon</h3>
@@ -331,7 +358,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>Can you land before the fuel runs out? And can your program do it better than you?</p>
       <p class="about">About rockets, simulation and an autopilot</p>
     </li>
-    <li>
+    <li data-topic="motion">
       <a href="exercises/docs/level-3/2_the_perfect_golf_shot/the_perfect_golf_shot.html">
         <img src="exercises/docs/level-3/2_the_perfect_golf_shot/golf.svg" alt="" loading="lazy">
         <h3>2. The perfect golf shot</h3>
@@ -339,7 +366,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>Your physics book says 45 degrees. What does the air say?</p>
       <p class="about">About drag, lift and clever searching</p>
     </li>
-    <li>
+    <li data-topic="space radiation">
       <a href="exercises/docs/level-3/3_journey_to_a_star/journey_to_a_star.html">
         <img src="exercises/docs/level-3/3_journey_to_a_star/star.svg" alt="" loading="lazy">
         <h3>3. Journey to a star</h3>
@@ -347,7 +374,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>Your twin stays at home. Who is older when you return?</p>
       <p class="about">About relativity and the limits of a computer</p>
     </li>
-    <li>
+    <li data-topic="sound">
       <a href="exercises/docs/level-3/4_what_a_fish_sees/what_a_fish_sees.html">
         <img src="exercises/docs/level-3/4_what_a_fish_sees/fish.svg" alt="" loading="lazy">
         <h3>4. What a fish sees</h3>
@@ -355,7 +382,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>It sees the whole world in one round window. Where are you?</p>
       <p class="about">About refraction, and why light is always in a hurry</p>
     </li>
-    <li>
+    <li data-topic="space">
       <a href="exercises/docs/level-3/5_an_earth_without_air/an_earth_without_air.html">
         <img src="exercises/docs/level-3/5_an_earth_without_air/earth.svg" alt="" loading="lazy">
         <h3>5. An Earth without air</h3>
@@ -363,7 +390,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>Can the whole Earth freeze, while the Sun shines as always?</p>
       <p class="about">About radiation, climate and tipping points</p>
     </li>
-    <li>
+    <li data-topic="space">
       <a href="exercises/docs/level-3/6_throw_a_ball_around_the_earth/throw_a_ball_around_the_earth.html">
         <img src="exercises/docs/level-3/6_throw_a_ball_around_the_earth/earth.svg" alt="" loading="lazy">
         <h3>6. Throw a ball around the Earth</h3>
@@ -371,7 +398,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>How hard must you throw, so that it never comes down?</p>
       <p class="about">About orbits, Kepler and Sputnik</p>
     </li>
-    <li>
+    <li data-topic="electricity">
       <a href="exercises/docs/level-3/7_under_a_power_line/under_a_power_line.html">
         <img src="exercises/docs/level-3/7_under_a_power_line/power_line.svg" alt="" loading="lazy">
         <h3>7. Under a power line</h3>
@@ -379,7 +406,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>How far does its magnetic field reach, and why does it have three wires?</p>
       <p class="about">About currents that take turns, on a real map</p>
     </li>
-    <li>
+    <li data-topic="space electricity">
       <a href="exercises/docs/level-3/8_a_proton_that_cannot_escape/a_proton_that_cannot_escape.html">
         <img src="exercises/docs/level-3/8_a_proton_that_cannot_escape/proton.svg" alt="" loading="lazy">
         <h3>8. A proton that cannot escape</h3>
@@ -387,7 +414,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>It flies at a third of the speed of light. Why can't it get away?</p>
       <p class="about">About magnetic fields and the Van Allen belt</p>
     </li>
-    <li>
+    <li data-topic="space">
       <a href="exercises/docs/level-3/9_three_stars_that_pull_at_each_other/three_stars_that_pull_at_each_other.html">
         <img src="exercises/docs/level-3/9_three_stars_that_pull_at_each_other/three_stars.svg" alt="" loading="lazy">
         <h3>9. Three stars that pull at each other</h3>
@@ -397,6 +424,7 @@ SIQuantity cannot be converted to Speed</code></pre>
     </li>
   </ol>
   </section>
+  </div>
 
   <p class="text">Curious how far you can go? Read <a href="docs/sea_rescue.html">Rescue at sea</a>: a helicopter, a storm, and a yacht that drifts away.</p>
 
@@ -482,6 +510,63 @@ System.out.println(height.format(Length.Unit.m));</code></pre>
   const wreath = document.getElementById('wreath');
   wreath.open = location.hash === '#wreath';
   document.querySelectorAll('a[href="#wreath"]').forEach(link => link.addEventListener('click', () => wreath.open = true));
+
+  // Topics: show the exercises about one topic, from all levels. A level tab shows one level again
+  const exercises = document.getElementById('exercises').parentElement;
+  const cards = [...document.querySelectorAll('.cards li[data-topic]')];
+  const topicButtons = [...document.querySelectorAll('.topics button')];
+  const names = Object.fromEntries(topicButtons.map(b => [b.dataset.topic, b.textContent]));
+  for (const card of cards) {
+    const level = card.closest('.level').id.replace('level-', '');
+    card.insertAdjacentHTML('beforeend', `<span class="topic level-tag">Level ${level}</span>`);
+    for (const topic of card.dataset.topic.split(' ')) {
+      card.insertAdjacentHTML('beforeend', `<span class="topic">${names[topic]}</span>`);
+    }
+  }
+  for (const button of topicButtons) {
+    const count = cards.filter(c => c.dataset.topic.split(' ').includes(button.dataset.topic)).length;
+    button.insertAdjacentHTML('beforeend', ` <small>${count}</small>`);
+  }
+
+  function showTopic(topic) {
+    exercises.classList.toggle('by-topic', Boolean(topic));
+    for (const button of topicButtons) button.setAttribute('aria-pressed', button.dataset.topic === topic);
+    for (const card of cards) card.classList.toggle('match', card.dataset.topic.split(' ').includes(topic));
+    if (topic) document.querySelectorAll('[role=tab]').forEach(tab => tab.setAttribute('aria-selected', false));
+  }
+
+  topicButtons.forEach(button => button.addEventListener('click', () => {
+    const again = button.getAttribute('aria-pressed') === 'true';
+    if (again) {
+      showTopic(null);
+      document.getElementById('tab-1').click();
+    } else {
+      showTopic(button.dataset.topic);
+      history.replaceState(null, '', '#topic-' + button.dataset.topic);
+    }
+  }));
+  function backToLevels() {
+    showTopic(null);
+    if (location.hash.startsWith('#topic-')) history.replaceState(null, '', location.pathname);
+  }
+  document.querySelectorAll('[role=tab]').forEach(tab => {
+    tab.addEventListener('click', backToLevels);
+    tab.addEventListener('keydown', event => { if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') backToLevels(); });
+  });
+  // A link to #topic-space opens that topic, and a link to #level-2 that level again
+  function topicFromAddress() {
+    const topic = location.hash.match(/^#topic-(\w+)$/)?.[1];
+    if (names[topic]) {
+      showTopic(topic);
+      document.getElementById('exercises').scrollIntoView();
+    } else if (location.hash.startsWith('#level-')) {
+      showTopic(null);
+    }
+  }
+  addEventListener('hashchange', topicFromAddress);
+  document.querySelector('.topics').hidden = false;
+  showTopic(null);
+  addEventListener('load', topicFromAddress);
 </script>
 </body>
 </html>
