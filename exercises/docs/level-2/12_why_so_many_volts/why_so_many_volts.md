@@ -165,4 +165,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **Sparks in the air:** [Dielectric strength](https://en.wikipedia.org/wiki/Dielectric_strength) and [Corona discharge](https://en.wikipedia.org/wiki/Corona_discharge) on Wikipedia.
 - **The highest voltage:** [Ekibastuz–Kokshetau high-voltage line](https://en.wikipedia.org/wiki/Ekibastuz%E2%80%93Kokshetau_high-voltage_line) on Wikipedia.
 
-**Next:** [Land on the Moon](../../level-3/1_land_on_the_moon/land_on_the_moon.md), the first exercise of level 3.
+**Next:** [Make your own sundial](../13_make_your_own_sundial/make_your_own_sundial.md)

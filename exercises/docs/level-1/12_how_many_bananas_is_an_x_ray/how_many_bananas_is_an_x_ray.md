@@ -239,7 +239,7 @@ How many flights to New York give you as much as a year of living here? Let your
 <summary>Some answers</summary>
 
 - **A holiday in Spain:** 101 bananas.
-- **The pilot:** 143 flights, and about a quarter of the limit. On average, the crew got 1.9 mSv extra.
+- **The pilot:** 143 flights (after 142, you are just short), and about a quarter of the limit. On average, the crew got 1.9 mSv extra.
 - **Radon:** 12 bananas a day. If you count radon in the other way of the RIVM, it's 0.83 mSv a year: almost twice as much.
 
 </details>

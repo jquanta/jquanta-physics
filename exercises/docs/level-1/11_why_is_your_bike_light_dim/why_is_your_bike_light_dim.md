@@ -25,7 +25,7 @@ So you get more voltage with more turns of wire, a stronger magnet, or a faster 
 
 ## The dynamo
 
-A student of a university in Germany measured a real hub dynamo. He took the front wheel out of the bike, still in its fork, and turned it with a drill. These are the numbers of the dynamo:
+A student of a university in Germany measured a real hub dynamo. The student took the front wheel out of the bike, still in its fork, and turned it with a drill. These are the numbers of the dynamo:
 
 | The dynamo | |
 |---|---|
@@ -234,7 +234,7 @@ Power is voltage times current. The library knows that: `Electricity.power(volta
 
 **From 12 km/h.** At walking speed, the lamp gets less than a third. That's why your light is dim.
 
-Look at the voltage: at 5 km/h, only 3.33 volts with the lamp, and almost 5 volts without it. As soon as a current flows, the coil works against it. Even when the student connected the two wires directly, he got not much more than 0.7 amperes.
+Look at the voltage: at 5 km/h, only 3.33 volts with the lamp, and almost 5 volts without it. As soon as a current flows, the coil works against it. Even when the student connected the two wires directly, the current was not much more than 0.7 amperes.
 
 Above 12 km/h, the lamp gets more than it was made for. That's why good bike lights protect themselves: the light in the test of step 6 stopped the voltage at 6.8 volts.
 

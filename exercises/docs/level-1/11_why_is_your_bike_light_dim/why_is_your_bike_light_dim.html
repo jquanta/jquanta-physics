@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="generator" content="pandoc 3.15" />
+  <meta name="generator" content="pandoc 3.14" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
   <title>Why is your bike light dim?</title>
   <style>
@@ -60,7 +60,7 @@ padding: 0 4px; width: 4em;
 color: #aaaaaa;
 }
 pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa; padding-left: 4px; }
-div.sourceCode, :not(pre) > code.sourceCode
+div.sourceCode
 { }
 @media screen {
 pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
@@ -94,7 +94,27 @@ code span.st { color: #4070a0; }
 code span.va { color: #19177c; } 
 code span.vs { color: #4070a0; } 
 code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } 
-</style>
+@media print {
+html {
+color-scheme: light only;
+}
+html, body, pre, code {
+background-color: transparent;
+}
+body, a, a:visited, blockquote {
+color: black;
+}
+pre, code {
+padding: 0;
+}
+p, h2, h3 {
+orphans: 3;
+widows: 3;
+}
+h2, h3, h4 {
+page-break-after: avoid;
+}
+} </style>
   <style type="text/css">
 :root { color-scheme: light dark; --bg: light-dark(#fbfaf7, #1b1d21); --text: light-dark(#24292f, #e4e6ea); --soft: light-dark(#57606a, #a5adb8); --line: light-dark(#d9d6cf, #3b4048); --box: light-dark(#ffffff, #24272c); --accent: light-dark(#b8431f, #ff9a6b); --code: light-dark(#f3f1ea, #2b2f36); }
 :root[data-theme="light"] { color-scheme: light; }
@@ -175,9 +195,9 @@ or a faster change. In Java, the flux is a <code>MagneticFlux</code>,
 and the library knows the formula:
 <code>Magnetism.inducedVoltage(turns, change, time)</code>.</p>
 <h2 id="the-dynamo">The dynamo</h2>
-<p>A student of a university in Germany measured a real hub dynamo. He
-took the front wheel out of the bike, still in its fork, and turned it
-with a drill. These are the numbers of the dynamo:</p>
+<p>A student of a university in Germany measured a real hub dynamo. The
+student took the front wheel out of the bike, still in its fork, and
+turned it with a drill. These are the numbers of the dynamo:</p>
 <table>
 <thead>
 <tr>
@@ -524,8 +544,8 @@ than</em> the second one.</p>
 than a third. That&#39;s why your light is dim.</p>
 <p>Look at the voltage: at 5 km/h, only 3.33 volts with the lamp, and
 almost 5 volts without it. As soon as a current flows, the coil works
-against it. Even when the student connected the two wires directly, he
-got not much more than 0.7 amperes.</p>
+against it. Even when the student connected the two wires directly, the
+current was not much more than 0.7 amperes.</p>
 <p>Above 12 km/h, the lamp gets more than it was made for. That&#39;s why
 good bike lights protect themselves: the light in the test of step 6
 stopped the voltage at 6.8 volts.</p>
