@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#222" role="img" aria-label="On the left, your thumb seems to jump against the wall when you look with one eye and then with the other. On the right, a star seems to jump against stars that are much further away, when you look from the Earth in January and in July">
+<rect width="800" height="420" rx="12" fill="#f4f7fb"/>
+<text x="400" y="36" font-size="24" font-weight="bold" text-anchor="middle">Two eyes, two places, one jump</text>
+<rect x="40" y="58" width="340" height="40" rx="6" fill="#d9c7a7"/>
+<g fill="#e8b48a" stroke="#8a5a3c" stroke-width="2"><rect x="236" y="62" width="22" height="32" rx="10" opacity=".55"/><rect x="162" y="62" width="22" height="32" rx="10" opacity=".55"/></g>
+<g stroke="#57606a" stroke-width="2" stroke-dasharray="6 5"><path d="M170 360L247 90M250 360L173 90"/></g>
+<path d="M188 108H232" stroke="#c8452f" stroke-width="3"/><path d="M182 108l10-6v12ZM238 108l-10-6v12Z" fill="#c8452f"/>
+<text x="210" y="132" text-anchor="middle" fill="#c8452f" font-weight="bold">jump</text>
+<rect x="198" y="196" width="24" height="44" rx="11" fill="#e8b48a" stroke="#8a5a3c" stroke-width="3"/>
+<text x="236" y="226" font-weight="bold">thumb</text>
+<g fill="#fff" stroke="#222" stroke-width="2"><ellipse cx="170" cy="360" rx="18" ry="11"/><ellipse cx="250" cy="360" rx="18" ry="11"/></g>
+<g fill="#1f5fa8"><circle cx="170" cy="360" r="6"/><circle cx="250" cy="360" r="6"/></g>
+<text x="210" y="398" text-anchor="middle" font-weight="bold">Your eyes</text>
+<rect x="410" y="58" width="360" height="352" rx="10" fill="#1c2233"/>
+<g fill="#fff"><circle cx="440" cy="80" r="1.5"/><circle cx="470" cy="120" r="2"/><circle cx="520" cy="72" r="1.5"/><circle cx="700" cy="74" r="2"/><circle cx="740" cy="120" r="1.5"/><circle cx="760" cy="230" r="1.5"/><circle cx="430" cy="250" r="2"/><circle cx="455" cy="190" r="1.5"/><circle cx="730" cy="170" r="2"/></g>
+<g fill="#e2603a" opacity=".5"><circle cx="644" cy="80" r="7"/><circle cx="546" cy="80" r="7"/></g>
+<g stroke="#9aa3b8" stroke-width="2" stroke-dasharray="6 5"><path d="M485 330L644 84M705 330L546 84"/></g>
+<path d="M568 102H622" stroke="#ffb347" stroke-width="3"/><path d="M562 102l10-6v12ZM628 102l-10-6v12Z" fill="#ffb347"/>
+<circle cx="595" cy="160" r="9" fill="#e2603a"/>
+<text x="610" y="166" fill="#fff" font-weight="bold">star</text>
+<ellipse cx="595" cy="330" rx="110" ry="28" fill="none" stroke="#9aa3b8" stroke-width="2"/>
+<circle cx="595" cy="330" r="16" fill="#ffd23f"/>
+<g fill="#2f7fd0" stroke="#fff" stroke-width="2"><circle cx="485" cy="330" r="9"/><circle cx="705" cy="330" r="9"/></g>
+<g fill="#fff" text-anchor="middle"><text x="485" y="384">January</text><text x="705" y="384">July</text><text x="595" y="300">Sun</text><text x="595" y="128" fill="#ffb347" font-weight="bold">jump</text></g>
+<text x="595" y="404" fill="#fff" text-anchor="middle" font-weight="bold">The Earth</text>
+</svg>
