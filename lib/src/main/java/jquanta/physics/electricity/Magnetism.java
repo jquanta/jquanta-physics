@@ -5,8 +5,10 @@ import org.djunits.quantity.Angle;
 import org.djunits.quantity.Duration;
 import org.djunits.quantity.ElectricCharge;
 import org.djunits.quantity.ElectricCurrent;
+import org.djunits.quantity.ElectricPotential;
 import org.djunits.quantity.Force;
 import org.djunits.quantity.Length;
+import org.djunits.quantity.MagneticFlux;
 import org.djunits.quantity.MagneticFluxDensity;
 import org.djunits.quantity.Mass;
 import org.djunits.quantity.SIQuantity;
@@ -19,8 +21,9 @@ import java.util.List;
 
 import static org.djunits.util.Constants.VACUUMPERMEABILITY;
 
-/// A magnetic field pushes a charge that moves, and the Earth itself is a large magnet. DJUnits calls the strength of a magnetic
-/// field a "magnetic flux density", in tesla.
+/// A magnetic field pushes a charge that moves, a magnet that moves makes a voltage in a coil, and the Earth itself is a large
+/// magnet. DJUnits calls the strength of a magnetic field a "magnetic flux density", in tesla. The field times the area that
+/// it goes through is the "magnetic flux", in weber.
 ///
 /// The letters in the formulas:
 ///
@@ -36,6 +39,9 @@ import static org.djunits.util.Constants.VACUUMPERMEABILITY;
 /// | m | mass | kg |
 /// | T | time for one circle | s |
 /// | t | time | s |
+/// | Φ | magnetic flux: field times area | Wb |
+/// | N | number of turns of a coil | |
+/// | U | voltage | V |
 public final class Magnetism {
 
     /// How strong the field of the Earth is at the magnetic equator, at the ground.
@@ -56,6 +62,15 @@ public final class Magnetism {
     /// The other way around: how far from a long, straight wire the field is this strong. r = µ₀ · I / (2 · π · B).
     public static Length distanceFromWire(ElectricCurrent current, MagneticFluxDensity field) {
         return VACUUMPERMEABILITY.multiply(current).divide(field).scaleBy(1 / (2 * Math.PI)).as(Length.Unit.m);
+    }
+
+    /// The voltage that a coil gets when the magnetic flux through it changes: U = N · ΔΦ / Δt (Faraday's law). Every turn of
+    /// the coil gets the same voltage, and they add up. The faster the flux changes, the higher the voltage: that is how a
+    /// dynamo, a power station and an electric guitar work. This is the average voltage during that time, always positive.
+    /// Which way it pushes follows from Lenz's law. See
+    /// [Faraday's law of induction](https://en.wikipedia.org/wiki/Faraday%27s_law_of_induction).
+    public static ElectricPotential inducedVoltage(int turns, MagneticFlux change, Duration time) {
+        return change.divide(time).scaleBy(turns).abs();
     }
 
     /// How hard a magnetic field pushes a charge that moves: F = q · (v × B). The force is always at right angles to the
