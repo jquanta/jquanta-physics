@@ -25,10 +25,10 @@ public class WhyDoesAPlaneFlyACurve {
 
     /** The mean radius of the Earth. The maps use the same one. */
     static final Length EARTH_RADIUS = Navigation.EARTH_RADIUS;
-    /** The cruising speed of a Boeing 787: Mach 0.85. */
-    static final Speed CRUISING_SPEED = new Speed(903, Speed.Unit.km_h);
-    /** The fuel that a Boeing 787-9 uses on a long flight. */
-    static final LinearDensity FUEL_PER_KM = new Mass(5.85, Mass.Unit.kg).divide(kilometers(1)).as(LinearDensity.Unit.kg_m);
+    /** The cruising speed of an Airbus A330: Mach 0.82. */
+    static final Speed CRUISING_SPEED = new Speed(871, Speed.Unit.km_h);
+    /** The fuel that an Airbus A330-300 uses on a long flight. */
+    static final LinearDensity FUEL_PER_KM = new Mass(6.81, Mass.Unit.kg).divide(kilometers(1)).as(LinearDensity.Unit.kg_m);
     /** Burning 1 kg of jet fuel gives 3.157 kg of CO2, says ICAO. */
     static final double CO2_PER_FUEL = 3.157;
 
@@ -257,7 +257,7 @@ public class WhyDoesAPlaneFlyACurve {
         map.addInfo("Great circle", km(shortest) + ", start course " + degrees(startCourse(AMSTERDAM, VANCOUVER)));
         map.addInfo("Straight line on the map", km(straight) + ", course " + degrees(rhumbLineCourse(AMSTERDAM, VANCOUVER)));
         map.addInfo("The straight line is longer by", km(straight.subtract(shortest)));
-        map.addInfo("Extra for a Boeing 787-9", hours(flightTime(straight.subtract(shortest))) + " and "
+        map.addInfo("Extra for an Airbus A330-300", hours(flightTime(straight.subtract(shortest))) + " and "
                 + tonnes(fuel(straight.subtract(shortest))) + " of fuel");
         map.addInfo("Good to know", "On this map, Greenland looks much larger than it is. So the curve looks much longer, too.");
         return map;
