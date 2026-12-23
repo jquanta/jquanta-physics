@@ -96,7 +96,7 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 <nav><a class="home" href="../index.html">← JQuanta Physics</a></nav>
 <h1 id="for-teachers-choose-a-physics-exercise">For teachers: choose a
 physics exercise</h1>
-<p><strong>Thirty exercises in which students discover physics by
+<p><strong>Thirty-three exercises in which students discover physics by
 programming it. This page helps you choose one, prepare it and discuss
 it.</strong></p>
 <p><strong>Read first:</strong> <a href="https://jquanta.dev/docs/for_teachers.html">For teachers</a> tells
@@ -211,6 +211,22 @@ Is your desk bright enough?</a></td>
 <td>Own methods, <code>while</code>, a chart</td>
 <td>Area of a ball, given in a hint</td>
 <td>Step 4</td>
+</tr>
+<tr>
+<td><a href="../exercises/docs/level-1/11_why_is_your_bike_light_dim/why_is_your_bike_light_dim.html">11.
+Why is your bike light dim?</a></td>
+<td>Induction, Faraday&#39;s law, power</td>
+<td>Own methods, arrays of measurements, a chart</td>
+<td>Percentages. The formula is in the library</td>
+<td>Step 4</td>
+</tr>
+<tr>
+<td><a href="../exercises/docs/level-1/12_how_many_bananas_is_an_x_ray/how_many_bananas_is_an_x_ray.html">12.
+How many bananas is an X-ray?</a></td>
+<td>Radiation dose: gray, sievert, becquerel</td>
+<td>Own <code>record</code>, a list, a chart, <code>while</code></td>
+<td>Dividing very big and very small numbers</td>
+<td>Step 3</td>
 </tr>
 </tbody>
 </table>
@@ -328,6 +344,15 @@ Why so many volts?</a></td>
 <td>An array, small methods, a chart, searching</td>
 <td>Squares, percentages. The √3 is in the library</td>
 <td>Step 4</td>
+</tr>
+<tr>
+<td><a href="../exercises/docs/level-2/13_make_your_own_sundial/make_your_own_sundial.html">13.
+Make your own sundial</a></td>
+<td>The turning Earth, angles, time zones</td>
+<td>Directions, times of the day, small methods, a chart</td>
+<td>Sine, cosine and tangent. The formula is given, and it is in the
+library</td>
+<td>Step 3</td>
 </tr>
 </tbody>
 </table>
@@ -502,19 +527,49 @@ point from one to the other</td>
 </tr>
 <tr>
 <td>Why so many volts?</td>
-<td>Find the power lines near you on a map, with their voltage. Then look
-at a real pylon from the road: how many wires hang together in a
+<td>Find the power lines near you on a map, with their voltage. Then
+look at a real pylon from the road: how many wires hang together in a
 bundle?</td>
 <td><a href="https://openinframap.org/">Open Infrastructure Map</a>,
 binoculars</td>
+</tr>
+<tr>
+<td>Why is your bike light dim?</td>
+<td>Roll a bike one turn of the wheel and measure how far it goes. Then
+turn the wheel of a bike with a dynamo light, slowly and fast, and look
+at the light</td>
+<td>A bike with a dynamo, chalk, tape measure</td>
+</tr>
+<tr>
+<td>How many bananas is an X-ray?</td>
+<td>Look up the dose of a flight that you or your family made, with a
+flight-dose calculator, and turn it into bananas</td>
+<td>A computer</td>
+</tr>
+<tr>
+<td>Make your own sundial</td>
+<td>Put a stick in the ground that points north, as steep as your
+latitude. Mark the shadow when the clock says 12:00, 13:00 and 14:00,
+and compare it with the table of step 3</td>
+<td>Cardboard, a stick, a protractor, a compass app</td>
 </tr>
 </tbody>
 </table>
 <p><strong>Take care:</strong> nobody eats the lemon afterwards, or
 connects it to a phone. Nobody tries the lever with a real car. For the
 ambulance, stay on the pavement or behind the fence. And nobody goes
-outside to measure real lightning: that is done from behind a
-window.</p>
+outside to measure real lightning: that is done from behind a window.
+Turn the wheel of a bike that stands upside down or on a stand, and keep
+fingers out of the spokes. For the sundial, nobody looks straight into
+the Sun: look at the shadow.</p>
+<p><strong>The X-ray needs some care.</strong> How many bananas is an
+X-ray? is only about numbers: no real X-ray devices or radioactive
+sources in class. Some students may worry about a scan that they or
+somebody in their family had. Listen calmly, and tell them that the dose
+of a normal X-ray is small, like a few days of natural radiation, and
+that a doctor only makes a scan when it helps more than it harms. Don&#39;t
+guess about the risk for one person: that question is for their own
+doctor.</p>
 <p><strong>The power line needs some care.</strong> The exercise
 mentions a disease of children, leukemia, and explains why nobody knows
 if the field has anything to do with it. Perhaps a student lives near a
@@ -528,6 +583,13 @@ ask: <em>can it be right?</em></p>
 <ul>
 <li><strong>Mystery metal, step 4:</strong> the program says that the
 crown is made of gold. Why is that wrong?</li>
+<li><strong>Why is your bike light dim?, step 3:</strong> the dynamo is
+made for 6 volts, and the program says 14.6 volts at 15 km/h. Why does
+the lamp get much less?</li>
+<li><strong>How many bananas is an X-ray?, step 3:</strong>
+<code>as()</code> turns 1 milligray of alpha particles into 1
+millisievert, 20 times too little. Why does Java accept that, but refuse
+to add a gray to a sievert?</li>
 <li><strong>Ice in your lemonade, step 4:</strong> many programs say
 that eight ice cubes make the drink colder than 0 degrees. What did they
 forget?</li>
@@ -541,9 +603,12 @@ as heavy as the push of the sea, and it still breaks. Which question
 should you have asked?</li>
 <li><strong>Build the solar system, step 4:</strong> Mercury is 23
 degrees off, and there is no bug. When is a model good enough?</li>
-<li><strong>Why so many volts?, step 4:</strong> at 110 kV, the
-program calculates the heat without any problem. Why can't the line
-carry 600 MW at all?</li>
+<li><strong>Why so many volts?, step 4:</strong> at 110 kV, the program
+calculates the heat without any problem. Why can&#39;t the line carry 600 MW
+at all?</li>
+<li><strong>Make your own sundial, step 4:</strong> the Sun turns
+exactly 15 degrees every hour. Why are the hour lines on the dial not 15
+degrees apart?</li>
 <li><strong>An Earth without air, step 4:</strong> we chose the number
 0.78 because it gives the right answer. What does the program prove
 then?</li>
@@ -566,14 +631,20 @@ gives four times as much light on your desk. How much further away can
 the lamp be?</li>
 <li><strong>The impossible throw, step 5:</strong> does a bowling ball
 get less high than a basketball, if you throw it just as fast?</li>
+<li><strong>Why is your bike light dim?, step 4:</strong> you ride twice
+as fast. What happens to the voltage of the dynamo?</li>
+<li><strong>How many bananas is an X-ray?, step 4:</strong> do you get
+more radiation if you eat more bananas?</li>
 <li><strong>Ice in your lemonade, extra challenge:</strong> does water
 of 0 degrees cool as well as ice?</li>
 <li><strong>Jump with a parachute, extra challenge:</strong> must a
 parachute for two people be twice as wide?</li>
 <li><strong>Dry a lake with windmills, step 1:</strong> the wind blows
 twice as hard. How much more power is that?</li>
-<li><strong>Why so many volts?, step 5:</strong> a power line gets
-twice the voltage. How much less heat does it lose?</li>
+<li><strong>Why so many volts?, step 5:</strong> a power line gets twice
+the voltage. How much less heat does it lose?</li>
+<li><strong>Make your own sundial, step 5:</strong> in summer, your
+clock says 12:00. What does a sundial in Utrecht say?</li>
 <li><strong>Throw a ball around the Earth, step 3:</strong> is there
 gravity in the space station?</li>
 <li><strong>Under a power line, step 3:</strong> three wires instead of

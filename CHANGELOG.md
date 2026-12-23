@@ -6,6 +6,18 @@ Every version of JQuanta Physics, newest first. The version on top, with "Not re
 
 Not released yet.
 
+### The exercises
+
+- New in level 1: Why is your bike light dim?, about a bike dynamo, Faraday's law, and why the light is weak at walking speed.
+- New in level 1: How many bananas is an X-ray?, about radiation dose, gray and sievert, with every dose from a source.
+- New in level 2: Make your own sundial, about the hour lines of a garden sundial in Utrecht, and why it doesn't agree with your clock.
+
+### The formulas
+
+- `Magnetism.inducedVoltage`: the voltage of a coil when the magnetic flux through it changes (Faraday's law).
+- `Radiation`, new: the equivalent dose H = w · D, with the radiation weighting factors of ICRP 103.
+- `Sundial`, new: the hour lines of a garden sundial, and the equation of time.
+
 ## 0.1.0 (23 December 2026)
 
 The first version: 30 exercises, and the formulas on Maven Central.
