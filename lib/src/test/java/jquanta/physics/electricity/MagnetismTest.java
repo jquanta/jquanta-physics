@@ -40,6 +40,21 @@ public class MagnetismTest {
     }
 
     @Test
+    public void testInducedVoltage() {
+        // OpenStax College Physics 2e, example 23.1: one loop of radius 6.00 cm, the field goes from 0.0500 T to 0.250 T in
+        // 0.100 s. The flux changes by 0.200 T * 1.13e-2 m2, and that gives 22.6 mV
+        Area loop = new Area(Math.PI * 0.06 * 0.06, Area.Unit.m2);
+        MagneticFlux change = new MagneticFluxDensity(0.200, MagneticFluxDensity.Unit.T).multiply(loop);
+        Duration time = new Duration(0.100, Duration.Unit.s);
+        assertEquals(22.6, Magnetism.inducedVoltage(1, change, time).getInUnit(ElectricPotential.Unit.mV), 0.05);
+        // With 50 turns, 50 times as much. And a flux that goes down gives the same voltage
+        assertEquals(1.131, Magnetism.inducedVoltage(50, change, time).si, 0.001);
+        assertEquals(22.6, Magnetism.inducedVoltage(1, change.negate(), time).getInUnit(ElectricPotential.Unit.mV), 0.05);
+        // Twice as fast, twice the voltage
+        assertEquals(45.2, Magnetism.inducedVoltage(1, change, time.scaleBy(0.5)).getInUnit(ElectricPotential.Unit.mV), 0.1);
+    }
+
+    @Test
     public void testCircle() {
         // r = m * v / (q * B) = 1.6726e-27 * 1e7 / 1.602e-19 = 0.1044 m, and T = 2 * pi * m / (q * B) = 65.6 ns
         Speed speed = new Speed(1e7, Speed.Unit.m_s);

@@ -72,12 +72,14 @@ Every subject has its own package in `jquanta.physics`. In `mechanics`, for exam
 | `waves` | `Waves` | The speed of sound, echoes and the Doppler effect |
 | | `Light` | Colors, photons, refraction and lenses |
 | `electricity` | `Electricity` | Ohm's law, power, resistors, batteries, capacitors and charges |
-| | `Magnetism` | How a magnetic field pushes a charge that moves, the field around a wire, and the field of the Earth |
+| | `Magnetism` | How a magnetic field pushes a charge that moves, the field around a wire, the field of the Earth, and the voltage of a dynamo |
 | | `PowerLine` | The current in a power line, and its magnetic field at a distance |
 | `space` | `Gravitation` | The attraction between planets, satellites and escape speed |
 | | `SolarSystem` | Data: the Sun, the planets and the Moon |
+| | `Sundial` | The hour lines of a garden sundial, and the equation of time |
 | `modern` | `Relativity` | Slow clocks, E = mc² and black holes |
 | | `Decay` | Half-life, and the age of a mummy |
+| | `Radiation` | Absorbed and equivalent dose: gray, sievert and the weighting factor |
 | `simulation` | `Flight` | The path of a `Ball` through the air, step by step |
 
 `jquanta.physics.PhysicalConstants` has the constants that DJUnits does not have.
@@ -184,6 +186,8 @@ After that, you use the library:
 8. [Charge a phone with lemons](./exercises/docs/level-1/8_charge_a_phone_with_lemons/charge_a_phone_with_lemons.md) - 5 lemons, 50, or 500? About voltage, resistance, and a loop in a loop.
 9. [How far is the lightning?](./exercises/docs/level-1/9_how_far_is_the_lightning/how_far_is_the_lightning.md) - Is the storm coming closer, and why does thunder rumble? About the speed of sound, and your own `record`.
 10. [Is your desk bright enough?](./exercises/docs/level-1/10_is_your_desk_bright_enough/is_your_desk_bright_enough.md) - Your lamp gives 800 lumen. Is that enough for your homework? About light, and why it gets dark so quickly.
+11. [Why is your bike light dim?](./exercises/docs/level-1/11_why_is_your_bike_light_dim/why_is_your_bike_light_dim.md) - Your dynamo makes light from turning. Why is it weak when you ride slowly? About magnets, coils, and how turning makes a voltage.
+12. [How many bananas is an X-ray?](./exercises/docs/level-1/12_how_many_bananas_is_an_x_ray/how_many_bananas_is_an_x_ray.md) - A banana is a tiny bit radioactive. So how many bananas is an X-ray of your lungs? About radiation dose, gray and sievert.
 
 ### Level 2: from about 15 years old
 
@@ -201,6 +205,7 @@ You know your way around in Java. You combine several formulas, write your own t
 10. [A finger in the dike](./exercises/docs/level-2/10_a_finger_in_the_dike/a_finger_in_the_dike.md) - Can you stop the sea with one finger? About pressure, and adding up thin layers.
 11. [Build the solar system](./exercises/docs/level-2/11_build_the_solar_system/build_the_solar_system.md) - Where were the planets when you were born, and why does Mars sometimes go back? About orbits, dates, and looking from another place.
 12. [Why so many volts?](./exercises/docs/level-2/12_why_so_many_volts/why_so_many_volts.md) - A socket gives 230 volts. Why does a big power line need 380,000? About current, heat, and a chart that explains it.
+13. [Make your own sundial](./exercises/docs/level-2/13_make_your_own_sundial/make_your_own_sundial.md) - A stick, a piece of cardboard and the Sun make a clock. But why is it 40 minutes behind your phone? About the turning Earth, angles, and time zones.
 
 ### Level 3: from about 17 years old
 

@@ -236,4 +236,4 @@ And how many lux do you have on your own desk?
 
 Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
 
-**Next:** [How old is the mummy?](../../level-2/1_how_old_is_the_mummy/how_old_is_the_mummy.md), the first exercise of level 2.
+**Next:** [Why is your bike light dim?](../11_why_is_your_bike_light_dim/why_is_your_bike_light_dim.md)
