@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#222" role="img" aria-label="Two pans on an induction hob. Under the glass, a coil makes a magnetic field that goes back and forth 25,000 times per second. The steel pan gets hot in a thin layer at its bottom. The aluminum pan hardly gets warm">
+<rect width="800" height="420" rx="12" fill="#f4f7fb"/>
+<text x="400" y="46" font-size="24" font-weight="bold" text-anchor="middle">Why does induction not heat an aluminum pan?</text>
+<path d="M40 262H760V338Q760 350 748 350H52Q40 350 40 338Z" fill="#dfe4ea" stroke="#57606a" stroke-width="3"/>
+<path d="M105 196L30 186" stroke="#2b2f36" stroke-width="12" stroke-linecap="round"/><path d="M105 168H335V240Q335 248 327 248H113Q105 248 105 240Z" fill="#4a4f57" stroke="#2b2f36" stroke-width="3" stroke-linejoin="round"/>
+<path d="M695 196L770 186" stroke="#8c96a3" stroke-width="12" stroke-linecap="round"/><path d="M465 168H695V240Q695 248 687 248H473Q465 248 465 240Z" fill="#d5dae1" stroke="#8c96a3" stroke-width="3" stroke-linejoin="round"/>
+<path d="M106 243H334" stroke="#c8452f" stroke-width="5" stroke-linecap="round"/>
+<clipPath id="bottom"><rect x="40" y="226" width="720" height="124"/></clipPath>
+<g clip-path="url(#bottom)" fill="none" stroke="#1f5fa8" stroke-width="2.5" stroke-dasharray="6 5"><ellipse cx="158" cy="262" rx="44" ry="34"/><ellipse cx="282" cy="262" rx="44" ry="34"/><ellipse cx="518" cy="262" rx="44" ry="34"/><ellipse cx="642" cy="262" rx="44" ry="34"/></g>
+<rect x="40" y="250" width="720" height="12" rx="3" fill="#2b2f36"/>
+<g fill="#d98200" stroke="#8a4b12" stroke-width="2"><circle cx="196" cy="282" r="6"/><circle cx="244" cy="282" r="6"/><circle cx="181" cy="282" r="6"/><circle cx="259" cy="282" r="6"/><circle cx="166" cy="282" r="6"/><circle cx="274" cy="282" r="6"/><circle cx="151" cy="282" r="6"/><circle cx="289" cy="282" r="6"/><circle cx="136" cy="282" r="6"/><circle cx="304" cy="282" r="6"/><circle cx="121" cy="282" r="6"/><circle cx="319" cy="282" r="6"/><circle cx="556" cy="282" r="6"/><circle cx="604" cy="282" r="6"/><circle cx="541" cy="282" r="6"/><circle cx="619" cy="282" r="6"/><circle cx="526" cy="282" r="6"/><circle cx="634" cy="282" r="6"/><circle cx="511" cy="282" r="6"/><circle cx="649" cy="282" r="6"/><circle cx="496" cy="282" r="6"/><circle cx="664" cy="282" r="6"/><circle cx="481" cy="282" r="6"/><circle cx="679" cy="282" r="6"/></g>
+<g fill="none" stroke="#d98200" stroke-width="3" stroke-linecap="round"><path d="M190 150q-8 -10 0 -20t0 -20"/><path d="M220 158q-8 -10 0 -20t0 -20"/><path d="M250 150q-8 -10 0 -20t0 -20"/></g>
+<text x="220" y="98" text-anchor="middle" font-weight="bold" fill="#7c2415">Hot</text>
+<text x="580" y="140" text-anchor="middle" font-weight="bold" fill="#123a66">Hardly warm</text>
+<g fill="#fff" font-weight="bold" text-anchor="middle"><text x="220" y="213">Steel</text></g>
+<g fill="#2b2f36" font-weight="bold" text-anchor="middle"><text x="580" y="213">Aluminum</text></g>
+<g font-weight="bold" fill="#123a66" text-anchor="middle"><text x="220" y="320">Coil</text><text x="580" y="320">Coil</text></g>
+<text x="400" y="385" text-anchor="middle" fill="#123a66">The same coil, the same current: 25,000 times back and forth per second</text>
+</svg>
