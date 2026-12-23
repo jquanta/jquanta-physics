@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" font-size="18" role="img" aria-label="A fidget spinner with three weighted arms turns around its ball bearing. Friction in the bearing and drag of the air slow it down. A small graph shows its angular velocity falling to zero.">
+<rect width="800" height="420" rx="12" fill="#f4f7fb"/>
+<text x="400" y="46" text-anchor="middle" font-size="24" font-weight="bold" fill="#123a66">Why does a fidget spinner stop?</text>
+<path d="M150.1 165A150 150 0 0 1 409.9 165" fill="none" stroke="#c8452f" stroke-width="4"/>
+<polygon points="415.9,175.4 414.96,159.8 402.8,166.8" fill="#c8452f"/>
+<text x="420" y="140" font-size="22" font-weight="bold" fill="#7c2415">ω</text>
+<g stroke="#1f5fa8" stroke-width="64" stroke-linecap="round"><line x1="280" y1="240" x2="280" y2="150"/><line x1="280" y1="240" x2="357.9" y2="285"/><line x1="280" y1="240" x2="202.1" y2="285"/></g>
+<g fill="#cfd6de" stroke="#57606a" stroke-width="3"><circle cx="280" cy="150" r="22"/><circle cx="357.9" cy="285" r="22"/><circle cx="202.1" cy="285" r="22"/><circle cx="280" cy="240" r="26"/></g>
+<g fill="#ffffff" stroke="#57606a" stroke-width="2"><circle cx="280" cy="150" r="8"/><circle cx="357.9" cy="285" r="8"/><circle cx="202.1" cy="285" r="8"/><circle cx="280" cy="240" r="10"/></g>
+<g fill="#d98200"><circle cx="280" cy="219" r="4"/><circle cx="298" cy="230" r="4"/><circle cx="298" cy="250" r="4"/><circle cx="280" cy="261" r="4"/><circle cx="262" cy="250" r="4"/><circle cx="262" cy="230" r="4"/></g>
+<g fill="none" stroke="#57606a" stroke-width="2" stroke-linecap="round"><path d="M100 300q10 -8 20 0t20 0"/><path d="M92 318q10 -8 20 0t20 0"/><path d="M104 336q10 -8 20 0t20 0"/></g>
+<text x="92" y="362" font-size="16" fill="#123a66">air drag</text>
+<line x1="248" y1="370" x2="272" y2="258" stroke="#57606a" stroke-width="1.5"/>
+<text x="180" y="392" font-size="16" fill="#123a66">friction in the ball bearing</text>
+<text x="250" y="80" font-size="16" fill="#123a66" text-anchor="end">weight in each arm</text>
+<line x1="230" y1="84" x2="268" y2="134" stroke="#57606a" stroke-width="1.5"/>
+<rect x="520" y="100" width="250" height="250" rx="10" fill="#ffffff" stroke="#57606a" stroke-width="2"/>
+<g stroke="#57606a" stroke-width="2"><line x1="550" y1="120" x2="550" y2="320"/><line x1="550" y1="320" x2="755" y2="320"/></g>
+<text x="536" y="132" font-size="18" font-weight="bold" fill="#7c2415" text-anchor="middle">ω</text>
+<text x="752" y="340" font-size="16" fill="#123a66" text-anchor="end">time</text>
+<line x1="552" y1="135" x2="735" y2="320" stroke="#1f5fa8" stroke-width="3" stroke-dasharray="8 6"/>
+<polyline points="552,135 574.5,190 597,224.3 619.5,248.3 642,267 664.5,282.5 687,296 709.5,308.4 731.6,320" fill="none" stroke="#2f8f4e" stroke-width="3" stroke-linejoin="round"/>
+<g fill="#c8452f"><circle cx="552" cy="135" r="5"/><circle cx="574.5" cy="190.5" r="5"/><circle cx="597" cy="227.5" r="5"/><circle cx="619.5" cy="251" r="5"/><circle cx="642" cy="267.9" r="5"/><circle cx="664.5" cy="279.6" r="5"/><circle cx="687" cy="291.4" r="5"/><circle cx="709.5" cy="303.2" r="5"/><circle cx="729.8" cy="316.6" r="5"/></g>
+<text x="645" y="380" font-size="16" fill="#123a66" text-anchor="middle">slowing down: is it even?</text>
+</svg>
