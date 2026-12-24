@@ -37,6 +37,10 @@ Not released yet.
 - `Navigation`, new in the package `earth`: the great circle between two places (distance, start and end course, points on the way) and the rhumb line (distance and course).
 - `AlternatingCurrent`, new: the frequency of a coil and a capacitor in resonance, f = 1 / (2π √(L C)), how deep an alternating current goes into a metal (the skin depth), and the resistance of that skin. The resistivity is an `SIQuantity` in Ω·m, because DJUnits has no quantity for it.
 
+### Uses
+
+- JQuanta Common 0.3.1, with a fix for maps across the date line.
+
 ## 0.1.0 (23 December 2026)
 
 The first version: 30 exercises, and the formulas on Maven Central.
