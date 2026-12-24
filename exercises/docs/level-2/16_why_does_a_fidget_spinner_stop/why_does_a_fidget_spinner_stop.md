@@ -267,4 +267,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **Slow motion on a phone:** [iPhone 16e technical specifications](https://support.apple.com/en-us/122208) of Apple: slow motion at 120 or 240 frames per second.
 - **The physics:** [Fidget spinner](https://en.wikipedia.org/wiki/Fidget_spinner), [Rotation around a fixed axis](https://en.wikipedia.org/wiki/Rotation_around_a_fixed_axis) and [Rotational energy](https://en.wikipedia.org/wiki/Rotational_energy) on Wikipedia.
 
-**Next:** [Land on the Moon](../../level-3/1_land_on_the_moon/land_on_the_moon.md), the first exercise of level 3.
+**Next:** [Why does induction not heat an aluminum pan?](../17_why_does_induction_not_heat_an_aluminum_pan/why_does_induction_not_heat_an_aluminum_pan.md)

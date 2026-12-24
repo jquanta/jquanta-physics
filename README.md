@@ -219,6 +219,7 @@ You know your way around in Java. You combine several formulas, write your own t
 14. [Weigh Jupiter](./exercises/docs/level-2/14_weigh_jupiter/weigh_jupiter.md) - You can't put a planet on a scale. But its moons tell you how heavy it is. About gravity, orbits, and Kepler's third law.
 15. [Where was the earthquake?](./exercises/docs/level-2/15_where_was_the_earthquake/where_was_the_earthquake.md) - Three seismometers felt the same earthquake, a few seconds apart. Where was it? About P and S waves, distance from a time difference, and a real map.
 16. [Why does a fidget spinner stop?](./exercises/docs/level-2/16_why_does_a_fidget_spinner_stop/why_does_a_fidget_spinner_stop.md) - One flick, and it hums for a minute and a half. Then it stops. Where did its spin go? About rotation, angular acceleration, torque, and rotational energy.
+17. [Why does induction not heat an aluminum pan?](./exercises/docs/level-2/17_why_does_induction_not_heat_an_aluminum_pan/why_does_induction_not_heat_an_aluminum_pan.md) - A steel pan is hot in a minute, but an aluminum pan hardly gets warm. Both are metal, so why? About a coil and a capacitor in resonance, the skin effect, and resistance and heat.
 
 ### Level 3: from about 17 years old
 
