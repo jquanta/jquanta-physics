@@ -1,0 +1,210 @@
+# The booster of Starship Flight 5 (13 October 2024), from its highest point until the arms catch it
+# Every line is one second: seconds after liftoff, speed (km/h), height (whole km)
+# Somebody let a computer read these numbers from the screen of the SpaceX webcast. The speed is the total speed, in any direction
+# From https://github.com/Boldz5/Starship_Flight_Telemetry, seconds 235 to 418, downloaded on 24 December 2026, with this license:
+#
+# MIT License
+#
+# Copyright (c) 2026 Boldz5
+#
+# Permission is hereby granted, free of charge, to any person obtaining a copy
+# of this software and associated documentation files (the "Software"), to deal
+# in the Software without restriction, including without limitation the rights
+# to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+# copies of the Software, and to permit persons to whom the Software is
+# furnished to do so, subject to the following conditions:
+#
+# The above copyright notice and this permission notice shall be included in all
+# copies or substantial portions of the Software.
+#
+# THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+# IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+# FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+# AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+# LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+# OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+# SOFTWARE.
+235, 1853, 96
+236, 1853, 96
+237, 1853, 96
+238, 1854, 96
+239, 1856, 96
+240, 1858, 96
+241, 1862, 96
+242, 1865, 96
+243, 1870, 96
+244, 1874, 96
+245, 1880, 95
+246, 1886, 95
+247, 1893, 95
+248, 1900, 95
+249, 1908, 95
+250, 1917, 95
+251, 1926, 95
+252, 1935, 95
+253, 1945, 94
+254, 1956, 94
+255, 1967, 94
+256, 1979, 94
+257, 1991, 94
+258, 2004, 93
+259, 2017, 93
+260, 2032, 93
+261, 2047, 93
+262, 2062, 92
+263, 2078, 92
+264, 2094, 92
+265, 2109, 92
+266, 2126, 91
+267, 2143, 91
+268, 2160, 91
+269, 2179, 90
+270, 2197, 90
+271, 2216, 90
+272, 2235, 89
+273, 2254, 89
+274, 2274, 89
+275, 2294, 88
+276, 2314, 88
+277, 2334, 88
+278, 2355, 87
+279, 2376, 87
+280, 2398, 86
+281, 2419, 86
+282, 2441, 86
+283, 2463, 85
+284, 2486, 85
+285, 2509, 84
+286, 2532, 84
+287, 2556, 83
+288, 2578, 83
+289, 2602, 82
+290, 2627, 82
+291, 2651, 81
+292, 2675, 81
+293, 2700, 80
+294, 2725, 80
+295, 2750, 79
+296, 2775, 78
+297, 2801, 78
+298, 2827, 77
+299, 2853, 77
+300, 2879, 76
+301, 2905, 75
+302, 2932, 75
+303, 2957, 74
+304, 2984, 73
+305, 3011, 73
+306, 3038, 72
+307, 3066, 71
+308, 3093, 71
+309, 3120, 70
+310, 3147, 69
+311, 3175, 69
+312, 3203, 68
+313, 3231, 67
+314, 3259, 66
+315, 3287, 66
+316, 3315, 65
+317, 3344, 64
+318, 3372, 63
+319, 3401, 63
+320, 3429, 62
+321, 3458, 61
+322, 3487, 60
+323, 3516, 59
+324, 3545, 59
+325, 3574, 58
+326, 3604, 57
+327, 3633, 56
+328, 3663, 55
+329, 3692, 54
+330, 3722, 54
+331, 3751, 53
+332, 3781, 52
+333, 3810, 51
+334, 3840, 50
+335, 3870, 49
+336, 3900, 48
+337, 3930, 47
+338, 3960, 46
+339, 3990, 45
+340, 4019, 44
+341, 4048, 43
+342, 4077, 42
+343, 4106, 41
+344, 4134, 40
+345, 4162, 39
+346, 4191, 38
+347, 4219, 37
+348, 4246, 36
+349, 4271, 35
+350, 4295, 34
+351, 4318, 33
+352, 4339, 32
+353, 4357, 30
+354, 4372, 29
+355, 4384, 28
+356, 4392, 27
+357, 4395, 26
+358, 4392, 25
+359, 4382, 24
+360, 4364, 23
+361, 4336, 22
+362, 4296, 20
+363, 4243, 19
+364, 4174, 18
+365, 4085, 17
+366, 3977, 16
+367, 3852, 15
+368, 3715, 14
+369, 3563, 13
+370, 3400, 12
+371, 3236, 12
+372, 3069, 11
+373, 2905, 10
+374, 2747, 9
+375, 2596, 9
+376, 2454, 8
+377, 2321, 7
+378, 2200, 7
+379, 2083, 6
+380, 1978, 6
+381, 1882, 5
+382, 1793, 5
+383, 1711, 4
+384, 1633, 4
+385, 1559, 3
+386, 1491, 3
+387, 1430, 3
+388, 1378, 2
+389, 1332, 2
+390, 1292, 2
+391, 1257, 1
+392, 1190, 1
+393, 1064, 1
+394, 897, 1
+395, 708, 0
+396, 525, 0
+397, 343, 0
+398, 238, 0
+399, 220, 0
+400, 207, 0
+401, 189, 0
+402, 171, 0
+403, 156, 0
+404, 140, 0
+405, 124, 0
+406, 106, 0
+407, 90, 0
+408, 74, 0
+409, 60, 0
+410, 46, 0
+411, 32, 0
+412, 18, 0
+413, 11, 0
+414, 9, 0
+415, 3, 0
+416, 3, 0
+417, 1, 0
+418, 0, 0
