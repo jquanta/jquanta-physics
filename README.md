@@ -82,6 +82,7 @@ Every subject has its own package in `jquanta.physics`. In `mechanics`, for exam
 | | `Parallax` | The distance to a star from its parallax |
 | | `Body` | Stars and planets that pull at each other, for your own simulation |
 | `earth` | `Horizon` | How far you can see on a round Earth, and how much of a far tower is hidden |
+| | `Atmosphere` | How cold, thin and heavy the air is at each height, and the speed of sound there |
 | | `Earthquake` | The distance to an earthquake from the time between its P and S waves |
 | | `Navigation` | The shortest way over the Earth (a great circle) and the way with one compass course (a rhumb line): lengths and courses |
 | `modern` | `Relativity` | Slow clocks, E = mc² and black holes |
@@ -235,6 +236,7 @@ No single formula gives the answer, so you design the whole program yourself.
 8. [A proton that cannot escape](./exercises/docs/level-3/8_a_proton_that_cannot_escape/a_proton_that_cannot_escape.md) - It flies at a third of the speed of light, and nothing holds it. Why can't it get away? About magnetic fields, the Van Allen belt, and a simulation that breaks a law of nature.
 9. [Three stars that pull at each other](./exercises/docs/level-3/9_three_stars_that_pull_at_each_other/three_stars_that_pull_at_each_other.md) - Two stars go around each other forever. What happens when there are three? About gravity between several stars, energy that must stay the same, and chaos.
 10. [Why does a plane fly a curve?](./exercises/docs/level-3/10_why_does_a_plane_fly_a_curve/why_does_a_plane_fly_a_curve.md) - On a map, the flight from Amsterdam to Vancouver makes a big curve to the north. Isn't a straight line shorter? About great circles, compass courses, and a map that can't tell the truth.
+11. [Catch a rocket with chopsticks](./exercises/docs/level-3/11_catch_a_rocket_with_chopsticks/catch_a_rocket_with_chopsticks.md) - A booster of 71 meters falls from space, and it has no legs. Can you stop it exactly between the arms of a tower? About air drag, thrust, a landing in the last seconds, and the numbers of a real flight.
 
 ### Good to know
 

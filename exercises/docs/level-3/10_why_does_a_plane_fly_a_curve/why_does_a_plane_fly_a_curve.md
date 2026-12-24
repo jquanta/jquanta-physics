@@ -315,4 +315,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **The wind:** [Jet stream](https://en.wikipedia.org/wiki/Jet_stream) on Wikipedia.
 - **The map:** © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), downloaded on 23 December 2026.
 
-**This was the last exercise.** Now it is your turn: what do *you* want to know? Look through [the library](https://github.com/jquanta/jquanta-physics#what-is-in-the-library), and make up your own question.
+**Next:** [Catch a rocket with chopsticks](../11_catch_a_rocket_with_chopsticks/catch_a_rocket_with_chopsticks.md).
