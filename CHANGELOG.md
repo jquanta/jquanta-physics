@@ -20,6 +20,7 @@ Not released yet.
 - New in level 2: Why does a fidget spinner stop?, about angular velocity, angular acceleration, torque and rotational energy, and a spin-down model with friction and air drag next to a real measurement.
 - New in level 2: Why does induction not heat an aluminum pan?, about a coil and a capacitor in resonance, the skin effect, and why steel gets 40 times as much heat as aluminum. It is the first exercise with `ElectricalInductance`.
 - New in level 3: Why does a plane fly a curve?, about the great circle from Amsterdam to Vancouver, the straight line on a Mercator map that is 1,296 km longer, and a real map.
+- New in level 3: Catch a rocket with chopsticks, about the booster of Starship that flies back into the arms of its tower: air drag from space to the ground, the speed of sound, a landing burn with a margin of 2.5 seconds, next to the speed of the real Flight 5, and an animation that you can zoom from 96 km down to the arms.
 - On the homepage, seven topic buttons, such as Space, The Earth and Electricity and magnetism, show the exercises about one topic from all levels together.
 
 ### The formulas
@@ -36,10 +37,11 @@ Not released yet.
 - `AngularMotion`, new: rotation that speeds up or slows down, with angular acceleration, the time to stop, the rounds, the moment of inertia of a small weight (in kg·m², because DJUnits has no quantity for it), torque, rotational energy and work.
 - `Navigation`, new in the package `earth`: the great circle between two places (distance, start and end course, points on the way) and the rhumb line (distance and course).
 - `AlternatingCurrent`, new: the frequency of a coil and a capacitor in resonance, f = 1 / (2π √(L C)), how deep an alternating current goes into a metal (the skin depth), and the resistance of that skin. The resistivity is an `SIQuantity` in Ω·m, because DJUnits has no quantity for it.
+- `Atmosphere`, new in the package `earth`: the temperature, pressure and density of the air at each height, the speed of sound there and the Mach number, from the US Standard Atmosphere of 1976. Above 86 km, a good guess.
 
 ### Uses
 
-- JQuanta Common 0.3.1, with a fix for maps across the date line.
+- JQuanta Common 0.4.0: zoom in on charts and animations, fly through a sky that gets black high up, and no more trouble with maps across the date line.
 
 ## 0.1.0 (23 December 2026)
 
