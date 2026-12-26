@@ -39,7 +39,7 @@ jobs:
           server-password: CENTRAL_TOKEN
       - name: The tag and the version in pom.xml are the same
         run: |
-          version=$(mvn -B -q help:evaluate -Dexpression=project.version -DforceStdout)
+          version=$(./mvnw -B -q help:evaluate -Dexpression=project.version -DforceStdout)
           if [ "v$version" != "$GITHUB_REF_NAME" ]; then
             echo "The tag is $GITHUB_REF_NAME, but pom.xml says $version"
             exit 1
@@ -55,13 +55,13 @@ jobs:
             echo "::error::CHANGELOG.md still says that $version is not released yet"; exit 1
           fi
       - name: Test the library and the exercises
-        run: xvfb-run -a mvn -B verify
+        run: xvfb-run -a ./mvnw -B verify
       - name: Sign and publish the library
         # Only the parent pom and lib, not the exercises. bc: sign in Java, so
         # no gpg program and no password prompt. The job waits until Maven
         # Central has really published it.
         run: >
-          mvn -B -Prelease deploy -pl .,lib -DskipTests
+          ./mvnw -B -Prelease deploy -pl .,lib -DskipTests
           -Dgpg.signer=bc -DautoPublish=true -DwaitUntil=published
         env:
           CENTRAL_USERNAME: ${{ secrets.CENTRAL_USERNAME }}
