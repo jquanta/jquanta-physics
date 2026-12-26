@@ -110,7 +110,7 @@ If the booster falls straight down, this is -1. The drag is then `-partUp` times
 | 2.0 | 4,362 km/h | 28.3 km | 963 km/h |
 | *The real flight* | *4,395 km/h* | *26 km* | *1,292 km/h* |
 
-About 1.5. That is a lot: a ball has about 0.5. The booster falls with its flat side full of engines in front, it has four *grid fins* that stick out, and air resists more when you go faster than sound.
+About 1.5. That is a lot: a ball has about 0.5. The booster falls with its flat side full of engines in front, it has four *grid fins* that stick out, and air resists more when you go faster than sound. Perhaps there is something else as well: a real booster can fly a bit tilted, and then the air also pushes against its long side.
 
 You have just found out something that SpaceX never told you, from the numbers on a screen. But be careful: a heavier booster falls through the air more easily. If it weighs more than we guessed, its drag coefficient must be higher too.
 
@@ -320,6 +320,7 @@ And the catch. The booster comes in, the arms are closed, and the engines can st
 - **Good guesses:** SpaceX doesn't publish how heavy this booster is without fuel, how much fuel it keeps for the landing, how low its engines can go, and how high exactly it hangs. Without fuel, we found everything from 160 to 275 tons, and we chose 200. With other numbers, the drag coefficient of step 2 and the window of step 6 change as well.
 - **Our choice:** an arm that gives way 1 meter, and a safe speed of 3 m/s. The webcast showed 9 km/h (2.5 m/s) around the catch.
 - **Left out:** a drag coefficient that changes with the speed. A real one is highest around the speed of sound.
+- **Left out:** the tilt. Our booster always falls with its engines exactly in front. If the real one was tilted for a part of the way, it had more area to brake with, and our drag coefficient of 1.5 is a bit too high for its shape alone.
 - **Left out:** the wind, steering, and the grid fins that aim the booster at the tower. Our booster always arrives at exactly the right place, because we move the tower there afterwards. A real one has to hit a gap that is only a little wider than itself. That is the hardest part!
 
 ## Extra challenges
@@ -353,4 +354,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **The air:** the [U.S. Standard Atmosphere, 1976](https://ntrs.nasa.gov/citations/19770009539) of NOAA, NASA and the U.S. Air Force.
 - **The pictures of the booster and the tower:** we drew them ourselves. JQuanta has nothing to do with SpaceX.
 
-**This was the last exercise.** Now it is your turn: what do *you* want to know? Look through [the library](https://github.com/jquanta/jquanta-physics#what-is-in-the-library), and make up your own question.
+**Next:** [Why does a spaceship fall on its belly?](../12_why_does_a_spaceship_fall_on_its_belly/why_does_a_spaceship_fall_on_its_belly.md)

@@ -1,0 +1,140 @@
+# The ship of Starship Flight 5 (13 October 2024), from 12 km high until it stands in the Indian Ocean
+# Every line is one second: seconds after liftoff, speed (km/h), height (whole km, rounded down)
+# Somebody let a computer read these numbers from the screen of the SpaceX webcast. The speed is the total speed, in any direction
+# From https://github.com/Boldz5/Starship_Flight_Telemetry, seconds 3830 to 3943, downloaded on 26 December 2026, with this license:
+#
+# MIT License
+#
+# Copyright (c) 2026 Boldz5
+#
+# Permission is hereby granted, free of charge, to any person obtaining a copy
+# of this software and associated documentation files (the "Software"), to deal
+# in the Software without restriction, including without limitation the rights
+# to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+# copies of the Software, and to permit persons to whom the Software is
+# furnished to do so, subject to the following conditions:
+#
+# The above copyright notice and this permission notice shall be included in all
+# copies or substantial portions of the Software.
+#
+# THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+# IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+# FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+# AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+# LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+# OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+# SOFTWARE.
+3830, 603, 11
+3831, 598, 11
+3832, 593, 11
+3833, 589, 11
+3834, 584, 11
+3835, 579, 11
+3836, 574, 10
+3837, 569, 10
+3838, 564, 10
+3839, 559, 10
+3840, 554, 10
+3841, 550, 10
+3842, 545, 10
+3843, 542, 9
+3844, 538, 9
+3845, 534, 9
+3846, 529, 9
+3847, 525, 9
+3848, 522, 9
+3849, 519, 9
+3850, 515, 8
+3851, 511, 8
+3852, 507, 8
+3853, 503, 8
+3854, 499, 8
+3855, 495, 8
+3856, 492, 8
+3857, 488, 7
+3858, 484, 7
+3859, 480, 7
+3860, 477, 7
+3861, 474, 7
+3862, 471, 7
+3863, 467, 7
+3864, 464, 7
+3865, 460, 6
+3866, 457, 6
+3867, 454, 6
+3868, 452, 6
+3869, 449, 6
+3870, 445, 6
+3871, 442, 6
+3872, 439, 6
+3873, 437, 5
+3874, 435, 5
+3875, 433, 5
+3876, 430, 5
+3877, 427, 5
+3878, 425, 5
+3879, 422, 5
+3880, 420, 5
+3881, 417, 4
+3882, 415, 4
+3883, 412, 4
+3884, 410, 4
+3885, 407, 4
+3886, 405, 4
+3887, 403, 4
+3888, 401, 4
+3889, 399, 4
+3890, 397, 3
+3891, 394, 3
+3892, 392, 3
+3893, 390, 3
+3894, 387, 3
+3895, 384, 3
+3896, 380, 3
+3897, 378, 3
+3898, 376, 3
+3899, 373, 2
+3900, 371, 2
+3901, 369, 2
+3902, 367, 2
+3903, 365, 2
+3904, 363, 2
+3905, 361, 2
+3906, 359, 2
+3907, 357, 2
+3908, 355, 2
+3909, 354, 1
+3910, 352, 1
+3911, 350, 1
+3912, 348, 1
+3913, 346, 1
+3914, 345, 1
+3915, 343, 1
+3916, 341, 1
+3917, 339, 1
+3918, 338, 1
+3919, 336, 1
+3920, 335, 0
+3921, 334, 0
+3922, 333, 0
+3923, 332, 0
+3924, 336, 0
+3925, 337, 0
+3926, 322, 0
+3927, 293, 0
+3928, 252, 0
+3929, 203, 0
+3930, 165, 0
+3931, 127, 0
+3932, 89, 0
+3933, 59, 0
+3934, 56, 0
+3935, 57, 0
+3936, 55, 0
+3937, 43, 0
+3938, 43, 0
+3939, 47, 0
+3940, 46, 0
+3941, 28, 0
+3942, 12, 0
+3943, 7, 0

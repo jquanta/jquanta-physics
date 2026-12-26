@@ -34,3 +34,5 @@ code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
 code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
 code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+/* On paper, every page is light */
+@media print { :root, :root[data-theme] { color-scheme: light only; } }

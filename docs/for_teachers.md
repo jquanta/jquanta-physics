@@ -1,6 +1,6 @@
 # For teachers: choose a physics exercise
 
-**Forty-three exercises in which students discover physics by programming it. This page helps you choose one, prepare it and discuss it.**
+**Forty-four exercises in which students discover physics by programming it. This page helps you choose one, prepare it and discuss it.**
 
 **Read first:** [For teachers](https://jquanta.dev/docs/for_teachers.html) tells you what is the same for every subject: how an exercise works, why Java checks the units, and what your school computers need.
 
@@ -82,8 +82,9 @@ Students design the whole program themselves.
 | [9. Three stars that pull at each other](../exercises/docs/level-3/9_three_stars_that_pull_at_each_other/three_stars_that_pull_at_each_other.md) | Gravity between several stars, energy that must stay the same, chaos | Your own simulation with records and vectors, two kinds of steps, steps that change their size | Adding arrows, square roots, Kepler's third law | Step 4 |
 | [10. Why does a plane fly a curve?](../exercises/docs/level-3/10_why_does_a_plane_fly_a_curve/why_does_a_plane_fly_a_curve.md) | Great circles, rhumb lines, compass courses, the Mercator map | Records for places and 3D arrows, routes as lists of a thousand pieces, a chart and a real map | Dot and cross products, sine and cosine, atan2, ln tan | Step 3 |
 | [11. Catch a rocket with chopsticks](../exercises/docs/level-3/11_catch_a_rocket_with_chopsticks/catch_a_rocket_with_chopsticks.md) | Air drag, Mach number, thrust and weight, momentum | Records, interfaces, an autopilot, reading measurements from a file, an animation with zoom | Square roots, Pythagoras, splitting a force in two directions | Step 4 |
+| [12. Why does a spaceship fall on its belly?](../exercises/docs/level-3/12_why_does_a_spaceship_fall_on_its_belly/why_does_a_spaceship_fall_on_its_belly.md) | Terminal speed, energy, torque, moment of inertia | An autopilot that steers in two directions, pictures that turn, reading measurements from a file | Sine and cosine, radians, square roots | Step 5 |
 
-**Do these first:** it helps to do The big drop before Land on the Moon, Basketball and The impossible throw before the golf shot, Land on the Moon before Journey to a star and before the ball around the Earth, the balloon before the fish and before the Earth without air, the fish before the power line, the ball around the Earth before the proton, the ball around the Earth and the proton before the three stars, the power line before the plane that flies a curve, and Land on the Moon before the rocket and the chopsticks.
+**Do these first:** it helps to do The big drop before Land on the Moon, Basketball and The impossible throw before the golf shot, Land on the Moon before Journey to a star and before the ball around the Earth, the balloon before the fish and before the Earth without air, the fish before the power line, the ball around the Earth before the proton, the ball around the Earth and the proton before the three stars, the power line before the plane that flies a curve, Land on the Moon before the rocket and the chopsticks, and the rocket and the chopsticks before the spaceship on its belly.
 
 ## Do it for real
 
@@ -118,6 +119,7 @@ Many answers can be checked with simple things. Comparing a program with a real 
 | Three stars that pull at each other | Hang a magnet on a string above three magnets on the table. Let it go five times from almost the same place: above which magnet does it stop? | String, four magnets, tape |
 | Why does a plane fly a curve? | Pull a string tight on a globe from Amsterdam to Vancouver, and see where it goes. Then follow the straight line of a flat world map on the globe with a second string. Which string is longer? | A globe, two strings, a flat world map, a ruler |
 | Catch a rocket with chopsticks | Throw a raw egg to each other, and take a step back after every catch. Catch it once with stiff hands, and once with hands that move along with the egg. Which way works, and what does that have to do with the arms of the tower? | Raw eggs, a field, water and soap |
+| Why does a spaceship fall on its belly? | Drop a sheet of card flat and on its edge from the same height, and film it. Then hold a broomstick in the middle, and try to turn it with a small push at its end, fast, and stop it exactly upright | A sheet of card, a phone, a broomstick, some space |
 
 **Take care:** nobody eats the lemon afterwards, or connects it to a phone. Nobody tries the lever with a real car. For the ambulance, stay on the pavement or behind the fence. And nobody goes outside to measure real lightning: that is done from behind a window. Turn the wheel of a bike that stands upside down or on a stand, and keep fingers out of the spokes. For the sundial, nobody looks straight into the Sun: look at the shadow. The same goes for the thumb and the star. For Jupiter, look only after sunset, and nobody points binoculars anywhere near the Sun. For the three stars, strong magnets can snap together and pinch fingers: keep them away from phones and bank cards. For the wind turbines, stay on the beach and out of the water, and nobody looks toward the Sun with binoculars. For the guitar, only compute the swapped strings in the extra challenge: a string tuned far too high can break and snap back. When you film the fidget spinner, hold it by its middle or lay it on a table, and keep your face away from it. A steel pan on an induction hob gets very hot in a minute, and the glass under it gets hot from the pan. Don't touch the glass right after cooking, and never put aluminum foil on the hob. Throw the eggs outside, on grass, and wash your hands afterwards: raw egg can make you ill.
 
@@ -156,6 +158,7 @@ A program always gives an answer. These are good moments to stop and ask: *can i
 - **Three stars that pull at each other, step 5:** moving one star by 1 meter changes which star is thrown out. Is the program wrong? How can the energy help you decide?
 - **Why does a plane fly a curve?, step 2:** a `GeoCorridor` of only the two airports draws a straight line on the map, but says it is 7,708 km long. With 1000 pieces, it says 9,004 km. Which one is right, and what does the corridor measure between two of its places?
 - **Catch a rocket with chopsticks, step 2:** we measured the drag coefficient with a mass that we guessed. If the booster is really 275 tons without fuel, what happens to the drag coefficient? Which of the two do we know for sure?
+- **Why does a spaceship fall on its belly?, step 2:** a heavier ship with a higher drag coefficient falls in exactly the same way. Which one of the two did we measure? And what would you need to know both?
 
 And these are questions on which many people guess wrong:
 
@@ -181,6 +184,7 @@ And these are questions on which many people guess wrong:
 - **Three stars that pull at each other, extra challenge:** steps 7 times smaller. How much better does leapfrog get, and how much better do simple steps get?
 - **Why does a plane fly a curve?, guess first:** is the straight line on the map shorter than the curve?
 - **Catch a rocket with chopsticks, step 3:** does the air push the hardest where the booster is fastest?
+- **Why does a spaceship fall on its belly?, step 7:** the swing happens only a few hundred meters above the ground. Does the ship get more time to start its engines than the booster, or less?
 - **The airbag, step 4:** two equal cars crash head-on, both at 50 km/h. Is that like a wall at 50, or at 100?
 
 Do you want a contest? In Land on the Moon, students can compete for the autopilot that lands safely with the most fuel left.
