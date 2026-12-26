@@ -21,6 +21,7 @@ Not released yet.
 - New in level 2: Why does induction not heat an aluminum pan?, about a coil and a capacitor in resonance, the skin effect, and why steel gets 40 times as much heat as aluminum. It is the first exercise with `ElectricalInductance`.
 - New in level 3: Why does a plane fly a curve?, about the great circle from Amsterdam to Vancouver, the straight line on a Mercator map that is 1,296 km longer, and a real map.
 - New in level 3: Catch a rocket with chopsticks, about the booster of Starship that flies back into the arms of its tower: air drag from space to the ground, the speed of sound, a landing burn with a margin of 2.5 seconds, next to the speed of the real Flight 5, and an animation that you can zoom from 96 km down to the arms.
+- New in level 3: Why does a spaceship fall on its belly?, about the ship of Starship that falls flat, swings upright and lands in the arms of a tower: terminal speed, torque, an autopilot that steers, and why the belly saves 4.7 tons of fuel, next to the speed of the real Flight 5.
 - On the homepage, seven topic buttons, such as Space, The Earth and Electricity and magnetism, show the exercises about one topic from all levels together.
 
 ### The formulas
