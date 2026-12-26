@@ -237,6 +237,7 @@ No single formula gives the answer, so you design the whole program yourself.
 9. [Three stars that pull at each other](./exercises/docs/level-3/9_three_stars_that_pull_at_each_other/three_stars_that_pull_at_each_other.md) - Two stars go around each other forever. What happens when there are three? About gravity between several stars, energy that must stay the same, and chaos.
 10. [Why does a plane fly a curve?](./exercises/docs/level-3/10_why_does_a_plane_fly_a_curve/why_does_a_plane_fly_a_curve.md) - On a map, the flight from Amsterdam to Vancouver makes a big curve to the north. Isn't a straight line shorter? About great circles, compass courses, and a map that can't tell the truth.
 11. [Catch a rocket with chopsticks](./exercises/docs/level-3/11_catch_a_rocket_with_chopsticks/catch_a_rocket_with_chopsticks.md) - A booster of 71 meters falls from space, and it has no legs. Can you stop it exactly between the arms of a tower? About air drag, thrust, a landing in the last seconds, and the numbers of a real flight.
+12. [Why does a spaceship fall on its belly?](./exercises/docs/level-3/12_why_does_a_spaceship_fall_on_its_belly/why_does_a_spaceship_fall_on_its_belly.md) - It comes down flat, and only stands up in the last seconds. What does that save? About terminal speed, torque, and an autopilot that steers.
 
 ### Good to know
 
