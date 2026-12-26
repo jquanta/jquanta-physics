@@ -6,7 +6,7 @@
 
 On 21 December 2026, SpaceX launched the 16th test flight of Starship. The booster, the lower half, was back in the arms of a launch tower after six and a half minutes. You know how that works from [Catch a rocket with chopsticks](../11_catch_a_rocket_with_chopsticks/catch_a_rocket_with_chopsticks.md).
 
-The *ship*, the upper half, came back as well, 77 minutes after the launch. But it did something strange. It fell with its long side down, without a single engine on. Then three engines started, the whole ship swung upright, and moments later it hung in the arms of a tower too. Never before had both halves of a rocket for orbit come back.
+The *ship*, the upper half, came back as well, 22 and a half hours after the launch. But it did something strange. It fell with its long side down, without a single engine on. Then three engines started, the whole ship swung upright, and moments later it hung in the arms of a tower too. Never before had both halves of a rocket for orbit come back.
 
 People call it the *belly flop*. Rockets are not made to fly sideways, and a swing so close to the ground looks like a terrible idea. So there must be a very good reason. You are going to find it.
 
