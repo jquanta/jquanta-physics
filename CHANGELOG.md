@@ -40,6 +40,10 @@ Not released yet.
 - `AlternatingCurrent`, new: the frequency of a coil and a capacitor in resonance, f = 1 / (2π √(L C)), how deep an alternating current goes into a metal (the skin depth), and the resistance of that skin. The resistivity is an `SIQuantity` in Ω·m, because DJUnits has no quantity for it.
 - `Atmosphere`, new in the package `earth`: the temperature, pressure and density of the air at each height, the speed of sound there and the Mach number, from the US Standard Atmosphere of 1976. Above 86 km, a good guess.
 
+### The website
+
+- [For teachers](https://jquanta.dev/physics/docs/for_teachers.html) shows which topics the exercises cover, and which ones are not there yet. What is the same for every subject moved to [For teachers and parents](https://jquanta.dev/docs/for_teachers.html).
+
 ### Uses
 
 - JQuanta Common 0.6.1: zoom in on charts and animations, fly through a sky that gets black high up, and no more trouble with maps across the date line.
