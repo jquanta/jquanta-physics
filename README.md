@@ -47,7 +47,7 @@ You need Java 25 or newer. For the exercises, download this repository and open 
 
 | Folder | What it is |
 |---|---|
-| [`lib`](./lib) | The library. It needs nothing but DJUnits |
+| [`lib`](./lib) | The library. It uses DJUnits, and the parts of JQuanta Common that calculate, such as `GreatCircle`. It never opens a window |
 | [`exercises`](./exercises) | The exercises and examples. They use `SimpleChart` to draw charts, and `SimpleAnimation`, `PlanetaryAnimation` and `Animation3D` to see things move |
 
 - Run [`EverydayPhysics`](./exercises/src/main/java/jquanta/physics/exercises/examples/EverydayPhysics.java) to see what the library can do.
@@ -116,9 +116,9 @@ Force onMars = Dynamics.weight(you, SolarSystem.MARS.gravity());
 
 There are three layers: programs ask the question, building blocks know how it works, and DJUnits knows quantities and units.
 
-![Programs at the top, the physics library and SimpleChart in the middle, and DJUnits as the foundation](./docs/architecture.svg)
+![Programs at the top, the physics library and JQuanta Common in the middle, and DJUnits as the foundation](./docs/architecture.svg)
 
-The library needs nothing but DJUnits. [Inside the physics library](./docs/architecture.md) tells you more: how a formula works, where constants live, and when we simulate. [The architecture](https://jquanta.dev/docs/architecture.html) of all subjects is on our website, with how to add a formula.
+The library uses DJUnits, and the parts of JQuanta Common that calculate. [Inside the physics library](./docs/architecture.md) tells you more: how a formula works, where constants live, and when we simulate. [The architecture](https://jquanta.dev/docs/architecture.html) of all subjects is on our website, with how to add a formula.
 
 ## Examples
 
