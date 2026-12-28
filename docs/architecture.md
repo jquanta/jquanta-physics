@@ -2,7 +2,7 @@
 
 All subjects of JQuanta are built in the same way, in layers. [The architecture](https://jquanta.dev/docs/architecture.html) shows how, what they share, and how to add a formula. This page is about what is special in physics.
 
-![Programs at the top, the physics library and SimpleChart in the middle, and DJUnits as the foundation](architecture.svg)
+![Programs at the top, the physics library and JQuanta Common in the middle, and DJUnits as the foundation](architecture.svg)
 
 The first four exercises of level 1 don't use the library. That is on purpose: finding the formula is the exercise. From The impossible throw on, the exercises use it.
 
@@ -61,6 +61,12 @@ Dynamics.weight(you, SolarSystem.MOON.gravity());
 A formula gives the answer at once, but there is not always one. If a ball flies through the air, the drag depends on the speed, and the drag changes the speed. `Flight` solves that like a computer game does: it calculates where the ball is 5 milliseconds later, and starts again.
 
 Without air, the formula and the simulation must agree. `FlightTest` checks that.
+
+## What comes from JQuanta Common?
+
+What more than one subject needs exists once, in JQuanta Common. The library uses only the parts that calculate. `Navigation`, for example, asks `GreatCircle` and `RhumbLine` how far it is over the round Earth. So a formula and a map always give the same answer.
+
+The library never opens a window: charts and animations are for the exercises. `OnlyCalculationsTest` checks that.
 
 ## Packages
 

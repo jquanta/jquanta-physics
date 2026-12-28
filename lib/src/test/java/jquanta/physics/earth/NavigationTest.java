@@ -106,6 +106,16 @@ public class NavigationTest {
         assertThrows(IllegalArgumentException.class, () -> Navigation.pointOnGreatCircle(Place.of(1, 1), Place.of(1, 1), 0.5));
     }
 
+    @Test
+    public void testSamePlaceHasNoCourse() {
+        Place utrecht = Place.of(52.09, 5.12);
+        assertEquals(0, Navigation.greatCircleDistance(utrecht, utrecht).si, 1e-9);
+        assertThrows(IllegalArgumentException.class, () -> Navigation.greatCircleStartCourse(utrecht, utrecht));
+        assertThrows(IllegalArgumentException.class, () -> Navigation.greatCircleEndCourse(utrecht, utrecht));
+        assertThrows(IllegalArgumentException.class, () -> Navigation.rhumbLineDistance(utrecht, utrecht));
+        assertThrows(IllegalArgumentException.class, () -> Navigation.rhumbLineCourse(utrecht, utrecht));
+    }
+
     private static double longer(Place from, Place to) {
         return Navigation.rhumbLineDistance(from, to).divide(Navigation.greatCircleDistance(from, to)).si;
     }
