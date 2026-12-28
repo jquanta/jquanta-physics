@@ -1,5 +1,8 @@
 package jquanta.physics.earth;
 
+import jquanta.common.maps.GeoPlace;
+import jquanta.common.maps.GreatCircle;
+import jquanta.common.maps.RhumbLine;
 import org.djunits.quantity.Angle;
 import org.djunits.quantity.Length;
 
@@ -12,6 +15,8 @@ import org.djunits.quantity.Length;
 ///
 /// A course is a compass course: 0 degrees is north, 90 is east, 180 is south and 270 is west. That is clockwise, the other way
 /// around than a [org.djunits.quantity.Direction], which counts like in maths.
+///
+/// JQuanta Common does the calculations, with [GreatCircle] and [RhumbLine], so the maps and the formulas always agree.
 ///
 /// Sources: [Great-circle navigation](https://en.wikipedia.org/wiki/Great-circle_navigation),
 /// [Haversine formula](https://en.wikipedia.org/wiki/Haversine_formula) and [Rhumb line](https://en.wikipedia.org/wiki/Rhumb_line)
@@ -27,9 +32,9 @@ import org.djunits.quantity.Length;
 /// | R | the radius of the Earth | m |
 public final class Navigation {
 
-    /// The mean radius of the Earth, 6371.0088 km, as published by the IUGG. The maps of JQuanta Common use the same one.
+    /// The mean radius of the Earth, 6371.0088 km, as published by the IUGG. It is the one of the maps of JQuanta Common.
     /// Source: [Earth radius](https://en.wikipedia.org/wiki/Earth_radius) on Wikipedia.
-    public static final Length EARTH_RADIUS = new Length(6371.0088, Length.Unit.km);
+    public static final Length EARTH_RADIUS = GeoPlace.EARTH_RADIUS;
 
     private Navigation() {
     }
@@ -59,97 +64,72 @@ public final class Navigation {
         public static Place of(double latitudeInDegrees, double longitudeInDegrees) {
             return new Place(new Angle(latitudeInDegrees, Angle.Unit.deg), new Angle(longitudeInDegrees, Angle.Unit.deg));
         }
+
+        private static Place of(GeoPlace place) {
+            return of(place.latitude(), place.longitude());
+        }
+
+        /// The same place, for JQuanta Common, which counts in degrees.
+        private GeoPlace onTheMap() {
+            return new GeoPlace(latitude.getInUnit(Angle.Unit.deg), longitude.getInUnit(Angle.Unit.deg));
+        }
     }
 
     /// The length of the great circle from one place to another: the shortest way over the Earth. This is the haversine formula,
     /// hav(d / R) = hav(Δφ) + cos φ₁ · cos φ₂ · hav(Δλ), with hav(x) = sin²(x / 2).
     public static Length greatCircleDistance(Place from, Place to) {
-        double north = Math.sin((to.latitude().si - from.latitude().si) / 2);
-        double east = Math.sin((to.longitude().si - from.longitude().si) / 2);
-        double h = north * north + Math.cos(from.latitude().si) * Math.cos(to.latitude().si) * east * east;
-        return EARTH_RADIUS.scaleBy(2 * Math.asin(Math.min(1, Math.sqrt(h))));
+        return from.onTheMap().distanceTo(to.onTheMap());
     }
 
     /// The compass course at the start of the great circle, from 0 to 360 degrees. On the way, the course changes:
     /// tan course = sin Δλ · cos φ₂ / (cos φ₁ · sin φ₂ − sin φ₁ · cos φ₂ · cos Δλ).
+    ///
+    /// @throws IllegalArgumentException if the places are the same, or exactly on opposite sides of the Earth: then there is
+    ///                                  no single great circle
     public static Angle greatCircleStartCourse(Place from, Place to) {
-        double east = to.longitude().si - from.longitude().si;
-        double y = Math.sin(east) * Math.cos(to.latitude().si);
-        double x = Math.cos(from.latitude().si) * Math.sin(to.latitude().si)
-                - Math.sin(from.latitude().si) * Math.cos(to.latitude().si) * Math.cos(east);
-        return compass(Math.atan2(y, x));
+        return greatCircle(from, to).startCourse();
     }
 
     /// The compass course at the end of the great circle, when you arrive, from 0 to 360 degrees. It is the start course of the
     /// way back, turned around.
+    ///
+    /// @throws IllegalArgumentException if the places are the same, or exactly on opposite sides of the Earth: then there is
+    ///                                  no single great circle
     public static Angle greatCircleEndCourse(Place from, Place to) {
-        return compass(greatCircleStartCourse(to, from).si + Math.PI);
+        return greatCircle(from, to).endCourse();
     }
 
     /// The place at this part of the way along the great circle: 0 is the start, 0.5 halfway and 1 the end.
     ///
-    /// @throws IllegalArgumentException if the places are the same, or exactly on opposite sides of the Earth: then there is
-    ///                                  no single great circle
+    /// @throws IllegalArgumentException if the part is not between 0 and 1, or if the places are the same, or exactly on
+    ///                                  opposite sides of the Earth: then there is no single great circle
     public static Place pointOnGreatCircle(Place from, Place to, double part) {
-        double[] a = unitVector(from);
-        double[] b = unitVector(to);
-        double angle = greatCircleDistance(from, to).si / EARTH_RADIUS.si;
-        if (Math.sin(angle) < 1e-12) {
-            throw new IllegalArgumentException("Between " + from + " and " + to + " there is no single great circle.");
-        }
-        // Spherical interpolation: the vector turns at an even speed from a to b
-        double wa = Math.sin((1 - part) * angle) / Math.sin(angle);
-        double wb = Math.sin(part * angle) / Math.sin(angle);
-        double x = wa * a[0] + wb * b[0];
-        double y = wa * a[1] + wb * b[1];
-        double z = wa * a[2] + wb * b[2];
-        return new Place(new Angle(Math.atan2(z, Math.hypot(x, y)), Angle.Unit.rad), new Angle(Math.atan2(y, x), Angle.Unit.rad));
+        return Place.of(greatCircle(from, to).pointAt(part));
     }
 
     /// The length of the rhumb line from one place to another: the way with one compass course. It is d = R · √(Δφ² + q² · Δλ²),
     /// with q = Δφ / Δψ, and q = cos φ when you go exactly east or west. It takes the short way around the Earth, also across
     /// the line of 180 degrees.
     ///
-    /// @throws IllegalArgumentException if one of the places is a pole: a rhumb line turns around a pole forever
+    /// @throws IllegalArgumentException if the places are the same, or if one of them is a pole: a rhumb line turns around a
+    ///                                  pole forever
     public static Length rhumbLineDistance(Place from, Place to) {
-        double north = to.latitude().si - from.latitude().si;
-        double stretched = mercatorLatitude(to) - mercatorLatitude(from);
-        double q = Math.abs(stretched) > 1e-12 ? north / stretched : Math.cos(from.latitude().si);
-        return EARTH_RADIUS.scaleBy(Math.hypot(north, q * eastShortWay(from, to)));
+        return rhumbLine(from, to).length();
     }
 
     /// The compass course of the rhumb line, from 0 to 360 degrees. It is the same all the way: on a Mercator map, the line is
     /// straight. tan course = Δλ / Δψ.
     ///
-    /// @throws IllegalArgumentException if one of the places is a pole
+    /// @throws IllegalArgumentException if the places are the same, or if one of them is a pole
     public static Angle rhumbLineCourse(Place from, Place to) {
-        return compass(Math.atan2(eastShortWay(from, to), mercatorLatitude(to) - mercatorLatitude(from)));
+        return rhumbLine(from, to).course();
     }
 
-    /// ψ = ln tan(45° + φ/2): how far from the equator the place is on a Mercator map, in radians.
-    private static double mercatorLatitude(Place place) {
-        double latitude = place.latitude().si;
-        if (Math.abs(Math.abs(latitude) - Math.PI / 2) < 1e-12) {
-            throw new IllegalArgumentException("A rhumb line never reaches a pole: it turns around it forever.");
-        }
-        return Math.log(Math.tan(Math.PI / 4 + latitude / 2));
+    private static GreatCircle greatCircle(Place from, Place to) {
+        return new GreatCircle(from.onTheMap(), to.onTheMap());
     }
 
-    /// Δλ in radians, from -π to π: the short way around the Earth.
-    private static double eastShortWay(Place from, Place to) {
-        return Math.IEEEremainder(to.longitude().si - from.longitude().si, 2 * Math.PI);
-    }
-
-    /// The place as an arrow of length 1 from the center of the Earth: x to Greenwich on the equator, z to the North Pole.
-    private static double[] unitVector(Place place) {
-        double latitude = place.latitude().si;
-        double longitude = place.longitude().si;
-        return new double[] {Math.cos(latitude) * Math.cos(longitude), Math.cos(latitude) * Math.sin(longitude), Math.sin(latitude)};
-    }
-
-    /// An angle in radians as a compass course from 0 to 360 degrees.
-    private static Angle compass(double radians) {
-        double degrees = Math.toDegrees(radians) % 360;
-        return new Angle(degrees < 0 ? degrees + 360 : degrees, Angle.Unit.deg);
+    private static RhumbLine rhumbLine(Place from, Place to) {
+        return new RhumbLine(from.onTheMap(), to.onTheMap());
     }
 }

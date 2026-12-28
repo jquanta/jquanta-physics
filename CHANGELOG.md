@@ -42,7 +42,8 @@ Not released yet.
 
 ### Uses
 
-- JQuanta Common 0.4.0: zoom in on charts and animations, fly through a sky that gets black high up, and no more trouble with maps across the date line.
+- JQuanta Common 0.6.1: zoom in on charts and animations, fly through a sky that gets black high up, and no more trouble with maps across the date line.
+- The library uses JQuanta Common now too, for what subjects share, such as the ways over the round Earth in `Navigation`. If you use the formulas in your own program, Maven also downloads JQuanta Common with JFreeChart and JXMapViewer2, together about 3 MB.
 - You no longer need to install Maven. `./mvnw test`, or `.\mvnw test` on Windows, gets it for you and checks that everything works.
 
 ## 0.1.0 (23 December 2026)

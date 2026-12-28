@@ -18,5 +18,10 @@
             <groupId>org.djunits</groupId>
             <artifactId>djunits</artifactId>
         </dependency>
+        <dependency>
+            <!-- Only its classes without a window, such as GreatCircle. OnlyCalculationsTest checks that -->
+            <groupId>dev.jquanta</groupId>
+            <artifactId>jquanta-common</artifactId>
+        </dependency>
     </dependencies>
 </project>
