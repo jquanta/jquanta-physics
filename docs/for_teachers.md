@@ -2,14 +2,38 @@
 
 **Forty-four exercises in which students discover physics by programming it. This page helps you choose one, prepare it and discuss it.**
 
-**Read first:** [For teachers](https://jquanta.dev/docs/for_teachers.html) tells you what is the same for every subject: how an exercise works, why Java checks the units, and what your school computers need.
+**Read first:** [For teachers and parents](https://jquanta.dev/docs/for_teachers.html) has everything that is the same for every subject: how you can help, how to install it, and what the three levels mean.
 
-**On this page:** [Where to start](#where-to-start) · [Choose an exercise](#choose-an-exercise) · [Do it for real](#do-it-for-real) · [Questions to discuss](#questions-to-discuss) · [Solutions and tests](#solutions-and-tests)
+**On this page:** [Where to start](#where-to-start) · [What it covers](#what-it-covers) · [Choose an exercise](#choose-an-exercise) · [Do it for real](#do-it-for-real) · [Questions to discuss](#questions-to-discuss) · [Solutions and tests](#solutions-and-tests)
 
 ## Where to start
 
 - **They are new to Java:** begin with [The race](../exercises/docs/level-1/1_the_race/the_race.md), and do the first four exercises in order.
 - **They know some Java:** do [The race](../exercises/docs/level-1/1_the_race/the_race.md) to learn how quantities work, and [The big drop](../exercises/docs/level-1/3_the_big_drop/the_big_drop.md) to learn how a simulation works. After that, choose what fits your lesson.
+
+**Internet:** four exercises show a real map, and need internet for it: How far can you see a wind turbine at sea?, Where was the earthquake?, Under a power line and Why does a plane fly a curve? Without internet, the lines on the map are still right, but the map behind them is missing. The other exercises work offline after the first run.
+
+## What it covers
+
+The topics in this table are close to those of the [IB Diploma](https://ibo.org/globalassets/new-structure/recognition/pdfs/dp_sciences_physics_subject-brief_jan_2022_e.pdf), because schools in many countries use it. Your own curriculum may put them in another order. An exercise shows one part of a topic, and doesn't replace a chapter.
+
+| Topic | Exercises | In the library |
+|---|---|---|
+| Motion | [The race](../exercises/docs/level-1/1_the_race/the_race.md), [The big drop](../exercises/docs/level-1/3_the_big_drop/the_big_drop.md), [Basketball](../exercises/docs/level-1/4_basketball/basketball.md) | `Kinematics` |
+| Forces and momentum | [Jump with a parachute](../exercises/docs/level-2/3_jump_with_a_parachute/jump_with_a_parachute.md), [The airbag](../exercises/docs/level-2/6_the_airbag/the_airbag.md), [Land on the Moon](../exercises/docs/level-3/1_land_on_the_moon/land_on_the_moon.md), [The perfect golf shot](../exercises/docs/level-3/2_the_perfect_golf_shot/the_perfect_golf_shot.md), [Catch a rocket with chopsticks](../exercises/docs/level-3/11_catch_a_rocket_with_chopsticks/catch_a_rocket_with_chopsticks.md) | `Dynamics`, `Collisions`, `Fluids` |
+| Work, energy and power | [The impossible throw](../exercises/docs/level-1/5_the_impossible_throw/the_impossible_throw.md), [Jump over a car](../exercises/docs/level-1/7_jump_over_a_car/jump_over_a_car.md), [Lift a car by yourself](../exercises/docs/level-2/4_lift_a_car_by_yourself/lift_a_car_by_yourself.md), [Dry a lake with windmills](../exercises/docs/level-2/9_dry_a_lake_with_windmills/dry_a_lake_with_windmills.md) | `Dynamics` |
+| Rotation | [Why does a fidget spinner stop?](../exercises/docs/level-2/16_why_does_a_fidget_spinner_stop/why_does_a_fidget_spinner_stop.md), [Why does a spaceship fall on its belly?](../exercises/docs/level-3/12_why_does_a_spaceship_fall_on_its_belly/why_does_a_spaceship_fall_on_its_belly.md) | `Rotation`, `AngularMotion` |
+| Density, pressure and gases | [Sink or float?](../exercises/docs/level-1/2_sink_or_float/sink_or_float.md), [Mystery metal](../exercises/docs/level-1/6_mystery_metal/mystery_metal.md), [A balloon under the sea](../exercises/docs/level-2/8_a_balloon_under_the_sea/a_balloon_under_the_sea.md), [A finger in the dike](../exercises/docs/level-2/10_a_finger_in_the_dike/a_finger_in_the_dike.md) | `Material`, `Fluids`, `Gases` |
+| Heat, and the greenhouse effect | [Ice in your lemonade](../exercises/docs/level-2/2_ice_in_your_lemonade/ice_in_your_lemonade.md), [An Earth without air](../exercises/docs/level-3/5_an_earth_without_air/an_earth_without_air.md) | `Heat` |
+| Electric circuits | [Charge a phone with lemons](../exercises/docs/level-1/8_charge_a_phone_with_lemons/charge_a_phone_with_lemons.md), [Why so many volts?](../exercises/docs/level-2/12_why_so_many_volts/why_so_many_volts.md) | `Electricity`, `PowerLine` |
+| Magnetic fields and induction | [Why is your bike light dim?](../exercises/docs/level-1/11_why_is_your_bike_light_dim/why_is_your_bike_light_dim.md), [Why does induction not heat an aluminum pan?](../exercises/docs/level-2/17_why_does_induction_not_heat_an_aluminum_pan/why_does_induction_not_heat_an_aluminum_pan.md), [Under a power line](../exercises/docs/level-3/7_under_a_power_line/under_a_power_line.md), [A proton that cannot escape](../exercises/docs/level-3/8_a_proton_that_cannot_escape/a_proton_that_cannot_escape.md) | `Magnetism`, `AlternatingCurrent` |
+| Vibrations, waves and sound | [How far is the lightning?](../exercises/docs/level-1/9_how_far_is_the_lightning/how_far_is_the_lightning.md), [Why does a thick string sound low?](../exercises/docs/level-1/15_why_does_a_thick_string_sound_low/why_does_a_thick_string_sound_low.md), [Measure gravity with a string](../exercises/docs/level-2/5_measure_gravity_with_a_string/measure_gravity_with_a_string.md), [The ambulance](../exercises/docs/level-2/7_the_ambulance/the_ambulance.md) | `Oscillations`, `Waves`, `VibratingString` |
+| Light | [Is your desk bright enough?](../exercises/docs/level-1/10_is_your_desk_bright_enough/is_your_desk_bright_enough.md), [What a fish sees](../exercises/docs/level-3/4_what_a_fish_sees/what_a_fish_sees.md) | `Light` |
+| Gravity and orbits | [Build the solar system](../exercises/docs/level-2/11_build_the_solar_system/build_the_solar_system.md), [Weigh Jupiter](../exercises/docs/level-2/14_weigh_jupiter/weigh_jupiter.md), [Throw a ball around the Earth](../exercises/docs/level-3/6_throw_a_ball_around_the_earth/throw_a_ball_around_the_earth.md), [Three stars that pull at each other](../exercises/docs/level-3/9_three_stars_that_pull_at_each_other/three_stars_that_pull_at_each_other.md) | `Gravitation`, `SolarSystem` |
+| Radioactivity | [How old is the mummy?](../exercises/docs/level-2/1_how_old_is_the_mummy/how_old_is_the_mummy.md), [How many bananas is an X-ray?](../exercises/docs/level-1/12_how_many_bananas_is_an_x_ray/how_many_bananas_is_an_x_ray.md) | `Decay`, `Radiation` |
+| Relativity | [Journey to a star](../exercises/docs/level-3/3_journey_to_a_star/journey_to_a_star.md) | `Relativity` |
+| The Earth and the sky | [How far away is a star?](../exercises/docs/level-1/13_how_far_away_is_a_star/how_far_away_is_a_star.md), [How far can you see a wind turbine at sea?](../exercises/docs/level-1/14_how_far_can_you_see_a_wind_turbine/how_far_can_you_see_a_wind_turbine.md), [Make your own sundial](../exercises/docs/level-2/13_make_your_own_sundial/make_your_own_sundial.md), [Where was the earthquake?](../exercises/docs/level-2/15_where_was_the_earthquake/where_was_the_earthquake.md), [Why does a plane fly a curve?](../exercises/docs/level-3/10_why_does_a_plane_fly_a_curve/why_does_a_plane_fly_a_curve.md) | `Parallax`, `Horizon`, `Sundial`, `Earthquake`, `Navigation` |
+| **Not yet** | Electric fields, interference of waves, engines and entropy, the structure of the atom, quantum physics, nuclear fission and fusion | Only the force between two charges, in `Electricity`, and the energy of a photon, in `Light` |
 
 ## Choose an exercise
 
@@ -41,8 +65,6 @@ The exercises go from a program that is almost finished to an empty file.
 
 ### Level 2: from about 15 years old
 
-Students combine several formulas, write their own tests, and get fewer hints.
-
 | Exercise | Physics | Java | Maths | Stop after |
 |---|---|---|---|---|
 | [1. How old is the mummy?](../exercises/docs/level-2/1_how_old_is_the_mummy/how_old_is_the_mummy.md) | Radioactivity, uncertainty | Own methods and tests | Square roots, percentages | Step 4 |
@@ -66,8 +88,6 @@ Students combine several formulas, write their own tests, and get fewer hints.
 **Do these first:** it helps to do The big drop before the parachute and the airbag, Build the solar system before Weigh Jupiter, and How far is the lightning? before Where was the earthquake?
 
 ### Level 3: from about 17 years old
-
-Students design the whole program themselves.
 
 | Exercise | Physics | Java | Maths | Stop after |
 |---|---|---|---|---|
@@ -191,12 +211,8 @@ Do you want a contest? In Land on the Moon, students can compete for the autopil
 
 ## Solutions and tests
 
-The complete programs are on a separate branch on GitHub, with the name `solutions`.
+The complete programs are on the branch `solutions`: [see the solutions](https://github.com/jquanta/jquanta-physics/tree/solutions/exercises/src/main/java/jquanta/physics/exercises), in a folder for each level, [see their tests](https://github.com/jquanta/jquanta-physics/tree/solutions/exercises/src/test/java/jquanta/physics/exercises), or [download everything](https://github.com/jquanta/jquanta-physics/archive/refs/heads/solutions.zip) to run them yourself.
 
-- [See the solutions](https://github.com/jquanta/jquanta-physics/tree/solutions/exercises/src/main/java/jquanta/physics/exercises), in a folder for each level
-- [See their tests](https://github.com/jquanta/jquanta-physics/tree/solutions/exercises/src/test/java/jquanta/physics/exercises)
-- [Download everything with the solutions](https://github.com/jquanta/jquanta-physics/archive/refs/heads/solutions.zip), to run them yourself
-
-**Tests for students:** The race, Sink or float?, Basketball and Mystery metal come with tests that students switch on themselves. From The big drop on, they also learn to write their own. The tests of the other solutions only fit our own programs, because students choose their own names for methods.
+**Tests for students:** The race, Sink or float?, Basketball and Mystery metal come with tests that students switch on themselves. From The big drop on, they also learn to write their own.
 
 [What it cannot do](https://github.com/jquanta/jquanta-physics#what-it-cannot-do) lists the most important limits of the formulas.
