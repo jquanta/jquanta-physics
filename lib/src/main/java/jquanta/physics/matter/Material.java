@@ -26,6 +26,8 @@ public enum Material {
     IRON(7860, 452, 12e-6, 80, NaN, NaN),
     /// Lead. 11300 kg/m³.
     LEAD(11_300, 128, 29e-6, NaN, 24.5e3, 871e3),
+    /// Titanium, a light and strong metal that can take a lot of heat. 4500 kg/m³.
+    TITANIUM(4500, 524, 9.7e-6, 21.9, NaN, NaN),
     /// Glass. 2600 kg/m³.
     GLASS(2600, 840, 9e-6, 0.84, NaN, NaN),
     /// Concrete. 2400 kg/m³.
