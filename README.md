@@ -69,7 +69,7 @@ Every subject has its own package in `jquanta.physics`. In `mechanics`, for exam
 | `matter` | `Fluids` | Floating, pressure under water, air drag and terminal speed |
 | | `Gases` | Balloons, tires and diving bottles |
 | | `Heat` | Warming up, melting, boiling, expanding, insulating and radiating |
-| | `Material` | Data: density, specific heat and more, for 20 materials |
+| | `Material` | Data: density, specific heat and more, for 21 materials |
 | `waves` | `Waves` | The speed of sound, echoes and the Doppler effect |
 | | `Light` | Colors, photons, refraction and lenses |
 | | `VibratingString` | The speed of a wave on a string, its note, and the tension to tune it |
@@ -238,6 +238,11 @@ No single formula gives the answer, so you design the whole program yourself.
 10. [Why does a plane fly a curve?](./exercises/docs/level-3/10_why_does_a_plane_fly_a_curve/why_does_a_plane_fly_a_curve.md) - On a map, the flight from Amsterdam to Vancouver makes a big curve to the north. Isn't a straight line shorter? About great circles, compass courses, and a map that can't tell the truth.
 11. [Catch a rocket with chopsticks](./exercises/docs/level-3/11_catch_a_rocket_with_chopsticks/catch_a_rocket_with_chopsticks.md) - A booster of 71 meters falls from space, and it has no legs. Can you stop it exactly between the arms of a tower? About air drag, thrust, a landing in the last seconds, and the numbers of a real flight.
 12. [Why does a spaceship fall on its belly?](./exercises/docs/level-3/12_why_does_a_spaceship_fall_on_its_belly/why_does_a_spaceship_fall_on_its_belly.md) - It comes down flat, and only stands up in the last seconds. What does that save? About terminal speed, torque, and an autopilot that steers.
+13. [Faster than sound, without an engine](./exercises/docs/level-3/13_faster_than_sound_without_an_engine/faster_than_sound_without_an_engine.md) - A man jumps from a balloon, 39 kilometers high. When does he go faster than sound, and what stops him? About free fall, air drag, the speed of sound, and the numbers of a real jump.
+14. [What broke the Tacoma Narrows Bridge?](./exercises/docs/level-3/14_what_broke_the_tacoma_narrows_bridge/what_broke_the_tacoma_narrows_bridge.md) - A bridge twists in a steady wind until it falls. Many books say it was resonance. Are they right? About frequency, damping, resonance, and a wind that needs no rhythm.
+15. [The plane that grows](./exercises/docs/level-3/15_the_plane_that_grows/the_plane_that_grows.md) - The Blackbird gets longer in every flight. How much, and why is it not made of aluminum? About expansion, air that gets hot when you stop it, and why black paint cools.
+16. [Steal speed from Jupiter](./exercises/docs/level-3/16_steal_speed_from_jupiter/steal_speed_from_jupiter.md) - Voyager 1 was too slow to leave the solar system. Who helped, and where is it now? About bouncing, escape speed, and a flight with the real positions of NASA.
+17. [The year without a summer](./exercises/docs/level-3/17_the_year_without_a_summer/the_year_without_a_summer.md) - A volcano erupts in 1815, and in June 1816 it snows. How much colder did the Earth get, and why so late? About energy balance, a haze that fades, and a sea that makes everything slow.
 
 ### Good to know
 

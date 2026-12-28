@@ -22,6 +22,12 @@ Not released yet.
 - New in level 3: Why does a plane fly a curve?, about the great circle from Amsterdam to Vancouver, the straight line on a Mercator map that is 1,296 km longer, and a real map.
 - New in level 3: Catch a rocket with chopsticks, about the booster of Starship that flies back into the arms of its tower: air drag from space to the ground, the speed of sound, a landing burn with a margin of 2.5 seconds, next to the speed of the real Flight 5, and an animation that you can zoom from 96 km down to the arms.
 - New in level 3: Why does a spaceship fall on its belly?, about the ship of Starship that falls flat, swings upright and lands in the arms of a tower: terminal speed, torque, an autopilot that steers, and why the belly saves 4.7 tons of fuel, next to the speed of the real Flight 5.
+- New in level 3: Faster than sound, without an engine, about the jump of Felix Baumgartner from 39 km: free fall, air drag, the speed of sound at every height, and a fall of 262 seconds next to the real 260.
+- New in level 3: What broke the Tacoma Narrows Bridge?, about frequency, damping and resonance, and why it was not resonance but flutter, a wind that needs no rhythm.
+- New in level 3: The plane that grows, about the SR-71 Blackbird: 89 mm longer in flight, the speed limits of aluminum and titanium, and black paint that cools.
+- New in level 3: Steal speed from Jupiter, about the gravity assists of Voyager 1, with real positions from NASA, and where Voyager 1 is today.
+- New in level 3: The year without a summer, about the eruption of Tambora in 1815, and how the sea makes the cold smaller and later.
+- These five begin with steps for level 1 and level 2, so a mixed class can work on the same story.
 - On the homepage, seven topic buttons, such as Space, The Earth and Electricity and magnetism, show the exercises about one topic from all levels together.
 
 ### The formulas
@@ -38,6 +44,7 @@ Not released yet.
 - `AngularMotion`, new: rotation that speeds up or slows down, with angular acceleration, the time to stop, the rounds, the moment of inertia of a small weight (in kg·m², because DJUnits has no quantity for it), torque, rotational energy and work.
 - `Navigation`, new in the package `earth`: the great circle between two places (distance, start and end course, points on the way) and the rhumb line (distance and course).
 - `AlternatingCurrent`, new: the frequency of a coil and a capacitor in resonance, f = 1 / (2π √(L C)), how deep an alternating current goes into a metal (the skin depth), and the resistance of that skin. The resistivity is an `SIQuantity` in Ω·m, because DJUnits has no quantity for it.
+- `Material.TITANIUM`: the light and strong metal of fast planes.
 - `Atmosphere`, new in the package `earth`: the temperature, pressure and density of the air at each height, the speed of sound there and the Mach number, from the US Standard Atmosphere of 1976. Above 86 km, a good guess.
 
 ### The website
