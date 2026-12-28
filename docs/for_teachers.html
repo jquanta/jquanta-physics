@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="generator" content="pandoc 3.15" />
+  <meta name="generator" content="pandoc 3.14" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
   <title>For teachers: choose a physics exercise</title>
   <style>
@@ -29,7 +29,27 @@ width: 0.8em;
 margin: 0 0.8em 0.2em -1.6em;
 vertical-align: middle;
 }
-</style>
+@media print {
+html {
+color-scheme: light only;
+}
+html, body, pre, code {
+background-color: transparent;
+}
+body, a, a:visited, blockquote {
+color: black;
+}
+pre, code {
+padding: 0;
+}
+p, h2, h3 {
+orphans: 3;
+widows: 3;
+}
+h2, h3, h4 {
+page-break-after: avoid;
+}
+} </style>
   <style type="text/css">
 :root { color-scheme: light dark; --bg: light-dark(#fbfaf7, #1b1d21); --text: light-dark(#24292f, #e4e6ea); --soft: light-dark(#57606a, #a5adb8); --line: light-dark(#d9d6cf, #3b4048); --box: light-dark(#ffffff, #24272c); --accent: light-dark(#b8431f, #ff9a6b); --code: light-dark(#f3f1ea, #2b2f36); }
 :root[data-theme="light"] { color-scheme: light; }
@@ -78,7 +98,7 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 <nav><a class="home" href="../index.html">← JQuanta Physics</a></nav>
 <h1 id="for-teachers-choose-a-physics-exercise">For teachers: choose a
 physics exercise</h1>
-<p><strong>Forty-four exercises in which students discover physics by
+<p><strong>Forty-nine exercises in which students discover physics by
 programming it. This page helps you choose one, prepare it and discuss
 it.</strong></p>
 <p><strong>Read first:</strong> <a href="https://jquanta.dev/docs/for_teachers.html">For teachers and
@@ -119,8 +139,10 @@ a topic, and doesn&#39;t replace a chapter.</p>
 <td>Motion</td>
 <td><a href="../exercises/docs/level-1/1_the_race/the_race.html">The
 race</a>, <a href="../exercises/docs/level-1/3_the_big_drop/the_big_drop.html">The
-big drop</a>, <a href="../exercises/docs/level-1/4_basketball/basketball.html">Basketball</a></td>
-<td><code>Kinematics</code></td>
+big drop</a>, <a href="../exercises/docs/level-1/4_basketball/basketball.html">Basketball</a>,
+<a href="../exercises/docs/level-3/13_faster_than_sound_without_an_engine/faster_than_sound_without_an_engine.html">Faster
+than sound, without an engine</a></td>
+<td><code>Kinematics</code>, <code>Atmosphere</code></td>
 </tr>
 <tr>
 <td>Forces and momentum</td>
@@ -162,8 +184,10 @@ finger in the dike</a></td>
 <td>Heat, and the greenhouse effect</td>
 <td><a href="../exercises/docs/level-2/2_ice_in_your_lemonade/ice_in_your_lemonade.html">Ice
 in your lemonade</a>, <a href="../exercises/docs/level-3/5_an_earth_without_air/an_earth_without_air.html">An
-Earth without air</a></td>
-<td><code>Heat</code></td>
+Earth without air</a>, <a href="../exercises/docs/level-3/15_the_plane_that_grows/the_plane_that_grows.html">The
+plane that grows</a>, <a href="../exercises/docs/level-3/17_the_year_without_a_summer/the_year_without_a_summer.html">The
+year without a summer</a></td>
+<td><code>Heat</code>, <code>Material</code></td>
 </tr>
 <tr>
 <td>Electric circuits</td>
@@ -187,7 +211,8 @@ proton that cannot escape</a></td>
 far is the lightning?</a>, <a href="../exercises/docs/level-1/15_why_does_a_thick_string_sound_low/why_does_a_thick_string_sound_low.html">Why
 does a thick string sound low?</a>, <a href="../exercises/docs/level-2/5_measure_gravity_with_a_string/measure_gravity_with_a_string.html">Measure
 gravity with a string</a>, <a href="../exercises/docs/level-2/7_the_ambulance/the_ambulance.html">The
-ambulance</a></td>
+ambulance</a>, <a href="../exercises/docs/level-3/14_what_broke_the_tacoma_narrows_bridge/what_broke_the_tacoma_narrows_bridge.html">What
+broke the Tacoma Narrows Bridge?</a></td>
 <td><code>Oscillations</code>, <code>Waves</code>,
 <code>VibratingString</code></td>
 </tr>
@@ -204,8 +229,10 @@ a fish sees</a></td>
 the solar system</a>, <a href="../exercises/docs/level-2/14_weigh_jupiter/weigh_jupiter.html">Weigh
 Jupiter</a>, <a href="../exercises/docs/level-3/6_throw_a_ball_around_the_earth/throw_a_ball_around_the_earth.html">Throw
 a ball around the Earth</a>, <a href="../exercises/docs/level-3/9_three_stars_that_pull_at_each_other/three_stars_that_pull_at_each_other.html">Three
-stars that pull at each other</a></td>
-<td><code>Gravitation</code>, <code>SolarSystem</code></td>
+stars that pull at each other</a>, <a href="../exercises/docs/level-3/16_steal_speed_from_jupiter/steal_speed_from_jupiter.html">Steal
+speed from Jupiter</a></td>
+<td><code>Gravitation</code>, <code>SolarSystem</code>,
+<code>Body</code></td>
 </tr>
 <tr>
 <td>Radioactivity</td>
@@ -678,6 +705,49 @@ reading measurements from a file</td>
 <td>Sine and cosine, radians, square roots</td>
 <td>Step 5</td>
 </tr>
+<tr>
+<td><a href="../exercises/docs/level-3/13_faster_than_sound_without_an_engine/faster_than_sound_without_an_engine.html">13.
+Faster than sound, without an engine</a></td>
+<td>Free fall, air drag, density of the air, Mach number</td>
+<td>A record, small steps, streams, a chart with three lines</td>
+<td>Square roots, percentages</td>
+<td>Step 4</td>
+</tr>
+<tr>
+<td><a href="../exercises/docs/level-3/14_what_broke_the_tacoma_narrows_bridge/what_broke_the_tacoma_narrows_bridge.html">14.
+What broke the Tacoma Narrows Bridge?</a></td>
+<td>Frequency, damping, resonance, flutter</td>
+<td>An interface with lambdas, a simulation, a chart and an
+animation</td>
+<td>Sine, radians, Pythagoras</td>
+<td>Step 4</td>
+</tr>
+<tr>
+<td><a href="../exercises/docs/level-3/15_the_plane_that_grows/the_plane_that_grows.html">15.
+The plane that grows</a></td>
+<td>Thermal expansion, heating at high Mach numbers, radiation</td>
+<td>Methods for two planes and two metals, binary search, a chart</td>
+<td>Squares and square roots, turning a formula around</td>
+<td>Step 3</td>
+</tr>
+<tr>
+<td><a href="../exercises/docs/level-3/16_steal_speed_from_jupiter/steal_speed_from_jupiter.html">16.
+Steal speed from Jupiter</a></td>
+<td>Gravity assist, escape speed, energy, orbits</td>
+<td>Vectors, reading positions from a file, steps that change their
+size, a planetary animation</td>
+<td>Adding arrows, dot product, arcsine</td>
+<td>Step 4</td>
+</tr>
+<tr>
+<td><a href="../exercises/docs/level-3/17_the_year_without_a_summer/the_year_without_a_summer.html">17.
+The year without a summer</a></td>
+<td>Energy balance, radiation, heat capacity, climate</td>
+<td>Records, a simulation of ten years, one method for three
+planets</td>
+<td>Powers of e, averages</td>
+<td>Step 5</td>
+</tr>
 </tbody>
 </table>
 <p><strong>Do these first:</strong> it helps to do The big drop before
@@ -687,8 +757,15 @@ around the Earth, the balloon before the fish and before the Earth
 without air, the fish before the power line, the ball around the Earth
 before the proton, the ball around the Earth and the proton before the
 three stars, the power line before the plane that flies a curve, Land on
-the Moon before the rocket and the chopsticks, and the rocket and the
-chopsticks before the spaceship on its belly.</p>
+the Moon before the rocket and the chopsticks, the rocket and the
+chopsticks before the spaceship on its belly, Jump with a parachute
+before the jump from space, the Earth without air before the plane that
+grows and before the year without a summer, and the three stars before
+Voyager and Jupiter.</p>
+<p><strong>Exercises 13 to 17 of level 3 begin easier.</strong> Their
+first one or two steps also work for students of about 13 years old, and
+the next ones for about 15. So a mixed class can work on the same story,
+and everybody stops at another step.</p>
 <h2 id="do-it-for-real">Do it for real</h2>
 <p>Many answers can be checked with simple things. Comparing a program
 with a real measurement is worth the mess.</p>
@@ -877,6 +954,39 @@ film it. Then hold a broomstick in the middle, and try to turn it with a
 small push at its end, fast, and stop it exactly upright</td>
 <td>A sheet of card, a phone, a broomstick, some space</td>
 </tr>
+<tr>
+<td>Faster than sound, without an engine</td>
+<td>Drop a sheet of paper flat, and then the same sheet crumpled into a
+ball, and film both. Which one reaches a steady speed, and when?</td>
+<td>Paper, a phone</td>
+</tr>
+<tr>
+<td>What broke the Tacoma Narrows Bridge?</td>
+<td>Push a friend on a swing with the right rhythm, and then with the
+wrong one. After that, hold a long strip of paper by both ends in the
+wind of a fan, and see it flutter although the wind is steady</td>
+<td>A swing, a strip of paper, a fan</td>
+</tr>
+<tr>
+<td>The plane that grows</td>
+<td>Fill a bicycle tire by hand, and feel the bottom of the pump before
+and after. Then hold the metal lid of a tight jar under warm water, and
+try to open it again</td>
+<td>A bicycle pump, a jar with a metal lid, warm water</td>
+</tr>
+<tr>
+<td>Steal speed from Jupiter</td>
+<td>Put a tennis ball on top of a basketball, and let them fall
+together. How high does the tennis ball jump?</td>
+<td>A basketball, a tennis ball, some space</td>
+</tr>
+<tr>
+<td>The year without a summer</td>
+<td>Put a glass of water and an empty glass in the fridge, each with a
+thermometer. Write down both temperatures every two minutes. Which one
+follows the fridge, and which one is late?</td>
+<td>Two glasses, two thermometers, a fridge</td>
+</tr>
 </tbody>
 </table>
 <p><strong>Take care:</strong> nobody eats the lemon afterwards, or
@@ -998,6 +1108,20 @@ Which of the two do we know for sure?</li>
 heavier ship with a higher drag coefficient falls in exactly the same
 way. Which one of the two did we measure? And what would you need to
 know both?</li>
+<li><strong>Faster than sound, without an engine, step 3:</strong> we
+chose the drag area that gives the right top speed. Which numbers of the
+real jump can still show that the program is wrong?</li>
+<li><strong>What broke the Tacoma Narrows Bridge?, step 4:</strong> many
+books call it resonance. Which measurement shows that this can&#39;t be the
+whole story? And why do so many books still say it?</li>
+<li><strong>The plane that grows, step 4:</strong> we estimated the 40 W
+ourselves. Which conclusion changes with 30 or 50 W, and which one stays
+the same?</li>
+<li><strong>Steal speed from Jupiter, step 6:</strong> the program is
+0.6% off at Jupiter, and eleven times too far from Saturn. Is it a bad
+program?</li>
+<li><strong>The year without a summer, step 6:</strong> the summer of
+1816 fits exactly. Is that proof?</li>
 </ul>
 <p>And these are questions on which many people guess wrong:</p>
 <ul>
@@ -1056,6 +1180,17 @@ air push the hardest where the booster is fastest?</li>
 <li><strong>Why does a spaceship fall on its belly?, step 7:</strong>
 the swing happens only a few hundred meters above the ground. Does the
 ship get more time to start its engines than the booster, or less?</li>
+<li><strong>Faster than sound, without an engine, step 5:</strong> does
+the air brake the hardest when he goes the fastest?</li>
+<li><strong>What broke the Tacoma Narrows Bridge?, step 4:</strong>
+which wind has the rhythm of the twisting, a breeze or a storm?</li>
+<li><strong>The plane that grows, step 4:</strong> does black paint make
+a fast plane hotter or cooler?</li>
+<li><strong>Steal speed from Jupiter, step 1:</strong> a ball of 10 m/s
+hits a train of 30 m/s. How fast does it come back: 30, 40 or 70
+m/s?</li>
+<li><strong>The year without a summer, step 4:</strong> the haze was at
+its thickest in July 1815. When was it the coldest?</li>
 <li><strong>The airbag, step 4:</strong> two equal cars crash head-on,
 both at 50 km/h. Is that like a wall at 50, or at 100?</li>
 </ul>

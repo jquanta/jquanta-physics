@@ -401,4 +401,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **The air:** the [U.S. Standard Atmosphere, 1976](https://ntrs.nasa.gov/citations/19770009539) of NOAA, NASA and the U.S. Air Force.
 - **The pictures of the ship and the tower:** we drew them ourselves. JQuanta has nothing to do with SpaceX.
 
-**This was the last exercise.** Now it is your turn: what do *you* want to know? Look through [the library](https://github.com/jquanta/jquanta-physics#what-is-in-the-library), and make up your own question.
+**Next:** [Faster than sound, without an engine](../13_faster_than_sound_without_an_engine/faster_than_sound_without_an_engine.md)
