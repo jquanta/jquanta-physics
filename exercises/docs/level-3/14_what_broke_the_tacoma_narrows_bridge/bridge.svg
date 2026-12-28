@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#222" role="img" aria-label="The deck of a bridge hangs between two cables, twisted like a seesaw, while a steady wind blows against its side">
+<rect width="800" height="420" rx="12" fill="#f4f7fb"/>
+<text x="400" y="46" text-anchor="middle" font-size="24" font-weight="bold" fill="#222">A steady wind, and a bridge that twists</text>
+<path d="M0 366Q50 356 100 366T200 366T300 366T400 366T500 366T600 366T700 366T800 366V408Q800 420 788 420H12Q0 420 0 408Z" fill="#7fb0d8"/>
+<g opacity=".35"><path d="M280 235H580" stroke="#57606a" stroke-width="6"/><path d="M280 205V265M580 205V265" stroke="#57606a" stroke-width="6"/></g>
+<g stroke="#57606a" stroke-width="3"><path d="M298 70L298 305M562 70L562 165"/></g><circle cx="298" cy="70" r="8" fill="#57606a"/><circle cx="562" cy="70" r="8" fill="#57606a"/>
+<g transform="translate(430 235) rotate(-28)"><rect x="-150" y="-5" width="300" height="10" fill="#3f4753"/><rect x="-156" y="-32" width="12" height="64" fill="#b8431f"/><rect x="144" y="-32" width="12" height="64" fill="#b8431f"/><g transform="translate(-50 -5)"><path d="M-26 -8V-17Q-26 -20 -22 -20H-14L-7 -31H12L18 -20H24Q28 -20 28 -16V-8Z" fill="#1f5fa8"/><circle cx="-14" cy="-6" r="6" fill="#222"/><circle cx="16" cy="-6" r="6" fill="#222"/></g></g>
+<defs><marker id="a0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#2f8fc4"/></marker><marker id="a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#b8431f"/></marker></defs>
+<g stroke="#2f8fc4" stroke-width="5" fill="none" stroke-linecap="round"><path d="M40 170H190" marker-end="url(#a0)"/><path d="M40 235H190" marker-end="url(#a0)"/><path d="M40 300H190" marker-end="url(#a0)"/></g>
+<g stroke="#b8431f" stroke-width="4" fill="none"><path d="M602 220V150" marker-end="url(#a1)"/><path d="M260 260V330" marker-end="url(#a1)"/></g>
+<g><text x="40" y="142" font-weight="bold" fill="#1f6f9f">Wind: 68 km/h,</text><text x="40" y="336" fill="#1f6f9f">always the same</text><text x="626" y="225" font-weight="bold">Up and down</text><text x="626" y="248">every 5 seconds</text></g>
+</svg>
