@@ -2,7 +2,6 @@ package jquanta.physics.exercises.level2;
 
 import jquanta.common.Fraction;
 import org.djunits.quantity.*;
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 import java.util.HashSet;
@@ -14,11 +13,10 @@ import static jquanta.physics.particles.Quark.*;
 import static org.junit.jupiter.api.Assertions.*;
 
 /**
- * Checks your methods in TheMissingParticle. The tests are switched off: remove the line with @Disabled to switch one on.
+ * Checks your methods in TheMissingParticle.
  */
 public class TheMissingParticleTest {
 
-    @Disabled("Step 1: remove this line")
     @Test
     public void testBaryon() {
         Baryon baryon = new Baryon(UP, STRANGE, STRANGE);
@@ -26,7 +24,6 @@ public class TheMissingParticleTest {
         assertEquals(-2, baryon.strangeness());
     }
 
-    @Disabled("Step 1: remove this line")
     @Test
     public void testBaryons() {
         List<Baryon> baryons = baryons();
@@ -35,13 +32,11 @@ public class TheMissingParticleTest {
         assertEquals(10, new HashSet<>(baryons).size(), "Some are in the list twice");
     }
 
-    @Disabled("Step 2: remove this line")
     @Test
     public void testFind() {
         assertEquals(Optional.of("Xi*0"), find(new Baryon(UP, STRANGE, STRANGE)).map(Found::name));
     }
 
-    @Disabled("Step 3: remove this line")
     @Test
     public void testAverageMass() {
         Mass mass = averageMass(0);
@@ -49,7 +44,6 @@ public class TheMissingParticleTest {
         assertEquals(1232, inMev(mass), 1e-6);
     }
 
-    @Disabled("Step 5: remove this line")
     @Test
     public void testMesons() {
         assertEquals(4, mesons(List.of(UP, DOWN)).size());

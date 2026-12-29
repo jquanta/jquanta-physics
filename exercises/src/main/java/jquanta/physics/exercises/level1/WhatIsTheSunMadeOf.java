@@ -2,14 +2,13 @@ package jquanta.physics.exercises.level1;
 
 import jquanta.common.charts.SimpleChart;
 import jquanta.physics.quantum.Hydrogen;
+import jquanta.physics.waves.Light;
 import org.djunits.quantity.*;
 
 import java.util.List;
 
 /**
- * Exercise: nobody ever went to the Sun. So how do we know what it is made of?
- *
- * The assignment is in exercises/docs/level-1/21_what_is_the_sun_made_of. Every method below that says TODO is yours to finish.
+ * Solution of the exercise in exercises/docs/level-1/21_what_is_the_sun_made_of.
  */
 public class WhatIsTheSunMadeOf {
 
@@ -28,32 +27,72 @@ public class WhatIsTheSunMadeOf {
     static final List<Length> STRANGE_STAR = List.of(nanometers(563.2), nanometers(503.2), nanometers(475.3));
 
     public static void main(String[] args) {
-        // Your program starts here
+        // Step 1
+        for (int rung = 1; rung <= 6; rung++) {
+            System.out.printf("Rung %d: %.2f eV%n", rung, Hydrogen.energy(rung).getInUnit(Energy.Unit.eV));
+        }
+        System.out.printf("From 3 to 2: %.2f eV%n", jump(3, 2).getInUnit(Energy.Unit.eV));
+
+        // Steps 2 and 3
+        for (int high = 3; high <= 6; high++) {
+            Length color = color(high, 2);
+            System.out.printf("From %d to 2: %.1f nm, in the Sun: %s%n", high, inNanometers(color), find(color));
+        }
+        System.out.printf("From 7 to 2: %.1f nm, in the list: %s%n", inNanometers(color(7, 2)), find(color(7, 2)));
+        spectrum().show();
+
+        // Step 4
+        System.out.printf("From 2 to 1: %.1f nm, from 4 to 3: %.0f nm%n", inNanometers(color(2, 1)),
+                inNanometers(color(4, 3)));
+        for (int low = 1; low <= 3; low++) {
+            for (int high = low + 1; high <= 8; high++) {
+                if (visible(color(high, low))) {
+                    System.out.println("You can see " + high + " to " + low);
+                }
+            }
+        }
+
+        // Step 5
+        for (int i = 0; i < STRANGE_STAR.size(); i++) {
+            Length line = STRANGE_STAR.get(i);
+            System.out.printf("%.1f nm: %s, %.3f times as long as %d to 2%n", inNanometers(line), find(line),
+                    stretch(line, color(4 + i, 2)), 4 + i);
+        }
+
+        // Extra challenges
+        System.out.printf("The red line of 3C 273 is at %.0f nm%n", inNanometers(color(3, 2).scaleBy(1.158)));
+        System.out.printf("To free the electron: light below %.1f nm%n",
+                inNanometers(Light.wavelength(Hydrogen.energy(1).scaleBy(-1))));
     }
 
     /** Step 1: how much energy the electron loses, if it falls from a high rung to a low one. */
     static Energy jump(int high, int low) {
-        return null; // TODO
+        return Hydrogen.energy(high).subtract(Hydrogen.energy(low));
     }
 
     /** Step 2: the wavelength of the light that comes out. */
     static Length color(int high, int low) {
-        return null; // TODO
+        return Light.wavelength(jump(high, low));
     }
 
     /** Step 3: the name of the dark line less than 0.3 nanometers away, or "nothing". */
     static String find(Length wavelength) {
-        return null; // TODO
+        for (DarkLine line : SUN) {
+            if (line.wavelength().subtract(wavelength).abs().lt(nanometers(0.3))) {
+                return line.name();
+            }
+        }
+        return "nothing";
     }
 
     /** Step 4: your eyes see light from about 380 to 750 nanometers. */
     static boolean visible(Length wavelength) {
-        return false; // TODO
+        return wavelength.gt(nanometers(380)) && wavelength.lt(nanometers(750));
     }
 
     /** Step 5: how many times as long the measured wavelength is. */
     static double stretch(Length measured, Length normal) {
-        return 0; // TODO
+        return measured.divide(normal).si;
     }
 
     /** Step 3: the dark lines of the Sun below, and the lines of hydrogen above them. */

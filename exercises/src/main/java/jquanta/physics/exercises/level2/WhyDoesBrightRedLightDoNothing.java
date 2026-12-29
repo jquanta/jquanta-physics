@@ -12,10 +12,7 @@ import java.util.Optional;
 import static org.djunits.util.Constants.*;
 
 /**
- * Exercise: a bright red lamp can't free one electron, and a weak ultraviolet one can. Why?
- *
- * The assignment is in exercises/docs/level-2/21_why_does_bright_red_light_do_nothing. Every method below that says TODO is
- * yours to finish.
+ * Solution of the exercise in exercises/docs/level-2/21_why_does_bright_red_light_do_nothing.
  */
 public class WhyDoesBrightRedLightDoNothing {
 
@@ -40,37 +37,83 @@ public class WhyDoesBrightRedLightDoNothing {
     }
 
     public static void main(String[] args) {
-        // Your program starts here
+        // Step 1
+        for (Length color : List.of(RED, GREEN, VIOLET, ULTRAVIOLET)) {
+            System.out.printf("%.0f nm: %.2f eV per photon%n", color.getInUnit(Length.Unit.nm), inEv(photon(color)));
+        }
+
+        // Step 2
+        for (Metal metal : Metal.values()) {
+            System.out.printf("%s, longest wavelength %.0f nm:", metal, longest(metal).getInUnit(Length.Unit.nm));
+            for (Length color : List.of(RED, GREEN, VIOLET, ULTRAVIOLET)) {
+                System.out.print(" " + electron(color, metal).map(e -> "%.2f eV".formatted(inEv(e))).orElse("nothing"));
+            }
+            System.out.println();
+        }
+
+        // Step 3
+        System.out.printf("Red, 1 W: %.2e photons per second, ultraviolet, 1 mW: %.2e%n",
+                photons(new Power(1, Power.Unit.W), RED), photons(new Power(1, Power.Unit.mW), ULTRAVIOLET));
+
+        // Step 4
+        for (Length color : List.of(GREEN, VIOLET, ULTRAVIOLET)) {
+            Energy energy = electron(color, Metal.CESIUM).orElseThrow();
+            System.out.printf("%.0f nm: %.0f km/s, stops at %.2f V%n", color.getInUnit(Length.Unit.nm),
+                    speed(energy).getInUnit(Speed.Unit.km_h) / 3600, stops(energy).si);
+        }
+        race(volts(1)).show();
+
+        // Step 5
+        Line line = fit(MILLIKAN);
+        System.out.printf("Slope: %.3e V per Hz, so Planck's constant is %.2e. Really: %.3e. Difference: %.1f%%%n",
+                line.slope(), planck(line).si, PLANCK.si, 100 * (planck(line).si / PLANCK.si - 1));
+        System.out.printf("Nothing below %.0f THz, or above %.0f nm%n", threshold(line).getInUnit(Frequency.Unit.THz),
+                LIGHTSPEED.divide(threshold(line)).as(Length.Unit.m).getInUnit(Length.Unit.nm));
+        System.out.printf("Work function: %.2f eV%n",
+                inEv(Light.photonEnergy(threshold(line))));
+        for (Measurement m : MILLIKAN) {
+            System.out.printf("%.1f nm: %.0f THz, %.2f V%n", m.wavelength().getInUnit(Length.Unit.nm),
+                    Light.frequency(m.wavelength()).getInUnit(Frequency.Unit.THz), m.stops().add(BATTERY).si);
+        }
+        millikanChart(line).show();
+
+        // Extra challenges
+        System.out.printf("Silicon, 1.12 eV: up to %.0f nm%n",
+                Light.wavelength(new Energy(1.12, Energy.Unit.eV)).getInUnit(Length.Unit.nm));
+        Line without = fit(MILLIKAN.subList(0, 5));
+        System.out.printf("Without the last measurement: %.2e%n", planck(without).si);
     }
 
     /** Step 1: the energy of one photon of this color. */
     static Energy photon(Length wavelength) {
-        return null; // TODO
+        return Light.photonEnergy(Light.frequency(wavelength));
     }
 
     /** Step 2: the energy that is left for the electron, or nothing if it stays in the metal. */
     static Optional<Energy> electron(Length wavelength, Metal metal) {
-        return Optional.empty(); // TODO
+        Energy photon = photon(wavelength);
+        return photon.gt(metal.workFunction())
+                ? Optional.of(photon.subtract(metal.workFunction())) : Optional.empty();
     }
 
     /** Step 2: the longest wavelength that still works. */
     static Length longest(Metal metal) {
-        return null; // TODO
+        return Light.wavelength(metal.workFunction());
     }
 
     /** Step 3: how many photons a lamp gives in a second. */
     static double photons(Power light, Length wavelength) {
-        return 0; // TODO
+        return light.multiply(new Duration(1, Duration.Unit.s)).divide(photon(wavelength)).si;
     }
 
     /** Step 4: how fast an electron with this energy flies. */
     static Speed speed(Energy energy) {
-        return null; // TODO
+        return new Speed(Math.sqrt(2 * energy.divide(ELECTRONMASS).si), Speed.Unit.m_s);
     }
 
     /** Step 4: the voltage that just stops it. */
     static ElectricPotential stops(Energy energy) {
-        return null; // TODO
+        return energy.divide(PROTONCHARGE).as(ElectricPotential.Unit.V);
     }
 
     /** Step 4: electrons fly from a plate of cesium to a second plate, 1 centimeter further, which pushes them back. */
@@ -101,17 +144,26 @@ public class WhyDoesBrightRedLightDoNothing {
 
     /** Step 5: the straight line that fits best (least squares). Frequency in hertz, voltage in volts. */
     static Line fit(List<Measurement> measurements) {
-        return null; // TODO
+        double meanX = measurements.stream().mapToDouble(WhyDoesBrightRedLightDoNothing::hertz).average().orElseThrow();
+        double meanY = measurements.stream().mapToDouble(WhyDoesBrightRedLightDoNothing::voltage).average().orElseThrow();
+        double together = 0;
+        double squares = 0;
+        for (Measurement m : measurements) {
+            together += (hertz(m) - meanX) * (voltage(m) - meanY);
+            squares += (hertz(m) - meanX) * (hertz(m) - meanX);
+        }
+        double slope = together / squares;
+        return new Line(slope, meanY - slope * meanX);
     }
 
     /** Step 5: the slope times the charge of an electron is Planck's constant. */
     static SIQuantity planck(Line line) {
-        return null; // TODO
+        return volts(line.slope()).multiply(PROTONCHARGE).divide(new Frequency(1, Frequency.Unit.Hz));
     }
 
     /** Step 5: where the line crosses zero. Below that frequency, no electron comes out. */
     static Frequency threshold(Line line) {
-        return null; // TODO
+        return new Frequency(-line.start() / line.slope(), Frequency.Unit.Hz);
     }
 
     static double hertz(Measurement m) {

@@ -2,7 +2,6 @@ package jquanta.physics.exercises.level2;
 
 import jquanta.physics.quantum.Metal;
 import org.djunits.quantity.*;
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 import java.util.List;
@@ -12,12 +11,10 @@ import static jquanta.physics.exercises.level2.WhyDoesBrightRedLightDoNothing.*;
 import static org.junit.jupiter.api.Assertions.*;
 
 /**
- * Checks your methods in WhyDoesBrightRedLightDoNothing. The tests are switched off: remove the line
- * with @Disabled to switch one on.
+ * Checks your methods in WhyDoesBrightRedLightDoNothing.
  */
 public class WhyDoesBrightRedLightDoNothingTest {
 
-    @Disabled("Step 1: remove this line")
     @Test
     public void testPhoton() {
         Energy energy = photon(nanometers(620));
@@ -25,7 +22,6 @@ public class WhyDoesBrightRedLightDoNothingTest {
         assertEquals(2.0, inEv(energy), 0.001);
     }
 
-    @Disabled("Step 2: remove this line")
     @Test
     public void testElectron() {
         assertEquals(Optional.empty(), electron(nanometers(620), Metal.POTASSIUM));
@@ -33,13 +29,11 @@ public class WhyDoesBrightRedLightDoNothingTest {
         assertEquals(1.71, inEv(electron(nanometers(310), Metal.POTASSIUM).orElseThrow()), 0.001);
     }
 
-    @Disabled("Step 3: remove this line")
     @Test
     public void testPhotons() {
         assertEquals(3.121e18, photons(new Power(1, Power.Unit.W), nanometers(620)), 0.001e18);
     }
 
-    @Disabled("Step 4: remove this line")
     @Test
     public void testSpeedAndStops() {
         Energy energy = new Energy(1, Energy.Unit.eV);
@@ -49,7 +43,6 @@ public class WhyDoesBrightRedLightDoNothingTest {
         assertEquals(1, stops(energy).si, 1e-6);
     }
 
-    @Disabled("Step 5: remove this line")
     @Test
     public void testFit() {
         // Three points on one straight line, if you add the battery

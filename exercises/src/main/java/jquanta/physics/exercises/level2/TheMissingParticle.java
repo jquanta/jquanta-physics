@@ -5,13 +5,17 @@ import jquanta.common.charts.SimpleChart;
 import jquanta.physics.particles.Quark;
 import org.djunits.quantity.*;
 
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
+import java.util.TreeSet;
+import java.util.stream.Stream;
+
+import static jquanta.physics.particles.Quark.*;
+import static org.djunits.util.Constants.LIGHTSPEED;
 
 /**
- * Exercise: nine particles fit a pattern, and one place is empty. Can you predict what is missing?
- *
- * The assignment is in exercises/docs/level-2/22_the_missing_particle. Every method below that says TODO is yours to finish.
+ * Solution of the exercise in exercises/docs/level-2/22_the_missing_particle.
  */
 public class TheMissingParticle {
 
@@ -30,11 +34,11 @@ public class TheMissingParticle {
     record Baryon(Quark first, Quark second, Quark third) {
 
         Fraction charge() {
-            return null; // TODO
+            return first.charge().plus(second.charge()).plus(third.charge());
         }
 
         int strangeness() {
-            return 0; // TODO
+            return (int) -Stream.of(first, second, third).filter(quark -> quark == STRANGE).count();
         }
 
         @Override
@@ -47,11 +51,11 @@ public class TheMissingParticle {
     record Meson(Quark quark, Antiquark antiquark) {
 
         Fraction charge() {
-            return null; // TODO
+            return quark.charge().plus(antiquark.charge());
         }
 
         Fraction baryonNumber() {
-            return null; // TODO
+            return Quark.BARYON_NUMBER.plus(antiquark.baryonNumber());
         }
 
         @Override
@@ -64,46 +68,126 @@ public class TheMissingParticle {
     record Antiquark(Quark of) {
 
         Fraction charge() {
-            return null; // TODO
+            return of.charge().times(new Fraction(-1, 1));
         }
 
         Fraction baryonNumber() {
-            return null; // TODO
+            return Quark.BARYON_NUMBER.times(new Fraction(-1, 1));
         }
     }
 
     public static void main(String[] args) {
-        // Your program starts here
+        // Steps 1 and 2
+        for (Baryon baryon : baryons()) {
+            System.out.println(baryon + ": charge " + baryon.charge() + ", strangeness " + baryon.strangeness() + ", "
+                    + find(baryon).map(Found::name).orElse("NOT FOUND"));
+        }
+
+        // Step 3
+        for (int strange = 0; strange <= 2; strange++) {
+            System.out.printf("%d strange quarks: %.1f MeV%n", strange, inMev(averageMass(-strange)));
+        }
+        Mass predicted = predictedMass();
+        Mass measured = new Mass(1672.45, Mass.Unit.MeV);
+        System.out.printf("Predicted: %.0f MeV. Measured: %.0f MeV. Difference: %.1f%%%n", inMev(predicted),
+                inMev(measured), 100 * (predicted.divide(measured).si - 1));
+        massChart().show();
+
+        // Step 4
+        System.out.printf("Light goes %.1f cm in that time%n",
+                LIGHTSPEED.multiply(new Duration(0.0821, Duration.Unit.ns)).getInUnit(Length.Unit.cm));
+
+        // Step 5
+        List<Quark> light = List.of(UP, DOWN, STRANGE);
+        List<Quark> five = List.of(UP, DOWN, STRANGE, CHARM, BOTTOM);
+        System.out.println(mesons(light).size() + " mesons with u, d and s, and " + mesons(five).size() + " with five kinds");
+        TreeSet<String> charges = new TreeSet<>();
+        TreeSet<String> numbers = new TreeSet<>();
+        for (Meson meson : mesons(five)) {
+            charges.add(meson.charge().toString());
+            numbers.add(meson.baryonNumber().toString());
+        }
+        System.out.println("Charges: " + charges + ", baryon numbers: " + numbers);
+
+        // Step 6
+        System.out.println("K+: " + search(1, UP, STRANGE) + ", D+: " + search(1, CHARM, DOWN)
+                + ", B-: " + search(-1, BOTTOM, UP));
+
+        // Extra challenges
+        for (String four : doublyCharged()) {
+            System.out.println("Charge 2: " + four);
+        }
+        System.out.println(baryons(five).size() + " baryons with five kinds");
     }
 
     /** Step 1: every group of three quarks. The order doesn't count, so uds and sud are the same. */
     static List<Baryon> baryons() {
-        return null; // TODO
+        return baryons(List.of(UP, DOWN, STRANGE));
+    }
+
+    static List<Baryon> baryons(List<Quark> kinds) {
+        List<Baryon> baryons = new ArrayList<>();
+        for (int i = 0; i < kinds.size(); i++) {
+            for (int j = i; j < kinds.size(); j++) {
+                for (int k = j; k < kinds.size(); k++) {
+                    baryons.add(new Baryon(kinds.get(i), kinds.get(j), kinds.get(k)));
+                }
+            }
+        }
+        return baryons;
     }
 
     /** Step 2: the particle with this charge and strangeness, if anybody found it. */
     static Optional<Found> find(Baryon baryon) {
-        return Optional.empty(); // TODO
+        return FOUND.stream()
+                .filter(found -> baryon.charge().equals(new Fraction(found.charge(), 1)))
+                .filter(found -> baryon.strangeness() == found.strangeness())
+                .findFirst();
     }
 
     /** Step 3: the average mass of the particles with this strangeness. */
     static Mass averageMass(int strangeness) {
-        return null; // TODO
+        return new Mass(FOUND.stream().filter(found -> found.strangeness() == strangeness)
+                .mapToDouble(found -> inMev(found.mass())).average().orElseThrow(), Mass.Unit.MeV);
     }
 
     /** Step 3: the last one, plus the average of the two steps before it. */
     static Mass predictedMass() {
-        return null; // TODO
+        Mass step = averageMass(-2).subtract(averageMass(0)).scaleBy(0.5);
+        return averageMass(-2).add(step);
     }
 
     /** Step 5: every quark with every antiquark. */
     static List<Meson> mesons(List<Quark> kinds) {
-        return null; // TODO
+        return kinds.stream()
+                .flatMap(quark -> kinds.stream().map(other -> new Meson(quark, new Antiquark(other))))
+                .toList();
     }
 
     /** Step 6: a meson with this charge, that has one kind as a quark or antiquark, and another kind as the other one. */
     static Optional<Meson> search(int charge, Quark one, Quark other) {
-        return Optional.empty(); // TODO
+        return Stream.of(new Meson(one, new Antiquark(other)), new Meson(other, new Antiquark(one)))
+                .filter(meson -> meson.charge().equals(new Fraction(charge, 1)))
+                .findFirst();
+    }
+
+    /** Extra challenge: two quarks and two antiquarks of the four lightest kinds, all different, with a charge of 2. */
+    static List<String> doublyCharged() {
+        List<Quark> kinds = List.of(UP, DOWN, STRANGE, CHARM);
+        List<String> found = new ArrayList<>();
+        for (Meson one : mesons(kinds)) {
+            for (Meson two : mesons(kinds)) {
+                boolean different = Stream.of(one.quark(), one.antiquark().of(), two.quark(), two.antiquark().of())
+                        .distinct().count() == 4;
+                // Each group only once
+                boolean inOrder = one.quark().compareTo(two.quark()) < 0
+                        && one.antiquark().of().compareTo(two.antiquark().of()) < 0;
+                if (different && inOrder && one.charge().plus(two.charge()).equals(new Fraction(2, 1))) {
+                    found.add(one + " + " + two);
+                }
+            }
+        }
+        return found;
     }
 
     static SimpleChart massChart() {
