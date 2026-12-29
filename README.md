@@ -242,6 +242,7 @@ You know your way around in Java. You combine several formulas, write your own t
 23. [Why do soldiers break step on a bridge?](./exercises/docs/level-2/23_why_do_soldiers_break_step/why_do_soldiers_break_step.md) - Soldiers march in step, but not on a bridge. What is the bridge afraid of? About vibrations, resonance, and a weight that calms a bridge down.
 24. [How do you build a dome with nothing below it?](./exercises/docs/level-2/24_how_do_you_build_a_dome_with_nothing_below_it/how_do_you_build_a_dome_with_nothing_below_it.md) - A hole of 45 meters wide, and not enough wood to fill it. How can wet bricks hang in the air? About friction, forces in balance, and the secret of Brunelleschi.
 25. [What was rusting inside the bridge?](./exercises/docs/level-2/25_what_was_rusting_inside_the_bridge/what_was_rusting_inside_the_bridge.md) - A famous bridge falls down on an ordinary Tuesday. Could somebody have calculated it before? About stress, thin wires, and rust that nobody could see.
+26. [What holds up a needle of 646 meters?](./exercises/docs/level-2/26_what_holds_up_a_needle_of_646_meters/what_holds_up_a_needle_of_646_meters.md) - The tallest thing on Earth falls down, because some workers replace one cable. How can it be so strong and so weak? About buckling, steel that is far apart, and cables that only work together.
 
 ### Level 3: from about 17 years old
 
@@ -268,6 +269,8 @@ No single formula gives the answer, so you design the whole program yourself.
 19. [When does space junk start a chain reaction?](./exercises/docs/level-3/19_when_does_space_junk_start_a_chain_reaction/when_does_space_junk_start_a_chain_reaction.md) - Two satellites crash, and the pieces hit other satellites. When does it never stop? About kinetic energy, the last bit of air, chance, and tipping points.
 20. [The student who asked](./exercises/docs/level-3/20_the_student_who_asked/the_student_who_asked.md) - What if the wind comes from the corner? One question, and a skyscraper is repaired in secret. About wind, forces in braces, and chance.
 23. [Which buildings does an earthquake choose?](./exercises/docs/level-3/23_which_buildings_does_an_earthquake_choose/which_buildings_does_an_earthquake_choose.md) - Small houses stay up, and so does the tallest tower. The buildings in between fall down. Why? About resonance, cracks that make a building slower, and a hospital on rubber.
+24. [Why do they dig a tunnel too large?](./exercises/docs/level-3/24_why_do_they_dig_a_tunnel_too_large/why_do_they_dig_a_tunnel_too_large.md) - The mountain pushes the tunnel smaller. The workers know it, and let it happen. Why don't they push back? About pressure deep in the ground, broken rock that carries itself, and arches that give way.
+25. [When does a wind turbine get tired?](./exercises/docs/level-3/25_when_does_a_wind_turbine_get_tired/when_does_a_wind_turbine_get_tired.md) - No wave can break a wind turbine. But what about 130 million waves? About steel that gets tired, resonance, and one small weld.
 
 ### Good to know
 

@@ -226,4 +226,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 
 **More structures:** [How much snow can a roof carry?](../20_how_much_snow_can_a_roof_carry/how_much_snow_can_a_roof_carry.md), about another structure without a warning.
 
-**Next:** [Land on the Moon](../../level-3/1_land_on_the_moon/land_on_the_moon.md), the first exercise of level 3.
+**Next:** [What holds up a needle of 646 meters?](../26_what_holds_up_a_needle_of_646_meters/what_holds_up_a_needle_of_646_meters.md)
