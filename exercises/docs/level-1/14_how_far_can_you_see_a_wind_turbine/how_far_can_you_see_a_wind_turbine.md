@@ -205,7 +205,7 @@ From how far away can people on the coast see the nearest turbine? Your file has
 
 At the end of `main`, there is a line `// showMap(tipDistance, hubDistance);`. Remove the `//`, and give it your two distances of step 2. Then run your program.
 
-You need internet for the map. It works without a Mapbox token, with the free map of OpenStreetMap. If you'd like the map of Mapbox, [this is where you find how to get a token](https://github.com/jquanta/jquanta-common#maps).
+You need internet for the map. It works without a Mapbox token, with the free map of OpenStreetMap. If you'd like the map of Mapbox, [this is where you find how to get a token](https://jquanta.dev/docs/jquanta_common.html#mapbox).
 
 Zoom in on the coast. On which beaches do you still see the tip of the nearest turbine? And where do you also see the hub?
 

@@ -25,7 +25,7 @@ Every element has its own ladder. So its lines are like a fingerprint.
 
 ## Step 1: climb the ladder
 
-Open `exercises/src/main/java/jquanta/physics/exercises/level1/WhatIsTheSunMadeOf.java`. The class `Hydrogen` knows the ladder: `Hydrogen.energy(3)` is the energy on rung 3. Such a small energy is measured in electronvolts, eV.
+Open `exercises/src/main/java/jquanta/physics/exercises/level1/WhatIsTheSunMadeOf.java`. The class `Hydrogen`, from JQuanta Common, knows the ladder: `Hydrogen.energy(3)` is the energy on rung 3. Such a small energy is measured in electronvolts, eV.
 
 1. Print the energy of rungs 1 to 6: `energy.getInUnit(Energy.Unit.eV)`. What do you see?
 2. Finish the method `jump`: how much energy does the electron lose, if it falls from a high rung to a low one? How much is it from rung 3 to rung 2?

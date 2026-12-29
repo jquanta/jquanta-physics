@@ -1,6 +1,6 @@
 package jquanta.physics.exercises.level1;
 
-import jquanta.physics.quantum.Hydrogen;
+import jquanta.common.atoms.Hydrogen;
 import jquanta.physics.waves.Light;
 import org.djunits.quantity.*;
 import org.junit.jupiter.api.Test;
