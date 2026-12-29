@@ -201,4 +201,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 
 **More structures:** [How much snow can a roof carry?](../../level-2/20_how_much_snow_can_a_roof_carry/how_much_snow_can_a_roof_carry.md), about a winter that was too heavy.
 
-**Next:** [Why did the walkway fall?](../22_why_did_the_walkway_fall/why_did_the_walkway_fall.md)
+**Next:** [What is a proton made of?](../20_what_is_a_proton_made_of/what_is_a_proton_made_of.md)
