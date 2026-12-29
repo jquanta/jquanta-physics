@@ -70,6 +70,10 @@ Every subject has its own package in `jquanta.physics`. In `mechanics`, for exam
 | | `Gases` | Balloons, tires and diving bottles |
 | | `Heat` | Warming up, melting, boiling, expanding, insulating and radiating |
 | | `Material` | Data: density, specific heat and more, for 21 materials |
+| `structures` | `LeaningTower` | How hard a leaning tower pushes on the ground at both sides, and when the high side comes loose |
+| | `Roof` | The snow that a roof must carry, and what it really could |
+| | `BracedTower` | A tall building with braces like a V in every wall |
+| | `Brace` | How much of the wind each of its braces gets |
 | `waves` | `Waves` | The speed of sound, echoes and the Doppler effect |
 | | `Light` | Colors, photons, refraction and lenses |
 | | `VibratingString` | The speed of a wave on a string, its note, and the tension to tune it |
@@ -204,8 +208,9 @@ After that, you use the library:
 16. [How do you find an invisible planet?](./exercises/docs/level-1/16_how_do_you_find_an_invisible_planet/how_do_you_find_an_invisible_planet.md) - A planet at another star is too small and too dark to see. How do you find it, and even measure it? About shadows, orbits and Kepler's third law, with real measurements of the space telescope TESS.
 17. [How warm should the Earth be?](./exercises/docs/level-1/17_how_warm_should_the_earth_be/how_warm_should_the_earth_be.md) - The Sun warms the Earth, and still the answer is far below zero. What keeps us warm? About heat that is radiated, and a balance.
 18. [Why does a cable reel get hot?](./exercises/docs/level-1/18_why_does_a_cable_reel_get_hot/why_does_a_cable_reel_get_hot.md) - The heater is on, and the cable gets warm too. Why must you unwind it first? About current, resistance and heat.
+19. [When does the Tower of Pisa fall?](./exercises/docs/level-1/19_when_does_the_tower_of_pisa_fall/when_does_the_tower_of_pisa_fall.md) - It has leaned for 800 years. How far can it go, and why was it suddenly closed? About the center of mass, and the ground below a tower.
 
-Do you want to go further with these two? They are the start of [JQuanta Climate](https://jquanta.dev/climate/) and [JQuanta Energy](https://jquanta.dev/energy/).
+Do you want to go further with 17 or 18? They are the start of [JQuanta Climate](https://jquanta.dev/climate/) and [JQuanta Energy](https://jquanta.dev/energy/).
 
 ### Level 2: from about 15 years old
 
@@ -230,6 +235,7 @@ You know your way around in Java. You combine several formulas, write your own t
 17. [Why does induction not heat an aluminum pan?](./exercises/docs/level-2/17_why_does_induction_not_heat_an_aluminum_pan/why_does_induction_not_heat_an_aluminum_pan.md) - A steel pan is hot in a minute, but an aluminum pan hardly gets warm. Both are metal, so why? About a coil and a capacitor in resonance, the skin effect, and resistance and heat.
 18. [Does your phone need Einstein?](./exercises/docs/level-2/18_does_your_phone_need_einstein/does_your_phone_need_einstein.md) - The clocks in GPS satellites tick faster than yours. Would your phone be 11 kilometers wrong without Einstein? About relativity, clocks in space, and a famous mistake.
 19. [How do you aim at Mars?](./exercises/docs/level-2/19_how_do_you_aim_at_mars/how_do_you_aim_at_mars.md) - When your rocket arrives, Mars is somewhere else. Where do you aim, and when do you leave? About orbits, ellipses, and a calendar that predicts 25 years of real launches.
+20. [How much snow can a roof carry?](./exercises/docs/level-2/20_how_much_snow_can_a_roof_carry/how_much_snow_can_a_roof_carry.md) - 30 centimeters of snow, and the roof of a large hall falls down. How can that be too much? About loads, a real winter, and a roof that was too weak.
 
 ### Level 3: from about 17 years old
 
@@ -254,6 +260,7 @@ No single formula gives the answer, so you design the whole program yourself.
 17. [The year without a summer](https://jquanta.dev/climate/exercises/docs/level-3/3_the_year_without_a_summer/the_year_without_a_summer.html) - This one moved to JQuanta Climate.
 18. [Where do you park a space telescope?](./exercises/docs/level-3/18_where_do_you_park_a_space_telescope/where_do_you_park_a_space_telescope.md) - The Webb telescope goes around a point where there is nothing at all. Why there, and why does it stay? About gravity, a balance that is not stable, and the real orbit of Webb.
 19. [When does space junk start a chain reaction?](./exercises/docs/level-3/19_when_does_space_junk_start_a_chain_reaction/when_does_space_junk_start_a_chain_reaction.md) - Two satellites crash, and the pieces hit other satellites. When does it never stop? About kinetic energy, the last bit of air, chance, and tipping points.
+20. [The student who asked](./exercises/docs/level-3/20_the_student_who_asked/the_student_who_asked.md) - What if the wind comes from the corner? One question, and a skyscraper is repaired in secret. About wind, forces in braces, and chance.
 
 ### Good to know
 

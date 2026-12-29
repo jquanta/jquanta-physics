@@ -160,4 +160,4 @@ You found the secret of the whole power grid, in a cable reel. In [JQuanta Energ
 - [When do you charge the car?](https://jquanta.dev/energy/exercises/docs/level-1/2_charge_the_car/charge_the_car.html): for some hours, you got money for using electricity. This one is level 1 too.
 - [Every car charges at six](https://jquanta.dev/energy/exercises/docs/level-3/2_every_car_at_six/every_car_at_six.html): what if the whole street plugs in at the same time?
 
-**Next:** [How old is the mummy?](../../level-2/1_how_old_is_the_mummy/how_old_is_the_mummy.md), the first exercise of level 2.
+**Next:** [When does the Tower of Pisa fall?](../19_when_does_the_tower_of_pisa_fall/when_does_the_tower_of_pisa_fall.md)

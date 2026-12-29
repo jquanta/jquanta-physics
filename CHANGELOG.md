@@ -28,6 +28,10 @@ Not released yet.
 - New in level 3: Steal speed from Jupiter, about the gravity assists of Voyager 1, with real positions from NASA, and where Voyager 1 is today.
 - New in level 1: How warm should the Earth be?, about the heat that everything radiates, and the balance that gives a planet its temperature.
 - New in level 1: Why does a cable reel get hot?, about current, resistance, and why twice the current gives four times the heat.
+- New in level 1: When does the Tower of Pisa fall?, about the center of mass, the pressure on the ground, and how engineers made the tower a little straighter.
+- New in level 2: How much snow can a roof carry?, about the hall in Katowice, with the snow of every day of the winter of 2005 to 2006.
+- New in level 3: The student who asked, about the wind around the Citicorp Center in New York, and why 40% more became 160%.
+- New on the tab Themes: Structures and architecture, with these three and the Tacoma Narrows Bridge.
 - Moved: An Earth without air and The year without a summer are now in [JQuanta Climate](https://jquanta.dev/climate/), and Why so many volts? in [JQuanta Energy](https://jquanta.dev/energy/). The old links still work. The other exercises keep their numbers.
 - These five begin with steps for level 1 and level 2, so a mixed class can work on the same story.
 - New on the homepage: the tab Themes, with the exercises about space, the Earth, motion, matter, electricity, sound and light, and radiation together. It takes the place of the buttons above the tabs.
@@ -44,6 +48,7 @@ Not released yet.
 - `Radiation`, new: the equivalent dose H = w · D, with the radiation weighting factors of ICRP 103.
 - `Sundial`, new: the hour lines of a garden sundial, and the equation of time.
 - `Gravitation.centralMass`: the mass of a planet or star from the radius and the time of one round of something that orbits it (Kepler's third law, turned around).
+- `LeaningTower`, `Roof`, `BracedTower` and `Brace`, new, in the package `structures`: a tower that leans, what a roof must carry, and what the wind does to the braces of a tall building.
 - `Parallax`, new: the distance from a jump and a baseline, and the distance to a star from its parallax, and back.
 - `Orbit`, new: an orbit that may be an ellipse, with its period, and the speed and place at every moment.
 - `Relativity.clockInGravity`: how much slower a clock ticks close to something heavy.
