@@ -2,9 +2,9 @@
 
 Every version of JQuanta Physics, newest first. The version on top, with "Not released yet", is the one that is being made: add a line there for every change that you notice when you use it. Start a version with one sentence that sums it up: the page Development shows it on the line of that version.
 
-## 0.2.0
+## 0.2.0 (29 December 2026)
 
-Not released yet.
+71 exercises now, with new themes about space, structures, and quantum physics.
 
 ### The exercises
 
@@ -65,7 +65,7 @@ Not released yet.
 - `Sundial`, new: the hour lines of a garden sundial, and the equation of time.
 - `Gravitation.centralMass`: the mass of a planet or star from the radius and the time of one round of something that orbits it (Kepler's third law, turned around).
 - `LeaningTower`, `Roof`, `BracedTower` and `Brace`, new, in the package `structures`: a tower that leans, what a roof must carry, and what the wind does to the braces of a tall building.
-- `Hydrogen`, `Metal` and `MatterWave`, new, in the package `quantum`: the energies of a hydrogen atom, the work function of six metals, and the wavelength of a particle.
+- `Metal` and `MatterWave`, new, in the package `quantum`: the work function of six metals, and the wavelength of a particle. The energies of a hydrogen atom are in `Hydrogen`, in JQuanta Common.
 - `Quark` and `Particle`, new, in the package `particles`: the charge, the mass and the other numbers that stay the same when a particle falls apart.
 - `Light.wavelength`, new: the wavelength of a photon with this energy.
 - `PointedDome`, new, in the package `structures`: the shape of a dome with a point, and how steep its bricks lie.
@@ -90,7 +90,7 @@ Not released yet.
 
 ### Uses
 
-- JQuanta Common 0.6.1: zoom in on charts and animations, fly through a sky that gets black high up, and no more trouble with maps across the date line.
+- JQuanta Common 0.7.0: the energies of a hydrogen atom, zoom in on charts and animations, fly through a sky that gets black high up, and no more trouble with maps across the date line.
 - The library uses JQuanta Common now too, for what subjects share, such as the ways over the round Earth in `Navigation`. If you use the formulas in your own program, Maven also downloads JQuanta Common with JFreeChart and JXMapViewer2, together about 3 MB.
 - You no longer need to install Maven. `./mvnw test`, or `.\mvnw test` on Windows, gets it for you and checks that everything works.
 
