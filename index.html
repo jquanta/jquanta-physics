@@ -682,59 +682,59 @@ SIQuantity cannot be converted to Speed</code></pre>
   </section>
 
   <section class="level" id="themes" role="tabpanel" aria-labelledby="tab-themes" hidden>
-  <p class="text"><strong>Themes.</strong> The same exercises, but now those about the same subject are together, from easy to hard. Every card says the age, and an exercise can be in two themes. Choose a theme: <a href="#topic-space">space</a>, <a href="#topic-earth">the Earth</a>, <a href="#topic-motion">motion and forces</a>, <a href="#topic-structures">structures and architecture</a>, <a href="#topic-matter">matter and water</a>, <a href="#topic-electricity">electricity and magnetism</a>, <a href="#topic-sound">sound and light</a>, <a href="#topic-radiation">radiation and time</a> or <a href="#topic-quantum">quantum and quarks</a>.</p>
+  <p class="text"><strong>Themes.</strong> The same exercises, but now those about the same subject are together, from easy to hard. Every card says the age, and an exercise can be in two themes. Choose a theme: <a href="#space">space</a>, <a href="#earth">the Earth</a>, <a href="#motion">motion and forces</a>, <a href="#structures">structures and architecture</a>, <a href="#matter">matter and water</a>, <a href="#electricity">electricity and magnetism</a>, <a href="#sound">sound and light</a>, <a href="#radiation">radiation and time</a> or <a href="#quantum">quantum and quarks</a>.</p>
   <!-- The script at the end of this page fills the lists, with a copy of every card above that has the theme in its data-topic -->
 
-  <section class="group" id="topic-space" aria-labelledby="topic-space-title">
-  <h3 id="topic-space-title">Space</h3>
+  <section class="group" id="space" aria-labelledby="space-title">
+  <h3 id="space-title">Space</h3>
   <p class="text">The planets, the stars, and the rockets that go there.</p>
   <ol class="cards"></ol>
   </section>
 
-  <section class="group" id="topic-earth" aria-labelledby="topic-earth-title">
-  <h3 id="topic-earth-title">The Earth</h3>
+  <section class="group" id="earth" aria-labelledby="earth-title">
+  <h3 id="earth-title">The Earth</h3>
   <p class="text">A round planet that turns, shakes, and has a climate.</p>
   <ol class="cards"></ol>
   </section>
 
-  <section class="group" id="topic-motion" aria-labelledby="topic-motion-title">
-  <h3 id="topic-motion-title">Motion and forces</h3>
+  <section class="group" id="motion" aria-labelledby="motion-title">
+  <h3 id="motion-title">Motion and forces</h3>
   <p class="text">Everything that falls, flies, turns or crashes.</p>
   <ol class="cards"></ol>
   </section>
 
-  <section class="group" id="topic-structures" aria-labelledby="topic-structures-title">
-  <h3 id="topic-structures-title">Structures and architecture</h3>
+  <section class="group" id="structures" aria-labelledby="structures-title">
+  <h3 id="structures-title">Structures and architecture</h3>
   <p class="text">Why towers, roofs and bridges stay up, and why some fall down. These are real cases, and some are sad.</p>
   <ol class="cards"></ol>
   </section>
 
-  <section class="group" id="topic-matter" aria-labelledby="topic-matter-title">
-  <h3 id="topic-matter-title">Matter and water</h3>
+  <section class="group" id="matter" aria-labelledby="matter-title">
+  <h3 id="matter-title">Matter and water</h3>
   <p class="text">What things are made of, what heat does to them, and the pressure of water.</p>
   <ol class="cards"></ol>
   </section>
 
-  <section class="group" id="topic-electricity" aria-labelledby="topic-electricity-title">
-  <h3 id="topic-electricity-title">Electricity and magnetism</h3>
+  <section class="group" id="electricity" aria-labelledby="electricity-title">
+  <h3 id="electricity-title">Electricity and magnetism</h3>
   <p class="text">From a lemon with a nail to the magnetic field of the Earth.</p>
   <ol class="cards"></ol>
   </section>
 
-  <section class="group" id="topic-sound" aria-labelledby="topic-sound-title">
-  <h3 id="topic-sound-title">Sound and light</h3>
+  <section class="group" id="sound" aria-labelledby="sound-title">
+  <h3 id="sound-title">Sound and light</h3>
   <p class="text">Waves that you hear, and light that you see.</p>
   <ol class="cards"></ol>
   </section>
 
-  <section class="group" id="topic-radiation" aria-labelledby="topic-radiation-title">
-  <h3 id="topic-radiation-title">Radiation and time</h3>
+  <section class="group" id="radiation" aria-labelledby="radiation-title">
+  <h3 id="radiation-title">Radiation and time</h3>
   <p class="text">Atoms that fall apart, and clocks that don’t agree.</p>
   <ol class="cards"></ol>
   </section>
 
-  <section class="group" id="topic-quantum" aria-labelledby="topic-quantum-title">
-  <h3 id="topic-quantum-title">Quantum and quarks</h3>
+  <section class="group" id="quantum" aria-labelledby="quantum-title">
+  <h3 id="quantum-title">Quantum and quarks</h3>
   <p class="text">The strange rules of the smallest things: light in packets, electrons that are waves, and what is inside a proton.</p>
   <ol class="cards"></ol>
   </section>
@@ -833,6 +833,15 @@ System.out.println(height.format(Length.Unit.m));</code></pre>
   wreath.open = location.hash === '#wreath';
   document.querySelectorAll('a[href="#wreath"]').forEach(link => link.addEventListener('click', () => wreath.open = true));
 
+  // An old link to a theme, such as #topic-space, goes to #space
+  function shortAddress() {
+    if (location.hash.startsWith('#topic-')) {
+      location.replace(location.hash.replace('topic-', ''));
+    }
+  }
+  shortAddress();
+  addEventListener('hashchange', shortAddress);
+
   // Themes: a copy of each card goes to the groups of its themes, with its age. The card itself gets a link to each theme
   for (const card of document.querySelectorAll('.cards li[data-topic]')) {
     const tab = document.getElementById(card.closest('.level').getAttribute('aria-labelledby'));
@@ -842,7 +851,7 @@ System.out.println(height.format(Length.Unit.m));</code></pre>
     title.textContent = title.textContent.replace(/^\d+\. /, '');
     copy.querySelector('.about').append(`. ${age}`);
     for (const topic of card.dataset.topic.split(' ')) {
-      const group = document.getElementById('topic-' + topic);
+      const group = document.getElementById(topic);
       group.querySelector('.cards').append(copy.cloneNode(true));
       card.insertAdjacentHTML('beforeend', `<a class="topic" href="#${group.id}">${group.querySelector('h3').textContent}</a>`);
     }
