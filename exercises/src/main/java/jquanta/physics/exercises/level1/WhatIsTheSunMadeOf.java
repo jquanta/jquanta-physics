@@ -1,7 +1,7 @@
 package jquanta.physics.exercises.level1;
 
+import jquanta.common.atoms.Hydrogen;
 import jquanta.common.charts.SimpleChart;
-import jquanta.physics.quantum.Hydrogen;
 import org.djunits.quantity.*;
 
 import java.util.List;

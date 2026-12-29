@@ -95,8 +95,7 @@ Every subject has its own package in `jquanta.physics`. In `mechanics`, for exam
 | `modern` | `Relativity` | Slow clocks, by speed and by gravity, E = mc² and black holes |
 | | `Decay` | Half-life, and the age of a mummy |
 | | `Radiation` | Absorbed and equivalent dose: gray, sievert and the weighting factor |
-| `quantum` | `Hydrogen` | The ladder of energies of a hydrogen atom, and the light that comes out |
-| | `Metal` | Data: how much energy it takes to free an electron from six metals |
+| `quantum` | `Metal` | Data: how much energy it takes to free an electron from six metals |
 | | `MatterWave` | The wavelength of an electron, or of anything else that moves |
 | `particles` | `Quark` | Data: the charge and the mass of the six quarks |
 | | `Particle` | Data: the charge, baryon number, lepton number and mass of nine particles |
