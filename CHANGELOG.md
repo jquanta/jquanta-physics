@@ -28,6 +28,7 @@ Not released yet.
 - New in level 3: Steal speed from Jupiter, about the gravity assists of Voyager 1, with real positions from NASA, and where Voyager 1 is today.
 - New in level 3: The year without a summer, about the eruption of Tambora in 1815, and how the sea makes the cold smaller and later.
 - These five begin with steps for level 1 and level 2, so a mixed class can work on the same story.
+- New on the homepage: the tab Themes, with the exercises about space, the Earth, motion, matter, electricity, sound and light, and radiation together. It takes the place of the buttons above the tabs.
 - On the homepage, seven topic buttons, such as Space, The Earth and Electricity and magnetism, show the exercises about one topic from all levels together.
 
 ### The formulas
