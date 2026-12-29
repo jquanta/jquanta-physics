@@ -94,6 +94,11 @@ Every subject has its own package in `jquanta.physics`. In `mechanics`, for exam
 | `modern` | `Relativity` | Slow clocks, by speed and by gravity, E = mc² and black holes |
 | | `Decay` | Half-life, and the age of a mummy |
 | | `Radiation` | Absorbed and equivalent dose: gray, sievert and the weighting factor |
+| `quantum` | `Hydrogen` | The ladder of energies of a hydrogen atom, and the light that comes out |
+| | `Metal` | Data: how much energy it takes to free an electron from six metals |
+| | `MatterWave` | The wavelength of an electron, or of anything else that moves |
+| `particles` | `Quark` | Data: the charge and the mass of the six quarks |
+| | `Particle` | Data: the charge, baryon number, lepton number and mass of nine particles |
 | `simulation` | `Flight` | The path of a `Ball` through the air, step by step |
 
 `jquanta.physics.PhysicalConstants` has the constants that DJUnits does not have.
@@ -209,6 +214,8 @@ After that, you use the library:
 17. [How warm should the Earth be?](./exercises/docs/level-1/17_how_warm_should_the_earth_be/how_warm_should_the_earth_be.md) - The Sun warms the Earth, and still the answer is far below zero. What keeps us warm? About heat that is radiated, and a balance.
 18. [Why does a cable reel get hot?](./exercises/docs/level-1/18_why_does_a_cable_reel_get_hot/why_does_a_cable_reel_get_hot.md) - The heater is on, and the cable gets warm too. Why must you unwind it first? About current, resistance and heat.
 19. [When does the Tower of Pisa fall?](./exercises/docs/level-1/19_when_does_the_tower_of_pisa_fall/when_does_the_tower_of_pisa_fall.md) - It has leaned for 800 years. How far can it go, and why was it suddenly closed? About the center of mass, and the ground below a tower.
+20. [What is a proton made of?](./exercises/docs/level-1/20_what_is_a_proton_made_of/what_is_a_proton_made_of.md) - Every atom has protons in it. But what is inside a proton, and why did nobody ever find a third of a charge? About quarks, exact fractions, and where mass comes from.
+21. [What is the Sun made of?](./exercises/docs/level-1/21_what_is_the_sun_made_of/what_is_the_sun_made_of.md) - Nobody ever went there. How can you find out from your own street? About dark lines in sunlight, the ladder of energies in an atom, and a star that was no star.
 
 Do you want to go further with 17 or 18? They are the start of [JQuanta Climate](https://jquanta.dev/climate/) and [JQuanta Energy](https://jquanta.dev/energy/).
 
@@ -236,6 +243,8 @@ You know your way around in Java. You combine several formulas, write your own t
 18. [Does your phone need Einstein?](./exercises/docs/level-2/18_does_your_phone_need_einstein/does_your_phone_need_einstein.md) - The clocks in GPS satellites tick faster than yours. Would your phone be 11 kilometers wrong without Einstein? About relativity, clocks in space, and a famous mistake.
 19. [How do you aim at Mars?](./exercises/docs/level-2/19_how_do_you_aim_at_mars/how_do_you_aim_at_mars.md) - When your rocket arrives, Mars is somewhere else. Where do you aim, and when do you leave? About orbits, ellipses, and a calendar that predicts 25 years of real launches.
 20. [How much snow can a roof carry?](./exercises/docs/level-2/20_how_much_snow_can_a_roof_carry/how_much_snow_can_a_roof_carry.md) - 30 centimeters of snow, and the roof of a large hall falls down. How can that be too much? About loads, a real winter, and a roof that was too weak.
+21. [Why does bright red light do nothing?](./exercises/docs/level-2/21_why_does_bright_red_light_do_nothing/why_does_bright_red_light_do_nothing.md) - A weak ultraviolet lamp knocks electrons out of a metal, and a strong red one never does. Why? About photons, and the measurements of a man who wanted to prove Einstein wrong.
+22. [The missing particle](./exercises/docs/level-2/22_the_missing_particle/the_missing_particle.md) - Nine particles fit a pattern with ten places. Can you predict the one that nobody has ever seen? About quarks and antiquarks, and a prediction that came true.
 
 ### Level 3: from about 17 years old
 
@@ -261,6 +270,8 @@ No single formula gives the answer, so you design the whole program yourself.
 18. [Where do you park a space telescope?](./exercises/docs/level-3/18_where_do_you_park_a_space_telescope/where_do_you_park_a_space_telescope.md) - The Webb telescope goes around a point where there is nothing at all. Why there, and why does it stay? About gravity, a balance that is not stable, and the real orbit of Webb.
 19. [When does space junk start a chain reaction?](./exercises/docs/level-3/19_when_does_space_junk_start_a_chain_reaction/when_does_space_junk_start_a_chain_reaction.md) - Two satellites crash, and the pieces hit other satellites. When does it never stop? About kinetic energy, the last bit of air, chance, and tipping points.
 20. [The student who asked](./exercises/docs/level-3/20_the_student_who_asked/the_student_who_asked.md) - What if the wind comes from the corner? One question, and a skyscraper is repaired in secret. About wind, forces in braces, and chance.
+21. [Who steals the energy?](./exercises/docs/level-3/21_who_steals_the_energy/who_steals_the_energy.md) - A neutron falls apart, and more than half of the energy is gone. Is there a thief? About conservation laws, chance, and the neutrino.
+22. [One electron, two slits](./exercises/docs/level-3/22_one_electron_two_slits/one_electron_two_slits.md) - Electrons fly to a wall one by one, and together they make stripes. Does each one go through both slits? About waves of chance, and a film of an electron.
 
 ### Good to know
 

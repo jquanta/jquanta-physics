@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.14" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>What is a proton made of?</title>
+  <style>
+
+span.smallcaps{font-variant: small-caps;}
+em, em em em, em em em em em {
+font-style: italic;
+}
+em em, em em em em {
+font-style: normal;
+}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+{ counter-reset: source-line 0; }
+pre.numberSource code > span
+{ position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+{ content: counter(source-line);
+position: relative; left: -1em; text-align: right; vertical-align: baseline;
+border: none; display: inline-block;
+-webkit-touch-callout: none; -webkit-user-select: none;
+-khtml-user-select: none; -moz-user-select: none;
+-ms-user-select: none; user-select: none;
+padding: 0 4px; width: 4em;
+color: #aaaaaa;
+}
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa; padding-left: 4px; }
+div.sourceCode
+{ }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } 
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.at { color: #7d9029; } 
+code span.bn { color: #40a070; } 
+code span.bu { color: #008000; } 
+code span.cf { color: #007020; font-weight: bold; } 
+code span.ch { color: #4070a0; } 
+code span.cn { color: #880000; } 
+code span.co { color: #60a0b0; font-style: italic; } 
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.do { color: #ba2121; font-style: italic; } 
+code span.dt { color: #902000; } 
+code span.dv { color: #40a070; } 
+code span.er { color: #ff0000; font-weight: bold; } 
+code span.ex { } 
+code span.fl { color: #40a070; } 
+code span.fu { color: #06287e; } 
+code span.im { color: #008000; font-weight: bold; } 
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.kw { color: #007020; font-weight: bold; } 
+code span.op { color: #666666; } 
+code span.ot { color: #007020; } 
+code span.pp { color: #bc7a00; } 
+code span.sc { color: #4070a0; } 
+code span.ss { color: #bb6688; } 
+code span.st { color: #4070a0; } 
+code span.va { color: #19177c; } 
+code span.vs { color: #4070a0; } 
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } 
+@media print {
+html {
+color-scheme: light only;
+}
+html, body, pre, code {
+background-color: transparent;
+}
+body, a, a:visited, blockquote {
+color: black;
+}
+pre, code {
+padding: 0;
+}
+p, h2, h3 {
+orphans: 3;
+widows: 3;
+}
+h2, h3, h4 {
+page-break-after: avoid;
+}
+} </style>
+  <style type="text/css">
+:root { color-scheme: light dark; --bg: light-dark(#fbfaf7, #1b1d21); --text: light-dark(#24292f, #e4e6ea); --soft: light-dark(#57606a, #a5adb8); --line: light-dark(#d9d6cf, #3b4048); --box: light-dark(#ffffff, #24272c); --accent: light-dark(#b8431f, #ff9a6b); --code: light-dark(#f3f1ea, #2b2f36); }
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+* { box-sizing: border-box; }
+html { font-size: 18px; background: var(--bg); color: var(--text); }
+body { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 5rem; font-family: system-ui, "Segoe UI", Helvetica, Arial, sans-serif; line-height: 1.6; overflow-wrap: break-word; }
+header { display: none; }
+.home { display: inline-block; padding: .35rem .9rem; border: 1px solid var(--line); border-radius: 8px; background: var(--box); font-weight: 600; text-decoration: none; }
+.home:hover { border-color: var(--accent); }
+nav:first-of-type { margin-bottom: 1.75rem; }
+nav:last-of-type { margin-top: 3rem; }
+h1 { font-size: 2.4rem; line-height: 1.15; margin: 0 0 1rem; }
+h2 { font-size: 1.45rem; line-height: 1.25; margin: 2.75rem 0 .75rem; }
+a { color: var(--accent); }
+img { display: block; max-width: 100%; height: auto; margin: 1.5rem 0; border-radius: 10px; }
+table { border-collapse: collapse; margin: 1.25rem 0; width: 100%; display: table; }
+th, td { text-align: left; padding: .5rem .75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--soft); font-weight: 600; }
+code, pre { font-family: ui-monospace, "Cascadia Code", Consolas, Menlo, monospace; font-size: .88em; }
+:not(pre) > code { background: var(--code); padding: .12em .35em; border-radius: 4px; }
+pre { background: var(--code); padding: 1rem; border-radius: 8px; overflow-x: auto; line-height: 1.5; }
+pre code { font-size: .95em; }
+li { margin: .3rem 0; }
+details { background: var(--box); border: 1px solid var(--line); border-radius: 8px; margin: 1rem 0; padding: 0 1rem; }
+details[open] { padding-bottom: .5rem; }
+summary { cursor: pointer; padding: .7rem 0; font-weight: 600; color: var(--accent); }
+summary:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+code span.fu, code span.va, code span.ot, code span.op, code span.cn, code span.pp, code span.ex { color: var(--text); }
+code span.kw, code span.cf { color: light-dark(#a3327c, #f08cc8); font-weight: 600; }
+code span.dt, code span.bu, code span.im { color: light-dark(#1f5fa8, #82b7f5); }
+code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
+code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
+code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
+@media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+
+@media print { :root, :root[data-theme] { color-scheme: light only; } }
+</style>
+  <script>
+    // Light or dark, if you have chosen one on the homepage
+    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+  </script>
+</head>
+<body>
+<nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>
+<h1 id="what-is-a-proton-made-of">What is a proton made of?</h1>
+<p><strong>Everything that you can touch is made of atoms, and every
+atom has protons in it. But what is inside a proton? And why did nobody
+ever find a third of a charge?</strong></p>
+<p><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDIwIiBmb250LWZhbWlseT0iSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzIyMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBIHByb3RvbiB3aXRoIHRocmVlIHF1YXJrczogdXAsIHVwIGFuZCBkb3duLiBBIG5ldXRyb24gd2l0aCB0aHJlZSBxdWFya3M6IHVwLCBkb3duIGFuZCBkb3duLiBBbiB1cCBxdWFyayBoYXMgYSBjaGFyZ2Ugb2YgdHdvIHRoaXJkcywgYW5kIGEgZG93biBxdWFyayBvZiBtaW51cyBvbmUgdGhpcmQiPgo8cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQyMCIgcng9IjEyIiBmaWxsPSIjZjRmN2ZiIi8+Cjx0ZXh0IHg9IjQwMCIgeT0iNDYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5XaGF0IGlzIGluc2lkZT88L3RleHQ+CjxjaXJjbGUgY3g9IjIyMCIgY3k9IjIxNSIgcj0iOTgiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzViNmI3ZCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iMTgyIiBjeT0iMTg1IiByPSIzNCIgZmlsbD0iI2IzMjYxZSIvPjx0ZXh0IHg9IjE4MiIgeT0iMTg0IiBmaWxsPSIjZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iYm9sZCI+dTwvdGV4dD48dGV4dCB4PSIxODIiIHk9IjIwMyIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCI+KzIvMzwvdGV4dD48Y2lyY2xlIGN4PSIyNTgiIGN5PSIxODUiIHI9IjM0IiBmaWxsPSIjYjMyNjFlIi8+PHRleHQgeD0iMjU4IiB5PSIxODQiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSJib2xkIj51PC90ZXh0Pjx0ZXh0IHg9IjI1OCIgeT0iMjAzIiBmaWxsPSIjZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0Ij4rMi8zPC90ZXh0PjxjaXJjbGUgY3g9IjIyMCIgY3k9IjI1MCIgcj0iMzQiIGZpbGw9IiMxZjVmYTgiLz48dGV4dCB4PSIyMjAiIHk9IjI0OSIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9ImJvbGQiPmQ8L3RleHQ+PHRleHQgeD0iMjIwIiB5PSIyNjgiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQiPuKIkjEvMzwvdGV4dD48Y2lyY2xlIGN4PSI1ODAiIGN5PSIyMTUiIHI9Ijk4IiBmaWxsPSIjZmZmIiBzdHJva2U9IiM1YjZiN2QiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjU0MiIgY3k9IjE4NSIgcj0iMzQiIGZpbGw9IiNiMzI2MWUiLz48dGV4dCB4PSI1NDIiIHk9IjE4NCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9ImJvbGQiPnU8L3RleHQ+PHRleHQgeD0iNTQyIiB5PSIyMDMiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQiPisyLzM8L3RleHQ+PGNpcmNsZSBjeD0iNjE4IiBjeT0iMTg1IiByPSIzNCIgZmlsbD0iIzFmNWZhOCIvPjx0ZXh0IHg9IjYxOCIgeT0iMTg0IiBmaWxsPSIjZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iYm9sZCI+ZDwvdGV4dD48dGV4dCB4PSI2MTgiIHk9IjIwMyIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCI+4oiSMS8zPC90ZXh0PjxjaXJjbGUgY3g9IjU4MCIgY3k9IjI1MCIgcj0iMzQiIGZpbGw9IiMxZjVmYTgiLz48dGV4dCB4PSI1ODAiIHk9IjI0OSIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9ImJvbGQiPmQ8L3RleHQ+PHRleHQgeD0iNTgwIiB5PSIyNjgiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQiPuKIkjEvMzwvdGV4dD48dGV4dCB4PSIyMjAiIHk9IjM1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZmlsbD0iIzIyMiIgZm9udC13ZWlnaHQ9ImJvbGQiPlByb3RvbjwvdGV4dD48dGV4dCB4PSIyMjAiIHk9IjM3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzIyMiI+Y2hhcmdlOiA/PC90ZXh0Pjx0ZXh0IHg9IjU4MCIgeT0iMzUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmaWxsPSIjMjIyIiBmb250LXdlaWdodD0iYm9sZCI+TmV1dHJvbjwvdGV4dD48dGV4dCB4PSI1ODAiIHk9IjM3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzIyMiI+Y2hhcmdlOiA/PC90ZXh0Pjx0ZXh0IHg9IjQwMCIgeT0iMjA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmaWxsPSIjYjMyNjFlIiBmb250LXdlaWdodD0iYm9sZCI+dTogdXA8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyMzUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiMxZjVmYTgiIGZvbnQtd2VpZ2h0PSJib2xkIj5kOiBkb3duPC90ZXh0Pgo8L3N2Zz4K" alt="A proton with three quarks: up, up and down. A neutron with three quarks: up, down and down. An up quark has a charge of two thirds, and a down quark of minus one third" /></p>
+<p>At the end of the 1960s, scientists in California shot very fast
+electrons at protons. If a proton were a soft, even ball, most electrons
+would fly almost straight on. But many of them bounced away to the side,
+as if they had hit something small and hard. There were things inside
+the proton: <strong>quarks</strong>.</p>
+<ul>
+<li><strong>Level:</strong> 1, from about 13 years old</li>
+<li><strong>Physics:</strong> quarks, charge, and where mass comes
+from</li>
+<li><strong>Java:</strong> exact fractions, lists and loops</li>
+<li><strong>You get:</strong> the quarks, with their charge and their
+mass</li>
+</ul>
+<p>Guess first: you weigh a proton, and then you weigh its three quarks.
+How much of the proton do you have? Everything, half of it, or 1%?</p>
+<h2 id="the-science-two-kinds-are-enough">The science: two kinds are
+enough</h2>
+<p>There are six kinds of quarks, but everything around you is made of
+only two: <strong>up</strong> and <strong>down</strong>. We count charge
+so that a proton has 1, and an electron has -1. Then a quark has a
+strange charge:</p>
+<table>
+<thead>
+<tr>
+<th>Quark</th>
+<th>Charge</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>up</td>
+<td>2/3</td>
+</tr>
+<tr>
+<td>down</td>
+<td>-1/3</td>
+</tr>
+</tbody>
+</table>
+<p>A computer can&#39;t write 2/3 as a decimal number, because it never
+ends: 0.6666... So we use <code>Fraction</code>, which is always
+exact.</p>
+<h2 id="step-1-three-quarks">Step 1: three quarks</h2>
+<p>Open
+<code>exercises/src/main/java/jquanta/physics/exercises/level1/WhatIsAProtonMadeOf.java</code>.</p>
+<ol type="1">
+<li>Fill the lists <code>PROTON</code> and <code>NEUTRON</code> with the
+quarks from the drawing.</li>
+<li>Finish the method <code>charge(List&lt;Quark&gt; quarks)</code>. It
+adds up the charges.</li>
+<li>What is the charge of a proton, and of a neutron? And of three up
+quarks, or three down quarks?</li>
+</ol>
+<details>
+<summary>Hint</summary>
+
+<p>Every quark knows its own charge: <code>quark.charge()</code>. A
+<code>Fraction</code> never changes. <code>plus</code> gives you a new
+one:</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>Fraction total <span class="op">=</span> Fraction<span class="op">.</span><span class="fu">ZERO</span><span class="op">;</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> <span class="op">(</span>Quark quark <span class="op">:</span> quarks<span class="op">)</span> <span class="op">{</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    total <span class="op">=</span> total<span class="op">.</span><span class="fu">plus</span><span class="op">(</span>quark<span class="op">.</span><span class="fu">charge</span><span class="op">());</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="cf">return</span> total<span class="op">;</span></span></code></pre></div>
+<p>You write a list as <code>List.of(Quark.UP, Quark.DOWN)</code>.</p>
+</details>
+
+<details>
+<summary>The answer</summary>
+
+<table>
+<thead>
+<tr>
+<th>Quarks</th>
+<th>Charge</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>up, up, up</td>
+<td>2</td>
+<td></td>
+</tr>
+<tr>
+<td>up, up, down</td>
+<td><strong>1</strong></td>
+<td>the proton</td>
+</tr>
+<tr>
+<td>up, down, down</td>
+<td><strong>0</strong></td>
+<td>the neutron</td>
+</tr>
+<tr>
+<td>down, down, down</td>
+<td>-1</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>So a neutron is not empty. It has just as many quarks as a proton,
+but their charges add up to nothing.</p>
+</details>
+
+<p><strong>Check yourself.</strong> There are tests for your methods in
+<code>exercises/src/test/java/jquanta/physics/exercises/level1/WhatIsAProtonMadeOfTest.java</code>.
+Remove the line with <code>@Disabled</code> above a test to switch it
+on.</p>
+<h2 id="step-2-why-three">Step 2: why three?</h2>
+<p>People have searched for a loose quark for more than fifty years.
+Nobody found one. Everything that we can catch has a
+<strong>whole</strong> charge, such as -1, 0, 1 or 2. Let&#39;s see what
+that tells us.</p>
+<ol type="1">
+<li>Finish the method <code>charge(int up, int down)</code>, for so many
+up quarks and down quarks.</li>
+<li>Finish the method <code>alwaysWhole</code>. If you take this number
+of quarks, do you <em>always</em> get a whole charge, whichever kinds
+you choose?</li>
+<li>Try 1 to 7 quarks. For which numbers does it work?</li>
+</ol>
+<details>
+<summary>Hint</summary>
+
+<p>You can multiply a fraction by a whole number, if you write it as a
+fraction too:
+<code>Quark.UP.charge().times(new Fraction(up, 1))</code>.</p>
+<p>A fraction is a whole number if its <code>denominator()</code>, the
+number below the line, is 1. For 4 quarks, try 0 up and 4 down, then 1
+and 3, and so on, until 4 and 0. Is one of them not whole? Then return
+<code>false</code> at once.</p>
+</details>
+
+<details>
+<summary>The answer</summary>
+
+<table>
+<thead>
+<tr>
+<th>Quarks</th>
+<th>The charges that you can make</th>
+<th>Always whole?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>2/3, -1/3</td>
+<td>no</td>
+</tr>
+<tr>
+<td>2</td>
+<td>4/3, 1/3, -2/3</td>
+<td>no</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2, 1, 0, -1</td>
+<td><strong>yes</strong></td>
+</tr>
+<tr>
+<td>4</td>
+<td>8/3, 5/3, 2/3, -1/3, -4/3</td>
+<td>no</td>
+</tr>
+<tr>
+<td>5</td>
+<td>10/3, 7/3, 4/3, 1/3, -2/3, -5/3</td>
+<td>no</td>
+</tr>
+<tr>
+<td>6</td>
+<td>4, 3, 2, 1, 0, -1, -2</td>
+<td><strong>yes</strong></td>
+</tr>
+<tr>
+<td>7</td>
+<td>14/3, 11/3, 8/3, 5/3, 2/3, -1/3, -4/3, -7/3</td>
+<td>no</td>
+</tr>
+</tbody>
+</table>
+<p>Only 3 and 6 work, and after that 9, 12 and so on.</p>
+</details>
+
+<p>So quarks come in groups of three. And you can&#39;t take one out. If you
+pull at it, you need more and more energy, until that energy becomes new
+quarks. Then you have two groups, and still no loose quark.</p>
+<p>There is one other way to get a whole charge: a quark together with
+an <em>anti</em>quark. You meet those in <a href="../../level-2/22_the_missing_particle/the_missing_particle.html">The
+missing particle</a>.</p>
+<h2 id="step-3-count-the-quarks-of-an-atom">Step 3: count the quarks of
+an atom</h2>
+<p>An atom of carbon has 6 protons and 6 neutrons. An atom of gold has
+79 protons and 118 neutrons. A molecule of water has 10 protons and 8
+neutrons.</p>
+<p>Finish the method <code>quarks</code>. How many up quarks and down
+quarks does each of them have?</p>
+<details>
+<summary>The answer</summary>
+
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Up</th>
+<th>Down</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Carbon</td>
+<td>18</td>
+<td>18</td>
+</tr>
+<tr>
+<td>Gold</td>
+<td>276</td>
+<td>315</td>
+</tr>
+<tr>
+<td>Water</td>
+<td>28</td>
+<td>26</td>
+</tr>
+</tbody>
+</table>
+<p>Gold and water are made of the same two things, only in other
+numbers. An atom also has electrons, and those have no quarks at
+all.</p>
+</details>
+
+<h2 id="step-4-put-the-quarks-on-the-scale">Step 4: put the quarks on
+the scale</h2>
+<p>Particles are too light for kilograms. Physicists use the
+megaelectronvolt, MeV. <code>mass.getInUnit(Mass.Unit.MeV)</code> gives
+you that number.</p>
+<ol type="1">
+<li>Finish the method <code>mass</code>. How heavy are the three quarks
+of a proton together?</li>
+<li>DJUnits knows how heavy a whole proton is:
+<code>Constants.PROTONMASS</code>. How many percent of it are the
+quarks? And for a neutron, <code>Constants.NEUTRONMASS</code>?</li>
+<li>Now you. A person of 50 kilograms is mostly water. Finish the method
+<code>quarksIn</code>: how much do the quarks weigh in 50 kilograms of
+water?</li>
+</ol>
+<details>
+<summary>Hint</summary>
+
+<p>A mass divided by a mass is just a number:
+<code>mass(PROTON).divide(Constants.PROTONMASS).si</code>.</p>
+<p>For water, first calculate the mass of one molecule: 10 protons and 8
+neutrons. Then calculate the mass of the quarks in it.
+<code>scaleBy</code> multiplies a mass by a number.</p>
+</details>
+
+<details>
+<summary>The answer</summary>
+
+<ol type="1">
+<li>9.02 MeV.</li>
+<li>A proton is 938.27 MeV, so its quarks are only
+<strong>0.96%</strong> of it. For a neutron, it&#39;s 1.23%.</li>
+<li><strong>540 grams.</strong></li>
+</ol>
+</details>
+
+<p>So where are the other 49.5 kilograms? They are not a thing. They are
+<strong>energy</strong>. The quarks race around at almost the speed of
+light, and something very strong holds them together. Einstein found
+that energy has mass: E = mc². Almost all of your weight is the energy
+inside your protons and neutrons.</p>
+<h2 id="what-it-means-for-people">What it means for people</h2>
+<p>You can&#39;t use a quark for anything: there is no machine or medicine
+that needs one. But people wanted to know what everything is made of,
+and built an electron gun of three kilometers long to find out. In 1990,
+the three leaders of that work got the Nobel Prize.</p>
+<p>What they learned about shooting particles is used every day. In some
+hospitals, fast protons hit a tumor deep in the body, and stop
+there.</p>
+<h2 id="how-sure-is-this">How sure is this?</h2>
+<ul>
+<li><strong>Measured:</strong> the charges, and the mass of the proton
+and the neutron. We know the last ones very precisely.</li>
+<li><strong>Hard to measure:</strong> the mass of a quark, because it&#39;s
+never alone. For up and down, it can be a few percent more or less.</li>
+<li><strong>Left out:</strong> inside a proton, new quarks and
+antiquarks appear and disappear all the time. The three quarks here are
+what is left if you count them all, and take away the pairs.</li>
+<li><strong>Left out:</strong> the electrons of the water. They are only
+0.03% of its mass.</li>
+<li><strong>You are not only water.</strong> But for other atoms, the
+answer is almost the same.</li>
+</ul>
+<h2 id="extra-challenges">Extra challenges</h2>
+<ul>
+<li><strong>How many?</strong> How many quarks are there in 50 kilograms
+of water?</li>
+<li><strong>Why not a double?</strong> Let Java print
+<code>0.1 + 0.1 + 0.1</code>. What do you see?</li>
+<li><strong>A neutron becomes a proton.</strong> Which quark must
+change, and into what? What is the charge of the thing that must fly
+away?</li>
+</ul>
+<details>
+<summary>Some answers</summary>
+
+<ul>
+<li><strong>How many?</strong> 9.0 × 10²⁸. That is a 9 with 28
+zeros.</li>
+<li><strong>Why not a double?</strong> 0.30000000000000004. A
+<code>double</code> is only almost right. That&#39;s fine for a length, but
+not if you want to know whether something is <em>exactly</em> a whole
+number.</li>
+<li><strong>A neutron becomes a proton:</strong> a down quark becomes an
+up quark. The charge goes from 0 to 1, so something with a charge of -1
+must fly away: an electron. But there is a thief too. See <a href="../../level-3/21_who_steals_the_energy/who_steals_the_energy.html">Who
+steals the energy?</a></li>
+</ul>
+</details>
+
+<p>Finished, or really stuck? There is a solution as well. Ask your
+parent or teacher: <a href="https://github.com/jquanta/jquanta-physics#for-parents-and-teachers">this
+is where they find it</a>.</p>
+<h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
+<ul>
+<li><strong>The electrons that bounced:</strong> <a href="https://physics.aps.org/articles/v7/81">Discovery of particles
+inside the proton</a>, from the American Physical Society, and the <a href="https://www.nobelprize.org/prizes/physics/1990/press-release/ii/">Nobel
+Prize of 1990</a>.</li>
+<li><strong>The charges, and that nobody found a loose quark:</strong>
+<a href="https://en.wikipedia.org/wiki/Quark">Quark</a> on
+Wikipedia.</li>
+<li><strong>The masses of the quarks:</strong> the <a href="https://ccwww.kek.jp/pdg/2024/tables/rpp2024-sum-quarks.pdf">Particle
+Data Group</a>, 2024.</li>
+</ul>
+<p><strong>Next:</strong> <a href="../21_what_is_the_sun_made_of/what_is_the_sun_made_of.html">What
+is the Sun made of?</a></p>
+<nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>
+</body>
+</html>

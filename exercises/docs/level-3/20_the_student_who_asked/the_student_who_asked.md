@@ -230,4 +230,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 
 **More structures:** in [What broke the Tacoma Narrows Bridge?](../../level-3/14_what_broke_the_tacoma_narrows_bridge/what_broke_the_tacoma_narrows_bridge.md), the wind breaks a bridge without being strong.
 
-**This was the last exercise.** Now it is your turn: what do *you* want to know? Look through [the library](https://github.com/jquanta/jquanta-physics#what-is-in-the-library), and make up your own question.
+**Next:** [Who steals the energy?](../21_who_steals_the_energy/who_steals_the_energy.md)

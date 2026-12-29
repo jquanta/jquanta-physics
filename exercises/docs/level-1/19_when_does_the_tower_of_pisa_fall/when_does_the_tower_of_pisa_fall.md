@@ -201,4 +201,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 
 **More structures:** [How much snow can a roof carry?](../../level-2/20_how_much_snow_can_a_roof_carry/how_much_snow_can_a_roof_carry.md), about a winter that was too heavy.
 
-**Next:** [How old is the mummy?](../../level-2/1_how_old_is_the_mummy/how_old_is_the_mummy.md), the first exercise of level 2.
+**Next:** [What is a proton made of?](../20_what_is_a_proton_made_of/what_is_a_proton_made_of.md)

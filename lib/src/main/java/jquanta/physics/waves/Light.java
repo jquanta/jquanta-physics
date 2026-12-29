@@ -30,6 +30,11 @@ public final class Light {
         return PLANCK.multiply(frequency).as(Energy.Unit.J);
     }
 
+    /// The wavelength of light with photons of this energy: h · c / E, the other way around from [#photonEnergy].
+    public static Length wavelength(Energy photon) {
+        return PLANCK.multiply(LIGHTSPEED).divide(photon).as(Length.Unit.m);
+    }
+
     /// The wavelength at which something hot glows the brightest: constant / T. This is Wien's law.
     public static Length brightestWavelength(Temperature temperature) {
         return PhysicalConstants.WIEN.divide(AbsoluteZero.distanceTo(temperature)).as(Length.Unit.m);

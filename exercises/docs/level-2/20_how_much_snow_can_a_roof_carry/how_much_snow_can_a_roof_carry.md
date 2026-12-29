@@ -236,4 +236,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 
 **More structures:** [The student who asked](../../level-3/20_the_student_who_asked/the_student_who_asked.md), about a skyscraper that was repaired in secret.
 
-**Next:** [Land on the Moon](../../level-3/1_land_on_the_moon/land_on_the_moon.md), the first exercise of level 3.
+**Next:** [Why does bright red light do nothing?](../21_why_does_bright_red_light_do_nothing/why_does_bright_red_light_do_nothing.md)
