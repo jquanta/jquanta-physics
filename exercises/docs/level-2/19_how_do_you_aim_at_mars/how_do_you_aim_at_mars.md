@@ -232,4 +232,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **The orbits:** the [fact sheets](https://nssdc.gsfc.nasa.gov/planetary/factsheet/) of NASA.
 - **Half an ellipse:** [Hohmann transfer orbit](https://en.wikipedia.org/wiki/Hohmann_transfer_orbit) on Wikipedia.
 
-**Next:** [Land on the Moon](../../level-3/1_land_on_the_moon/land_on_the_moon.md), the first exercise of level 3.
+**Next:** [How much snow can a roof carry?](../20_how_much_snow_can_a_roof_carry/how_much_snow_can_a_roof_carry.md)
