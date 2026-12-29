@@ -198,4 +198,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **0.4 to 0.7 degrees, the snow, the eruption of 1808 and Frankenstein:** [Year Without a Summer](https://en.wikipedia.org/wiki/Year_Without_a_Summer) on Wikipedia.
 - **The mountain, and the summers of 1816 to 1818:** [1815 eruption of Mount Tambora](https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora) on Wikipedia, after Briffa and others.
 
-**This was the last exercise.** Now it is your turn: what do *you* want to know? Look through [the library](https://github.com/jquanta/jquanta-physics#what-is-in-the-library), and make up your own question.
+**Next:** [Where do you park a space telescope?](../18_where_do_you_park_a_space_telescope/where_do_you_park_a_space_telescope.md)

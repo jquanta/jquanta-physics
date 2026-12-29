@@ -315,4 +315,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **The pound and the inch:** a pound is exactly 0.45359237 kilograms, and an inch exactly 0.0254 meters, on [Pound (mass)](https://en.wikipedia.org/wiki/Pound_(mass)) and [Inch](https://en.wikipedia.org/wiki/Inch) on Wikipedia. DJUnits uses the same numbers.
 - **The speed of sound:** 331 m/s at 0 °C and 343 m/s at 20 °C, from OpenStax, [University Physics, volume 1, section 17.2](https://openstax.org/books/university-physics-volume-1/pages/17-2-speed-of-sound).
 
-**Next:** [How old is the mummy?](../../level-2/1_how_old_is_the_mummy/how_old_is_the_mummy.md), the first exercise of level 2.
+**Next:** [How do you find an invisible planet?](../16_how_do_you_find_an_invisible_planet/how_do_you_find_an_invisible_planet.md)
