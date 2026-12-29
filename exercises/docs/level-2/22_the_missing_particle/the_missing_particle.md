@@ -232,4 +232,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 
 **More quarks:** [Who steals the energy?](../../level-3/21_who_steals_the_energy/who_steals_the_energy.md), about another particle that was predicted first.
 
-**Next:** [Land on the Moon](../../level-3/1_land_on_the_moon/land_on_the_moon.md), the first exercise of level 3.
+**Next:** [Why do soldiers break step on a bridge?](../23_why_do_soldiers_break_step/why_do_soldiers_break_step.md)

@@ -198,4 +198,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 
 **More quantum:** [Why does bright red light do nothing?](../../level-2/21_why_does_bright_red_light_do_nothing/why_does_bright_red_light_do_nothing.md), about packets of light that free an electron.
 
-**Next:** [How old is the mummy?](../../level-2/1_how_old_is_the_mummy/how_old_is_the_mummy.md), the first exercise of level 2.
+**Next:** [Why did the walkway fall?](../22_why_did_the_walkway_fall/why_did_the_walkway_fall.md)

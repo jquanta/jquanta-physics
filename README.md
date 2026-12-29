@@ -72,6 +72,7 @@ Every subject has its own package in `jquanta.physics`. In `mechanics`, for exam
 | | `Material` | Data: density, specific heat and more, for 21 materials |
 | `structures` | `LeaningTower` | How hard a leaning tower pushes on the ground at both sides, and when the high side comes loose |
 | | `Roof` | The snow that a roof must carry, and what it really could |
+| | `PointedDome` | The shape of a dome with a point, and how steep its bricks lie |
 | | `BracedTower` | A tall building with braces like a V in every wall |
 | | `Brace` | How much of the wind each of its braces gets |
 | `waves` | `Waves` | The speed of sound, echoes and the Doppler effect |
@@ -216,6 +217,8 @@ After that, you use the library:
 19. [When does the Tower of Pisa fall?](./exercises/docs/level-1/19_when_does_the_tower_of_pisa_fall/when_does_the_tower_of_pisa_fall.md) - It has leaned for 800 years. How far can it go, and why was it suddenly closed? About the center of mass, and the ground below a tower.
 20. [What is a proton made of?](./exercises/docs/level-1/20_what_is_a_proton_made_of/what_is_a_proton_made_of.md) - Every atom has protons in it. But what is inside a proton, and why did nobody ever find a third of a charge? About quarks, exact fractions, and where mass comes from.
 21. [What is the Sun made of?](./exercises/docs/level-1/21_what_is_the_sun_made_of/what_is_the_sun_made_of.md) - Nobody ever went there. How can you find out from your own street? About dark lines in sunlight, the ladder of energies in an atom, and a star that was no star.
+22. [Why did the walkway fall?](./exercises/docs/level-1/22_why_did_the_walkway_fall/why_did_the_walkway_fall.md) - Two walkways fall on a dance floor. Somebody had only changed how a rod was attached. About weight, forces in balance, and one nut that carried too much.
+23. [Can a ship knock down a bridge?](./exercises/docs/level-1/23_can_a_ship_knock_down_a_bridge/can_a_ship_knock_down_a_bridge.md) - A ship without power drifts toward a bridge, as slowly as a bike. Does the bridge have a chance? About energy, the room that you need to stop, and small chances that last for years.
 
 Do you want to go further with 17 or 18? They are the start of [JQuanta Climate](https://jquanta.dev/climate/) and [JQuanta Energy](https://jquanta.dev/energy/).
 
@@ -245,6 +248,10 @@ You know your way around in Java. You combine several formulas, write your own t
 20. [How much snow can a roof carry?](./exercises/docs/level-2/20_how_much_snow_can_a_roof_carry/how_much_snow_can_a_roof_carry.md) - 30 centimeters of snow, and the roof of a large hall falls down. How can that be too much? About loads, a real winter, and a roof that was too weak.
 21. [Why does bright red light do nothing?](./exercises/docs/level-2/21_why_does_bright_red_light_do_nothing/why_does_bright_red_light_do_nothing.md) - A weak ultraviolet lamp knocks electrons out of a metal, and a strong red one never does. Why? About photons, and the measurements of a man who wanted to prove Einstein wrong.
 22. [The missing particle](./exercises/docs/level-2/22_the_missing_particle/the_missing_particle.md) - Nine particles fit a pattern with ten places. Can you predict the one that nobody has ever seen? About quarks and antiquarks, and a prediction that came true.
+23. [Why do soldiers break step on a bridge?](./exercises/docs/level-2/23_why_do_soldiers_break_step/why_do_soldiers_break_step.md) - Soldiers march in step, but not on a bridge. What is the bridge afraid of? About vibrations, resonance, and a weight that calms a bridge down.
+24. [How do you build a dome with nothing below it?](./exercises/docs/level-2/24_how_do_you_build_a_dome_with_nothing_below_it/how_do_you_build_a_dome_with_nothing_below_it.md) - A hole of 45 meters wide, and not enough wood to fill it. How can wet bricks hang in the air? About friction, forces in balance, and the secret of Brunelleschi.
+25. [What was rusting inside the bridge?](./exercises/docs/level-2/25_what_was_rusting_inside_the_bridge/what_was_rusting_inside_the_bridge.md) - A famous bridge falls down on an ordinary Tuesday. Could somebody have calculated it before? About stress, thin wires, and rust that nobody could see.
+26. [What holds up a needle of 646 meters?](./exercises/docs/level-2/26_what_holds_up_a_needle_of_646_meters/what_holds_up_a_needle_of_646_meters.md) - The tallest thing on Earth falls down, because some workers replace one cable. How can it be so strong and so weak? About buckling, steel that is far apart, and cables that only work together.
 
 ### Level 3: from about 17 years old
 
@@ -272,6 +279,9 @@ No single formula gives the answer, so you design the whole program yourself.
 20. [The student who asked](./exercises/docs/level-3/20_the_student_who_asked/the_student_who_asked.md) - What if the wind comes from the corner? One question, and a skyscraper is repaired in secret. About wind, forces in braces, and chance.
 21. [Who steals the energy?](./exercises/docs/level-3/21_who_steals_the_energy/who_steals_the_energy.md) - A neutron falls apart, and more than half of the energy is gone. Is there a thief? About conservation laws, chance, and the neutrino.
 22. [One electron, two slits](./exercises/docs/level-3/22_one_electron_two_slits/one_electron_two_slits.md) - Electrons fly to a wall one by one, and together they make stripes. Does each one go through both slits? About waves of chance, and a film of an electron.
+23. [Which buildings does an earthquake choose?](./exercises/docs/level-3/23_which_buildings_does_an_earthquake_choose/which_buildings_does_an_earthquake_choose.md) - Small houses stay up, and so does the tallest tower. The buildings in between fall down. Why? About resonance, cracks that make a building slower, and a hospital on rubber.
+24. [Why do they dig a tunnel too large?](./exercises/docs/level-3/24_why_do_they_dig_a_tunnel_too_large/why_do_they_dig_a_tunnel_too_large.md) - The mountain pushes the tunnel smaller. The workers know it, and let it happen. Why don't they push back? About pressure deep in the ground, broken rock that carries itself, and arches that give way.
+25. [When does a wind turbine get tired?](./exercises/docs/level-3/25_when_does_a_wind_turbine_get_tired/when_does_a_wind_turbine_get_tired.md) - No wave can break a wind turbine. But what about 130 million waves? About steel that gets tired, resonance, and one small weld.
 
 ### Good to know
 

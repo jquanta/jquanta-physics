@@ -235,4 +235,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **The heavy clumps:** the [group in Vienna](https://arndt.univie.ac.at/research/quantum-foundations/matter-wave-mass-record/) of Markus Arndt.
 - **The two steps of the film:** P. B. Visscher, "A fast explicit algorithm for the time-dependent Schrödinger equation", Computers in Physics (1991).
 
-**This was the last exercise.** Now it is your turn: what do *you* want to know? Look through [the library](https://github.com/jquanta/jquanta-physics#what-is-in-the-library), and make up your own question.
+**Next:** [Which buildings does an earthquake choose?](../23_which_buildings_does_an_earthquake_choose/which_buildings_does_an_earthquake_choose.md)

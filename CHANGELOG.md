@@ -31,6 +31,15 @@ Not released yet.
 - New in level 1: When does the Tower of Pisa fall?, about the center of mass, the pressure on the ground, and how engineers made the tower a little straighter.
 - New in level 2: How much snow can a roof carry?, about the hall in Katowice, with the snow of every day of the winter of 2005 to 2006.
 - New in level 3: The student who asked, about the wind around the Citicorp Center in New York, and why 40% more became 160%.
+- New in level 1: Why did the walkway fall?, about the hotel in Kansas City, forces in balance, and one nut that had to carry two walkways.
+- New in level 2: Why do soldiers break step on a bridge?, about resonance, 74 soldiers in step and out of step, a weight that calms a bridge down, and the Millennium Bridge in London.
+- New in level 2: How do you build a dome with nothing below it?, about the dome of Brunelleschi in Florence: friction, closed rings, the herringbone, and how hard a dome pushes outward.
+- New in level 1: Can a ship knock down a bridge?, about the Key Bridge in Baltimore, the energy of a slow ship, and the chance that it goes wrong in 47 years.
+- New in level 2: What was rusting inside the bridge?, about the Morandi Bridge in Genoa, and how rust eats thin wires.
+- New in level 3: Which buildings does an earthquake choose?, about Mexico City in 1985, resonance, buildings that crack, and a hospital on blocks of rubber.
+- New in level 2: What holds up a needle of 646 meters?, about the Warsaw Radio Mast, buckling, and forces in balance.
+- New in level 3: Why do they dig a tunnel too large?, about the Gotthard Base Tunnel, and rock that breaks and still carries itself.
+- New in level 3: When does a wind turbine get tired?, about fatigue, resonance with the waves, and the platform Alexander Kielland.
 - New on the tab Themes: Structures and architecture, with these three and the Tacoma Narrows Bridge.
 - New in level 1: What is a proton made of?, about quarks, exact fractions, and why the quarks are only 1% of your weight.
 - New in level 1: What is the Sun made of?, about the dark lines in sunlight, the energies of hydrogen, and the first quasar.
@@ -59,6 +68,8 @@ Not released yet.
 - `Hydrogen`, `Metal` and `MatterWave`, new, in the package `quantum`: the energies of a hydrogen atom, the work function of six metals, and the wavelength of a particle.
 - `Quark` and `Particle`, new, in the package `particles`: the charge, the mass and the other numbers that stay the same when a particle falls apart.
 - `Light.wavelength`, new: the wavelength of a photon with this energy.
+- `PointedDome`, new, in the package `structures`: the shape of a dome with a point, and how steep its bricks lie.
+- `Oscillations.drivenSwing`: how large the swings become when something keeps pushing with a rhythm (resonance).
 - `Parallax`, new: the distance from a jump and a baseline, and the distance to a star from its parallax, and back.
 - `Orbit`, new: an orbit that may be an ellipse, with its period, and the speed and place at every moment.
 - `Relativity.clockInGravity`: how much slower a clock ticks close to something heavy.
