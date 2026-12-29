@@ -81,11 +81,13 @@ Every subject has its own package in `jquanta.physics`. In `mechanics`, for exam
 | | `Sundial` | The hour lines of a garden sundial, and the equation of time |
 | | `Parallax` | The distance to a star from its parallax |
 | | `Body` | Stars and planets that pull at each other, for your own simulation |
+| | `Orbit` | An orbit that is a circle or an ellipse: its period, and your speed and place at every moment |
 | `earth` | `Horizon` | How far you can see on a round Earth, and how much of a far tower is hidden |
 | | `Atmosphere` | How cold, thin and heavy the air is at each height, and the speed of sound there |
+| | `Thermosphere` | The last bit of air, where satellites fly, with a quiet or an active Sun |
 | | `Earthquake` | The distance to an earthquake from the time between its P and S waves |
 | | `Navigation` | The shortest way over the Earth (a great circle) and the way with one compass course (a rhumb line): lengths and courses |
-| `modern` | `Relativity` | Slow clocks, E = mc² and black holes |
+| `modern` | `Relativity` | Slow clocks, by speed and by gravity, E = mc² and black holes |
 | | `Decay` | Half-life, and the age of a mummy |
 | | `Radiation` | Absorbed and equivalent dose: gray, sievert and the weighting factor |
 | `simulation` | `Flight` | The path of a `Ball` through the air, step by step |
@@ -199,6 +201,7 @@ After that, you use the library:
 13. [How far away is a star?](./exercises/docs/level-1/13_how_far_away_is_a_star/how_far_away_is_a_star.md) - Nobody has ever been to a star. So how do we know how far away it is? About parallax: from your thumb to Proxima Centauri.
 14. [How far can you see a wind turbine at sea?](./exercises/docs/level-1/14_how_far_can_you_see_a_wind_turbine/how_far_can_you_see_a_wind_turbine.md) - On a clear day, you see wind turbines far out at sea from a Dutch beach. Of some of them, you only see the top. Where is the rest? About the horizon: Pythagoras on a round Earth, with a real wind farm on a real map.
 15. [Why does a thick string sound low?](./exercises/docs/level-1/15_why_does_a_thick_string_sound_low/why_does_a_thick_string_sound_low.md) - The six strings of a guitar are just as long, and pulled about as hard. So why does the thick one sound so low? About waves on a string, tension and mass per meter, with a real set of strings.
+16. [How do you find an invisible planet?](./exercises/docs/level-1/16_how_do_you_find_an_invisible_planet/how_do_you_find_an_invisible_planet.md) - A planet at another star is too small and too dark to see. How do you find it, and even measure it? About shadows, orbits and Kepler's third law, with real measurements of the space telescope TESS.
 
 ### Level 2: from about 15 years old
 
@@ -221,6 +224,8 @@ You know your way around in Java. You combine several formulas, write your own t
 15. [Where was the earthquake?](./exercises/docs/level-2/15_where_was_the_earthquake/where_was_the_earthquake.md) - Three seismometers felt the same earthquake, a few seconds apart. Where was it? About P and S waves, distance from a time difference, and a real map.
 16. [Why does a fidget spinner stop?](./exercises/docs/level-2/16_why_does_a_fidget_spinner_stop/why_does_a_fidget_spinner_stop.md) - One flick, and it hums for a minute and a half. Then it stops. Where did its spin go? About rotation, angular acceleration, torque, and rotational energy.
 17. [Why does induction not heat an aluminum pan?](./exercises/docs/level-2/17_why_does_induction_not_heat_an_aluminum_pan/why_does_induction_not_heat_an_aluminum_pan.md) - A steel pan is hot in a minute, but an aluminum pan hardly gets warm. Both are metal, so why? About a coil and a capacitor in resonance, the skin effect, and resistance and heat.
+18. [Does your phone need Einstein?](./exercises/docs/level-2/18_does_your_phone_need_einstein/does_your_phone_need_einstein.md) - The clocks in GPS satellites tick faster than yours. Would your phone be 11 kilometers wrong without Einstein? About relativity, clocks in space, and a famous mistake.
+19. [How do you aim at Mars?](./exercises/docs/level-2/19_how_do_you_aim_at_mars/how_do_you_aim_at_mars.md) - When your rocket arrives, Mars is somewhere else. Where do you aim, and when do you leave? About orbits, ellipses, and a calendar that predicts 25 years of real launches.
 
 ### Level 3: from about 17 years old
 
@@ -243,6 +248,8 @@ No single formula gives the answer, so you design the whole program yourself.
 15. [The plane that grows](./exercises/docs/level-3/15_the_plane_that_grows/the_plane_that_grows.md) - The Blackbird gets longer in every flight. How much, and why is it not made of aluminum? About expansion, air that gets hot when you stop it, and why black paint cools.
 16. [Steal speed from Jupiter](./exercises/docs/level-3/16_steal_speed_from_jupiter/steal_speed_from_jupiter.md) - Voyager 1 was too slow to leave the solar system. Who helped, and where is it now? About bouncing, escape speed, and a flight with the real positions of NASA.
 17. [The year without a summer](./exercises/docs/level-3/17_the_year_without_a_summer/the_year_without_a_summer.md) - A volcano erupts in 1815, and in June 1816 it snows. How much colder did the Earth get, and why so late? About energy balance, a haze that fades, and a sea that makes everything slow.
+18. [Where do you park a space telescope?](./exercises/docs/level-3/18_where_do_you_park_a_space_telescope/where_do_you_park_a_space_telescope.md) - The Webb telescope goes around a point where there is nothing at all. Why there, and why does it stay? About gravity, a balance that is not stable, and the real orbit of Webb.
+19. [When does space junk start a chain reaction?](./exercises/docs/level-3/19_when_does_space_junk_start_a_chain_reaction/when_does_space_junk_start_a_chain_reaction.md) - Two satellites crash, and the pieces hit other satellites. When does it never stop? About kinetic energy, the last bit of air, chance, and tipping points.
 
 ### Good to know
 
@@ -259,7 +266,7 @@ There is a solution for every exercise. To make cheating a bit less easy, they a
 ## What it cannot do
 
 - **Plain numbers are not checked.** If you forget the ½ in ½mv², the answer is still an energy, but twice too much. That is why there are tests.
-- **The formulas are simple models.** Their comments say what they leave out. `Kinematics` forgets the air, and orbits are perfect circles.
+- **The formulas are simple models.** Their comments say what they leave out. `Kinematics` forgets the air, and most orbits are perfect circles.
 - **The data are averages.** One piece of oak is heavier than another one.
 - **Speeds and forces have no direction**, apart from plus and minus. There are no vectors.
 - **Use Celsius or kelvin for temperatures.** In DJUnits 6.1.0, `new Temperature(..)` gives the wrong temperature for other units. For Fahrenheit, `Temperature.of(68, "degF")` works.

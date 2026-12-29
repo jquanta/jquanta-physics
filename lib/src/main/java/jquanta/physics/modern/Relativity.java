@@ -33,6 +33,23 @@ public final class Relativity {
         return timeInSpaceship.scaleBy(lorentzFactor(speed));
     }
 
+    /// How fast a clock ticks close to something heavy, compared with a clock far away in empty space: √(1 − 2 · G · m / (r · c²)).
+    /// It is a bit less than 1: gravity makes clocks slow. The clock doesn't move here. For a clock in a satellite, divide by
+    /// [#lorentzFactor] as well.
+    ///
+    /// Source: [Gravitational time dilation](https://en.wikipedia.org/wiki/Gravitational_time_dilation) on Wikipedia.
+    ///
+    /// @param mass     how heavy it is, for example the Earth
+    /// @param distance how far the clock is from its center
+    /// @throws IllegalArgumentException if the clock would be in a black hole
+    public static double clockInGravity(Mass mass, Length distance) {
+        double part = blackHoleRadius(mass).divide(distance).si;
+        if (!(part >= 0 && part < 1)) {
+            throw new IllegalArgumentException("At " + distance + ", this mass is a black hole, and no clock can stand still there");
+        }
+        return Math.sqrt(1 - part);
+    }
+
     /// How long a spaceship that flies by seems to be.
     public static Length lengthInFlight(Length lengthAtRest, Speed speed) {
         return lengthAtRest.scaleBy(1 / lorentzFactor(speed));
