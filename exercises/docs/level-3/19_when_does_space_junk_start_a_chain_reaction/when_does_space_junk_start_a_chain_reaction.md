@@ -248,4 +248,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **Starlink:** [Data Center Dynamics](https://www.datacenterdynamics.com/en/news/starlink-announces-lowering-of-9300-satellite-constellation-in-bid-for-space-safety-after-another-near-miss/), January 2026.
 - **Kessler:** [Kessler syndrome](https://en.wikipedia.org/wiki/Kessler_syndrome) on Wikipedia.
 
-**This was the last exercise.** Now it is your turn: what do *you* want to know? Look through [the library](https://github.com/jquanta/jquanta-physics#what-is-in-the-library), and make up your own question.
+**Next:** [The student who asked](../20_the_student_who_asked/the_student_who_asked.md)
