@@ -10,6 +10,8 @@ Diane Hartley studied engineering at Princeton, and wrote her thesis about the b
 
 LeMessurier heard a question from a student too, and calculated it again. Then he found out something that he didn't know: the joints of the braces weren't welded, as he had designed, but bolted. That was cheaper.
 
+How dangerous was the tower really? Engineers still disagree about that. The last step comes back to it.
+
 - **Level:** 3, from about 17 years old
 - **Physics:** wind, forces in braces, and joints that are pulled apart
 - **Java:** vectors with sine and cosine, a search for the worst case, and chance
