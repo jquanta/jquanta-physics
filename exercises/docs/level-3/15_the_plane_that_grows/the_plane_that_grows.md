@@ -45,7 +45,7 @@ How hot does the nose get at 24 km, at Mach 0.8, 1, 2, 3 and 3.2? And at Mach 3.
 <details>
 <summary>Hint</summary>
 
-Kelvin is degrees Celsius plus 273.15. If your answer looks far too low, you probably forgot that. Make your temperatures in degrees Celsius, and only use kelvin inside your formula. [An Earth without air](../5_an_earth_without_air/an_earth_without_air.md) explains why.
+Kelvin is degrees Celsius plus 273.15. If your answer looks far too low, you probably forgot that. Make your temperatures in degrees Celsius, and only use kelvin inside your formula. [An Earth without air](https://jquanta.dev/climate/exercises/docs/level-3/2_an_earth_without_air/an_earth_without_air.html), in JQuanta Climate, explains why.
 
 </details>
 
@@ -93,7 +93,7 @@ Two planes, two metals, and one formula. The engineers of Concorde first wanted 
 
 Behind the nose, the air streams along the skin. It heats the skin a bit less there: use 0.89 × 0.2 instead of 0.2.
 
-But the skin doesn't get as hot as that air, because it also loses heat. It *radiates*, like the Earth in [An Earth without air](../5_an_earth_without_air/an_earth_without_air.md). So the skin gets the temperature at which both are equal, for every square meter:
+But the skin doesn't get as hot as that air, because it also loses heat. It *radiates*, like the Earth in [How warm should the Earth be?](../../level-1/17_how_warm_should_the_earth_be/how_warm_should_the_earth_be.md). So the skin gets the temperature at which both are equal, for every square meter:
 
 **40 W × (temperature of the air at the skin − temperature of the skin) = heat that the skin radiates**
 

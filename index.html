@@ -28,6 +28,8 @@
     /* A small label on every card: a link to its theme */
     .cards .topic { display: inline-block; font-size: .75rem; color: var(--soft); text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 0 .5rem; margin: .25rem .25rem 0 0; }
     .cards .topic:hover { border-color: var(--accent); color: var(--accent); }
+    /* Links inside a sentence on a card, in Take it further */
+    .cards .about a { display: inline; }
   </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -94,7 +96,7 @@ SIQuantity cannot be converted to Speed</code></pre>
 
   <section class="level" id="level-1" role="tabpanel" aria-labelledby="tab-1">
   <p class="text"><strong>Level 1.</strong> You need to know what a speed is, and a little bit of Java, or somebody who can help you start. The age is only a hint: if you are curious, just try.</p>
-  <p class="text">These sixteen exercises start with a program that is almost finished, and end with an empty file. In the first four, you find the formulas yourself.</p>
+  <p class="text">These eighteen exercises start with a program that is almost finished, and end with an empty file. In the first four, you find the formulas yourself.</p>
   <ol class="cards">
     <li data-topic="motion">
       <a href="exercises/docs/level-1/1_the_race/the_race.html">
@@ -227,6 +229,22 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>A planet at another star is too small and too dark to see. How do you find it, and even measure it?</p>
       <p class="about">About shadows, orbits and Kepler's third law, with real measurements of the space telescope TESS</p>
     </li>
+    <li data-topic="earth matter">
+      <a href="exercises/docs/level-1/17_how_warm_should_the_earth_be/how_warm_should_the_earth_be.html">
+        <img src="exercises/docs/level-1/17_how_warm_should_the_earth_be/in_and_out.svg" alt="" loading="lazy">
+        <h3>17. How warm should the Earth be?</h3>
+      </a>
+      <p>The Sun warms the Earth, and still the answer is far below zero. What keeps us warm?</p>
+      <p class="about">About heat that is radiated, and a balance</p>
+    </li>
+    <li data-topic="electricity">
+      <a href="exercises/docs/level-1/18_why_does_a_cable_reel_get_hot/why_does_a_cable_reel_get_hot.html">
+        <img src="exercises/docs/level-1/18_why_does_a_cable_reel_get_hot/reel.svg" alt="" loading="lazy">
+        <h3>18. Why does a cable reel get hot?</h3>
+      </a>
+      <p>The heater is on, and the cable gets warm too. Why must you unwind it first?</p>
+      <p class="about">About current, resistance and heat</p>
+    </li>
   </ol>
   </section>
 
@@ -320,14 +338,6 @@ SIQuantity cannot be converted to Speed</code></pre>
       </a>
       <p>Where were the planets on the day you were born?</p>
       <p class="about">About orbits, and why Mars sometimes goes back</p>
-    </li>
-    <li data-topic="electricity">
-      <a href="exercises/docs/level-2/12_why_so_many_volts/why_so_many_volts.html">
-        <img src="exercises/docs/level-2/12_why_so_many_volts/power_on_the_way.svg" alt="" loading="lazy">
-        <h3>12. Why so many volts?</h3>
-      </a>
-      <p>Why does a big power line need 380,000 volts?</p>
-      <p class="about">About current, and the heat that you lose on the way</p>
     </li>
     <li data-topic="space earth">
       <a href="exercises/docs/level-2/13_make_your_own_sundial/make_your_own_sundial.html">
@@ -423,14 +433,6 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>It sees the whole world in one round window. Where are you?</p>
       <p class="about">About refraction, and why light is always in a hurry</p>
     </li>
-    <li data-topic="space earth">
-      <a href="exercises/docs/level-3/5_an_earth_without_air/an_earth_without_air.html">
-        <img src="exercises/docs/level-3/5_an_earth_without_air/earth.svg" alt="" loading="lazy">
-        <h3>5. An Earth without air</h3>
-      </a>
-      <p>Can the whole Earth freeze, while the Sun shines as always?</p>
-      <p class="about">About radiation, climate and tipping points</p>
-    </li>
     <li data-topic="space">
       <a href="exercises/docs/level-3/6_throw_a_ball_around_the_earth/throw_a_ball_around_the_earth.html">
         <img src="exercises/docs/level-3/6_throw_a_ball_around_the_earth/earth.svg" alt="" loading="lazy">
@@ -519,14 +521,6 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>Voyager 1 was too slow to leave the solar system. Who helped, and where is it now?</p>
       <p class="about">About gravity assists, escape speed and energy, with real positions from NASA</p>
     </li>
-    <li data-topic="earth matter">
-      <a href="exercises/docs/level-3/17_the_year_without_a_summer/the_year_without_a_summer.html">
-        <img src="exercises/docs/level-3/17_the_year_without_a_summer/tambora.svg" alt="" loading="lazy">
-        <h3>17. The year without a summer</h3>
-      </a>
-      <p>A volcano erupts in 1815, and in June 1816 it snows. How much colder did the Earth get, and why so late?</p>
-      <p class="about">About energy balance, a haze that fades, and a sea that remembers</p>
-    </li>
     <li data-topic="space">
       <a href="exercises/docs/level-3/18_where_do_you_park_a_space_telescope/where_do_you_park_a_space_telescope.html">
         <img src="exercises/docs/level-3/18_where_do_you_park_a_space_telescope/webb.svg" alt="" loading="lazy">
@@ -594,6 +588,13 @@ SIQuantity cannot be converted to Speed</code></pre>
   </section>
 
   <p class="text">Curious how far you can go? Read <a href="docs/sea_rescue.html">Rescue at sea</a>: a helicopter, a storm, and a yacht that drifts away.</p>
+
+  <h2 id="further">Take it further</h2>
+  <p class="text">Physics is also the start of other modules, where you use it for big questions about people and the Earth. Begin here with a small exercise, and then go and play there.</p>
+  <ul class="cards">
+      <li><a href="https://jquanta.dev/climate/"><img src="exercises/docs/level-1/17_how_warm_should_the_earth_be/in_and_out.svg" alt="" loading="lazy"><h3>JQuanta Climate</h3></a><p>Can the whole Earth freeze, while the Sun shines as always?</p><p class="about">Start here with <a href="exercises/docs/level-1/17_how_warm_should_the_earth_be/how_warm_should_the_earth_be.html">How warm should the Earth be?</a>, and go on with <a href="https://jquanta.dev/climate/exercises/docs/level-3/2_an_earth_without_air/an_earth_without_air.html">An Earth without air</a> and <a href="https://jquanta.dev/climate/exercises/docs/level-3/3_the_year_without_a_summer/the_year_without_a_summer.html">The year without a summer</a></p></li>
+      <li><a href="https://jquanta.dev/energy/"><img src="exercises/docs/level-1/18_why_does_a_cable_reel_get_hot/reel.svg" alt="" loading="lazy"><h3>JQuanta Energy</h3></a><p>How do you bring the wind of the sea to a city, without losing it on the way?</p><p class="about">Start here with <a href="exercises/docs/level-1/18_why_does_a_cable_reel_get_hot/why_does_a_cable_reel_get_hot.html">Why does a cable reel get hot?</a>, and go on with <a href="https://jquanta.dev/energy/exercises/docs/level-2/3_why_so_many_volts/why_so_many_volts.html">Why so many volts?</a></p></li>
+  </ul>
 
   <h2 id="chart">Draw your own chart</h2>
   <div class="two">
