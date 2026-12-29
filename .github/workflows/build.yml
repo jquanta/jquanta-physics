@@ -25,7 +25,7 @@ jobs:
       # Every exercise on the homepage has a topic, so that it is on the tab Themes
       - name: Every exercise card has a known topic
         run: |
-          known=$(grep -o '<section class="group" id="topic-[a-z]*"' index.html | sed 's/.*id="topic-//; s/"//')
+          known=$(grep -o '<section class="group" id="[a-z]*"' index.html | sed 's/.*id="//; s/"//')
           untagged=$(grep -n '^    <li' index.html | grep -v 'data-topic=' || true)
           unknown=$(grep -o '<li data-topic="[^"]*"' index.html | sed 's/.*data-topic="//; s/"//' | tr ' ' '\n' | grep -vxF "$known" || true)
           if [ -z "$known" ] || [ -n "$untagged$unknown" ]; then echo "::error::Cards without a known topic: $untagged $unknown"; exit 1; fi
