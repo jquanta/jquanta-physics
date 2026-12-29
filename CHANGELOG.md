@@ -29,6 +29,11 @@ Not released yet.
 - New in level 3: The year without a summer, about the eruption of Tambora in 1815, and how the sea makes the cold smaller and later.
 - These five begin with steps for level 1 and level 2, so a mixed class can work on the same story.
 - New on the homepage: the tab Themes, with the exercises about space, the Earth, motion, matter, electricity, sound and light, and radiation together. It takes the place of the buttons above the tabs.
+- New in level 1: How do you find an invisible planet?, about a planet at another star, with 3,758 real measurements of the space telescope TESS.
+- New in level 2: Does your phone need Einstein?, about the clocks of GPS satellites, and why your phone would not be 11 km wrong without him.
+- New in level 2: How do you aim at Mars?, about the flight along half an ellipse, and a calendar that predicts the real launches since 2001.
+- New in level 3: Where do you park a space telescope?, about the point L2, with an orbit like that of the real James Webb Space Telescope.
+- New in level 3: When does space junk start a chain reaction?, about the Kessler syndrome, and why everything depends on the height.
 - On the homepage, seven topic buttons, such as Space, The Earth and Electricity and magnetism, show the exercises about one topic from all levels together.
 
 ### The formulas
@@ -38,6 +43,9 @@ Not released yet.
 - `Sundial`, new: the hour lines of a garden sundial, and the equation of time.
 - `Gravitation.centralMass`: the mass of a planet or star from the radius and the time of one round of something that orbits it (Kepler's third law, turned around).
 - `Parallax`, new: the distance from a jump and a baseline, and the distance to a star from its parallax, and back.
+- `Orbit`, new: an orbit that may be an ellipse, with its period, and the speed and place at every moment.
+- `Relativity.clockInGravity`: how much slower a clock ticks close to something heavy.
+- `Thermosphere`, new: the density of the thin air from 100 to 2,500 km high, with a quiet, an average or an active Sun.
 - `Body`, new: a star or planet with a mass, a position and a velocity, the pull of other bodies on it, and the total energy of a group.
 - `Horizon`, new in the package `earth`: the distance to the horizon, how far away you can still see the top of something, and how much of a far tower is hidden behind the round Earth, also with another radius for bending light.
 - `VibratingString`, new: the speed of a wave on a string, the note of a string, and the tension that a note needs.

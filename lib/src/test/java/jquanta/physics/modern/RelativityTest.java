@@ -28,6 +28,23 @@ public class RelativityTest {
     }
 
     @Test
+    public void testClockInGravity() {
+        // Far away from everything, gravity does nothing. At 4/3 of the radius of a black hole, a clock ticks at half speed
+        Mass sun = SolarSystem.SUN.mass();
+        assertEquals(1, Relativity.clockInGravity(sun, new Length(1e6, Length.Unit.ly)), 1e-12);
+        assertEquals(0.5, Relativity.clockInGravity(sun, Relativity.blackHoleRadius(sun).scaleBy(4 / 3.0)), 1e-9);
+        assertThrows(IllegalArgumentException.class,
+                () -> Relativity.clockInGravity(sun, Relativity.blackHoleRadius(sun).scaleBy(0.9)));
+
+        // In a GPS satellite, gravity is weaker, and a clock gains 45.7 microseconds a day compared with one on the ground.
+        // Source: N. Ashby, https://arxiv.org/abs/gr-qc/0507121
+        Mass earth = SolarSystem.EARTH.mass();
+        double satellite = Relativity.clockInGravity(earth, new Length(26_562, Length.Unit.km));
+        double ground = Relativity.clockInGravity(earth, SolarSystem.EARTH.radius());
+        assertEquals(45.7, (satellite - ground) * 86_400e6, 0.1);
+    }
+
+    @Test
     public void testEnergy() {
         // 1 gram of matter holds 8.99 * 10^13 J. At 60% of the speed of light, the kinetic energy is 0.25 times that
         Mass gram = new Mass(1, Mass.Unit.g);
