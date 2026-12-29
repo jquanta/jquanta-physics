@@ -25,23 +25,9 @@
     .chain { fill: none; stroke: var(--soft); stroke-width: 2; }
     .on { fill: var(--accent); }
     .off { fill: var(--box); stroke: var(--soft); stroke-width: 2; }
-    /* The topics: one button per topic, and a small label on every card */
-    .topics { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: 1rem 0 0; }
-    .topics[hidden] { display: none; }
-    .topics span { color: var(--soft); font-size: .9rem; margin-right: .25rem; }
-    .topics button { font: inherit; font-size: .88rem; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 999px; padding: .3rem .85rem; cursor: pointer; }
-    .topics button small { color: var(--soft); margin-left: .3rem; }
-    .topics button:hover { border-color: var(--accent); color: var(--accent); }
-    .topics button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--bg); }
-    .topics button[aria-pressed="true"] small { color: inherit; }
-    .topics button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
-    .cards .topic { display: inline-block; font-size: .75rem; color: var(--soft); border: 1px solid var(--line); border-radius: 999px; padding: 0 .5rem; margin: .25rem .25rem 0 0; }
-    /* With a topic chosen, the exercises of all levels form one list, and each card says its level */
-    .by-topic .levels { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr)); gap: 2rem 1.5rem; margin: 1.5rem 0 2.5rem; }
-    .by-topic .levels .level, .by-topic .levels .cards { display: contents; }
-    .by-topic .cards li:not(.match), .by-topic .level > p.text { display: none; }
-    .cards .level-tag { display: none; }
-    .by-topic .cards .level-tag { display: inline-block; color: var(--accent); border-color: var(--accent); }
+    /* A small label on every card: a link to its theme */
+    .cards .topic { display: inline-block; font-size: .75rem; color: var(--soft); text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 0 .5rem; margin: .25rem .25rem 0 0; }
+    .cards .topic:hover { border-color: var(--accent); color: var(--accent); }
   </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -99,23 +85,13 @@ SIQuantity cannot be converted to Speed</code></pre>
   </div>
 
   <h2 id="exercises">The exercises</h2>
-  <div class="topics" role="group" aria-labelledby="topics-label" hidden>
-    <span id="topics-label">Pick a level below, or a topic:</span>
-    <button type="button" data-topic="space">Space</button>
-    <button type="button" data-topic="earth">The Earth</button>
-    <button type="button" data-topic="motion">Motion and forces</button>
-    <button type="button" data-topic="matter">Matter and water</button>
-    <button type="button" data-topic="electricity">Electricity and magnetism</button>
-    <button type="button" data-topic="sound">Sound and light</button>
-    <button type="button" data-topic="radiation">Radiation and time</button>
-  </div>
   <div class="tabs" role="tablist" aria-label="Levels" hidden>
     <button role="tab" id="tab-1" aria-controls="level-1">Level 1 <span>age 13+</span></button>
     <button role="tab" id="tab-2" aria-controls="level-2">Level 2 <span>age 15+</span></button>
     <button role="tab" id="tab-3" aria-controls="level-3">Level 3 <span>age 17+</span></button>
+    <button role="tab" id="tab-themes" aria-controls="themes">Themes <span>age 13+</span></button>
   </div>
 
-  <div class="levels">
   <section class="level" id="level-1" role="tabpanel" aria-labelledby="tab-1">
   <p class="text"><strong>Level 1.</strong> You need to know what a speed is, and a little bit of Java, or somebody who can help you start. The age is only a hint: if you are curious, just try.</p>
   <p class="text">These fifteen exercises start with a program that is almost finished, and end with an empty file. In the first four, you find the formulas yourself.</p>
@@ -423,7 +399,7 @@ SIQuantity cannot be converted to Speed</code></pre>
       <p>It sees the whole world in one round window. Where are you?</p>
       <p class="about">About refraction, and why light is always in a hurry</p>
     </li>
-    <li data-topic="space">
+    <li data-topic="space earth">
       <a href="exercises/docs/level-3/5_an_earth_without_air/an_earth_without_air.html">
         <img src="exercises/docs/level-3/5_an_earth_without_air/earth.svg" alt="" loading="lazy">
         <h3>5. An Earth without air</h3>
@@ -529,7 +505,53 @@ SIQuantity cannot be converted to Speed</code></pre>
     </li>
   </ol>
   </section>
-  </div>
+
+  <section class="level" id="themes" role="tabpanel" aria-labelledby="tab-themes" hidden>
+  <p class="text"><strong>Themes.</strong> The same exercises, but now those about the same subject are together, from easy to hard. Every card says the age, and an exercise can be in two themes. Choose a theme: <a href="#topic-space">space</a>, <a href="#topic-earth">the Earth</a>, <a href="#topic-motion">motion and forces</a>, <a href="#topic-matter">matter and water</a>, <a href="#topic-electricity">electricity and magnetism</a>, <a href="#topic-sound">sound and light</a> or <a href="#topic-radiation">radiation and time</a>.</p>
+  <!-- The script at the end of this page fills the lists, with a copy of every card above that has the theme in its data-topic -->
+
+  <section class="group" id="topic-space" aria-labelledby="topic-space-title">
+  <h3 id="topic-space-title">Space</h3>
+  <p class="text">The planets, the stars, and the rockets that go there.</p>
+  <ol class="cards"></ol>
+  </section>
+
+  <section class="group" id="topic-earth" aria-labelledby="topic-earth-title">
+  <h3 id="topic-earth-title">The Earth</h3>
+  <p class="text">A round planet that turns, shakes, and has a climate.</p>
+  <ol class="cards"></ol>
+  </section>
+
+  <section class="group" id="topic-motion" aria-labelledby="topic-motion-title">
+  <h3 id="topic-motion-title">Motion and forces</h3>
+  <p class="text">Everything that falls, flies, turns or crashes.</p>
+  <ol class="cards"></ol>
+  </section>
+
+  <section class="group" id="topic-matter" aria-labelledby="topic-matter-title">
+  <h3 id="topic-matter-title">Matter and water</h3>
+  <p class="text">What things are made of, what heat does to them, and the pressure of water.</p>
+  <ol class="cards"></ol>
+  </section>
+
+  <section class="group" id="topic-electricity" aria-labelledby="topic-electricity-title">
+  <h3 id="topic-electricity-title">Electricity and magnetism</h3>
+  <p class="text">From a lemon with a nail to the magnetic field of the Earth.</p>
+  <ol class="cards"></ol>
+  </section>
+
+  <section class="group" id="topic-sound" aria-labelledby="topic-sound-title">
+  <h3 id="topic-sound-title">Sound and light</h3>
+  <p class="text">Waves that you hear, and light that you see.</p>
+  <ol class="cards"></ol>
+  </section>
+
+  <section class="group" id="topic-radiation" aria-labelledby="topic-radiation-title">
+  <h3 id="topic-radiation-title">Radiation and time</h3>
+  <p class="text">Atoms that fall apart, and clocks that don’t agree.</p>
+  <ol class="cards"></ol>
+  </section>
+  </section>
 
   <p class="text">Curious how far you can go? Read <a href="docs/sea_rescue.html">Rescue at sea</a>: a helicopter, a storm, and a yacht that drifts away.</p>
 
@@ -616,62 +638,20 @@ System.out.println(height.format(Length.Unit.m));</code></pre>
   wreath.open = location.hash === '#wreath';
   document.querySelectorAll('a[href="#wreath"]').forEach(link => link.addEventListener('click', () => wreath.open = true));
 
-  // Topics: show the exercises about one topic, from all levels. A level tab shows one level again
-  const exercises = document.getElementById('exercises').parentElement;
-  const cards = [...document.querySelectorAll('.cards li[data-topic]')];
-  const topicButtons = [...document.querySelectorAll('.topics button')];
-  const names = Object.fromEntries(topicButtons.map(b => [b.dataset.topic, b.textContent]));
-  for (const card of cards) {
-    const level = card.closest('.level').id.replace('level-', '');
-    card.insertAdjacentHTML('beforeend', `<span class="topic level-tag">Level ${level}</span>`);
+  // Themes: a copy of each card goes to the groups of its themes, with its age. The card itself gets a link to each theme
+  for (const card of document.querySelectorAll('.cards li[data-topic]')) {
+    const tab = document.getElementById(card.closest('.level').getAttribute('aria-labelledby'));
+    const age = tab.querySelector('span').textContent.replace('age', 'Age');
+    const copy = card.cloneNode(true);
+    const title = copy.querySelector('h3');
+    title.textContent = title.textContent.replace(/^\d+\. /, '');
+    copy.querySelector('.about').append(`. ${age}`);
     for (const topic of card.dataset.topic.split(' ')) {
-      card.insertAdjacentHTML('beforeend', `<span class="topic">${names[topic]}</span>`);
+      const group = document.getElementById('topic-' + topic);
+      group.querySelector('.cards').append(copy.cloneNode(true));
+      card.insertAdjacentHTML('beforeend', `<a class="topic" href="#${group.id}">${group.querySelector('h3').textContent}</a>`);
     }
   }
-  for (const button of topicButtons) {
-    const count = cards.filter(c => c.dataset.topic.split(' ').includes(button.dataset.topic)).length;
-    button.insertAdjacentHTML('beforeend', ` <small>${count}</small>`);
-  }
-
-  function showTopic(topic) {
-    exercises.classList.toggle('by-topic', Boolean(topic));
-    for (const button of topicButtons) button.setAttribute('aria-pressed', button.dataset.topic === topic);
-    for (const card of cards) card.classList.toggle('match', card.dataset.topic.split(' ').includes(topic));
-    if (topic) document.querySelectorAll('[role=tab]').forEach(tab => tab.setAttribute('aria-selected', false));
-  }
-
-  topicButtons.forEach(button => button.addEventListener('click', () => {
-    const again = button.getAttribute('aria-pressed') === 'true';
-    if (again) {
-      showTopic(null);
-      document.getElementById('tab-1').click();
-    } else {
-      showTopic(button.dataset.topic);
-      history.replaceState(null, '', '#topic-' + button.dataset.topic);
-    }
-  }));
-  function backToLevels() {
-    showTopic(null);
-    if (location.hash.startsWith('#topic-')) history.replaceState(null, '', location.pathname);
-  }
-  document.querySelectorAll('[role=tab]').forEach(tab => {
-    tab.addEventListener('click', backToLevels);
-    tab.addEventListener('keydown', event => { if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') backToLevels(); });
-  });
-  // A link to #topic-space opens that topic, and a link to #level-2 that level again
-  function topicFromAddress() {
-    const topic = location.hash.match(/^#topic-(\w+)$/)?.[1];
-    if (names[topic]) {
-      showTopic(topic);
-      document.getElementById('exercises').scrollIntoView();
-    } else if (location.hash.startsWith('#level-')) {
-      showTopic(null);
-    }
-  }
-  addEventListener('hashchange', topicFromAddress);
-  document.querySelector('.topics').hidden = false;
-  showTopic(null);
-  addEventListener('load', topicFromAddress);
 </script>
 </body>
 </html>
