@@ -37,6 +37,9 @@ Not released yet.
 - New in level 1: Can a ship knock down a bridge?, about the Key Bridge in Baltimore, the energy of a slow ship, and the chance that it goes wrong in 47 years.
 - New in level 2: What was rusting inside the bridge?, about the Morandi Bridge in Genoa, and how rust eats thin wires.
 - New in level 3: Which buildings does an earthquake choose?, about Mexico City in 1985, resonance, buildings that crack, and a hospital on blocks of rubber.
+- New in level 2: What holds up a needle of 646 meters?, about the Warsaw Radio Mast, buckling, and forces in balance.
+- New in level 3: Why do they dig a tunnel too large?, about the Gotthard Base Tunnel, and rock that breaks and still carries itself.
+- New in level 3: When does a wind turbine get tired?, about fatigue, resonance with the waves, and the platform Alexander Kielland.
 - New on the tab Themes: Structures and architecture, with these three and the Tacoma Narrows Bridge.
 - Moved: An Earth without air and The year without a summer are now in [JQuanta Climate](https://jquanta.dev/climate/), and Why so many volts? in [JQuanta Energy](https://jquanta.dev/energy/). The old links still work. The other exercises keep their numbers.
 - These five begin with steps for level 1 and level 2, so a mixed class can work on the same story.

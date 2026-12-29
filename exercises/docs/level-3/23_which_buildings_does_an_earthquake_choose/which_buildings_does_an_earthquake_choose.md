@@ -218,4 +218,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 
 **The same idea, with people instead of the ground:** [Why do soldiers break step on a bridge?](../../level-2/23_why_do_soldiers_break_step/why_do_soldiers_break_step.md)
 
-**This was the last exercise.** Now it is your turn: what do *you* want to know? Look through [the library](https://github.com/jquanta/jquanta-physics#what-is-in-the-library), and make up your own question.
+**Next:** [Why do they dig a tunnel too large?](../24_why_do_they_dig_a_tunnel_too_large/why_do_they_dig_a_tunnel_too_large.md)
