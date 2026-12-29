@@ -221,4 +221,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 
 **More structures:** [When does the Tower of Pisa fall?](../../level-1/19_when_does_the_tower_of_pisa_fall/when_does_the_tower_of_pisa_fall.md), about a tower that isn't as strong as its ground.
 
-**Next:** [Land on the Moon](../../level-3/1_land_on_the_moon/land_on_the_moon.md), the first exercise of level 3.
+**Next:** [What was rusting inside the bridge?](../25_what_was_rusting_inside_the_bridge/what_was_rusting_inside_the_bridge.md)
