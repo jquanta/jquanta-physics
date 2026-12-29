@@ -117,7 +117,7 @@ map.show();
 
 Add the three circles first, and then the three stations. Where do the edges of the circles meet?
 
-You need internet for the map. Without anything else, it shows OpenStreetMap. If you want, you can use Mapbox instead, with a token of your own: the [README of JQuanta Common](https://github.com/jquanta/jquanta-common#maps) tells you how. You don't need it.
+You need internet for the map. Without anything else, it shows OpenStreetMap. If you want, you can use Mapbox instead, with a token of your own: the [page about JQuanta Common](https://jquanta.dev/docs/jquanta_common.html#mapbox) tells you how. You don't need it.
 
 <details>
 <summary>What the map should look like</summary>
