@@ -262,7 +262,7 @@ map.show();
 
 Here, `greatCircle` and `rhumbLine` are a `GeoCorridor` of your 1001 places. Add Vancouver and the highest point as places, and put the numbers of steps 2, 4 and 5 in the info panel.
 
-You need internet for the map. It works without a token: then you get the maps of OpenStreetMap. If you want other maps, you find out how to get a token [here](https://github.com/jquanta/jquanta-common#maps).
+You need internet for the map. It works without a token: then you get the maps of OpenStreetMap. If you want other maps, you find out how to get a token [here](https://jquanta.dev/docs/jquanta_common.html#mapbox).
 
 Now look at the map. Which route looks longer? And why does the map lie?
 
