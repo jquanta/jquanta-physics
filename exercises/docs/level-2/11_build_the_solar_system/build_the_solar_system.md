@@ -297,4 +297,4 @@ So go outside in February 2027, and look for a bright, orange star that doesn't 
 
 Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
 
-**Next:** [Why so many volts?](../12_why_so_many_volts/why_so_many_volts.md)
+**Next:** [Make your own sundial](../13_make_your_own_sundial/make_your_own_sundial.md)
