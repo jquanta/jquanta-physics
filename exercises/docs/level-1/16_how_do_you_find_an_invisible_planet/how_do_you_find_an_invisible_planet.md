@@ -253,4 +253,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **The chance to see a planet, and Kepler:** [Methods of detecting exoplanets](https://en.wikipedia.org/wiki/Methods_of_detecting_exoplanets) on Wikipedia.
 - **Proxima Centauri:** [Proxima Centauri](https://en.wikipedia.org/wiki/Proxima_Centauri) on Wikipedia.
 
-**Next:** [How old is the mummy?](../../level-2/1_how_old_is_the_mummy/how_old_is_the_mummy.md), the first exercise of level 2.
+**Next:** [How warm should the Earth be?](../17_how_warm_should_the_earth_be/how_warm_should_the_earth_be.md)
