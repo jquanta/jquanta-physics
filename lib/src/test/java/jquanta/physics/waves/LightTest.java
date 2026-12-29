@@ -14,6 +14,9 @@ public class LightTest {
 
         Frequency green = Light.frequency(new Length(532, Length.Unit.nm));
         assertEquals(2.33, Light.photonEnergy(green).getInUnit(Energy.Unit.eV), 0.005);
+
+        // And back again
+        assertEquals(532, Light.wavelength(Light.photonEnergy(green)).getInUnit(Length.Unit.nm), 1e-9);
     }
 
     @Test

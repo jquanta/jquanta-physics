@@ -41,6 +41,13 @@ Not released yet.
 - New in level 3: Why do they dig a tunnel too large?, about the Gotthard Base Tunnel, and rock that breaks and still carries itself.
 - New in level 3: When does a wind turbine get tired?, about fatigue, resonance with the waves, and the platform Alexander Kielland.
 - New on the tab Themes: Structures and architecture, with these three and the Tacoma Narrows Bridge.
+- New in level 1: What is a proton made of?, about quarks, exact fractions, and why the quarks are only 1% of your weight.
+- New in level 1: What is the Sun made of?, about the dark lines in sunlight, the energies of hydrogen, and the first quasar.
+- New in level 2: Why does bright red light do nothing?, about photons, and Planck's constant from the measurements of Millikan in 1916.
+- New in level 2: The missing particle, about quarks and antiquarks, and how the omega-minus was predicted before anybody saw it.
+- New in level 3: Who steals the energy?, about a neutron that falls apart, conservation laws, and the neutrino.
+- New in level 3: One electron, two slits, about the wavelength of an electron, chance, and a film of a wave packet.
+- New on the tab Themes: Quantum and quarks, with these six.
 - Moved: An Earth without air and The year without a summer are now in [JQuanta Climate](https://jquanta.dev/climate/), and Why so many volts? in [JQuanta Energy](https://jquanta.dev/energy/). The old links still work. The other exercises keep their numbers.
 - These five begin with steps for level 1 and level 2, so a mixed class can work on the same story.
 - New on the homepage: the tab Themes, with the exercises about space, the Earth, motion, matter, electricity, sound and light, and radiation together. It takes the place of the buttons above the tabs.
@@ -58,6 +65,9 @@ Not released yet.
 - `Sundial`, new: the hour lines of a garden sundial, and the equation of time.
 - `Gravitation.centralMass`: the mass of a planet or star from the radius and the time of one round of something that orbits it (Kepler's third law, turned around).
 - `LeaningTower`, `Roof`, `BracedTower` and `Brace`, new, in the package `structures`: a tower that leans, what a roof must carry, and what the wind does to the braces of a tall building.
+- `Hydrogen`, `Metal` and `MatterWave`, new, in the package `quantum`: the energies of a hydrogen atom, the work function of six metals, and the wavelength of a particle.
+- `Quark` and `Particle`, new, in the package `particles`: the charge, the mass and the other numbers that stay the same when a particle falls apart.
+- `Light.wavelength`, new: the wavelength of a photon with this energy.
 - `PointedDome`, new, in the package `structures`: the shape of a dome with a point, and how steep its bricks lie.
 - `Oscillations.drivenSwing`: how large the swings become when something keeps pushing with a rhythm (resonance).
 - `Parallax`, new: the distance from a jump and a baseline, and the distance to a star from its parallax, and back.
