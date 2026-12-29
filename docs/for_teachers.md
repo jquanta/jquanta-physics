@@ -1,6 +1,6 @@
 # For teachers: choose a physics exercise
 
-**Fifty-four exercises in which students discover physics by programming it. This page helps you choose one, prepare it and discuss it.**
+**Fifty-three exercises in which students discover physics by programming it. This page helps you choose one, prepare it and discuss it.**
 
 **Read first:** [For teachers and parents](https://jquanta.dev/docs/for_teachers.html) has everything that is the same for every subject: how you can help, how to install it, and what the three levels mean.
 
@@ -24,8 +24,8 @@ The topics in this table are close to those of the [IB Diploma](https://ibo.org/
 | Work, energy and power | [The impossible throw](../exercises/docs/level-1/5_the_impossible_throw/the_impossible_throw.md), [Jump over a car](../exercises/docs/level-1/7_jump_over_a_car/jump_over_a_car.md), [Lift a car by yourself](../exercises/docs/level-2/4_lift_a_car_by_yourself/lift_a_car_by_yourself.md), [Dry a lake with windmills](../exercises/docs/level-2/9_dry_a_lake_with_windmills/dry_a_lake_with_windmills.md) | `Dynamics` |
 | Rotation | [Why does a fidget spinner stop?](../exercises/docs/level-2/16_why_does_a_fidget_spinner_stop/why_does_a_fidget_spinner_stop.md), [Why does a spaceship fall on its belly?](../exercises/docs/level-3/12_why_does_a_spaceship_fall_on_its_belly/why_does_a_spaceship_fall_on_its_belly.md) | `Rotation`, `AngularMotion` |
 | Density, pressure and gases | [Sink or float?](../exercises/docs/level-1/2_sink_or_float/sink_or_float.md), [Mystery metal](../exercises/docs/level-1/6_mystery_metal/mystery_metal.md), [A balloon under the sea](../exercises/docs/level-2/8_a_balloon_under_the_sea/a_balloon_under_the_sea.md), [A finger in the dike](../exercises/docs/level-2/10_a_finger_in_the_dike/a_finger_in_the_dike.md) | `Material`, `Fluids`, `Gases` |
-| Heat, and the greenhouse effect | [Ice in your lemonade](../exercises/docs/level-2/2_ice_in_your_lemonade/ice_in_your_lemonade.md), [An Earth without air](../exercises/docs/level-3/5_an_earth_without_air/an_earth_without_air.md), [The plane that grows](../exercises/docs/level-3/15_the_plane_that_grows/the_plane_that_grows.md), [The year without a summer](../exercises/docs/level-3/17_the_year_without_a_summer/the_year_without_a_summer.md) | `Heat`, `Material` |
-| Electric circuits | [Charge a phone with lemons](../exercises/docs/level-1/8_charge_a_phone_with_lemons/charge_a_phone_with_lemons.md), [Why so many volts?](../exercises/docs/level-2/12_why_so_many_volts/why_so_many_volts.md) | `Electricity`, `PowerLine` |
+| Heat, and the greenhouse effect | [Ice in your lemonade](../exercises/docs/level-2/2_ice_in_your_lemonade/ice_in_your_lemonade.md), [How warm should the Earth be?](../exercises/docs/level-1/17_how_warm_should_the_earth_be/how_warm_should_the_earth_be.md), [The plane that grows](../exercises/docs/level-3/15_the_plane_that_grows/the_plane_that_grows.md) | `Heat`, `Material` |
+| Electric circuits | [Charge a phone with lemons](../exercises/docs/level-1/8_charge_a_phone_with_lemons/charge_a_phone_with_lemons.md), [Why does a cable reel get hot?](../exercises/docs/level-1/18_why_does_a_cable_reel_get_hot/why_does_a_cable_reel_get_hot.md) | `Electricity`, `PowerLine` |
 | Magnetic fields and induction | [Why is your bike light dim?](../exercises/docs/level-1/11_why_is_your_bike_light_dim/why_is_your_bike_light_dim.md), [Why does induction not heat an aluminum pan?](../exercises/docs/level-2/17_why_does_induction_not_heat_an_aluminum_pan/why_does_induction_not_heat_an_aluminum_pan.md), [Under a power line](../exercises/docs/level-3/7_under_a_power_line/under_a_power_line.md), [A proton that cannot escape](../exercises/docs/level-3/8_a_proton_that_cannot_escape/a_proton_that_cannot_escape.md) | `Magnetism`, `AlternatingCurrent` |
 | Vibrations, waves and sound | [How far is the lightning?](../exercises/docs/level-1/9_how_far_is_the_lightning/how_far_is_the_lightning.md), [Why does a thick string sound low?](../exercises/docs/level-1/15_why_does_a_thick_string_sound_low/why_does_a_thick_string_sound_low.md), [Measure gravity with a string](../exercises/docs/level-2/5_measure_gravity_with_a_string/measure_gravity_with_a_string.md), [The ambulance](../exercises/docs/level-2/7_the_ambulance/the_ambulance.md), [What broke the Tacoma Narrows Bridge?](../exercises/docs/level-3/14_what_broke_the_tacoma_narrows_bridge/what_broke_the_tacoma_narrows_bridge.md) | `Oscillations`, `Waves`, `VibratingString` |
 | Light | [Is your desk bright enough?](../exercises/docs/level-1/10_is_your_desk_bright_enough/is_your_desk_bright_enough.md), [What a fish sees](../exercises/docs/level-3/4_what_a_fish_sees/what_a_fish_sees.md) | `Light` |
@@ -34,6 +34,8 @@ The topics in this table are close to those of the [IB Diploma](https://ibo.org/
 | Relativity | [Journey to a star](../exercises/docs/level-3/3_journey_to_a_star/journey_to_a_star.md), [Does your phone need Einstein?](../exercises/docs/level-2/18_does_your_phone_need_einstein/does_your_phone_need_einstein.md) | `Relativity` |
 | The Earth and the sky | [How far away is a star?](../exercises/docs/level-1/13_how_far_away_is_a_star/how_far_away_is_a_star.md), [How far can you see a wind turbine at sea?](../exercises/docs/level-1/14_how_far_can_you_see_a_wind_turbine/how_far_can_you_see_a_wind_turbine.md), [Make your own sundial](../exercises/docs/level-2/13_make_your_own_sundial/make_your_own_sundial.md), [Where was the earthquake?](../exercises/docs/level-2/15_where_was_the_earthquake/where_was_the_earthquake.md), [Why does a plane fly a curve?](../exercises/docs/level-3/10_why_does_a_plane_fly_a_curve/why_does_a_plane_fly_a_curve.md) | `Parallax`, `Horizon`, `Sundial`, `Earthquake`, `Navigation` |
 | **Not yet** | Electric fields, interference of waves, engines and entropy, the structure of the atom, quantum physics, nuclear fission and fusion | Only the force between two charges, in `Electricity`, and the energy of a photon, in `Light` |
+
+**In JQuanta Climate:** [An Earth without air](https://jquanta.dev/climate/exercises/docs/level-3/2_an_earth_without_air/an_earth_without_air.html) and [The year without a summer](https://jquanta.dev/climate/exercises/docs/level-3/3_the_year_without_a_summer/the_year_without_a_summer.html), about the greenhouse effect and the balance of the Earth. **In JQuanta Energy:** [Why so many volts?](https://jquanta.dev/energy/exercises/docs/level-2/3_why_so_many_volts/why_so_many_volts.html), about what a power line loses. They were here before, so there are gaps in the numbers below. For each of the two modules, there is a short exercise here to begin with, at the end of level 1.
 
 ## Choose an exercise
 
@@ -61,8 +63,10 @@ The exercises go from a program that is almost finished to an empty file.
 | [14. How far can you see a wind turbine at sea?](../exercises/docs/level-1/14_how_far_can_you_see_a_wind_turbine/how_far_can_you_see_a_wind_turbine.md) | The horizon, how far you can see on a round Earth | Own methods, `while`, a chart, a map | Pythagoras and a square root, (R + h)² worked out | Step 4 |
 | [15. Why does a thick string sound low?](../exercises/docs/level-1/15_why_does_a_thick_string_sound_low/why_does_a_thick_string_sound_low.md) | Waves on a string, tension, mass per meter, frequency, octaves and frets | Own methods, a `record`, a list, `for`, a chart | Converting units (pounds per inch to kilograms per meter), square roots, powers of 2^(1/12) | Step 4 |
 | [16. How do you find an invisible planet?](../exercises/docs/level-1/16_how_do_you_find_an_invisible_planet/how_do_you_find_an_invisible_planet.md) | Light and shadow, transits, Kepler's third law | Own `record`, reading a file with measurements, a list, a chart | Area of a circle, square roots, percentages | Step 4 |
+| [17. How warm should the Earth be?](../exercises/docs/level-1/17_how_warm_should_the_earth_be/how_warm_should_the_earth_be.md) | Heat that is radiated, energy balance, the greenhouse effect | Own methods, `for`, `while`, a chart | Comparing numbers. The formula is in the library | Step 3 |
+| [18. Why does a cable reel get hot?](../exercises/docs/level-1/18_why_does_a_cable_reel_get_hot/why_does_a_cable_reel_get_hot.md) | Current, resistance, power lost as heat | Own methods, a loop over an array, a chart | Squares, percentages | Step 3 |
 
-**Do these first:** The big drop before Basketball. It also helps to do The big drop before The impossible throw, Sink or float? before Mystery metal, and The impossible throw before Jump over a car.
+**Do these first:** The big drop before Basketball. It also helps to do The big drop before The impossible throw, Sink or float? before Mystery metal, The impossible throw before Jump over a car, and Charge a phone with lemons before Why does a cable reel get hot?
 
 ### Level 2: from about 15 years old
 
@@ -79,7 +83,6 @@ The exercises go from a program that is almost finished to an empty file.
 | [9. Dry a lake with windmills](../exercises/docs/level-2/9_dry_a_lake_with_windmills/dry_a_lake_with_windmills.md) | Energy, power, wind | A simulation day by day, searching | Area of a circle, third powers | Step 4 |
 | [10. A finger in the dike](../exercises/docs/level-2/10_a_finger_in_the_dike/a_finger_in_the_dike.md) | Pressure, force | Adding up thin layers | Area of a circle | Step 3 |
 | [11. Build the solar system](../exercises/docs/level-2/11_build_the_solar_system/build_the_solar_system.md) | Orbits, what a model leaves out | Dates, `enum`, vectors | Angles. Sine and cosine are given | Step 3 |
-| [12. Why so many volts?](../exercises/docs/level-2/12_why_so_many_volts/why_so_many_volts.md) | Power, current, heat in a wire | An array, small methods, a chart, searching | Squares, percentages. The √3 is in the library | Step 4 |
 | [13. Make your own sundial](../exercises/docs/level-2/13_make_your_own_sundial/make_your_own_sundial.md) | The turning Earth, angles, time zones | Directions, times of the day, small methods, a chart | Sine, cosine and tangent. The formula is given, and it is in the library | Step 3 |
 | [14. Weigh Jupiter](../exercises/docs/level-2/14_weigh_jupiter/weigh_jupiter.md) | Gravity, orbits, Kepler's third law, how a measuring error grows | Own `record` with a method, a list, a chart with dots and a line | Powers of ten, squares and cubes, turning a formula around. The formula is in the library | Step 3 |
 | [15. Where was the earthquake?](../exercises/docs/level-2/15_where_was_the_earthquake/where_was_the_earthquake.md) | P and S waves, distance from a time difference, how a reading error moves the answer | Own `record` with methods, a list, a search over a grid, a chart and a real map | Turning a formula around, squares, Pythagoras in an extra challenge. The formula is in the library | Step 4 |
@@ -98,7 +101,6 @@ The exercises go from a program that is almost finished to an empty file.
 | [2. The perfect golf shot](../exercises/docs/level-3/2_the_perfect_golf_shot/the_perfect_golf_shot.md) | Drag and lift | Functions as parameters | Splitting a force with sine and cosine | Step 2 |
 | [3. Journey to a star](../exercises/docs/level-3/3_journey_to_a_star/journey_to_a_star.md) | Relativity | The limits of a `double` | Powers of ten | Step 4 |
 | [4. What a fish sees](../exercises/docs/level-3/4_what_a_fish_sees/what_a_fish_sees.md) | Refraction, Fermat's principle | Two ways to search | Sine, tangent, Pythagoras | Step 2 |
-| [5. An Earth without air](../exercises/docs/level-3/5_an_earth_without_air/an_earth_without_air.md) | Radiation, greenhouse effect, climate | Binary search, simulation | Fourth powers, in the library | Step 4 |
 | [6. Throw a ball around the Earth](../exercises/docs/level-3/6_throw_a_ball_around_the_earth/throw_a_ball_around_the_earth.md) | Gravity, orbits, Kepler's laws | The order of two lines in a simulation, binary search | Pythagoras, angles, third powers | Step 4 |
 | [7. Under a power line](../exercises/docs/level-3/7_under_a_power_line/under_a_power_line.md) | Magnetic field of a current, three-phase power | A function as a parameter, a map | Pythagoras, sine, adding arrows | Step 3 |
 | [8. A proton that cannot escape](../exercises/docs/level-3/8_a_proton_that_cannot_escape/a_proton_that_cannot_escape.md) | Magnetic force on a moving charge, magnetic mirror, Van Allen belt | Vectors in three directions, a simulation that breaks a law, binary search | Cross product, sine and cosine, latitude | Step 5 |
@@ -110,11 +112,10 @@ The exercises go from a program that is almost finished to an empty file.
 | [14. What broke the Tacoma Narrows Bridge?](../exercises/docs/level-3/14_what_broke_the_tacoma_narrows_bridge/what_broke_the_tacoma_narrows_bridge.md) | Frequency, damping, resonance, flutter | An interface with lambdas, a simulation, a chart and an animation | Sine, radians, Pythagoras | Step 4 |
 | [15. The plane that grows](../exercises/docs/level-3/15_the_plane_that_grows/the_plane_that_grows.md) | Thermal expansion, heating at high Mach numbers, radiation | Methods for two planes and two metals, binary search, a chart | Squares and square roots, turning a formula around | Step 3 |
 | [16. Steal speed from Jupiter](../exercises/docs/level-3/16_steal_speed_from_jupiter/steal_speed_from_jupiter.md) | Gravity assist, escape speed, energy, orbits | Vectors, reading positions from a file, steps that change their size, a planetary animation | Adding arrows, dot product, arcsine | Step 4 |
-| [17. The year without a summer](../exercises/docs/level-3/17_the_year_without_a_summer/the_year_without_a_summer.md) | Energy balance, radiation, heat capacity, climate | Records, a simulation of ten years, one method for three planets | Powers of e, averages | Step 5 |
 | [18. Where do you park a space telescope?](../exercises/docs/level-3/18_where_do_you_park_a_space_telescope/where_do_you_park_a_space_telescope.md) | Gravity and circular motion, Lagrange points, unstable balance | Binary search with a function as a parameter, a simulation with vectors, reading a file, an animation | Turning axes with sine and cosine, arcsine | Step 3 |
 | [19. When does space junk start a chain reaction?](../exercises/docs/level-3/19_when_does_space_junk_start_a_chain_reaction/when_does_space_junk_start_a_chain_reaction.md) | Kinetic energy, air drag, chance, tipping points | Records with methods, a simulation of a hundred years, random numbers | Powers, chances, exponential growth | Step 5 |
 
-**Do these first:** it helps to do The big drop before Land on the Moon, Basketball and The impossible throw before the golf shot, Land on the Moon before Journey to a star and before the ball around the Earth, the balloon before the fish and before the Earth without air, the fish before the power line, the ball around the Earth before the proton, the ball around the Earth and the proton before the three stars, the power line before the plane that flies a curve, Land on the Moon before the rocket and the chopsticks, the rocket and the chopsticks before the spaceship on its belly, Jump with a parachute before the jump from space, the Earth without air before the plane that grows and before the year without a summer, the three stars before Voyager and Jupiter and before the space telescope, and Jump with a parachute before the space junk.
+**Do these first:** it helps to do The big drop before Land on the Moon, Basketball and The impossible throw before the golf shot, Land on the Moon before Journey to a star and before the ball around the Earth, the balloon before the fish, the fish before the power line, the ball around the Earth before the proton, the ball around the Earth and the proton before the three stars, the power line before the plane that flies a curve, Land on the Moon before the rocket and the chopsticks, the rocket and the chopsticks before the spaceship on its belly, Jump with a parachute before the jump from space, How warm should the Earth be? before the plane that grows, the three stars before Voyager and Jupiter and before the space telescope, and Jump with a parachute before the space junk.
 
 **Exercises 13 to 17 of level 3 begin easier.** Their first one or two steps also work for students of about 13 years old, and the next ones for about 15. So a mixed class can work on the same story, and everybody stops at another step.
 
@@ -137,7 +138,6 @@ Many answers can be checked with simple things. Comparing a program with a real 
 | Is your desk bright enough? | Measure the light at four distances from a lamp, in a dark room | Lamp, tape measure, phone with a light sensor |
 | A finger in the dike | Look which hole has the strongest jet | Plastic bottle with holes at different heights, water |
 | Build the solar system | Be the Earth and Mars: walk around the Sun at the right speed, and point from one to the other | A large floor, chalk |
-| Why so many volts? | Find the power lines near you on a map, with their voltage. Then look at a real pylon from the road: how many wires hang together in a bundle? | [Open Infrastructure Map](https://openinframap.org/), binoculars |
 | Why is your bike light dim? | Roll a bike one turn of the wheel and measure how far it goes. Then turn the wheel of a bike with a dynamo light, slowly and fast, and look at the light | A bike with a dynamo, chalk, tape measure |
 | How many bananas is an X-ray? | Look up the dose of a flight that you or your family made, with a flight-dose calculator, and turn it into bananas | A computer |
 | Make your own sundial | Put a stick in the ground that points north, as steep as your latitude. Mark the shadow when the clock says 12:00, 13:00 and 14:00, and compare it with the table of step 3 | Cardboard, a stick, a protractor, a compass app |
@@ -156,8 +156,9 @@ Many answers can be checked with simple things. Comparing a program with a real 
 | What broke the Tacoma Narrows Bridge? | Push a friend on a swing with the right rhythm, and then with the wrong one. After that, hold a long strip of paper by both ends in the wind of a fan, and see it flutter although the wind is steady | A swing, a strip of paper, a fan |
 | The plane that grows | Fill a bicycle tire by hand, and feel the bottom of the pump before and after. Then hold the metal lid of a tight jar under warm water, and try to open it again | A bicycle pump, a jar with a metal lid, warm water |
 | Steal speed from Jupiter | Put a tennis ball on top of a basketball, and let them fall together. How high does the tennis ball jump? | A basketball, a tennis ball, some space |
-| The year without a summer | Put a glass of water and an empty glass in the fridge, each with a thermometer. Write down both temperatures every two minutes. Which one follows the fridge, and which one is late? | Two glasses, two thermometers, a fridge |
 | How do you find an invisible planet? | In a dark room, move a small ball in front of a lamp, and measure the light on the other side with a phone. Then try a ball that is twice as wide. How much deeper is the dip? | A round lamp, two balls, a phone with a light sensor |
+| How warm should the Earth be? | Hold your hand 10 centimeters from a window at night, and then 10 centimeters from an inside wall. Which one feels colder? You feel the heat that your hand doesn't get back | A cold evening |
+| Why does a cable reel get hot? | Look for the label on a cable reel, and compare the two numbers on it: one for a cable that is wound up, and one for a cable that is unwound. Only read, don't plug anything in | A cable reel |
 | Does your phone need Einstein? | Two students stand at the ends of a rope of 10 meters, and a third one somewhere in between. Both measure the distance with a tape measure that starts at 50 cm instead of 0. Where is the third one, according to each of them, and according to both together? | A rope, two tape measures |
 | How do you aim at Mars? | Walk around a chair as Mars, slowly, while somebody else rolls a ball to the place where you will be. After how many tries does it hit? | A chair, a ball, some space |
 | Where do you park a space telescope? | Balance a broomstick upright on your hand. How often do you have to correct, and what happens if you wait too long? | A broomstick, some space |
@@ -184,7 +185,6 @@ A program always gives an answer. These are good moments to stop and ask: *can i
 - **A balloon under the sea, the deepest place:** at 11 kilometers, the air would be heavier than water. Where does Boyle's law stop working?
 - **A finger in the dike, step 5:** the dike is 20 times as heavy as the push of the sea, and it still breaks. Which question should you have asked?
 - **Build the solar system, step 4:** Mercury is 23 degrees off, and there is no bug. When is a model good enough?
-- **Why so many volts?, step 4:** at 110 kV, the program calculates the heat without any problem. Why can't the line carry 600 MW at all?
 - **Make your own sundial, step 4:** the Sun turns exactly 15 degrees every hour. Why are the hour lines on the dial not 15 degrees apart?
 - **Weigh Jupiter, step 2:** four moons give four slightly different masses of Jupiter. Which one is right, and how much difference is too much?
 - **How far can you see a wind turbine at sea?, step 4:** the turbine is 37 kilometers away, and your horizon is only 4.65 kilometers. Why can you still see the turbine at all?
@@ -192,7 +192,6 @@ A program always gives an answer. These are good moments to stop and ask: *can i
 - **Where was the earthquake?, step 4:** the times were really measured, and still the three circles don't meet in one point. What is wrong: the times, the speeds, or the formula?
 - **Why does a fidget spinner stop?, step 5:** one measurement looked fairly even, but another spinner slows down five times faster at the start than near the end. Who is right, and what could be different about the two spinners?
 - **Why does induction not heat an aluminum pan?, step 4:** aluminum carries a current very well, and power lines are made of it. So why is that a *bad* thing in a pan, and a good thing in a power line?
-- **An Earth without air, step 4:** we chose the number 0.78 because it gives the right answer. What does the program prove then?
 - **Journey to a star, Andromeda:** smaller steps make the answer worse. Why?
 - **Throw a ball around the Earth, step 4:** the code looks right, and the ball still climbs 96 kilometers by itself. How could you have found out?
 - **Under a power line, the map:** the zone looks very exact. Which numbers behind it did we make up? And what would you need to know, before you say something about a real house?
@@ -205,8 +204,8 @@ A program always gives an answer. These are good moments to stop and ask: *can i
 - **What broke the Tacoma Narrows Bridge?, step 4:** many books call it resonance. Which measurement shows that this can't be the whole story? And why do so many books still say it?
 - **The plane that grows, step 4:** we estimated the 40 W ourselves. Which conclusion changes with 30 or 50 W, and which one stays the same?
 - **Steal speed from Jupiter, step 6:** the program is 0.6% off at Jupiter, and eleven times too far from Saturn. Is it a bad program?
-- **The year without a summer, step 6:** the summer of 1816 fits exactly. Is that proof?
 - **How do you find an invisible planet?, step 4:** the dip says 1.45 times Jupiter, and astronomers say 1.36 to 1.39. The measurements are right. What does the formula forget?
+- **How warm should the Earth be?, step 3:** the program is 33 degrees wrong, and there is no bug in it. What do you learn from a wrong answer like that?
 - **Does your phone need Einstein?, step 6:** many websites say that your phone would be 11 kilometers wrong. Which part of that is true, and how could so many people miss the rest?
 - **How do you aim at Mars?, step 4:** in 2016 you are two days off, and in 2005 more than a month. Is that the program, the model, or the people who launched?
 - **Where do you park a space telescope?, step 6:** your orbit fits the real one, but you left out the Moon and the real orbit of the Earth. When is a simple model good enough?
@@ -222,7 +221,6 @@ And these are questions on which many people guess wrong:
 - **Ice in your lemonade, extra challenge:** does water of 0 degrees cool as well as ice?
 - **Jump with a parachute, extra challenge:** must a parachute for two people be twice as wide?
 - **Dry a lake with windmills, step 1:** the wind blows twice as hard. How much more power is that?
-- **Why so many volts?, step 5:** a power line gets twice the voltage. How much less heat does it lose?
 - **Make your own sundial, step 5:** in summer, your clock says 12:00. What does a sundial in Utrecht say?
 - **Weigh Jupiter, the guess:** Callisto is 4.5 times as far from Jupiter as Io. How many times as long does one round take?
 - **How far can you see a wind turbine at sea?, the guess:** how much of the 126 meters of the farthest turbine, 37 kilometers away, is hidden behind the sea?
@@ -241,8 +239,9 @@ And these are questions on which many people guess wrong:
 - **What broke the Tacoma Narrows Bridge?, step 4:** which wind has the rhythm of the twisting, a breeze or a storm?
 - **The plane that grows, step 4:** does black paint make a fast plane hotter or cooler?
 - **Steal speed from Jupiter, step 1:** a ball of 10 m/s hits a train of 30 m/s. How fast does it come back: 30, 40 or 70 m/s?
-- **The year without a summer, step 4:** the haze was at its thickest in July 1815. When was it the coldest?
 - **How do you find an invisible planet?, the guess:** how much of the sunlight does Jupiter take away?
+- **How warm should the Earth be?, step 1:** a warm person and a cold wall both radiate heat. How much less does the wall radiate?
+- **Why does a cable reel get hot?, step 3:** a heater uses twice as much power. How much more heat stays behind in the cable?
 - **Does your phone need Einstein?, step 5:** do astronauts in the space station get older faster or slower than you?
 - **How do you aim at Mars?, step 5:** when your rocket arrives, is it faster or slower than Mars?
 - **Where do you park a space telescope?, step 2:** is it dark in the shadow of the Earth, 1.5 million kilometers behind it?

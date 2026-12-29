@@ -26,7 +26,9 @@ Not released yet.
 - New in level 3: What broke the Tacoma Narrows Bridge?, about frequency, damping and resonance, and why it was not resonance but flutter, a wind that needs no rhythm.
 - New in level 3: The plane that grows, about the SR-71 Blackbird: 89 mm longer in flight, the speed limits of aluminum and titanium, and black paint that cools.
 - New in level 3: Steal speed from Jupiter, about the gravity assists of Voyager 1, with real positions from NASA, and where Voyager 1 is today.
-- New in level 3: The year without a summer, about the eruption of Tambora in 1815, and how the sea makes the cold smaller and later.
+- New in level 1: How warm should the Earth be?, about the heat that everything radiates, and the balance that gives a planet its temperature.
+- New in level 1: Why does a cable reel get hot?, about current, resistance, and why twice the current gives four times the heat.
+- Moved: An Earth without air and The year without a summer are now in [JQuanta Climate](https://jquanta.dev/climate/), and Why so many volts? in [JQuanta Energy](https://jquanta.dev/energy/). The old links still work. The other exercises keep their numbers.
 - These five begin with steps for level 1 and level 2, so a mixed class can work on the same story.
 - New on the homepage: the tab Themes, with the exercises about space, the Earth, motion, matter, electricity, sound and light, and radiation together. It takes the place of the buttons above the tabs.
 - New in level 1: How do you find an invisible planet?, about a planet at another star, with 3,758 real measurements of the space telescope TESS.

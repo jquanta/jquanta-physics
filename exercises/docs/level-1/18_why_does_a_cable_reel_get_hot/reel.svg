@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#222" role="img" aria-label="A cable reel between a socket and a heater. The heater gets 2,000 watts, and the cable on the reel glows red">
+<rect width="800" height="420" rx="12" fill="#f4f7fb"/>
+<text x="400" y="44" text-anchor="middle" font-size="24" font-weight="bold">Two heaters, but you bought only one</text>
+<path d="M20 352H780" stroke="#9aa7b5" stroke-width="4"/>
+<rect x="42" y="190" width="76" height="76" rx="10" fill="#fff" stroke="#57606a" stroke-width="4"/><circle cx="80" cy="228" r="25" fill="#e6ebf1" stroke="#57606a" stroke-width="3"/><circle cx="71" cy="228" r="4" fill="#57606a"/><circle cx="89" cy="228" r="4" fill="#57606a"/>
+<path d="M80 228C130 235 130 340 190 340S260 330 285 322" fill="none" stroke="#e07b39" stroke-width="8" stroke-linecap="round"/><path d="M452 322C490 345 520 342 575 320" fill="none" stroke="#e07b39" stroke-width="8" stroke-linecap="round"/>
+<path d="M300 352L330 230M440 352L410 230" stroke="#2b3440" stroke-width="10" stroke-linecap="round"/><path d="M285 352H455" stroke="#2b3440" stroke-width="10" stroke-linecap="round"/>
+<circle cx="370" cy="222" r="104" fill="#2b3440"/><circle cx="370" cy="222" r="92" fill="none" stroke="#d63b1f" stroke-width="10"/><circle cx="370" cy="222" r="79" fill="none" stroke="#e2502a" stroke-width="10"/><circle cx="370" cy="222" r="66" fill="none" stroke="#ee6a35" stroke-width="10"/><circle cx="370" cy="222" r="53" fill="none" stroke="#f58a48" stroke-width="10"/><circle cx="370" cy="222" r="40" fill="none" stroke="#f9ab66" stroke-width="10"/><circle cx="370" cy="222" r="26" fill="#2b3440"/><circle cx="370" cy="222" r="8" fill="#9aa7b5"/>
+<g fill="none" stroke="#d63b1f" stroke-width="5" stroke-linecap="round"><path d="M325 104q-9 -10 0 -20t0 -20"/><path d="M370 98q-9 -10 0 -20t0 -20"/><path d="M415 104q-9 -10 0 -20t0 -20"/></g>
+<rect x="575" y="190" width="160" height="140" rx="12" fill="#fff" stroke="#57606a" stroke-width="4"/><g stroke="#e2502a" stroke-width="8" stroke-linecap="round"><path d="M597 215H713"/><path d="M597 240H713"/><path d="M597 265H713"/><path d="M597 290H713"/></g><path d="M600 330V350M710 330V350" stroke="#57606a" stroke-width="8"/>
+<g text-anchor="middle" font-weight="bold" fill="#123a66"><text x="80" y="176">230 volts</text><text x="370" y="390">In the cable: ? watts</text><text x="655" y="176">Heater: 2,000 watts</text></g>
+</svg>

@@ -225,4 +225,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **The Sun and the planets:** the [fact sheets](https://nssdc.gsfc.nasa.gov/planetary/factsheet/) of NASA.
 - **The formula for the angle:** [Hyperbolic trajectory](https://en.wikipedia.org/wiki/Hyperbolic_trajectory) on Wikipedia. We wrote it with the escape speed.
 
-**Next:** [The year without a summer](../17_the_year_without_a_summer/the_year_without_a_summer.md)
+**Next:** [Where do you park a space telescope?](../18_where_do_you_park_a_space_telescope/where_do_you_park_a_space_telescope.md)

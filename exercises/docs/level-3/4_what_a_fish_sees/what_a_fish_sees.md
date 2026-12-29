@@ -177,4 +177,4 @@ The lowest 10 degrees get only 1.0 degree, at the very edge of the window. The h
 
 Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
 
-**Next:** [An Earth without air](../5_an_earth_without_air/an_earth_without_air.md).
+**Next:** [Throw a ball around the Earth](../6_throw_a_ball_around_the_earth/throw_a_ball_around_the_earth.md).
