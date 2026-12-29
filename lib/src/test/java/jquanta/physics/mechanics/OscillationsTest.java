@@ -37,4 +37,15 @@ public class OscillationsTest {
         assertThrows(IllegalArgumentException.class, () -> Oscillations.springForce(wrong, new Length(1, Length.Unit.m)));
         assertThrows(IllegalArgumentException.class, () -> Oscillations.springPeriod(new Mass(1, Mass.Unit.kg), wrong));
     }
+
+    @Test
+    public void testDrivenSwing() {
+        Length still = new Length(1, Length.Unit.mm);
+        // With the right rhythm and a damping of 0.5%, it becomes 100 times as large
+        assertEquals(0.1, Oscillations.drivenSwing(still, 1, 0.005).si, 1e-9);
+        // Very slow pushes just move it, and very fast ones do almost nothing
+        assertEquals(0.001, Oscillations.drivenSwing(still, 0, 0.005).si, 1e-9);
+        assertEquals(0, Oscillations.drivenSwing(still, 100, 0.005).si, 1e-6);
+        assertThrows(IllegalArgumentException.class, () -> Oscillations.drivenSwing(still, 1, 0));
+    }
 }

@@ -72,6 +72,7 @@ Every subject has its own package in `jquanta.physics`. In `mechanics`, for exam
 | | `Material` | Data: density, specific heat and more, for 21 materials |
 | `structures` | `LeaningTower` | How hard a leaning tower pushes on the ground at both sides, and when the high side comes loose |
 | | `Roof` | The snow that a roof must carry, and what it really could |
+| | `PointedDome` | The shape of a dome with a point, and how steep its bricks lie |
 | | `BracedTower` | A tall building with braces like a V in every wall |
 | | `Brace` | How much of the wind each of its braces gets |
 | `waves` | `Waves` | The speed of sound, echoes and the Doppler effect |
@@ -209,6 +210,7 @@ After that, you use the library:
 17. [How warm should the Earth be?](./exercises/docs/level-1/17_how_warm_should_the_earth_be/how_warm_should_the_earth_be.md) - The Sun warms the Earth, and still the answer is far below zero. What keeps us warm? About heat that is radiated, and a balance.
 18. [Why does a cable reel get hot?](./exercises/docs/level-1/18_why_does_a_cable_reel_get_hot/why_does_a_cable_reel_get_hot.md) - The heater is on, and the cable gets warm too. Why must you unwind it first? About current, resistance and heat.
 19. [When does the Tower of Pisa fall?](./exercises/docs/level-1/19_when_does_the_tower_of_pisa_fall/when_does_the_tower_of_pisa_fall.md) - It has leaned for 800 years. How far can it go, and why was it suddenly closed? About the center of mass, and the ground below a tower.
+22. [Why did the walkway fall?](./exercises/docs/level-1/22_why_did_the_walkway_fall/why_did_the_walkway_fall.md) - Two walkways fall on a dance floor. Somebody had only changed how a rod was attached. About weight, forces in balance, and one nut that carried too much.
 
 Do you want to go further with 17 or 18? They are the start of [JQuanta Climate](https://jquanta.dev/climate/) and [JQuanta Energy](https://jquanta.dev/energy/).
 
@@ -236,6 +238,8 @@ You know your way around in Java. You combine several formulas, write your own t
 18. [Does your phone need Einstein?](./exercises/docs/level-2/18_does_your_phone_need_einstein/does_your_phone_need_einstein.md) - The clocks in GPS satellites tick faster than yours. Would your phone be 11 kilometers wrong without Einstein? About relativity, clocks in space, and a famous mistake.
 19. [How do you aim at Mars?](./exercises/docs/level-2/19_how_do_you_aim_at_mars/how_do_you_aim_at_mars.md) - When your rocket arrives, Mars is somewhere else. Where do you aim, and when do you leave? About orbits, ellipses, and a calendar that predicts 25 years of real launches.
 20. [How much snow can a roof carry?](./exercises/docs/level-2/20_how_much_snow_can_a_roof_carry/how_much_snow_can_a_roof_carry.md) - 30 centimeters of snow, and the roof of a large hall falls down. How can that be too much? About loads, a real winter, and a roof that was too weak.
+23. [Why do soldiers break step on a bridge?](./exercises/docs/level-2/23_why_do_soldiers_break_step/why_do_soldiers_break_step.md) - Soldiers march in step, but not on a bridge. What is the bridge afraid of? About vibrations, resonance, and a weight that calms a bridge down.
+24. [How do you build a dome with nothing below it?](./exercises/docs/level-2/24_how_do_you_build_a_dome_with_nothing_below_it/how_do_you_build_a_dome_with_nothing_below_it.md) - A hole of 45 meters wide, and not enough wood to fill it. How can wet bricks hang in the air? About friction, forces in balance, and the secret of Brunelleschi.
 
 ### Level 3: from about 17 years old
 

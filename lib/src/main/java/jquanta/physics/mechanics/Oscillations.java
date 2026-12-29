@@ -28,6 +28,8 @@ import static jquanta.physics.PhysicalConstants.EARTH_GRAVITY;
 /// | x | how much longer the spring got | m |
 /// | E | energy | J |
 /// | m | mass | kg |
+/// | r | the rhythm of the pushes, divided by the own rhythm | |
+/// | ζ | damping: 0 swings forever, and 1 stops without swinging once | |
 public final class Oscillations {
 
     private Oscillations() {
@@ -62,5 +64,18 @@ public final class Oscillations {
     /// How long a mass on a spring takes to bounce up and down: T = 2 · π · √(m / k).
     public static Duration springPeriod(Mass mass, SIQuantity stiffness) {
         return Root.square(mass.divide(stiffness), Duration.Unit.s).scaleBy(2 * Math.PI);
+    }
+
+    /// How large the swings become, if something keeps pushing with a rhythm: A = x / √((1 - r²)² + (2 · ζ · r)²).
+    /// When r is 1, a small push becomes a large swing. This is resonance.
+    ///
+    /// @param still   how far the same push moves it, if it pushes without a rhythm (x)
+    /// @param rhythm  the rhythm of the pushes, divided by the rhythm in which it swings by itself (r)
+    /// @param damping how quickly it calms down (ζ). It is more than zero
+    public static Length drivenSwing(Length still, double rhythm, double damping) {
+        if (!(damping > 0)) {
+            throw new IllegalArgumentException("The damping must be more than zero: " + damping);
+        }
+        return still.scaleBy(1 / Math.hypot(1 - rhythm * rhythm, 2 * damping * rhythm));
     }
 }
