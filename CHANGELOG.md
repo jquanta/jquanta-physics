@@ -34,6 +34,9 @@ Not released yet.
 - New in level 1: Why did the walkway fall?, about the hotel in Kansas City, forces in balance, and one nut that had to carry two walkways.
 - New in level 2: Why do soldiers break step on a bridge?, about resonance, 74 soldiers in step and out of step, a weight that calms a bridge down, and the Millennium Bridge in London.
 - New in level 2: How do you build a dome with nothing below it?, about the dome of Brunelleschi in Florence: friction, closed rings, the herringbone, and how hard a dome pushes outward.
+- New in level 1: Can a ship knock down a bridge?, about the Key Bridge in Baltimore, the energy of a slow ship, and the chance that it goes wrong in 47 years.
+- New in level 2: What was rusting inside the bridge?, about the Morandi Bridge in Genoa, and how rust eats thin wires.
+- New in level 3: Which buildings does an earthquake choose?, about Mexico City in 1985, resonance, buildings that crack, and a hospital on blocks of rubber.
 - New on the tab Themes: Structures and architecture, with these three and the Tacoma Narrows Bridge.
 - Moved: An Earth without air and The year without a summer are now in [JQuanta Climate](https://jquanta.dev/climate/), and Why so many volts? in [JQuanta Energy](https://jquanta.dev/energy/). The old links still work. The other exercises keep their numbers.
 - These five begin with steps for level 1 and level 2, so a mixed class can work on the same story.

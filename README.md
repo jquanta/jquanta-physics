@@ -211,6 +211,7 @@ After that, you use the library:
 18. [Why does a cable reel get hot?](./exercises/docs/level-1/18_why_does_a_cable_reel_get_hot/why_does_a_cable_reel_get_hot.md) - The heater is on, and the cable gets warm too. Why must you unwind it first? About current, resistance and heat.
 19. [When does the Tower of Pisa fall?](./exercises/docs/level-1/19_when_does_the_tower_of_pisa_fall/when_does_the_tower_of_pisa_fall.md) - It has leaned for 800 years. How far can it go, and why was it suddenly closed? About the center of mass, and the ground below a tower.
 22. [Why did the walkway fall?](./exercises/docs/level-1/22_why_did_the_walkway_fall/why_did_the_walkway_fall.md) - Two walkways fall on a dance floor. Somebody had only changed how a rod was attached. About weight, forces in balance, and one nut that carried too much.
+23. [Can a ship knock down a bridge?](./exercises/docs/level-1/23_can_a_ship_knock_down_a_bridge/can_a_ship_knock_down_a_bridge.md) - A ship without power drifts toward a bridge, as slowly as a bike. Does the bridge have a chance? About energy, the room that you need to stop, and small chances that last for years.
 
 Do you want to go further with 17 or 18? They are the start of [JQuanta Climate](https://jquanta.dev/climate/) and [JQuanta Energy](https://jquanta.dev/energy/).
 
@@ -240,6 +241,7 @@ You know your way around in Java. You combine several formulas, write your own t
 20. [How much snow can a roof carry?](./exercises/docs/level-2/20_how_much_snow_can_a_roof_carry/how_much_snow_can_a_roof_carry.md) - 30 centimeters of snow, and the roof of a large hall falls down. How can that be too much? About loads, a real winter, and a roof that was too weak.
 23. [Why do soldiers break step on a bridge?](./exercises/docs/level-2/23_why_do_soldiers_break_step/why_do_soldiers_break_step.md) - Soldiers march in step, but not on a bridge. What is the bridge afraid of? About vibrations, resonance, and a weight that calms a bridge down.
 24. [How do you build a dome with nothing below it?](./exercises/docs/level-2/24_how_do_you_build_a_dome_with_nothing_below_it/how_do_you_build_a_dome_with_nothing_below_it.md) - A hole of 45 meters wide, and not enough wood to fill it. How can wet bricks hang in the air? About friction, forces in balance, and the secret of Brunelleschi.
+25. [What was rusting inside the bridge?](./exercises/docs/level-2/25_what_was_rusting_inside_the_bridge/what_was_rusting_inside_the_bridge.md) - A famous bridge falls down on an ordinary Tuesday. Could somebody have calculated it before? About stress, thin wires, and rust that nobody could see.
 
 ### Level 3: from about 17 years old
 
@@ -265,6 +267,7 @@ No single formula gives the answer, so you design the whole program yourself.
 18. [Where do you park a space telescope?](./exercises/docs/level-3/18_where_do_you_park_a_space_telescope/where_do_you_park_a_space_telescope.md) - The Webb telescope goes around a point where there is nothing at all. Why there, and why does it stay? About gravity, a balance that is not stable, and the real orbit of Webb.
 19. [When does space junk start a chain reaction?](./exercises/docs/level-3/19_when_does_space_junk_start_a_chain_reaction/when_does_space_junk_start_a_chain_reaction.md) - Two satellites crash, and the pieces hit other satellites. When does it never stop? About kinetic energy, the last bit of air, chance, and tipping points.
 20. [The student who asked](./exercises/docs/level-3/20_the_student_who_asked/the_student_who_asked.md) - What if the wind comes from the corner? One question, and a skyscraper is repaired in secret. About wind, forces in braces, and chance.
+23. [Which buildings does an earthquake choose?](./exercises/docs/level-3/23_which_buildings_does_an_earthquake_choose/which_buildings_does_an_earthquake_choose.md) - Small houses stay up, and so does the tallest tower. The buildings in between fall down. Why? About resonance, cracks that make a building slower, and a hospital on rubber.
 
 ### Good to know
 

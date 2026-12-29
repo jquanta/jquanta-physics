@@ -211,4 +211,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 
 **More structures:** [The student who asked](../../level-3/20_the_student_who_asked/the_student_who_asked.md), about another small change in a drawing.
 
-**Next:** [How old is the mummy?](../../level-2/1_how_old_is_the_mummy/how_old_is_the_mummy.md), the first exercise of level 2.
+**Next:** [Can a ship knock down a bridge?](../23_can_a_ship_knock_down_a_bridge/can_a_ship_knock_down_a_bridge.md)
