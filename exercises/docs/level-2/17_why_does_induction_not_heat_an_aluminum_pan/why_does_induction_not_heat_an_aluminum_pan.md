@@ -230,4 +230,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **Other tables:** [Electrical resistivity and conductivity](https://en.wikipedia.org/wiki/Electrical_resistivity_and_conductivity) and [Permeability (electromagnetism)](https://en.wikipedia.org/wiki/Permeability_(electromagnetism)) on Wikipedia.
 - **The physics:** [LC circuit](https://en.wikipedia.org/wiki/LC_circuit) and [Skin effect](https://en.wikipedia.org/wiki/Skin_effect) on Wikipedia.
 
-**Next:** [Land on the Moon](../../level-3/1_land_on_the_moon/land_on_the_moon.md), the first exercise of level 3.
+**Next:** [Does your phone need Einstein?](../18_does_your_phone_need_einstein/does_your_phone_need_einstein.md)
