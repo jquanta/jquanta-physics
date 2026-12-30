@@ -11,6 +11,8 @@
 
 It helps if you have done [The impossible throw](../5_the_impossible_throw/the_impossible_throw.md) first.
 
+**Guess first:** on how many of the other planets can you jump over a car?
+
 ## The physics: your legs don't know where they are
 
 When you jump, your legs give you energy. They give you the same energy on every planet. But how high you get with it depends on the gravity:
@@ -52,7 +54,7 @@ How high do you get on the Moon with this energy? `SolarSystem.MOON.gravity()` g
 
 `SolarSystem.values()` gives you the Sun, all planets and the Moon. Go through them with a loop, and print how high you jump. Also print a message where you can jump over a car of 1.5 meters high.
 
-Guess first: on how many planets can you do it?
+What was your guess: on how many planets can you do it?
 
 <details>
 <summary>The answer</summary>
@@ -76,7 +78,31 @@ On none of them! You can only do it on the Moon. And don't forget that Jupiter, 
 
 Does your mass make a difference? Change it and see.
 
-## Step 4: never come back
+## Step 4: put on your space suit
+
+You did something very dangerous in step 2: you jumped on the Moon without a space suit! The suit of the astronauts, with everything on their back, was 96 kg. That is a lot more than you.
+
+Your legs still give the same energy. But now they must lift you *and* the suit. How high do you jump on the Moon now?
+
+<details>
+<summary>Hint</summary>
+
+The energy stays the same, so calculate it with only `you`. For the height, you need the mass of both: `you.add(suit)`.
+
+</details>
+
+<details>
+<summary>The answer</summary>
+
+83 centimeters. So you *can't* jump over a car on the Moon!
+
+In step 3 your mass made no difference, and now it does. Why? If you weigh more, your own legs are stronger too: you measured your jump with your own body. But a suit is only extra weight. It doesn't make your legs stronger.
+
+In 1972, the astronauts John Young and Charlie Duke really tried who could jump highest on the Moon. Duke thought that they got about 120 centimeters high. Then he fell on his back, and was very scared: the pack with his air was there.
+
+</details>
+
+## Step 5: never come back
 
 If you throw something up, it falls down again. But if it goes fast enough, it never does. That is the *escape speed*. On Earth, it is 11.2 km/s: even a rocket needs a lot of fuel for that.
 
@@ -110,6 +136,20 @@ You jump with 2.8 m/s, or 10 km/h. That is enough for an asteroid with a radius 
 
 </details>
 
+## How sure is this?
+
+**From real sources:** the gravity everywhere, and the mass of the space suit.
+
+**Our choice:** you are 50 kg and you jump 40 cm. The asteroid is a perfect ball of rock.
+
+**Left out:**
+
+- Your legs also have to lift you while you stretch them. On the Moon that takes less energy, so more is left for the jump. You get a bit higher than we say.
+- A space suit is stiff. You can't bend your knees well, so you get less high than we say.
+- On Jupiter, Saturn, Uranus and Neptune there is no ground. On the Sun it is 5500 °C. On Venus it is hot enough to melt lead. So please stay at home.
+
+You see: one thing makes the answer higher, and the other makes it lower. The real jump of the astronauts was about what you expect for two strong adults. So our simple idea is not bad at all.
+
 ## Extra challenges
 
 - How high must your jump be on Earth, to get over a car on Mars?
@@ -117,12 +157,20 @@ You jump with 2.8 m/s, or 10 km/h. That is enough for an asteroid with a radius 
 - Think of your own question about another planet, and answer it. `SolarSystem`, `Gravitation` and `Dynamics` are your tools.
 
 <details>
-<summary>The answer of the first one</summary>
+<summary>Some answers</summary>
 
-57 centimeters. Gravity on Mars is 2.63 times as weak, so you need 1.5 m ÷ 2.63.
+**Over a car on Mars:** 57 centimeters. Gravity on Mars is 2.63 times as weak, so you need 1.5 m ÷ 2.63.
+
+**The long jump:** the Moon. With 2.8 m/s at 45 degrees you get 80 centimeters far on Earth, and 4.8 meters on the Moon. (Real long jumpers run first, so they are much faster.)
 
 </details>
 
 Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
 
-**Next:** [Charge a phone with lemons](../8_charge_a_phone_with_lemons/charge_a_phone_with_lemons.md).
+## Where the numbers come from
+
+- **The planets, the Sun and the Moon:** the [planetary fact sheets](https://nssdc.gsfc.nasa.gov/planetary/factsheet/) of NASA.
+- **The space suit:** 96.2 kg for Apollo 15 to 17, from [Apollo/Skylab spacesuit](https://en.wikipedia.org/wiki/Apollo/Skylab_spacesuit) on Wikipedia.
+- **The high jump on the Moon:** [Why did the astronauts only make such low jumps?](https://www.moonhoaxdebunked.com/2017/07/67-why-did-astronauts-only-make-miserly.html) by Paolo Attivissimo, with the words of Duke himself.
+
+**Next:** [Charge a phone with lemons](../8_charge_a_phone_with_lemons/charge_a_phone_with_lemons.md), about a very weak battery.

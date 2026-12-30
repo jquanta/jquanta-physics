@@ -8,6 +8,11 @@ Not released yet.
 
 ### The exercises
 
+- We read the first ten exercises of level 1 again and checked every number. They all have a guess at the start now, a part that tells you how sure the answer is, answers to the extra challenges, and the sources on the page itself.
+- Basketball has a new step: does the ball fit? A throw at 35 degrees gets to the hoop first, but it comes in too flat to go through it. The page said that it scored.
+- Mystery metal has a new step: can the king be sure? If you read the jug a little wrong, the goldsmith can be innocent.
+- Jump over a car has a new step: on the Moon you need a space suit, and with 96 kg extra you don't get over the car.
+- Charge a phone with lemons shows why 11 lemons in a row is best: half of the voltage is lost inside.
 - On many exercise pages, the names of data and of ready-made code are links now. One click shows you the numbers or the code on GitHub.
 
 ## 0.2.0 (29 December 2026)

@@ -9,7 +9,7 @@
 - **Java:** methods, a list, and your own `record`
 - **You get:** an empty file
 
-Guess first: how far away is a flash, if you can count to six before the thunder comes?
+**Guess first:** how far away is a flash, if you can count to six before the thunder comes?
 
 ## The physics: a race between light and sound
 
@@ -152,6 +152,18 @@ Now calculate it for a flash that is 5 or 10 kilometers away. What do you notice
 Real thunder can still rumble on, because lightning has branches and turns, and because you hear echoes as well.
 
 </details>
+
+## How sure is this?
+
+**Our choice:** we made up the four flashes. In your storm, every flash is in another place, so the points are not on such a nice straight line.
+
+**Left out:**
+
+- **You are not a stopwatch.** If you count half a second wrong, you are 170 meters wrong. That is much more than the mistake of the rule of 3.
+- **The wind.** Sound goes a bit faster with the wind than against it.
+- **The temperature.** High in the air it is colder than where you stand, so there the sound is a bit slower.
+
+For the question "is the storm coming closer?", all of this doesn't matter. You only need to hear that the time gets shorter.
 
 ## Extra challenges
 

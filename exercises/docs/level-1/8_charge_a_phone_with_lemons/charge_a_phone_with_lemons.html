@@ -151,6 +151,8 @@ code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
 code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
 code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+
+@media print { :root, :root[data-theme] { color-scheme: light only; } }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -171,7 +173,8 @@ law</li>
 the best answer</li>
 <li><strong>You get:</strong> an empty file</li>
 </ul>
-<p>Guess first, and write it down. 5 lemons? 50? 500?</p>
+<p><strong>Guess first</strong>, and write it down: do you need 5
+lemons, 50 or 500?</p>
 <h2 id="the-physics-pushing-and-flowing">The physics: pushing and
 flowing</h2>
 <p>Think of water in a hose:</p>
@@ -318,6 +321,21 @@ number of lemons?</p>
 need more than 2 tonnes of lemons. Did you guess that?</p>
 </details>
 
+<p><strong>Why 11?</strong> Eleven lemons in a row promise 9.9 V. The
+phone gets 5 V of that. How much is lost inside the lemons? Look at that
+number, and at the 5 V. What do you notice?</p>
+<details>
+<summary>The answer</summary>
+
+<p>4.9 V is lost inside the lemons. That is almost exactly
+<strong>half</strong>!</p>
+<p>That is no coincidence. If you ask very little of a lemon, it loses
+almost nothing, but it also does almost nothing. If you ask too much, it
+loses almost everything inside. A battery gives the most power exactly
+in the middle, when half of its voltage is lost. This is true for
+<em>every</em> battery.</p>
+</details>
+
 <h2 id="step-5-draw-it">Step 5: draw it</h2>
 <p>Draw how many lemons you need for every length of the rows, with <a href="../../drawing_a_chart.html"><code>SimpleChart</code></a>. Both are
 plain numbers without a unit, so you can add them just like that:
@@ -338,6 +356,24 @@ place where it happens. A potato works too.</p>
 lemon and a voltmeter. Don&#39;t eat the lemon afterwards, because there is
 metal in it. And don&#39;t connect it to your phone: you know now that it
 doesn&#39;t help.</p>
+<h2 id="how-sure-is-this">How sure is this?</h2>
+<p><strong>From real sources:</strong> the 0.9 V and the 1 mA of one
+lemon.</p>
+<p><strong>Our choice:</strong> a phone that wants 5 V and 1 A, and a
+lemon of 100 grams.</p>
+<p><strong>Left out:</strong></p>
+<ul>
+<li><strong>Every lemon is different.</strong> Other people measured
+only 0.5 mA. Then the resistance inside is twice as large, and you need
+twice as many: 44,451 lemons. It also depends on the size of the metal,
+and how deep it is in the lemon.</li>
+<li><strong>The lemons get weaker</strong> while you use them. In this
+program, they stay perfect forever.</li>
+<li>Connecting 22,231 lemons takes a lot of wire, and wires have
+resistance as well.</li>
+</ul>
+<p>So don&#39;t remember the exact number. Remember this: it is not 500, but
+<em>tens of thousands</em>.</p>
 <h2 id="extra-challenges">Extra challenges</h2>
 <ul>
 <li><strong>A better lemon:</strong> with large metal plates instead of
@@ -366,6 +402,16 @@ often see a lamp on lemons, and never a phone.</li>
 <p>Finished, or really stuck? There is a solution as well. Ask your
 parent or teacher: <a href="https://github.com/jquanta/jquanta-physics#for-parents-and-teachers">this
 is where they find it</a>.</p>
+<h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
+<ul>
+<li><strong>The lemon:</strong> <a href="https://en.wikipedia.org/wiki/Lemon_battery">Lemon battery</a> on
+Wikipedia: 0.9 V, and up to about 1 mA. The 0.5 mA comes from <a href="https://www2.oberlin.edu/physics/catalog/demonstrations/em/lemon.html">Oberlin
+College</a>.</li>
+<li><strong>Half of the voltage:</strong> <a href="https://en.wikipedia.org/wiki/Maximum_power_transfer_theorem">Maximum
+power transfer theorem</a> on Wikipedia.</li>
+<li><strong>Our choice:</strong> the phone, the red LED and the AA
+battery have rounded numbers.</li>
+</ul>
 <p><strong>Next:</strong> <a href="../9_how_far_is_the_lightning/how_far_is_the_lightning.html">How
 far is the lightning?</a>, about a storm that comes closer.</p>
 <nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>

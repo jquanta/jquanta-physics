@@ -9,7 +9,7 @@
 - **Java:** methods, a loop in a loop, and searching for the best answer
 - **You get:** an empty file
 
-Guess first, and write it down. 5 lemons? 50? 500?
+**Guess first**, and write it down: do you need 5 lemons, 50 or 500?
 
 ## The physics: pushing and flowing
 
@@ -134,6 +134,17 @@ The best is 2021 rows of 11. One lemon weighs about 100 grams, so you need more 
 
 </details>
 
+**Why 11?** Eleven lemons in a row promise 9.9 V. The phone gets 5 V of that. How much is lost inside the lemons? Look at that number, and at the 5 V. What do you notice?
+
+<details>
+<summary>The answer</summary>
+
+4.9 V is lost inside the lemons. That is almost exactly **half**!
+
+That is no coincidence. If you ask very little of a lemon, it loses almost nothing, but it also does almost nothing. If you ask too much, it loses almost everything inside. A battery gives the most power exactly in the middle, when half of its voltage is lost. This is true for *every* battery.
+
+</details>
+
 ## Step 5: draw it
 
 Draw how many lemons you need for every length of the rows, with [`SimpleChart`](../../drawing_a_chart.md). Both are plain numbers without a unit, so you can add them just like that: `chart.addPoint("Lemons", perRow, lemons)`.
@@ -151,6 +162,20 @@ From the lemon? No. It comes from the **zinc**, which slowly dissolves in the so
 
 You can build one yourself: a zinc-coated nail, a copper coin, a lemon and a voltmeter. Don't eat the lemon afterwards, because there is metal in it. And don't connect it to your phone: you know now that it doesn't help.
 
+## How sure is this?
+
+**From real sources:** the 0.9 V and the 1 mA of one lemon.
+
+**Our choice:** a phone that wants 5 V and 1 A, and a lemon of 100 grams.
+
+**Left out:**
+
+- **Every lemon is different.** Other people measured only 0.5 mA. Then the resistance inside is twice as large, and you need twice as many: 44,451 lemons. It also depends on the size of the metal, and how deep it is in the lemon.
+- **The lemons get weaker** while you use them. In this program, they stay perfect forever.
+- Connecting 22,231 lemons takes a lot of wire, and wires have resistance as well.
+
+So don't remember the exact number. Remember this: it is not 500, but *tens of thousands*.
+
 ## Extra challenges
 
 - **A better lemon:** with large metal plates instead of nails, the resistance inside can be 10 times as small. How many lemons do you need then?
@@ -167,5 +192,11 @@ You can build one yourself: a zinc-coated nail, a copper coin, a lemon and a vol
 </details>
 
 Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
+
+## Where the numbers come from
+
+- **The lemon:** [Lemon battery](https://en.wikipedia.org/wiki/Lemon_battery) on Wikipedia: 0.9 V, and up to about 1 mA. The 0.5 mA comes from [Oberlin College](https://www2.oberlin.edu/physics/catalog/demonstrations/em/lemon.html).
+- **Half of the voltage:** [Maximum power transfer theorem](https://en.wikipedia.org/wiki/Maximum_power_transfer_theorem) on Wikipedia.
+- **Our choice:** the phone, the red LED and the AA battery have rounded numbers.
 
 **Next:** [How far is the lightning?](../9_how_far_is_the_lightning/how_far_is_the_lightning.md), about a storm that comes closer.

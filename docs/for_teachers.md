@@ -56,7 +56,7 @@ The exercises go from a program that is almost finished to an empty file.
 | [4. Basketball](../exercises/docs/level-1/4_basketball/basketball.md) | Moving in two directions | Methods that use each other | Sine and cosine, explained with a table | Step 4 |
 | [5. The impossible throw](../exercises/docs/level-1/5_the_impossible_throw/the_impossible_throw.md) | Energy, weight | Finding a bug, types | Squares | Step 4 |
 | [6. Mystery metal](../exercises/docs/level-1/6_mystery_metal/mystery_metal.md) | Density | Finding the best in a list | Percentages, in step 5 | Step 3 |
-| [7. Jump over a car](../exercises/docs/level-1/7_jump_over_a_car/jump_over_a_car.md) | Energy, escape speed | From an empty file | Volume of a ball, in step 4 | Step 3 |
+| [7. Jump over a car](../exercises/docs/level-1/7_jump_over_a_car/jump_over_a_car.md) | Energy, escape speed | From an empty file | Volume of a ball, in step 5 | Step 3 |
 | [8. Charge a phone with lemons](../exercises/docs/level-1/8_charge_a_phone_with_lemons/charge_a_phone_with_lemons.md) | Ohm's law, circuits | A loop in a loop | Fractions | Step 3 |
 | [9. How far is the lightning?](../exercises/docs/level-1/9_how_far_is_the_lightning/how_far_is_the_lightning.md) | Speed of sound and light | Own `record`, a list | Pythagoras, in step 5 | Step 4 |
 | [10. Is your desk bright enough?](../exercises/docs/level-1/10_is_your_desk_bright_enough/is_your_desk_bright_enough.md) | Light, the inverse-square law | Own methods, `while`, a chart | Area of a ball, given in a hint | Step 4 |
@@ -220,6 +220,8 @@ Can't measure the swings? There are measurements in the exercise that you can us
 A program always gives an answer. These are good moments to stop and ask: *can it be right?*
 
 - **Mystery metal, step 4:** the program says that the crown is made of gold. Why is that wrong?
+- **Mystery metal, step 6:** the program says 87% gold. Would you put the goldsmith in prison for that?
+- **Basketball, step 8:** the middle of the ball goes exactly through the middle of the hoop. Why is it still a miss?
 - **Why is your bike light dim?, step 3:** the dynamo is made for 6 volts, and the program says 14.6 volts at 15 km/h. Why does the lamp get much less?
 - **How many bananas is an X-ray?, step 3:** `as()` turns 1 milligray of alpha particles into 1 millisievert, 20 times too little. Why does Java accept that, but refuse to add a gray to a sievert?
 - **How far away is a star?, step 1:** the program says that your thumb is 68 centimeters away, and the tape measure says 60. The formula is right. What did we forget?

@@ -151,6 +151,8 @@ code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
 code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
 code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+
+@media print { :root, :root[data-theme] { color-scheme: light only; } }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -178,6 +180,9 @@ is yours.</li>
 </ul>
 <p>It helps if you have done <a href="../1_the_race/the_race.html">The
 race</a> first.</p>
+<p><strong>Guess first:</strong> you have two bowling balls of exactly
+the same size. One weighs 4 kg and the other 7 kg. Which of them
+float?</p>
 <h2 id="the-physics-density">The physics: density</h2>
 <p>Density tells you how heavy something is <em>for its size</em>. Take
 1 liter of different things and weigh it:</p>
@@ -357,8 +362,8 @@ other import.</p>
 At first it only prints the names. Change it, so that it prints whether
 each thing sinks or floats.</p>
 <p>Then add two bowling balls to the list. They are the same size, with
-a radius of 10.8 cm, but one weighs 4 kg and the other 7 kg.
-<strong>Before you run it: what do you think will happen?</strong></p>
+a radius of 10.8 cm, but one weighs 4 kg and the other 7 kg. What was
+your guess? Run it to see if you were right.</p>
 <details>
 <summary>The answer</summary>
 
@@ -378,8 +383,35 @@ it again. The difference is the volume.</li>
 float?</li>
 <li>Let go of it. Was your program right?</li>
 </ol>
-<p>Try the orange twice: first with its peel, then without. You may be
-surprised.</p>
+<p>Try the orange twice: first with its peel, then without. Guess
+first!</p>
+<details>
+<summary>What happens with the orange?</summary>
+
+<p>With its peel, it floats. Without its peel, it sinks! The peel is
+full of tiny holes with air in them, so it is very light for its size.
+The orange got <em>lighter</em> when you peeled it, and now it sinks. So
+it is really not about weight.</p>
+</details>
+
+<h2 id="how-sure-is-this">How sure is this?</h2>
+<p><strong>From real sources:</strong> the sizes and weights of the
+balls, and the density of the Dead Sea.</p>
+<p><strong>Our choice:</strong> both bowling balls are exactly the same
+size, and they have no holes for your fingers. Real ones have holes.
+Water runs into them, and then the ball sinks a bit more easily.</p>
+<p><strong>Left out:</strong></p>
+<ul>
+<li>Salt water is heavier than fresh water, and warm water is a bit
+lighter than cold water. That only matters for a ball that weighs almost
+as much as the water.</li>
+<li>Your kitchen scale and your measuring jug are never perfect. If your
+answer is very close to 1000 kg/m³, your program can be wrong. An egg is
+a good example.</li>
+<li>A ship is made of iron, and still it floats. It is full of air, so
+you have to divide its mass by the volume of the <em>whole</em>
+ship.</li>
+</ul>
 <h2 id="extra-challenges">Extra challenges</h2>
 <ul>
 <li><strong>The Dead Sea</strong> has so much salt in it that its
@@ -409,11 +441,36 @@ do you notice about the things above the line?</p>
 so it sinks. Everything below the line floats.</p>
 </details>
 
+<details>
+<summary>Some answers</summary>
+
+<ul>
+<li><strong>The Dead Sea:</strong> nothing changes for these balls. The
+golf ball has a density of about 1140 kg/m³, so it floats there, and in
+normal water it doesn&#39;t. The bowling ball of 7 kg has 1330 kg/m³, and it
+sinks even there.</li>
+<li><strong>The heaviest bowling ball that floats:</strong> 5.28 kg.
+Bowling balls go up to 7.3 kg. So in a bowling alley, some float and
+some sink.</li>
+</ul>
+</details>
+
 <p>Finished, or really stuck? There is a solution as well. Ask your
 parent or teacher: <a href="https://github.com/jquanta/jquanta-physics#for-parents-and-teachers">this
 is where they find it</a>.</p>
-<p>Next exercise: <a href="../3_the_big_drop/the_big_drop.html">The big
-drop</a></p>
+<h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
+<ul>
+<li><strong>The balls:</strong> <a href="https://en.wikipedia.org/wiki/Basketball_(ball)">Basketball</a>,
+<a href="https://en.wikipedia.org/wiki/Golf_ball">Golf ball</a> and <a href="https://en.wikipedia.org/wiki/Bowling_ball">Bowling ball</a> on
+Wikipedia, rounded.</li>
+<li><strong>The Dead Sea:</strong> 1.24 kg per liter, from <a href="https://en.wikipedia.org/wiki/Dead_Sea">Dead Sea</a> on
+Wikipedia.</li>
+<li><strong>Cork, ice and iron:</strong> <a href="https://en.wikipedia.org/wiki/Density">Density</a> on
+Wikipedia.</li>
+<li><strong>The orange:</strong> <a href="https://blog.doublehelix.csiro.au/orange-life-jacket">Orange life
+jacket</a>, by the Australian science organization CSIRO.</li>
+</ul>
+<p><strong>Next:</strong> <a href="../3_the_big_drop/the_big_drop.html">The big drop</a></p>
 <nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>
 </body>
 </html>

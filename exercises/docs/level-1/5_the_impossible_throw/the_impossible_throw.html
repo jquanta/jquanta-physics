@@ -151,6 +151,8 @@ code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
 code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
 code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+
+@media print { :root, :root[data-theme] { color-scheme: light only; } }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -175,6 +177,8 @@ library</li>
 <li><strong>You get:</strong> a program with a mistake in it</li>
 </ul>
 <p>It helps if you have done <a href="../3_the_big_drop/the_big_drop.html">The big drop</a> first.</p>
+<p><strong>Guess first:</strong> if you throw a ball twice as fast, does
+it get twice as high?</p>
 <h2 id="step-1-do-you-believe-it">Step 1: do you believe it?</h2>
 <p>Open <code>TheImpossibleThrow.java</code> and run it. The ball
 reaches 96.45 meters.</p>
@@ -283,7 +287,8 @@ ball:</p>
 floors.</p>
 </details>
 
-<h2 id="step-5-a-heavy-ball">Step 5: a heavy ball</h2>
+<h2 id="step-5-a-heavy-ball-and-a-fast-one">Step 5: a heavy ball, and a
+fast one</h2>
 <p>The basketball is 0.62 kg. What happens if you throw a bowling ball
 of 7 kg just as fast? Guess first. Then try it.</p>
 <details>
@@ -291,6 +296,19 @@ of 7 kg just as fast? Guess first. Then try it.</p>
 
 <p>It gets just as high. The bowling ball has more energy, but it is
 also harder to lift. (Throwing it at 50 km/h is the difficult part.)</p>
+</details>
+
+<p>Now throw the basketball twice as fast: 100 km/h. Look at your guess,
+and then try it.</p>
+<details>
+<summary>The answer</summary>
+
+<p>It gets to 39.3 meters. That is not twice as high, but
+<strong>four</strong> times! Look at the formula of the energy: the
+speed is in it twice. So twice the speed gives 2 × 2 = 4 times the
+energy.</p>
+<p>It is the same with a car. At twice the speed, it needs four times
+the distance to brake.</p>
 </details>
 
 <h2 id="step-6-and-the-air">Step 6: and the air?</h2>
@@ -326,6 +344,17 @@ Every snapshot knows its <code>time()</code> and its
 ball without air is still 3 meters high.</p>
 </details>
 
+<h2 id="how-sure-is-this">How sure is this?</h2>
+<p><strong>From real sources:</strong> the height of the tower.</p>
+<p><strong>Our choice:</strong> a ball of 0.62 kg that is 24 cm wide,
+and a throw of 50 km/h.</p>
+<p><strong>Left out:</strong> in steps 1 to 5 we forgot the air. In step
+6 you saw how much that matters: 1.7 meters. The number 0.5 is normal
+for a smooth ball, but nobody measured it for your ball. With 0.4 or
+0.6, the ball gets a little higher or lower. You can try that
+yourself.</p>
+<p>The height starts at your hands. If you want to know how high the
+ball is above the ground, add your own height.</p>
 <h2 id="extra-challenges">Extra challenges</h2>
 <ul>
 <li>How high does the ball get on the Moon?
@@ -350,6 +379,15 @@ big drop. Use numbers that you can calculate by hand.</li>
 <p>Finished, or really stuck? There is a solution as well. Ask your
 parent or teacher: <a href="https://github.com/jquanta/jquanta-physics#for-parents-and-teachers">this
 is where they find it</a>.</p>
+<h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
+<ul>
+<li><strong>The tower:</strong> 34.8 meters, from <a href="https://en.wikipedia.org/wiki/Rundetaarn">Rundetaarn</a> on
+Wikipedia.</li>
+<li><strong>The 0.5 for a ball in the air:</strong> <a href="https://en.wikipedia.org/wiki/Drag_coefficient">Drag
+coefficient</a> on Wikipedia: 0.47 for a ball.</li>
+<li><strong>The brakes of a car:</strong> <a href="https://en.wikipedia.org/wiki/Braking_distance">Braking
+distance</a> on Wikipedia.</li>
+</ul>
 <p><strong>Next:</strong> <a href="../6_mystery_metal/mystery_metal.html">Mystery metal</a>, about a
 king who doesn&#39;t trust his crown.</p>
 <nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>

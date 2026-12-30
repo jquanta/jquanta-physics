@@ -13,6 +13,8 @@ This time you don't write a program from scratch. You get one that works, but gi
 
 It helps if you have done [The big drop](../3_the_big_drop/the_big_drop.md) first.
 
+**Guess first:** if you throw a ball twice as fast, does it get twice as high?
+
 ## Step 1: do you believe it?
 
 Open `TheImpossibleThrow.java` and run it. The ball reaches 96.45 meters.
@@ -118,7 +120,7 @@ Both give 9.84 meters. That is about as high as a house of three floors.
 
 </details>
 
-## Step 5: a heavy ball
+## Step 5: a heavy ball, and a fast one
 
 The basketball is 0.62 kg. What happens if you throw a bowling ball of 7 kg just as fast? Guess first. Then try it.
 
@@ -126,6 +128,17 @@ The basketball is 0.62 kg. What happens if you throw a bowling ball of 7 kg just
 <summary>The answer</summary>
 
 It gets just as high. The bowling ball has more energy, but it is also harder to lift. (Throwing it at 50 km/h is the difficult part.)
+
+</details>
+
+Now throw the basketball twice as fast: 100 km/h. Look at your guess, and then try it.
+
+<details>
+<summary>The answer</summary>
+
+It gets to 39.3 meters. That is not twice as high, but **four** times! Look at the formula of the energy: the speed is in it twice. So twice the speed gives 2 × 2 = 4 times the energy.
+
+It is the same with a car. At twice the speed, it needs four times the distance to brake.
 
 </details>
 
@@ -169,6 +182,16 @@ The red line stops when the ball with air lands. At that moment, the ball withou
 
 </details>
 
+## How sure is this?
+
+**From real sources:** the height of the tower.
+
+**Our choice:** a ball of 0.62 kg that is 24 cm wide, and a throw of 50 km/h.
+
+**Left out:** in steps 1 to 5 we forgot the air. In step 6 you saw how much that matters: 1.7 meters. The number 0.5 is normal for a smooth ball, but nobody measured it for your ball. With 0.4 or 0.6, the ball gets a little higher or lower. You can try that yourself.
+
+The height starts at your hands. If you want to know how high the ball is above the ground, add your own height.
+
 ## Extra challenges
 
 - How high does the ball get on the Moon? `SolarSystem.MOON.gravity()` gives you the gravity there. Use `Density.ZERO` if you want to simulate it: the Moon has no air.
@@ -184,5 +207,11 @@ The red line stops when the ball with air lands. At that moment, the ball withou
 </details>
 
 Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
+
+## Where the numbers come from
+
+- **The tower:** 34.8 meters, from [Rundetaarn](https://en.wikipedia.org/wiki/Rundetaarn) on Wikipedia.
+- **The 0.5 for a ball in the air:** [Drag coefficient](https://en.wikipedia.org/wiki/Drag_coefficient) on Wikipedia: 0.47 for a ball.
+- **The brakes of a car:** [Braking distance](https://en.wikipedia.org/wiki/Braking_distance) on Wikipedia.
 
 **Next:** [Mystery metal](../6_mystery_metal/mystery_metal.md), about a king who doesn't trust his crown.

@@ -42,6 +42,8 @@ None of this software is copied into our code, and each project keeps its own li
 
 ## Where our numbers come from
 
+Many exercises have a list with their own sources, at the end of the page. These are the numbers that more exercises share, and the sources of the other exercises.
+
 - **The Sun, the planets and the Moon:** the [planetary fact sheets](https://nssdc.gsfc.nasa.gov/planetary/factsheet/) of NASA.
 - **The map of the Earth:** the [Blue Marble](https://commons.wikimedia.org/wiki/File:Whole_world_-_land_and_oceans.jpg) of NASA Earth Observatory, made smaller. It is in the public domain.
 - **The magnetic field of the Earth:** 31.2 microtesla at the equator, from the [dipole model](https://en.wikipedia.org/wiki/Dipole_model_of_Earth%27s_magnetic_field) on Wikipedia.
