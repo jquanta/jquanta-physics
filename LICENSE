@@ -26,3 +26,11 @@ SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
 CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
 OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+---
+
+This license is for the code, the texts and the drawings of JQuanta Physics.
+It is not for the data of others: the .csv files in the folders of
+exercises/src/main/resources. The first lines of every file there tell who made
+the data, and which license they have if there is one. The routes in the folder
+corridors are from OpenStreetMap, under the Open Database License.

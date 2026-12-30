@@ -151,6 +151,8 @@ code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
 code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
 code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+
+@media print { :root, :root[data-theme] { color-scheme: light only; } }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -254,10 +256,10 @@ three satellites, each with another tilt.</p>
 </tr>
 </tbody>
 </table>
-<p>The map of the Earth is made from photos by satellites: the Blue
-Marble of NASA. The North Pole is on the z-axis, and the x-axis goes
-through Greenwich, at 0 degrees. Without <code>setDayLength</code>, the
-Earth stands still.</p>
+<p>The map of the Earth is made from photos by satellites: the <a href="https://commons.wikimedia.org/wiki/File:Whole_world_-_land_and_oceans.jpg">Blue
+Marble</a> of NASA Earth Observatory, in the public domain. The North
+Pole is on the z-axis, and the x-axis goes through Greenwich, at 0
+degrees. Without <code>setDayLength</code>, the Earth stands still.</p>
 <h2 id="counting-with-vectors">Counting with vectors</h2>
 <p>DJUnits knows how to count with vectors, and it still checks your
 units. If you multiply every part of a speed by a time, you get a

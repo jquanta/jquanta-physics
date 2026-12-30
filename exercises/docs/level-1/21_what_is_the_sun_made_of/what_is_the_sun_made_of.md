@@ -192,6 +192,7 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 ## Where the numbers come from
 
 - **The dark lines:** [Fraunhofer lines](https://en.wikipedia.org/wiki/Fraunhofer_lines) on Wikipedia.
+- **The ladder of hydrogen:** the energies are from the [Atomic Spectra Database](https://physics.nist.gov/asd) of NIST, an American institute that measures very precisely.
 - **Auguste Comte:** [Scenes from the making of astrophysics](https://www.aip.org/history/scenes-making-astrophysics-1), from the American Institute of Physics.
 - **The strange star:** the [article by Maarten Schmidt](https://www.phas.ubc.ca/~heyl/ASTR304_2003W/papers/schmidt.pdf) in Nature (1963), and [3C 273](https://en.wikipedia.org/wiki/3C_273) on Wikipedia.
 - **Cecilia Payne:** [The woman who found hydrogen in the stars](https://physicsworld.com/a/cecilia-payne-gaposchkin-the-woman-who-found-hydrogen-in-the-stars/), in Physics World.
