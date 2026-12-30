@@ -151,6 +151,8 @@ code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
 code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
 code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+
+@media print { :root, :root[data-theme] { color-scheme: light only; } }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -426,16 +428,17 @@ hidden.</p>
 <h2 id="step-6-put-it-on-the-map">Step 6: put it on the map</h2>
 <p>From how far away can people on the coast see the nearest turbine?
 Your file has a method <code>showMap</code> for that, ready for you. It
-draws the wind farm, and two circles around the nearest turbine: one for
-the tip and one for the hub. The radius of each circle is your answer of
+draws <a href="https://github.com/jquanta/jquanta-physics/blob/master/exercises/src/main/resources/corridors/hollandse-kust-zuid.csv">the
+wind farm</a>, and two circles around the nearest turbine: one for the
+tip and one for the hub. The radius of each circle is your answer of
 step 2.</p>
 <p>At the end of <code>main</code>, there is a line
 <code>// showMap(tipDistance, hubDistance);</code>. Remove the
 <code>//</code>, and give it your two distances of step 2. Then run your
 program.</p>
 <p>You need internet for the map. It works without a Mapbox token, with
-the free map of OpenStreetMap. If you&#39;d like the map of Mapbox, <a href="https://jquanta.dev/docs/jquanta_common.html#mapbox">this is where you
-find how to get a token</a>.</p>
+the free map of OpenStreetMap. If you&#39;d like the map of Mapbox, <a href="https://jquanta.dev/docs/jquanta_common.html#mapbox">this is where
+you find how to get a token</a>.</p>
 <p>Zoom in on the coast. On which beaches do you still see the tip of
 the nearest turbine? And where do you also see the hub?</p>
 <details>

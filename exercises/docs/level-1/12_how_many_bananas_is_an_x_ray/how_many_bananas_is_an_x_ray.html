@@ -151,6 +151,8 @@ code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
 code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
 code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+
+@media print { :root, :root[data-theme] { color-scheme: light only; } }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -356,8 +358,8 @@ a question? Ask your teacher, or the doctor.</p>
 absorb 1 milligray of alpha particles. That happens for real: radon is a
 radioactive gas from the ground and from the stones of houses. You
 breathe it in, and inside your lungs it sends out alpha particles.</p>
-<p>What is the equivalent dose of both? <code>Radiation</code> in the
-library knows the formula and the weighting factors.</p>
+<p>What is the equivalent dose of both? <a href="https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/modern/Radiation.java"><code>Radiation</code></a>
+in the library knows the formula and the weighting factors.</p>
 <details>
 <summary>Hint</summary>
 

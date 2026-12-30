@@ -50,7 +50,7 @@ Open `exercises/src/main/java/jquanta/physics/exercises/level2/WhyDoesBrightRedL
 
 ## Step 2: who gets out?
 
-`Metal` has six metals. `metal.workFunction()` is what an electron must pay.
+[`Metal`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/quantum/Metal.java) has six metals. `metal.workFunction()` is what an electron must pay.
 
 1. Finish the method `electron`. Sometimes there is no electron, so it gives you an `Optional`.
 2. Make a table of all metals and all four colors.
@@ -149,7 +149,7 @@ Do you see it? The voltage in volts is the same number as the energy in electron
 
 If Einstein is right, then a chart of the stopping voltage against the frequency is a straight line, for every metal. And its slope is always the same: Planck's constant, divided by the charge of an electron.
 
-Millikan needed years. The metal had to be perfectly clean, so he built what he called a machine shop inside a glass tube without air, with a small knife to shave the metal. `MILLIKAN` has his six measurements for sodium.
+Millikan needed years. The metal had to be perfectly clean, so he built what he called a machine shop inside a glass tube without air, with a small knife to shave the metal. [`MILLIKAN`](https://github.com/jquanta/jquanta-physics/blob/master/exercises/src/main/java/jquanta/physics/exercises/level2/WhyDoesBrightRedLightDoNothing.java#L32-L34) has his six measurements for sodium.
 
 There is one catch. The two metals in his tube worked like a small battery of 2.51 volts. So add `BATTERY` to each of his voltages. The methods `hertz` and `voltage` already give you both numbers of a measurement.
 

@@ -15,7 +15,7 @@ Guess first: how far away is a flash, if you can count to six before the thunder
 
 Lightning makes light and sound at the same moment. Both travel to you, but light is *much* faster. So the light arrives first, and then you wait for the sound.
 
-Sound needs air to travel through. In warm air it goes a bit faster than in cold air. The class `Waves` in the library knows how fast.
+Sound needs air to travel through. In warm air it goes a bit faster than in cold air. The class [`Waves`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/waves/Waves.java) in the library knows how fast.
 
 ## Step 1: six seconds
 

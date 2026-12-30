@@ -6,6 +6,10 @@ Every version of JQuanta Physics, newest first. The version on top, with "Not re
 
 Not released yet.
 
+### The exercises
+
+- On many exercise pages, the names of data and of ready-made code are links now. One click shows you the numbers or the code on GitHub.
+
 ## 0.2.0 (29 December 2026)
 
 71 exercises now, with new themes about space, structures, and quantum physics.

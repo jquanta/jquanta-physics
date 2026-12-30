@@ -21,7 +21,7 @@ Guess first: how many days does the flight take? And can you leave every month?
 
 A rocket has fuel for only a few minutes. After that, it falls around the Sun, just like a planet. So you can't fly straight to Mars. You choose an orbit that starts at the Earth, and touches the orbit of Mars on the other side of the Sun. That is half an ellipse. In 1925, the engineer Walter Hohmann wrote that this is the way that needs the least fuel.
 
-We pretend that the orbits of the Earth and Mars are circles. The library has an `Orbit` for the ellipse:
+We pretend that the orbits of the Earth and Mars are circles. The library has an [`Orbit`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/space/Orbit.java) for the ellipse:
 
 ```java
 Orbit toMars = new Orbit(SolarSystem.SUN.mass(),

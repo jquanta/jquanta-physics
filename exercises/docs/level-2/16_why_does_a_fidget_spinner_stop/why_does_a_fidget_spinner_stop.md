@@ -43,7 +43,7 @@ with τ (tau) the torque in newton meters. A spinning spinner also has energy, i
 
 The friction takes that energy away, bit by bit, and turns it into heat. When it is all gone, the spinner stops.
 
-You don't have to type these formulas. They are in `AngularMotion`, in the `jquanta.physics.mechanics` package. DJUnits has the quantities `AngularVelocity` (in `rad_s`), `AngularAcceleration` (in `rad_s2`), `Angle` and `Torque`. It has no quantity for a moment of inertia, so `AngularMotion.momentOfInertia(mass, radius)` gives you a general `SIQuantity` in kg·m². The other methods of `AngularMotion` know what to do with it.
+You don't have to type these formulas. They are in [`AngularMotion`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/mechanics/AngularMotion.java), in the `jquanta.physics.mechanics` package. DJUnits has the quantities `AngularVelocity` (in `rad_s`), `AngularAcceleration` (in `rad_s2`), `Angle` and `Torque`. It has no quantity for a moment of inertia, so `AngularMotion.momentOfInertia(mass, radius)` gives you a general `SIQuantity` in kg·m². The other methods of `AngularMotion` know what to do with it.
 
 ## The numbers
 

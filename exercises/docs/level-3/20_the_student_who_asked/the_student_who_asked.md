@@ -66,7 +66,7 @@ That's the special thing about this tower. In a normal building, half of the wal
 
 ## Step 3: turn the wind
 
-Now the wind comes from somewhere else. You can split it in two: a part against a wall, and a part along it. Each `Brace` knows both parts:
+Now the wind comes from somewhere else. You can split it in two: a part against a wall, and a part along it. Each [`Brace`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/structures/Brace.java) knows both parts:
 
 - `brace.against(from)` is how much of the wind blows straight against its wall. The wall in front is pulled up, so its braces are pulled. The wall at the back is pushed down.
 - `brace.along(from)` is how much blows along its wall, in the direction that pulls at this brace.

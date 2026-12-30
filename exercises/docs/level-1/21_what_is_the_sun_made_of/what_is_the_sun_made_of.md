@@ -79,7 +79,7 @@ Finish the method `color`. Which wavelengths do you get, if the electron falls t
 
 ## Step 3: search in the Sun
 
-`SUN` is a list with 15 dark lines, measured in real sunlight. Each one has a name and a wavelength.
+[`SUN`](https://github.com/jquanta/jquanta-physics/blob/master/exercises/src/main/java/jquanta/physics/exercises/level1/WhatIsTheSunMadeOf.java#L21-L25) is a list with 15 dark lines, measured in real sunlight. Each one has a name and a wavelength.
 
 1. Finish the method `find`. It searches for a dark line that is less than 0.3 nanometers away from your wavelength.
 2. Which lines of the Sun fit your four colors?

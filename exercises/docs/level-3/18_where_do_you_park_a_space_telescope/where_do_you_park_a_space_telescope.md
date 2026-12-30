@@ -11,9 +11,9 @@ There is one place where the Sun, the Earth and the Moon are always on the same 
 - **Level:** 3, from about 17 years old. Steps 1 and 2 also work from about 15
 - **Physics:** gravity, turning around the Sun, balance that is not stable
 - **Java:** searching, a simulation with vectors, reading a file, functions as parameters, and an animation
-- **You get:** an empty file, and the real distance of Webb during 2026
+- **You get:** an empty file, and [the real distance of Webb during 2026](https://github.com/jquanta/jquanta-physics/blob/master/exercises/src/main/resources/webb/distances.csv)
 
-Do [Three stars that pull at each other](../9_three_stars_that_pull_at_each_other/three_stars_that_pull_at_each_other.md) first. You need its `Body` and its leapfrog steps again.
+Do [Three stars that pull at each other](../9_three_stars_that_pull_at_each_other/three_stars_that_pull_at_each_other.md) first. You need its [`Body`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/space/Body.java) and its leapfrog steps again.
 
 ## The physics: two that pull together
 

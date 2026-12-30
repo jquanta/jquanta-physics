@@ -151,6 +151,8 @@ code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
 code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
 code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+
+@media print { :root, :root[data-theme] { color-scheme: light only; } }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -197,10 +199,10 @@ pulls at everybody</h2>
 <p>Every star pulls at every other star. The pull points straight at the
 other star, and twice as far away it is four times as weak. For one
 star, you add up the arrows of all the others. In the library, a star is
-a <code>Body</code>: a mass, a position and a velocity.
-<code>body.pullFrom(stars)</code> adds up the arrows for you, and gives
-you an acceleration. You may put the body itself in the list: it doesn&#39;t
-pull at itself.</p>
+a <a href="https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/space/Body.java"><code>Body</code></a>:
+a mass, a position and a velocity. <code>body.pullFrom(stars)</code>
+adds up the arrows for you, and gives you an acceleration. You may put
+the body itself in the list: it doesn&#39;t pull at itself.</p>
 <p>To follow the stars, you take small steps. In every step, the pull
 changes the velocities, and the velocities change the positions. Your
 stars are a record, so a step makes new ones. There are two ways to do a
@@ -684,7 +686,7 @@ And <a href="https://en.wikipedia.org/wiki/Three-body_problem">Three-body
 problem</a> on Wikipedia, also for &quot;no general formula&quot; and the small
 stable region of the figure eight.</li>
 <li><strong>The Sun:</strong> the <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html">NASA
-Sun fact sheet</a>, as in <code>SolarSystem</code>.</li>
+Sun fact sheet</a>, as in <a href="https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/space/SolarSystem.java"><code>SolarSystem</code></a>.</li>
 </ul>
 <p><strong>Next:</strong> <a href="../10_why_does_a_plane_fly_a_curve/why_does_a_plane_fly_a_curve.html">Why
 does a plane fly a curve?</a></p>
