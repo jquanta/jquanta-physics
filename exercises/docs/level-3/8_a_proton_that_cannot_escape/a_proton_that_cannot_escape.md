@@ -4,6 +4,10 @@
 
 ![The Earth with the lines of its magnetic field. A proton spirals along one line, from south to north, and turns back near both ends](proton.svg)
 
+On 1 February 1958, the first satellite of the United States went into space: Explorer 1. It carried a counter for cosmic rays, built by the team of James Van Allen. High above South America, the counter suddenly showed nothing at all. Was space empty there? No. So much radiation hit the counter that it couldn't keep up.
+
+The Earth is surrounded by a belt of fast particles: the Van Allen belt. Many of them are protons. How do they get there? Cosmic rays hit the top of the air, and knock neutrons out of it. A free neutron lives about 15 minutes on average. Then it falls apart, into a proton, an electron and an antineutrino. Some neutrons do that high above the Earth. The proton that comes out is very fast, and then it is caught.
+
 - **Level:** 3, from about 17 years old
 - **Physics:** the force of a magnetic field on a charge that moves, and a magnetic mirror
 - **Java:** a simulation in three directions, a law of nature that your program breaks, and searching
@@ -12,10 +16,6 @@
 **Guess first:** the proton also moves slowly around the whole Earth. How long does one lap take: about half a minute, half an hour, or half a day?
 
 It helps if you have done [Throw a ball around the Earth](../6_throw_a_ball_around_the_earth/throw_a_ball_around_the_earth.md) first. There you also followed something around the Earth in small steps.
-
-On 1 February 1958, the first satellite of the United States went into space: Explorer 1. It carried a counter for cosmic rays, built by the team of James Van Allen. High above South America, the counter suddenly showed nothing at all. Was space empty there? No. So much radiation hit the counter that it couldn't keep up.
-
-The Earth is surrounded by a belt of fast particles: the Van Allen belt. Many of them are protons. How do they get there? Cosmic rays hit the top of the air, and knock neutrons out of it. A free neutron lives about 15 minutes on average. Then it falls apart, into a proton, an electron and an antineutrino. Some neutrons do that high above the Earth. The proton that comes out is very fast, and then it is caught.
 
 ## The physics: a push to the side
 
@@ -242,7 +242,7 @@ So the belt loses its protons slowly, and new ones come from the neutrons. That 
 - **Measured:** the mass and the charge of the proton, and the strength of the field of the Earth.
 - **Our choice:** steps of 0.1 milliseconds. At 15 degrees, steps of 1 millisecond put the lowest point at 417 kilometers instead of 465. Smaller steps than 0.1 milliseconds give the same answers.
 - **Left out:** Einstein. At this speed, the Lorentz factor is 1.0533. In reality, the circles are 5% larger and take 5% longer.
-- **Left out:** the real magnet in the Earth is tilted about 11 degrees, and its middle is some 450 to 500 kilometers away from the middle of the Earth. Above the South Atlantic Ocean, that brings the belt down to about 200 kilometers. The space station needs extra shielding there, and the Hubble telescope stops some of its measurements.
+- **Left out:** the real magnet in the Earth is tilted about 9 degrees, and its middle is about 600 kilometers away from the middle of the Earth. Above the South Atlantic Ocean, that brings the belt down to about 200 kilometers. The space station needs extra shielding there, and the Hubble telescope stops some of its measurements.
 - **Left out:** far away, the wind of the Sun pushes the field of the Earth out of shape.
 
 ## Extra challenges
@@ -266,7 +266,9 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **The belt, and the 50 megaelectronvolts:** [Van Allen radiation belt](https://en.wikipedia.org/wiki/Van_Allen_radiation_belt) on Wikipedia. Protons of more than 50 megaelectronvolts come from neutrons that fall apart.
 - **The neutron:** [Free neutron decay](https://en.wikipedia.org/wiki/Free_neutron_decay) on Wikipedia. On average, a neutron lives 878.4 seconds.
 - **The mirror:** [Magnetic mirror](https://en.wikipedia.org/wiki/Magnetic_mirror) on Wikipedia.
-- **The tilt, and the South Atlantic:** [South Atlantic Anomaly](https://en.wikipedia.org/wiki/South_Atlantic_Anomaly) on Wikipedia.
+- **The tilt:** [Wandering of the geomagnetic poles](https://www.ncei.noaa.gov/products/wandering-geomagnetic-poles), by NOAA.
+- **The middle of the magnet:** we calculated the 600 kilometers from the first eight numbers of [IGRF-14](https://www.ngdc.noaa.gov/IAGA/vmod/coeffs/igrf14coeffs.txt), the model of the field of the Earth, for the year 2025.
+- **The belt above the South Atlantic:** [South Atlantic Anomaly](https://en.wikipedia.org/wiki/South_Atlantic_Anomaly) on Wikipedia.
 - **The field of the Earth:** the [dipole model](https://en.wikipedia.org/wiki/Dipole_model_of_Earth%27s_magnetic_field) on Wikipedia.
 - **The map of the Earth:** the Blue Marble of NASA. See [the credits](../../../../docs/credits.md).
 

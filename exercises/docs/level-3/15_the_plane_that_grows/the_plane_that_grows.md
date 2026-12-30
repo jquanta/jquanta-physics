@@ -87,6 +87,8 @@ Then look up how fast Concorde flew. That was a passenger plane made of aluminum
 
 Two planes, two metals, and one formula. The engineers of Concorde first wanted to fly at Mach 2.2, but then the aluminum wouldn't last.
 
+So what goes wrong with a plane of aluminum? It gets too weak. It doesn't melt: that only happens at 660 °C.
+
 ![The temperature of the nose goes up in a curve, from 53 degrees below zero to 650 degrees at Mach 4. It crosses the limit of aluminum at Mach 2, and that of titanium at Mach 3.3](nose_chart.png)
 
 </details>
@@ -153,8 +155,9 @@ Fuel tanks have seams as well. In the YF-12, there were 3 km of them, filled wit
 - **A bridge in summer.** A steel bridge of 200 meters is −10 °C in winter and 40 °C in summer. How wide must its gaps be, all together? Use `Material.IRON`. Then look for them the next time you cross one.
 
 <details>
-<summary>Some answers</summary>
+<summary>The answers</summary>
 
+- About 1,050 °C at 24 km. In reality it is a bit less, because our formula is too simple for so much heat. Titanium is much too weak then. The rocket plane X-15 flew at Mach 6.7 in 1967, but only for a short time. Its skin was made of Inconel X, a metal with a lot of nickel. Metals like that melt only above about 1,260 °C.
 - White paint reflects sunlight. Something of 120 °C radiates about 3 times less than something of 250 °C, so for Concorde the Sun mattered more than it did for the Blackbird.
 - 120 mm. You feel those gaps when you ride over them.
 
@@ -169,5 +172,7 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **Titanium:** [Titanium](https://en.wikipedia.org/wiki/Titanium) on Wikipedia, for the expansion and the limit of 430 °C.
 - **Concorde and the limit of its aluminum:** [Concorde](https://en.wikipedia.org/wiki/Concorde) on Wikipedia.
 - **How well a surface radiates:** the [Engineering ToolBox](https://www.engineeringtoolbox.com/emissivity-coefficients-d_447.html), for black silicone paint and polished titanium.
+- **The melting point of aluminum:** [Aluminium](https://en.wikipedia.org/wiki/Aluminium) on Wikipedia.
+- **Mach 5:** [North American X-15](https://en.wikipedia.org/wiki/North_American_X-15) and [Inconel](https://en.wikipedia.org/wiki/Inconel), both on Wikipedia.
 
 **Next:** [Steal speed from Jupiter](../16_steal_speed_from_jupiter/steal_speed_from_jupiter.md)

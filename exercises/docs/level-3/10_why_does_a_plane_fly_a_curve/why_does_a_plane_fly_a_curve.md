@@ -2,7 +2,11 @@
 
 **On a map, the flight from Amsterdam to Vancouver makes a big curve to the north. Isn't a straight line shorter?**
 
-![On the left, a globe: the shortest way from Amsterdam to Vancouver goes high over Greenland, and the way with one compass course is longer. On the right, the same two ways on a flat map: now the long way looks straight, and the short way looks like a big curve](flight_routes.svg)
+![On the left, a globe with two ways from Amsterdam to Vancouver: the way the plane flies goes high over Greenland, and the way with one compass course stays further south. On the right, the same two ways on a flat map: now the compass course looks straight, and the way the plane flies looks like a big curve](flight_routes.svg)
+
+Amsterdam and Vancouver are almost equally far north. Vancouver is just a bit further south. So on the map, Vancouver is almost straight to the west. But on the screen in the plane, the little plane doesn't go west. It goes up to the north, toward Greenland, and only comes down again over Canada. Is the pilot wasting fuel?
+
+Airlines have flown this way for a long time. In 1955, Canadian Pacific started to fly from Vancouver to Amsterdam over the Arctic, with propeller planes. People called it the *polar route*. In this exercise, you find out why.
 
 - **Level:** 3, from about 17 years old
 - **Physics:** the shortest way over a round Earth, compass courses, and why a flat map can't tell the truth
@@ -11,11 +15,7 @@
 
 It helps if you have done [Throw a ball around the Earth](../6_throw_a_ball_around_the_earth/throw_a_ball_around_the_earth.md) first, for the arrows, and [Under a power line](../7_under_a_power_line/under_a_power_line.md), for the map.
 
-Amsterdam and Vancouver are almost equally far north. Vancouver is just a bit further south. So on the map, Vancouver is almost straight to the west. But on the screen in the plane, the little plane doesn't go west. It goes up to the north, toward Greenland, and only comes down again over Canada. Is the pilot wasting fuel?
-
-Airlines have flown this way for a long time. In 1955, Canadian Pacific started to fly from Vancouver to Amsterdam over the Arctic, with propeller planes. People called it the *polar route*. In this exercise, you find out why.
-
-Guess first: which way is shorter, the curve or the straight line on the map? And by how much: 10 kilometers, 100, or 1,000?
+**Guess first:** which way is shorter, the curve or the straight line on the map? And by how much: 10 kilometers, 100, or 1,000?
 
 ## The physics: the Earth is not flat
 
@@ -295,7 +295,7 @@ On the map, the curve looks much longer than the straight line. That is because 
 <summary>Some answers</summary>
 
 - Also 7,708 km. You leave Vancouver at 31.0° and arrive in Amsterdam at 146.6°. That is the course of step 4 *at the other end*, turned around: 211.0° - 180° = 31.0°, and 326.6° - 180° = 146.6°.
-- The great circle is 7,559 km, and the rhumb line 8,065 km. The great circle leaves Vancouver at 299.4°, and goes up to 55.3° north, near Alaska. Without the short way, Δλ would be 263.0° to the east. With `Math.IEEEremainder`, it is -97.0°: 97 degrees to the west, across the date line. The map draws both corridors fine across that line. But in this version of `SimpleMap`, the map starts at the wrong place, zoomed out, if you also add the airports as places. Then drag the map, or leave the places out.
+- The great circle is 7,559 km, and the rhumb line 8,065 km. The great circle leaves Vancouver at 299.4°, and goes up to 55.3° north, near Alaska. Without the short way, Δλ would be 263.0° to the east. With `Math.IEEEremainder`, it is -97.0°: 97 degrees to the west, across the date line. The map draws both corridors fine across that line. And the map starts above the Pacific Ocean, with both airports on it.
 - Both are 5,816 km. A line from pole to pole is a great circle, and it also has one course: 180°. So here, both routes are the same.
 - The map stretches every length 2.97 times, in every direction. So an area looks 2.97 × 2.97 = 8.8 times larger than on the equator. Africa is about 14 times larger than Greenland, but most of it is close to the equator, and Greenland is far in the north.
 

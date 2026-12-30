@@ -15,6 +15,8 @@ People call it the *belly flop*. Rockets are not made to fly sideways, and a swi
 - **Java:** records, interfaces, an autopilot that steers, reading a file with real measurements, and an animation with pictures that turn
 - **You get:** an empty file, the numbers of a real flight, and pictures of the ship and the tower. You design the program yourself
 
+**Guess first:** the ship lands with 20 tons of fuel. How much more would it need if it fell with its tail down all the way: about half a ton, 5 tons or 15 tons?
+
 Do [Catch a rocket with chopsticks](../11_catch_a_rocket_with_chopsticks/catch_a_rocket_with_chopsticks.md) first. There, your rocket only moved. This one also turns.
 
 ## Your ship
@@ -114,11 +116,11 @@ You found this number with a mass that we guessed. A heavier ship with a higher 
 
 Now find out what the belly is good for.
 
+**Guess first:** the ship keeps falling, and all its engines are off. Can it slow down?
+
 1. How fast is the ship at 8, 4 and 1 km? Compare it with the terminal speed at that height.
 2. Let the same ship fall with its tail down. Use the area of the circle, and a drag coefficient of 0.8. How fast is it now at 1 km?
 3. At 12 km, the ship has energy because of its height and because of its speed. How much of that has the air taken away when it is at 1 km? Calculate it for both ways to fall.
-
-Guess first: the ship keeps falling, and all its engines are off. Can it slow down?
 
 <details>
 <summary>Hint for the energy</summary>
@@ -161,7 +163,7 @@ The booster could not hang still on its three engines. Can the ship?
 | 2 | 1.42 | 3.54 |
 | 3 | 2.12 | 5.31 |
 
-With two or three engines, even the lowest power is more than the weight. Only with **one engine** can it hang still, at 56% of its power. So that is the engine to end with. The real ship does the same: on Flight 16 it went from three engines to two, and then to one.
+With two or three engines, even the lowest power is more than the weight. Only with **one engine** can it hang still, at 57% of its power. So that is the engine to end with. The real ship does the same: on Flight 16 it went from three engines to two, and then to one.
 
 </details>
 

@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="generator" content="pandoc 3.15" />
+  <meta name="generator" content="pandoc 3.14" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
   <title>Catch a rocket with chopsticks</title>
   <style>
@@ -60,7 +60,7 @@ padding: 0 4px; width: 4em;
 color: #aaaaaa;
 }
 pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa; padding-left: 4px; }
-div.sourceCode, :not(pre) > code.sourceCode
+div.sourceCode
 { }
 @media screen {
 pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
@@ -94,7 +94,27 @@ code span.st { color: #4070a0; }
 code span.va { color: #19177c; } 
 code span.vs { color: #4070a0; } 
 code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } 
-</style>
+@media print {
+html {
+color-scheme: light only;
+}
+html, body, pre, code {
+background-color: transparent;
+}
+body, a, a:visited, blockquote {
+color: black;
+}
+pre, code {
+padding: 0;
+}
+p, h2, h3 {
+orphans: 3;
+widows: 3;
+}
+h2, h3, h4 {
+page-break-after: avoid;
+}
+} </style>
   <style type="text/css">
 :root { color-scheme: light dark; --bg: light-dark(#fbfaf7, #1b1d21); --text: light-dark(#24292f, #e4e6ea); --soft: light-dark(#57606a, #a5adb8); --line: light-dark(#d9d6cf, #3b4048); --box: light-dark(#ffffff, #24272c); --accent: light-dark(#b8431f, #ff9a6b); --code: light-dark(#f3f1ea, #2b2f36); }
 :root[data-theme="light"] { color-scheme: light; }
@@ -144,8 +164,8 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 <h1 id="catch-a-rocket-with-chopsticks">Catch a rocket with
 chopsticks</h1>
 <p><strong>A rocket booster as high as a 20-floor building falls from
-space, at four times the speed of sound. It has no legs. Can you stop it
-exactly between the two arms of a tower?</strong></p>
+the edge of space, at four times the speed of sound. It has no legs. Can
+you stop it exactly between the two arms of a tower?</strong></p>
 <p><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDIwIiBmb250LWZhbWlseT0iSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBdCBzdW5yaXNlLCBhIHJvY2tldCBib29zdGVyIG9mIDcxIG1ldGVycyBoaWdoIGNvbWVzIGRvd24gb24gaXRzIGZsYW1lLCBiZXR3ZWVuIHRoZSB0d28gb3BlbiBhcm1zIG9mIGEgbGF1bmNoIHRvd2VyLiBBIGRhc2hlZCBsaW5lIHNob3dzIGl0cyB3YXkgYmFjayBmcm9tIDk2IGtpbG9tZXRlcnMgaGlnaCI+CjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0ic2t5IiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMGIxMDI2Ii8+PHN0b3Agb2Zmc2V0PSIuNDUiIHN0b3AtY29sb3I9IiMyYjNhNmIiLz48c3RvcCBvZmZzZXQ9Ii43NSIgc3RvcC1jb2xvcj0iI2EwNTY3YSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmYjA3MiIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJzdGVlbCIgeDE9IjAiIHgyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiM3ZDg2OTYiLz48c3RvcCBvZmZzZXQ9Ii4zNSIgc3RvcC1jb2xvcj0iI2Y0ZjZmYSIvPjxzdG9wIG9mZnNldD0iLjY1IiBzdG9wLWNvbG9yPSIjYzNjYWQ2Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNWI2MzcyIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImZpcmUiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmZmZiZTYiLz48c3RvcCBvZmZzZXQ9Ii4zNSIgc3RvcC1jb2xvcj0iI2ZmZDE2NiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmN2EyZiIgc3RvcC1vcGFjaXR5PSIwIi8+PC9saW5lYXJHcmFkaWVudD48cmFkaWFsR3JhZGllbnQgaWQ9Imdsb3ciPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZmYzQ2YiIgc3RvcC1vcGFjaXR5PSIuNzUiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZjhhM2MiIHN0b3Atb3BhY2l0eT0iMCIvPjwvcmFkaWFsR3JhZGllbnQ+PC9kZWZzPgo8cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQyMCIgcng9IjEyIiBmaWxsPSJ1cmwoI3NreSkiLz4KPGcgZmlsbD0iI2ZmZiI+PGNpcmNsZSBjeD0iNzE5IiBjeT0iMTc2IiByPSIwLjgiIG9wYWNpdHk9IjAuMjMiLz48Y2lyY2xlIGN4PSI0ODgiIGN5PSI3MyIgcj0iMC44IiBvcGFjaXR5PSIwLjY4Ii8+PGNpcmNsZSBjeD0iMTcyIiBjeT0iMzgiIHI9IjEuMyIgb3BhY2l0eT0iMC44MyIvPjxjaXJjbGUgY3g9IjQ5MiIgY3k9IjczIiByPSIxLjgiIG9wYWNpdHk9IjAuNjgiLz48Y2lyY2xlIGN4PSI1NjgiIGN5PSIzNiIgcj0iMSIgb3BhY2l0eT0iMC44NCIvPjxjaXJjbGUgY3g9IjI1IiBjeT0iNjUiIHI9IjEuOCIgb3BhY2l0eT0iMC43MiIvPjxjaXJjbGUgY3g9IjI5OCIgY3k9IjU2IiByPSIxLjgiIG9wYWNpdHk9IjAuNzYiLz48Y2lyY2xlIGN4PSIxNzUiIGN5PSIyOCIgcj0iMSIgb3BhY2l0eT0iMC44OCIvPjxjaXJjbGUgY3g9IjY0NCIgY3k9IjE2OCIgcj0iMS44IiBvcGFjaXR5PSIwLjI3Ii8+PGNpcmNsZSBjeD0iMTQxIiBjeT0iNDMiIHI9IjAuOCIgb3BhY2l0eT0iMC44MSIvPjxjaXJjbGUgY3g9IjE3IiBjeT0iNjMiIHI9IjEiIG9wYWNpdHk9IjAuNzMiLz48Y2lyY2xlIGN4PSIxODEiIGN5PSI1MiIgcj0iMS4zIiBvcGFjaXR5PSIwLjc3Ii8+PGNpcmNsZSBjeD0iMzMzIiBjeT0iNjAiIHI9IjEiIG9wYWNpdHk9IjAuNzQiLz48Y2lyY2xlIGN4PSIxOTgiIGN5PSIxODYiIHI9IjEiIG9wYWNpdHk9IjAuMTkiLz48Y2lyY2xlIGN4PSI0MDQiIGN5PSI4NiIgcj0iMC44IiBvcGFjaXR5PSIwLjYzIi8+PGNpcmNsZSBjeD0iMzgxIiBjeT0iMTE2IiByPSIxIiBvcGFjaXR5PSIwLjUiLz48Y2lyY2xlIGN4PSIxNjEiIGN5PSI3NyIgcj0iMC44IiBvcGFjaXR5PSIwLjY3Ii8+PGNpcmNsZSBjeD0iMzUxIiBjeT0iODciIHI9IjAuOCIgb3BhY2l0eT0iMC42MiIvPjxjaXJjbGUgY3g9IjYyMiIgY3k9IjE4MyIgcj0iMS4zIiBvcGFjaXR5PSIwLjIiLz48Y2lyY2xlIGN4PSI3OSIgY3k9Ijg5IiByPSIxLjMiIG9wYWNpdHk9IjAuNjEiLz48Y2lyY2xlIGN4PSIzMjUiIGN5PSIxMzMiIHI9IjEuMyIgb3BhY2l0eT0iMC40MiIvPjxjaXJjbGUgY3g9IjIwMSIgY3k9IjEzMyIgcj0iMS44IiBvcGFjaXR5PSIwLjQyIi8+PGNpcmNsZSBjeD0iMjc0IiBjeT0iMTUiIHI9IjEuMyIgb3BhY2l0eT0iMC45MyIvPjxjaXJjbGUgY3g9IjQyNSIgY3k9IjE0IiByPSIxLjgiIG9wYWNpdHk9IjAuOTQiLz48Y2lyY2xlIGN4PSIzODYiIGN5PSIxMDYiIHI9IjAuOCIgb3BhY2l0eT0iMC41NCIvPjxjaXJjbGUgY3g9IjQ3NSIgY3k9IjIxIiByPSIxIiBvcGFjaXR5PSIwLjkxIi8+PGNpcmNsZSBjeD0iNzg1IiBjeT0iNzIiIHI9IjEuOCIgb3BhY2l0eT0iMC42OSIvPjxjaXJjbGUgY3g9IjM2NCIgY3k9IjE0MSIgcj0iMS4zIiBvcGFjaXR5PSIwLjM5Ii8+PGNpcmNsZSBjeD0iNTQ5IiBjeT0iNzQiIHI9IjEuOCIgb3BhY2l0eT0iMC42OCIvPjxjaXJjbGUgY3g9IjEyMiIgY3k9IjE2MCIgcj0iMS4zIiBvcGFjaXR5PSIwLjMiLz48Y2lyY2xlIGN4PSIzMTQiIGN5PSIxOSIgcj0iMS44IiBvcGFjaXR5PSIwLjkyIi8+PGNpcmNsZSBjeD0iMTA1IiBjeT0iNjMiIHI9IjEuMyIgb3BhY2l0eT0iMC43MyIvPjxjaXJjbGUgY3g9IjUzNyIgY3k9IjE2NiIgcj0iMS4zIiBvcGFjaXR5PSIwLjI4Ii8+PGNpcmNsZSBjeD0iMTYzIiBjeT0iOTciIHI9IjEuMyIgb3BhY2l0eT0iMC41OCIvPjxjaXJjbGUgY3g9IjczMSIgY3k9IjE0OSIgcj0iMC44IiBvcGFjaXR5PSIwLjM1Ii8+PGNpcmNsZSBjeD0iMzMxIiBjeT0iMTg1IiByPSIxLjMiIG9wYWNpdHk9IjAuMiIvPjxjaXJjbGUgY3g9IjMyNSIgY3k9IjU1IiByPSIwLjgiIG9wYWNpdHk9IjAuNzYiLz48Y2lyY2xlIGN4PSI1MDciIGN5PSI1MSIgcj0iMC44IiBvcGFjaXR5PSIwLjc4Ii8+PGNpcmNsZSBjeD0iOTQiIGN5PSIxNjMiIHI9IjEuOCIgb3BhY2l0eT0iMC4yOSIvPjxjaXJjbGUgY3g9IjQ0IiBjeT0iNzAiIHI9IjEuMyIgb3BhY2l0eT0iMC43Ii8+PGNpcmNsZSBjeD0iMjY4IiBjeT0iMTI2IiByPSIxLjgiIG9wYWNpdHk9IjAuNDUiLz48Y2lyY2xlIGN4PSIxNjEiIGN5PSIyNCIgcj0iMC44IiBvcGFjaXR5PSIwLjkiLz48Y2lyY2xlIGN4PSI1MTciIGN5PSI5NSIgcj0iMSIgb3BhY2l0eT0iMC41OSIvPjxjaXJjbGUgY3g9IjE0NSIgY3k9IjE1NCIgcj0iMSIgb3BhY2l0eT0iMC4zMyIvPjxjaXJjbGUgY3g9IjY1NyIgY3k9IjExNSIgcj0iMC44IiBvcGFjaXR5PSIwLjUiLz48Y2lyY2xlIGN4PSIxODQiIGN5PSIxMjEiIHI9IjEuMyIgb3BhY2l0eT0iMC40NyIvPjxjaXJjbGUgY3g9IjE2NCIgY3k9IjI1IiByPSIxLjgiIG9wYWNpdHk9IjAuODkiLz48Y2lyY2xlIGN4PSIzMTMiIGN5PSI0NiIgcj0iMS44IiBvcGFjaXR5PSIwLjgiLz48Y2lyY2xlIGN4PSI1MTEiIGN5PSIxODYiIHI9IjEuMyIgb3BhY2l0eT0iMC4xOSIvPjxjaXJjbGUgY3g9IjUwMiIgY3k9IjgwIiByPSIxLjMiIG9wYWNpdHk9IjAuNjUiLz48Y2lyY2xlIGN4PSI0OTMiIGN5PSIxMTMiIHI9IjEiIG9wYWNpdHk9IjAuNTEiLz48Y2lyY2xlIGN4PSIxMjciIGN5PSIxMDYiIHI9IjEiIG9wYWNpdHk9IjAuNTQiLz48Y2lyY2xlIGN4PSI2NTQiIGN5PSIxMzciIHI9IjEuMyIgb3BhY2l0eT0iMC40Ii8+PGNpcmNsZSBjeD0iMTk2IiBjeT0iMzIiIHI9IjEuOCIgb3BhY2l0eT0iMC44NiIvPjxjaXJjbGUgY3g9IjI5MCIgY3k9IjE0MSIgcj0iMS4zIiBvcGFjaXR5PSIwLjM5Ii8+PC9nPgo8cGF0aCBkPSJNNzQyIDI4QzU4MCAyOCA0MDggMjIgMzYzIDYyLjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1kYXNoYXJyYXk9IjMgOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIuODUiLz48Y2lyY2xlIGN4PSI3NDIiIGN5PSIyOCIgcj0iNSIgZmlsbD0iI2ZmZiIvPgo8cGF0aCBkPSJNMCAzOTJIODAwVjQwOFE4MDAgNDIwIDc4OCA0MjBIMTJRMCA0MjAgMCA0MDhaIiBmaWxsPSIjMmEyMjMzIi8+CjxnIHN0cm9rZT0iIzE3MWIyNyIgc3Ryb2tlLXdpZHRoPSI0Ij48cGF0aCBkPSJNMzM4IDM5MkwzNDMgMzUwLjJNMzUxIDM5MlYzNTAuMk0zNjUgMzkyVjM1MC4yTTM3OCAzOTJMMzczIDM1MC4yIi8+PC9nPjxyZWN0IHg9IjMzNCIgeT0iMzQ1LjgiIHdpZHRoPSI0OCIgaGVpZ2h0PSI4IiBmaWxsPSIjMTcxYjI3Ii8+CjxnIHN0cm9rZT0iIzE3MWIyNyIgZmlsbD0ibm9uZSI+PGcgc3Ryb2tlLXdpZHRoPSI0Ij48cGF0aCBkPSJNMjg3IDM5MlY3MC44TTMxMyAzOTJWNzAuOE0zMDAgNzAuOFY0OC44Ii8+PC9nPjxwYXRoIHN0cm9rZS13aWR0aD0iMiIgZD0iTTI4NyAzOTIuMEwzMTMgMzYyLjhNMzEzIDM5Mi4wTDI4NyAzNjIuOE0yODcgMzYyLjhIMzEzTTI4NyAzNjIuOEwzMTMgMzMzLjZNMzEzIDM2Mi44TDI4NyAzMzMuNk0yODcgMzMzLjZIMzEzTTI4NyAzMzMuNkwzMTMgMzA0LjRNMzEzIDMzMy42TDI4NyAzMDQuNE0yODcgMzA0LjRIMzEzTTI4NyAzMDQuNEwzMTMgMjc1LjJNMzEzIDMwNC40TDI4NyAyNzUuMk0yODcgMjc1LjJIMzEzTTI4NyAyNzUuMkwzMTMgMjQ2LjBNMzEzIDI3NS4yTDI4NyAyNDYuME0yODcgMjQ2LjBIMzEzTTI4NyAyNDYuMEwzMTMgMjE2LjhNMzEzIDI0Ni4wTDI4NyAyMTYuOE0yODcgMjE2LjhIMzEzTTI4NyAyMTYuOEwzMTMgMTg3LjZNMzEzIDIxNi44TDI4NyAxODcuNk0yODcgMTg3LjZIMzEzTTI4NyAxODcuNkwzMTMgMTU4LjRNMzEzIDE4Ny42TDI4NyAxNTguNE0yODcgMTU4LjRIMzEzTTI4NyAxNTguNEwzMTMgMTI5LjNNMzEzIDE1OC40TDI4NyAxMjkuM00yODcgMTI5LjNIMzEzTTI4NyAxMjkuM0wzMTMgMTAwLjFNMzEzIDEyOS4zTDI4NyAxMDAuMU0yODcgMTAwLjFIMzEzTTI4NyAxMDAuMUwzMTMgNzAuOU0zMTMgMTAwLjFMMjg3IDcwLjlNMjg3IDcwLjlIMzEzIi8+PC9nPgo8ZWxsaXBzZSBjeD0iMzU4IiBjeT0iMjY0LjQiIHJ4PSI2NCIgcnk9Ijc0IiBmaWxsPSJ1cmwoI2dsb3cpIi8+PHBhdGggZD0iTTM1MCAyMzMuNlEzNDggMjY0LjQgMzU4IDMwOC40UTM2OCAyNjQuNCAzNjYgMjMzLjZaIiBmaWxsPSJ1cmwoI2ZpcmUpIi8+PHBhdGggZD0iTTM1NC41IDIzMy42TDM1OCAyNzEuMEwzNjEuNSAyMzMuNloiIGZpbGw9IiNmZmYiLz4KPHBhdGggZD0iTTMwMCAxNjUuNEgzNzgiIHN0cm9rZT0iIzBmMTMxZCIgc3Ryb2tlLXdpZHRoPSI1Ii8+CjxyZWN0IHg9IjM0OCIgeT0iNzcuNCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjE1Ni4yIiBmaWxsPSJ1cmwoI3N0ZWVsKSIvPjxyZWN0IHg9IjM0OCIgeT0iMjEzLjgiIHdpZHRoPSIyMCIgaGVpZ2h0PSIxOS44IiBmaWxsPSIjMjYyYTM1IiBvcGFjaXR5PSIuNTUiLz48cmVjdCB4PSIzNDgiIHk9Ijc3LjQiIHdpZHRoPSIyMCIgaGVpZ2h0PSI3IiBmaWxsPSIjMjYyYTM1Ii8+PHBhdGggZD0iTTM0OCAxMjEuNEgzNjhNMzQ4IDE1Ni42SDM2OE0zNDggMTkxLjhIMzY4IiBzdHJva2U9IiM4Yjk0YTUiIHN0cm9rZS13aWR0aD0iLjgiLz48ZyBmaWxsPSIjM2E0MDUwIj48cmVjdCB4PSIzNDAiIHk9Ijg4LjQiIHdpZHRoPSI4IiBoZWlnaHQ9IjkiLz48cmVjdCB4PSIzNjgiIHk9Ijg4LjQiIHdpZHRoPSI4IiBoZWlnaHQ9IjkiLz48cmVjdCB4PSIzNTQiIHk9Ijg4LjQiIHdpZHRoPSI4IiBoZWlnaHQ9IjkiLz48L2c+CjxyZWN0IHg9IjI4NCIgeT0iMTU2LjYiIHdpZHRoPSIzMiIgaGVpZ2h0PSIxOS44IiBmaWxsPSIjMGYxMzFkIi8+PHBhdGggZD0iTTMxMyAxNzIuMEwzODQgMTgwLjgiIHN0cm9rZT0iIzBmMTMxZCIgc3Ryb2tlLXdpZHRoPSI3Ii8+PHBhdGggZD0iTTMxNyAxNjguNUwzODQgMTc2LjgiIHN0cm9rZT0iI2ZmZDE2NiIgc3Ryb2tlLXdpZHRoPSIxLjYiLz4KPGcgZmlsbD0iI2ZmZiI+PHRleHQgeD0iNzQyIiB5PSI2MiIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC13ZWlnaHQ9ImJvbGQiPjk2IGttIGhpZ2g8L3RleHQ+PHRleHQgeD0iNzQyIiB5PSI4NCIgdGV4dC1hbmNob3I9ImVuZCI+RW5naW5lcyBvZmY8L3RleHQ+PHRleHQgeD0iNDUyIiB5PSIyNTMuNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtc2l6ZT0iMjQiPlRocmVlIGVuZ2luZXMgb248L3RleHQ+PHRleHQgeD0iNDUyIiB5PSIyNzkuNCI+NzEgbWV0ZXJzIG9mIHN0ZWVsLDwvdGV4dD48dGV4dCB4PSI0NTIiIHk9IjMwMS40Ij5hbmQgaXQgaGFzIG5vIGxlZ3M8L3RleHQ+PHRleHQgeD0iMjU4IiB5PSIxNTAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtd2VpZ2h0PSJib2xkIj5Ud28gYXJtczwvdGV4dD48dGV4dCB4PSIyNTgiIHk9IjE3MiIgdGV4dC1hbmNob3I9ImVuZCI+MTAwIG1ldGVycyB1cDwvdGV4dD48L2c+Cjwvc3ZnPgo=" alt="At sunrise, a silver booster of 71 meters high comes down on its flame, between the two arms of a launch tower. A dashed line shows its way back from 96 km high" /></p>
 <p>On 13 October 2024, SpaceX launched the fifth test flight of
 Starship, from Starbase in Texas. After 2 minutes and 40 seconds, the
@@ -171,6 +191,9 @@ into</li>
 flight, and pictures of the booster and the tower. You design the
 program yourself</li>
 </ul>
+<p><strong>Guess first:</strong> the engines must start at exactly the
+right moment. Too early, and the fuel runs out. Too late, and you crash.
+How many seconds do you have to press the button: about 2, 15 or 60?</p>
 <p>It helps if you have done <a href="../1_land_on_the_moon/land_on_the_moon.html">Land on the Moon</a>
 first. This is the same idea, but with air, and with a lot more
 rocket.</p>
@@ -262,8 +285,8 @@ distances and two speeds.</p>
 <span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>        <span class="co">// Return a new Booster, 0.01 seconds later</span></span>
 <span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>    <span class="op">}</span></span>
 <span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
-<p>In a flight from space, only <code>up</code> changes.
-<code>Math.hypot</code> gives you the total speed.</p>
+<p>Without air, only <code>up</code> changes. <code>Math.hypot</code>
+gives you the total speed.</p>
 </details>
 
 <details>
@@ -350,6 +373,8 @@ coefficient must be higher too.</p>
 <p>Without air, you arrive at 5,276 km/h. With air, it is only about
 1,300. So the air does most of the braking, and it costs no fuel at
 all!</p>
+<p><strong>Guess first:</strong> does the air push the hardest where the
+booster is fastest?</p>
 <p>Let your program find out:</p>
 <ol type="1">
 <li>How many times faster than sound does the booster go? Use
@@ -359,8 +384,6 @@ with the weight of the booster.</li>
 <li>If the engines stay off, where does it become slower than
 sound?</li>
 </ol>
-<p>Guess first: does the air push the hardest where the booster is
-fastest?</p>
 <details>
 <summary>The answer</summary>
 
@@ -371,7 +394,7 @@ already slowed down to 3,196 km/h there. But the air is much thicker
 than at 26 km, and that matters more. The air pushes with 14 million
 newtons, 5.7 times the weight of the booster.</li>
 <li>Only at about 1,280 meters. So when the engines start, it is still a
-little faster than sound. That is why people near the tower hear a sonic
+little faster than sound. People near the tower hear a loud sonic
 boom.</li>
 </ol>
 </details>
