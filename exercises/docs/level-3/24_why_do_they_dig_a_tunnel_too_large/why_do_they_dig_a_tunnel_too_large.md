@@ -13,7 +13,7 @@ Most of the rock is hard granite. But at Sedrun, 800 meters deep, the mountain w
 - **Java:** a calculation that walks into the mountain in small steps, and a search
 - **You get:** the numbers of the rock
 
-Guess first: how far around the tunnel does the rock break? 1, 5 or 15 meters?
+**Guess first:** at 500 meters deep, the wall of a tunnel in this rock comes in 25 centimeters. How far does it come in twice as deep, if you push back just as hard: about 35 centimeters, 50 centimeters, or more than a meter?
 
 ## Step 1: the weight of a mountain
 
@@ -54,6 +54,8 @@ It must carry 42 megapascals, and it can take 0.96. Even if you help it with 1 m
 </details>
 
 ## Step 3: how far does it break?
+
+The picture at the top says 24 meters. Now you find out where that number comes from.
 
 Rock that is broken isn't gone. It still pushes as hard as it can, and it holds the rock behind it. So every layer is a bit stronger than the one before. Somewhere in the mountain, it's strong enough.
 
@@ -166,7 +168,7 @@ Kalman Kovári, a professor from Zurich who worked on this tunnel, published som
 <details>
 <summary>The answer</summary>
 
-0.25, 0.12, 1.3 and 0.64 meters. That's close! And the most important thing is the same: twice as deep is not twice as bad, but five times.
+0.25, 0.12, 1.3 and 0.64 meters. That's close! And the most important thing is the same, and it answers the question at the start: twice as deep is not twice as bad, but five times.
 
 </details>
 
@@ -191,7 +193,7 @@ Through the Gotthard, there are now about 130 to 160 trains on a working day, an
 - **Extra work.** How many cubic meters of rock did they dig too much, for every meter of tunnel? Without the extra room, the hole has a radius of 5.8 meters.
 
 <details>
-<summary>Some answers</summary>
+<summary>The answers</summary>
 
 - **Too deep:** about 10 meters, and that's more than the radius of the hole. So the tunnel closes completely. Luckily, the rock at that depth was hard.
 - **Not deep at all:** 18 meters.

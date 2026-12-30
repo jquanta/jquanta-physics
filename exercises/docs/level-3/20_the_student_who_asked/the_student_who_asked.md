@@ -17,7 +17,7 @@ How dangerous was the tower really? Engineers still disagree about that. The las
 - **Java:** vectors with sine and cosine, a search for the worst case, and chance
 - **You get:** the size of the tower, and its eight braces in one tier
 
-Guess first: LeMessurier found that the wind from the corner pulls 40% harder at some of the braces. How much harder does it pull at the bolts? 20%, 40% or 160%?
+**Guess first:** LeMessurier found that the wind from the corner pulls 40% harder at some of the braces. How much harder does it pull at the bolts: 20%, 40% or 160%?
 
 ## Step 1: the wind
 
@@ -183,7 +183,7 @@ You used the *same* push for every direction. But wind against a flat wall also 
 
 1. 66%.
 2. The brace gets **93%**, and the bolts 75%. So now the wind against the wall is the worst!
-3. The question was right. Until then, nobody at the office had checked that wind for this building. The answer of 1978 was the best that they had. With better measurements, the wind from the corner isn't worse, and maybe the building was never in so much danger.
+3. The question was right. Early on, LeMessurier had looked at wind from other directions, but he thought that the wind straight against a wall was the worst. So he mostly calculated with that one. After the question, he calculated the corner again, now with the bolts. The answer of 1978 was the best that they had. With better measurements, the wind from the corner isn't worse, and maybe the building was never in so much danger.
 
 </details>
 
@@ -211,7 +211,7 @@ Nobody told the people in the neighborhood. There was a secret plan to evacuate 
 - **Nothing may be left.** Add up the forces of all eight braces, for wind from any direction. What do you find, and why must it be so?
 
 <details>
-<summary>Some answers</summary>
+<summary>The answers</summary>
 
 - **A lighter building:** 96% more. The percentage is lower, but the bolts are pulled harder: 2.97 MN and not 2.37. So no.
 - **Columns at the corners:** 0 or 90 degrees, straight against a wall. That's why nobody worried about corners.

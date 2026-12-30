@@ -115,6 +115,8 @@ Now open both slits.
 
 The bright lines are 184 micrometers apart. That is the wavelength × 1 meter ÷ the distance between the slits.
 
+And your guess? The brightest place is in the middle, behind the wall between the slits. The strength is 4 there, and small balls would only give 2.
+
 </details>
 
 Think about that dark place. With one slit open, many electrons land there. You open a second door, and *nobody* arrives there anymore. With balls, that's impossible.
@@ -219,7 +221,7 @@ Is there a limit to how large a thing can be, and still go two ways at once? Nob
 - **Do it at home, with light.** You have a red laser pointer of 650 nanometers, and a wall at 3 meters. You want stripes that are 1 centimeter apart. How far apart must your slits be?
 
 <details>
-<summary>Some answers</summary>
+<summary>The answers</summary>
 
 - **A football of atoms:** 2.5 picometers. That's shorter than the wave of our electrons, although it's much slower.
 - **Close one slit:** yes, only one smooth fan is left.
@@ -234,7 +236,7 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **The experiment:** R. Bach and others, [Controlled double-slit electron diffraction](https://iopscience.iop.org/article/10.1088/1367-2630/15/3/033018/meta), New Journal of Physics (2013), and the [news release](https://www.eurekalert.org/news-releases/831858).
 - **The words of Feynman:** [The Feynman Lectures on Physics](https://www.feynmanlectures.caltech.edu/III_01.html), part 3, chapter 1.
 - **The wavelength of a particle:** [Matter wave](https://en.wikipedia.org/wiki/Matter_wave) on Wikipedia.
-- **The heavy clumps:** the [group in Vienna](https://arndt.univie.ac.at/research/quantum-foundations/matter-wave-mass-record/) of Markus Arndt.
+- **The heavy clumps:** the [group in Vienna](https://arndt.univie.ac.at/research/quantum-foundations/matter-wave-mass-record/) of Markus Arndt, and [their news of 2026](https://www.univie.ac.at/en/news/detail/metal-clumps-in-quantum-state-vienna-research-team-breaks-records).
 - **The two steps of the film:** P. B. Visscher, "A fast explicit algorithm for the time-dependent Schrödinger equation", Computers in Physics (1991).
 
 **Next:** [Which buildings does an earthquake choose?](../23_which_buildings_does_an_earthquake_choose/which_buildings_does_an_earthquake_choose.md)
