@@ -151,6 +151,8 @@ code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
 code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
 code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+
+@media print { :root, :root[data-theme] { color-scheme: light only; } }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -217,9 +219,8 @@ energy, its <strong>rotational energy</strong>:</p>
 <p><strong>E = ½ × I × ω²</strong></p>
 <p>The friction takes that energy away, bit by bit, and turns it into
 heat. When it is all gone, the spinner stops.</p>
-<p>You don&#39;t have to type these formulas. They are in
-<code>AngularMotion</code>, in the
-<code>jquanta.physics.mechanics</code> package. DJUnits has the
+<p>You don&#39;t have to type these formulas. They are in <a href="https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/mechanics/AngularMotion.java"><code>AngularMotion</code></a>,
+in the <code>jquanta.physics.mechanics</code> package. DJUnits has the
 quantities <code>AngularVelocity</code> (in <code>rad_s</code>),
 <code>AngularAcceleration</code> (in <code>rad_s2</code>),
 <code>Angle</code> and <code>Torque</code>. It has no quantity for a

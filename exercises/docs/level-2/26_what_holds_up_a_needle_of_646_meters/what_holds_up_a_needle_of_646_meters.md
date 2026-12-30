@@ -101,7 +101,7 @@ Look at the end: length *squared*. A piece that is half as long can carry four t
 
 1. Finish the method `limit`.
 2. Finish the method `above`: the weight of everything above a height. Act as if every meter is equally heavy.
-3. Finish the method `pieces`. It cuts the mast at every row of `CABLES`. How many times enough can every piece carry?
+3. Finish the method `pieces`. It cuts the mast at every row of [`CABLES`](https://github.com/jquanta/jquanta-physics/blob/master/exercises/src/main/java/jquanta/physics/exercises/level2/ANeedleOf646Meters.java#L30). How many times enough can every piece carry?
 
 <details>
 <summary>Hint</summary>

@@ -122,7 +122,7 @@ So just by living here, you get about **47 bananas a day**. An X-ray of your lun
 
 Your lungs absorb 1 milligray of X-rays. The lungs of somebody else absorb 1 milligray of alpha particles. That happens for real: radon is a radioactive gas from the ground and from the stones of houses. You breathe it in, and inside your lungs it sends out alpha particles.
 
-What is the equivalent dose of both? `Radiation` in the library knows the formula and the weighting factors.
+What is the equivalent dose of both? [`Radiation`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/modern/Radiation.java) in the library knows the formula and the weighting factors.
 
 <details>
 <summary>Hint</summary>

@@ -290,7 +290,7 @@ So go outside in February 2027, and look for a bright, orange star that doesn't 
 
 - **The angles at the start:** [Approximate positions of the planets](https://ssd.jpl.nasa.gov/planets/approx_pos.html) of JPL, a part of NASA, rounded. They are made for circles, so they are not exactly where the planets really were.
 - **The real places:** the [Horizons system](https://ssd.jpl.nasa.gov/horizons/), also of JPL.
-- **The orbits:** the [fact sheets](https://nssdc.gsfc.nasa.gov/planetary/factsheet/) of NASA. They are in `SolarSystem`.
+- **The orbits:** the [fact sheets](https://nssdc.gsfc.nasa.gov/planetary/factsheet/) of NASA. They are in [`SolarSystem`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/space/SolarSystem.java).
 - **The models with wheels:** [Orrery](https://en.wikipedia.org/wiki/Orrery), [Eise Eisinga Planetarium](https://en.wikipedia.org/wiki/Eise_Eisinga_Planetarium) and [Christiaan Huygens](https://en.wikipedia.org/wiki/Christiaan_Huygens) on Wikipedia. You can visit [the one in Franeker](https://eisinga-planetarium.nl/en/).
 - **The ellipse:** [Johannes Kepler](https://en.wikipedia.org/wiki/Johannes_Kepler) on Wikipedia.
 - **The loops:** [Apparent retrograde motion](https://en.wikipedia.org/wiki/Apparent_retrograde_motion) on Wikipedia.

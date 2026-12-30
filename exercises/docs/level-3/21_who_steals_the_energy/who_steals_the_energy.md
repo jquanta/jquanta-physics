@@ -26,7 +26,7 @@ When a particle falls apart, nature is a strict bookkeeper. These are the same b
 - the **baryon number**: 1 for a proton or a neutron
 - the **lepton number**: 1 for an electron and its family, and -1 for their antiparticles
 
-The enum `Particle` in the library knows these numbers and the mass, for nine particles.
+The enum [`Particle`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/particles/Particle.java) in the library knows these numbers and the mass, for nine particles.
 
 ## Step 1: the energy that comes free
 

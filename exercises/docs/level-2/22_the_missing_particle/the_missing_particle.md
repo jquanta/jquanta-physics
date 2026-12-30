@@ -52,7 +52,7 @@ for (int i = 0; i < 3; i++) {
 
 ## Step 2: which one is missing?
 
-`FOUND` has the nine particles, each with its charge and its strangeness.
+[`FOUND`](https://github.com/jquanta/jquanta-physics/blob/master/exercises/src/main/java/jquanta/physics/exercises/level2/TheMissingParticle.java#L23-L27) has the nine particles, each with its charge and its strangeness.
 
 1. Finish the method `find`. It searches for a particle with the same charge and the same strangeness as your baryon.
 2. Which baryon was not found yet? What must its charge and its strangeness be?

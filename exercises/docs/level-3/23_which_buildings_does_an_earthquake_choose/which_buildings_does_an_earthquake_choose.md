@@ -48,7 +48,7 @@ We act as if a building is one mass on a spring. If you stand on the ground that
 - the building pulls itself back: `-stiffness × leans`
 - it calms down: `-2 × damping × ω × speed`, with ω = √stiffness
 
-Finish the method `furthest`. Go through the whole earthquake `LAKE` in small steps, and remember how far the building leans at most. For now, `strength` isn't used. How far do buildings of 3, 10, 20 and 44 floors lean?
+Finish the method `furthest`. Go through the whole earthquake [`LAKE`](https://github.com/jquanta/jquanta-physics/blob/master/exercises/src/main/java/jquanta/physics/exercises/level3/WhichBuildingsFall.java#L40) in small steps, and remember how far the building leans at most. For now, `strength` isn't used. How far do buildings of 3, 10, 20 and 44 floors lean?
 
 <details>
 <summary>Hint</summary>
@@ -152,9 +152,9 @@ A building of 10 floors goes the other way. It swings in 1 second, so at first i
 
 In 1985, thirteen large hospitals in Mexico City fell down or were badly damaged, just when they were needed the most. How do you build one that always keeps working?
 
-In Los Angeles, there is a hospital of seven floors that stands on 149 blocks of rubber, many of them with lead inside. The rubber makes it slow: it swings in 1.3 seconds, and not in 0.8. The lead calms it down. In 1994, a strong earthquake came. The hospital stood on hard ground, which shakes much faster than mud: `HARD_GROUND`.
+In Los Angeles, there is a hospital of seven floors that stands on 149 blocks of rubber, many of them with lead inside. The rubber makes it slow: it swings in 1.3 seconds, and not in 0.8. The lead calms it down. In 1994, a strong earthquake came. The hospital stood on hard ground, which shakes much faster than mud: [`HARD_GROUND`](https://github.com/jquanta/jquanta-physics/blob/master/exercises/src/main/java/jquanta/physics/exercises/level3/WhichBuildingsFall.java#L42).
 
-1. What does the `HOSPITAL` feel there? And what `ON_RUBBER`?
+1. What does the [`HOSPITAL`](https://github.com/jquanta/jquanta-physics/blob/master/exercises/src/main/java/jquanta/physics/exercises/level3/WhichBuildingsFall.java#L45) feel there? And what [`ON_RUBBER`](https://github.com/jquanta/jquanta-physics/blob/master/exercises/src/main/java/jquanta/physics/exercises/level3/WhichBuildingsFall.java#L46)?
 2. Now put the same hospital in Mexico City, on `LAKE`. Is rubber a good idea there?
 
 <details>

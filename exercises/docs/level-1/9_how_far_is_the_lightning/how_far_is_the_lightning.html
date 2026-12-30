@@ -151,6 +151,8 @@ code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
 code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
 code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+
+@media print { :root, :root[data-theme] { color-scheme: light only; } }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -178,8 +180,8 @@ between light and sound</h2>
 you, but light is <em>much</em> faster. So the light arrives first, and
 then you wait for the sound.</p>
 <p>Sound needs air to travel through. In warm air it goes a bit faster
-than in cold air. The class <code>Waves</code> in the library knows how
-fast.</p>
+than in cold air. The class <a href="https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/waves/Waves.java"><code>Waves</code></a>
+in the library knows how fast.</p>
 <h2 id="step-1-six-seconds">Step 1: six seconds</h2>
 <p>It&#39;s a summer evening of 20 °C. You count 6 seconds between the flash
 and the thunder. How far away was the lightning?</p>

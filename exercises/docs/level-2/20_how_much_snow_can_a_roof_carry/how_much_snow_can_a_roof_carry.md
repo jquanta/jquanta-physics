@@ -67,7 +67,7 @@ And 130 kilograms is more than twice the 57 of the rule.
 
 ## Step 3: a real winter
 
-Was that winter so special? `DAYS` has every day from December to February, on the ground around Katowice.
+Was that winter so special? [`DAYS`](https://github.com/jquanta/jquanta-physics/blob/master/exercises/src/main/resources/katowice/winter.csv) has every day from December to February, on the ground around Katowice.
 
 1. Finish `load(WinterDay day)`: the load of the snow on that day.
 2. Finish the method `firstDay`: the first day on which the snow is heavier than a limit. Maybe there is no such day, so it gives you an `Optional`.

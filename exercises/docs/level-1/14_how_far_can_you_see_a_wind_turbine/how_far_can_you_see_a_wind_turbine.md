@@ -201,7 +201,7 @@ Up to 4.65 kilometers, your horizon, nothing is hidden. Then the hidden part gro
 
 ## Step 6: put it on the map
 
-From how far away can people on the coast see the nearest turbine? Your file has a method `showMap` for that, ready for you. It draws the wind farm, and two circles around the nearest turbine: one for the tip and one for the hub. The radius of each circle is your answer of step 2.
+From how far away can people on the coast see the nearest turbine? Your file has a method `showMap` for that, ready for you. It draws [the wind farm](https://github.com/jquanta/jquanta-physics/blob/master/exercises/src/main/resources/corridors/hollandse-kust-zuid.csv), and two circles around the nearest turbine: one for the tip and one for the hub. The radius of each circle is your answer of step 2.
 
 At the end of `main`, there is a line `// showMap(tipDistance, hubDistance);`. Remove the `//`, and give it your two distances of step 2. Then run your program.
 

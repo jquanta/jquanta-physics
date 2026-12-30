@@ -193,7 +193,8 @@ on the other side of the Sun. That is half an ellipse. In 1925, the
 engineer Walter Hohmann wrote that this is the way that needs the least
 fuel.</p>
 <p>We pretend that the orbits of the Earth and Mars are circles. The
-library has an <code>Orbit</code> for the ellipse:</p>
+library has an <a href="https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/space/Orbit.java"><code>Orbit</code></a>
+for the ellipse:</p>
 <div class="sourceCode" id="cb1"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>Orbit toMars <span class="op">=</span> <span class="kw">new</span> <span class="fu">Orbit</span><span class="op">(</span>SolarSystem<span class="op">.</span><span class="fu">SUN</span><span class="op">.</span><span class="fu">mass</span><span class="op">(),</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>        SolarSystem<span class="op">.</span><span class="fu">EARTH</span><span class="op">.</span><span class="fu">orbitRadius</span><span class="op">(),</span></span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>        SolarSystem<span class="op">.</span><span class="fu">MARS</span><span class="op">.</span><span class="fu">orbitRadius</span><span class="op">());</span></span></code></pre></div>

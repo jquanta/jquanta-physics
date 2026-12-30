@@ -190,7 +190,8 @@ yours? And why?</p>
 How fast does it go? And how long does one round take?</p>
 <p>Work in
 <code>exercises/src/main/java/jquanta/physics/exercises/level2/DoesYourPhoneNeedEinstein.java</code>.
-<code>Gravitation</code> has the formulas.</p>
+<a href="https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/space/Gravitation.java"><code>Gravitation</code></a>
+has the formulas.</p>
 <details>
 <summary>The answer</summary>
 
@@ -361,8 +362,8 @@ closer to the Earth, it goes faster, and gravity is stronger. So its
 clock ticks a little slower, and half a round later a little faster. And
 every satellite is at another point of its orbit.</p>
 <p>Take an orbit that goes from 1% closer than normal to 1% farther than
-normal. <code>Orbit</code> knows where the satellite is, and how fast it
-goes:</p>
+normal. <a href="https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/space/Orbit.java"><code>Orbit</code></a>
+knows where the satellite is, and how fast it goes:</p>
 <div class="sourceCode" id="cb2"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>Orbit orbit <span class="op">=</span> <span class="kw">new</span> <span class="fu">Orbit</span><span class="op">(</span>earth<span class="op">,</span> closest<span class="op">,</span> farthest<span class="op">);</span></span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>Length distance <span class="op">=</span> orbit<span class="op">.</span><span class="fu">distanceAt</span><span class="op">(</span>time<span class="op">);</span></span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>Speed speed <span class="op">=</span> orbit<span class="op">.</span><span class="fu">speedAt</span><span class="op">(</span>distance<span class="op">);</span></span></code></pre></div>

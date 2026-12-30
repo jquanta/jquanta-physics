@@ -21,7 +21,7 @@ A current in a wire has to push its way through. That warms the wire: every wire
 - **voltage lost in the wire = current × resistance**
 - **heat in the wire = voltage lost × current**
 
-`Electricity` in the library knows the last two.
+[`Electricity`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/electricity/Electricity.java) in the library knows the last two.
 
 ## Step 1: how much current?
 

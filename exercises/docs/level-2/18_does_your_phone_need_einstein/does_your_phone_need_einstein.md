@@ -19,7 +19,7 @@ Guess first: does a clock in a satellite go faster or slower than yours? And why
 
 A GPS satellite is 26,562 km from the *center* of the Earth. How fast does it go? And how long does one round take?
 
-Work in `exercises/src/main/java/jquanta/physics/exercises/level2/DoesYourPhoneNeedEinstein.java`. `Gravitation` has the formulas.
+Work in `exercises/src/main/java/jquanta/physics/exercises/level2/DoesYourPhoneNeedEinstein.java`. [`Gravitation`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/space/Gravitation.java) has the formulas.
 
 <details>
 <summary>The answer</summary>
@@ -160,7 +160,7 @@ So each *distance* would be 11.5 km wrong after one day, but your *place* wouldn
 
 Yes! The trick of step 6 only works if all clocks have the same mistake. But no orbit is a perfect circle. When a satellite is a little closer to the Earth, it goes faster, and gravity is stronger. So its clock ticks a little slower, and half a round later a little faster. And every satellite is at another point of its orbit.
 
-Take an orbit that goes from 1% closer than normal to 1% farther than normal. `Orbit` knows where the satellite is, and how fast it goes:
+Take an orbit that goes from 1% closer than normal to 1% farther than normal. [`Orbit`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/space/Orbit.java) knows where the satellite is, and how fast it goes:
 
 ```java
 Orbit orbit = new Orbit(earth, closest, farthest);
