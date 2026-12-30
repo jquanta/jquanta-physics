@@ -33,6 +33,11 @@ Not released yet.
 - Does your phone need Einstein? has a new question to guess at the start: how wrong would your phone be?
 - How do you aim at Mars? knows the newest rocket: MMX from Japan, launched in October 2026.
 - Why does induction not heat an aluminum pan? uses 90 kHz for the hob that heats every metal. That is the number of Panasonic itself.
+- Seven more exercises of level 2, from How much snow can a roof carry? to What holds up a needle of 646 meters?, are read again too.
+- How much snow can a roof carry? shows what a slightly lower limit does: clear the roof at 50 kilograms and not at 57, and it always stays below the rule.
+- What was rusting inside the bridge? has a new question to guess at the start: when did the rust begin?
+- Why does bright red light do nothing? has a source for the two quotes of Millikan.
+- Small corrections: the Warsaw Radio Mast was almost twice as high as the Eiffel Tower, not twice. And with rust that is half as fast, the bridge breaks in 2052, not in 2051.
 - Long lines of code are broken into shorter ones, so you can read them on a phone. Five links to sources work again.
 - On many exercise pages, the names of data and of ready-made code are links now. One click shows you the numbers or the code on GitHub.
 

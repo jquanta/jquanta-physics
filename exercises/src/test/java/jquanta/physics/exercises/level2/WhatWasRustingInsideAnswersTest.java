@@ -63,7 +63,7 @@ public class WhatWasRustingInsideAnswersTest {
     @Test
     public void testExtraChallenges() {
         assertEquals(34, 100 * gone(WIRE.scaleBy(2), depthIn(2018)), 0.5);
-        double start = rust().start();
-        assertEquals(2051, start + 2 * (breaksAt(RUSTY_STEEL) - start), 0.6);
+        assertEquals(breaks(RUSTY_STEEL), breaks(RUSTY_STEEL, 1));
+        assertEquals(2052, breaks(RUSTY_STEEL, 0.5));
     }
 }

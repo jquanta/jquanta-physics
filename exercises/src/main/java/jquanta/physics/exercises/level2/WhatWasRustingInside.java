@@ -64,7 +64,7 @@ public class WhatWasRustingInside {
 
         // Extra challenges
         System.out.printf("Wires of 8.2 mm: %.0f%% gone in 2018%n", 100 * gone(WIRE.scaleBy(2), depthIn(2018)));
-        System.out.printf("Half as fast: %.1f%n", rust.start() + 2 * (breaksAt(RUSTY_STEEL) - rust.start()));
+        System.out.printf("Half as fast: breaks in %d%n", breaks(RUSTY_STEEL, 0.5));
     }
 
     /** Step 1: the area of a round piece of steel, when you cut it. */
@@ -133,10 +133,11 @@ public class WhatWasRustingInside {
         return (int) Math.ceil(missing / strand);
     }
 
-    static double breaksAt(Pressure steel) {
-        double year = 1967;
-        while (safety(depthIn(year), steel) >= 1) {
-            year += 0.1;
+    /** Extra challenge: the first year in which the stay is too weak, when the rust is slower or faster than it really was. */
+    static int breaks(Pressure steel, double speed) {
+        int year = 1967;
+        while (safety(depthIn(year).scaleBy(speed), steel) >= 1) {
+            year++;
         }
         return year;
     }

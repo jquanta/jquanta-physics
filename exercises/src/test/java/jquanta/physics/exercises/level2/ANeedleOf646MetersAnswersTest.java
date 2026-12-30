@@ -14,6 +14,8 @@ public class ANeedleOf646MetersAnswersTest {
 
     @Test
     public void testStep1() {
+        // The Eiffel Tower is 330 meters high
+        assertEquals(1.96, HEIGHT.si / 330, 0.005, "Almost twice as high");
         assertEquals(4.12, weight().si / 1e6, 0.005);
         double foot = weight().si / steel(WALL_AT_THE_FOOT).si / 1e6;
         assertEquals(61, foot, 0.5);
@@ -46,6 +48,8 @@ public class ANeedleOf646MetersAnswersTest {
             assertEquals(times[i], safety(pieces.get(i)), 0.06);
         }
         assertNotNull(chart());
+        // On the chart, a piece of 293 meters can carry exactly the whole mast
+        assertEquals(weight().si, limit(meters(293)).si, 0.01e6);
     }
 
     @Test

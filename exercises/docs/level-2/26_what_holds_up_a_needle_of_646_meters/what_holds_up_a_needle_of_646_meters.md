@@ -1,6 +1,6 @@
 # What holds up a needle of 646 meters?
 
-**For 17 years, the tallest thing on Earth stands in a field in Poland: a radio mast, twice as high as the Eiffel Tower and less than 5 meters wide. In 1991, some workers replace one cable. A little later, all 646 meters lie on the ground. How can a mast be so strong and so weak?**
+**For 17 years, the tallest thing on Earth stands in a field in Poland: a radio mast, almost twice as high as the Eiffel Tower and less than 5 meters wide. In 1991, some workers replace one cable. A little later, all 646 meters lie on the ground. How can a mast be so strong and so weak?**
 
 ![On the left, the mast with five rows of cables. On the right, a piece of the mast between two rows can carry 19 meganewtons, and without one row the piece is twice as long and can carry only 6](mast.svg)
 
@@ -13,7 +13,7 @@ On 8 August 1991, workers had to replace an old cable. For that, they needed tem
 - **Java:** a `record`, lists, loops, and sine and cosine
 - **You get:** the size of the mast, and the heights of the cables
 
-Guess first: how tall can this mast be without any cables, before it bends away under its own weight? 50, 350 or 1,000 meters?
+**Guess first:** how tall can this mast be without any cables, before it bends away under its own weight? 50, 350 or 1,000 meters?
 
 ## Step 1: is it too heavy?
 
@@ -121,7 +121,7 @@ for (Length to : cables) {
 <details>
 <summary>What the chart should look like</summary>
 
-![A chart of what a piece can carry against its length. It falls from 35 meganewtons at 100 meters to 6 at 247 meters. At 292 meters, it passes the weight of the whole mast](limit_chart.png)
+![A chart of what a piece can carry against its length. It falls from 35 meganewtons at 100 meters to 6 at 247 meters. At 293 meters, it passes the weight of the whole mast](limit_chart.png)
 
 `chart().show()` draws it.
 
@@ -162,7 +162,7 @@ For the second question, make a new list of the cables, and remove one: `list.re
 <summary>The answer</summary>
 
 1. Three cables: **0**. They pull hard, but against each other. With one loose: **300 kilonewtons**, the weight of 30 tons, sideways in the middle of a thin needle.
-2. The piece is 247 meters long, and it can carry only **1.7 times** enough. For a perfectly straight mast, that would still work. But this one is being pulled aside.
+2. The piece is 247 meters long, and it is only **1.7 times** strong enough. For a perfectly straight mast, that would still work. But this one is being pulled aside.
 
 </details>
 
@@ -200,7 +200,7 @@ Put a plastic ruler upright on a kitchen scale, and push down on it, until it be
 <summary>Some answers</summary>
 
 - **A narrow mast:** 222 meters. It's half as wide, so four times easier to bend, but it isn't four times as short.
-- **One row:** no. The lower piece can carry only 0.8 times enough.
+- **One row:** no. The lower piece is only 0.8 times strong enough.
 - **Five better rows:** close together at the foot, and further apart toward the top, because there is less and less to carry.
 
 </details>

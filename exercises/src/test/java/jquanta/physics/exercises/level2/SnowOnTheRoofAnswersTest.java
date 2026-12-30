@@ -66,6 +66,8 @@ public class SnowOnTheRoofAnswersTest {
     @Test
     public void testStep6() {
         plan(57, 2, 65);
+        plan(50, 2, 53);
+        assertTrue(kilos(heaviest(clear(FROZEN, DISASTER, kilos(50)))) < kilos(ROOF.rule()), "Always below the rule");
         plan(30, 4, 41);
         plan(20, 8, 31);
         // In one day, 12.6 kilograms can come

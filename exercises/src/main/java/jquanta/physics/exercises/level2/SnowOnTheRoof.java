@@ -61,7 +61,7 @@ public class SnowOnTheRoof {
         System.out.printf("Since 27 December: %.0f kg/m2%n", kilos(nothingLeaves(LocalDate.of(2005, 12, 27), DISASTER)));
 
         // Step 6
-        for (double limit : new double[] {57, 30, 20}) {
+        for (double limit : new double[] {57, 50, 30, 20}) {
             List<RoofDay> roof = clear(frozen, DISASTER, kilos(limit));
             System.out.printf("Clear above %.0f kg/m2: %d times, %.0f tons, heaviest %.0f kg/m2, on %s%n", limit, times(roof),
                     onWholeRoof(cleared(roof)).getInUnit(Mass.Unit.t), kilos(heaviest(roof)),

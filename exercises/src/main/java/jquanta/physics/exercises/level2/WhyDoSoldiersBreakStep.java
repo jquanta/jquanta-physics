@@ -101,6 +101,18 @@ public class WhyDoSoldiersBreakStep {
             System.out.printf("%d people: %.1f mm after 3 minutes%n", people, 1000 * sway(people, seconds(180)).si);
         }
         System.out.printf("With 40 times the drag: %d people%n", LIMIT * 40);
+
+        // Extra challenges
+        Push inStep = push(SOLDIERS, hertz(2));
+        double safe = 0;
+        while (largest(OURS, Weight.NONE, inStep, seconds(safe)).si < 0.10) {
+            safe += 0.1;
+        }
+        System.out.printf("10 cm after %.1f s%n", safe);
+        Weight lazy = new Weight(HELP.mass(), hertz(1.5), HELP.damping());
+        System.out.printf("With a lazy weight: %.0f cm%n", 100 * largest(OURS, lazy, inStep, seconds(60)).si);
+        Bridge concrete = OURS.withDrag(OURS.drag() * 1.3 / 0.5);
+        System.out.printf("A concrete bridge: %.0f cm%n", 100 * largest(concrete, Weight.NONE, inStep, seconds(60)).si);
     }
 
     /** Step 1: this many people who all push at the same moment. */

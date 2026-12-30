@@ -49,9 +49,9 @@ public class WhyDoSoldiersBreakStepAnswersTest {
     @Test
     public void testStep4() {
         double broken = 100 * brokenStep(SOLDIERS, 100).si;
-        assertEquals(3.5, broken, 0.1);
+        assertEquals(3.6, broken, 0.05);
         assertEquals(19, 67.3 / broken, 0.6);
-        assertEquals(7, 100 * brokenStep(4 * SOLDIERS, 30).si, 1);
+        assertEquals(7, 100 * brokenStep(4 * SOLDIERS, 100).si, 0.5);
     }
 
     @Test
@@ -70,7 +70,7 @@ public class WhyDoSoldiersBreakStepAnswersTest {
         assertEquals(1.0, 1000 * sway(165, seconds(180)).si, 0.05);
         assertEquals(8.4, 1000 * sway(180, seconds(180)).si, 0.05);
         assertEquals(34, 1000 * sway(190, seconds(180)).si, 0.5);
-        assertEquals(140, 1000 * sway(200, seconds(180)).si, 1);
+        assertEquals(141, 1000 * sway(200, seconds(180)).si, 0.5);
         assertEquals(6600, 40 * LIMIT);
     }
 
@@ -84,6 +84,6 @@ public class WhyDoSoldiersBreakStepAnswersTest {
         Weight lazy = new Weight(HELP.mass(), hertz(1.5), HELP.damping());
         assertEquals(230, millimeters(OURS, lazy, SOLDIERS, 2, 60), 5);
         Bridge concrete = OURS.withDrag(OURS.drag() * 1.3 / 0.5);
-        assertEquals(260, millimeters(concrete, Weight.NONE, SOLDIERS, 2, 60), 6);
+        assertEquals(26, millimeters(concrete, Weight.NONE, SOLDIERS, 2, 60) / 10, 0.5);
     }
 }

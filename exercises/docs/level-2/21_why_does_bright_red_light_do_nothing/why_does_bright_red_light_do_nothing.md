@@ -11,7 +11,7 @@ Around 1900, everybody knew that light is a wave. And a stronger wave must hit h
 - **Java:** `Optional`, an animation, and finding the best line through measurements
 - **You get:** six metals, and the measurements of Millikan
 
-Guess first: you make a red lamp ten times as bright. What happens to its photons? Do they get ten times as much energy, or do you get ten times as many of them?
+**Guess first:** you make a red lamp ten times as bright. What happens to its photons? Do they get ten times as much energy, do you get ten times as many of them, or a bit of both?
 
 ## The science: light in packets
 
@@ -192,7 +192,7 @@ Millikan published it: Einstein's formula was right in every test. But he still 
 
 Every time a photon frees an electron, you can count light. That's how the camera in your phone works, and a solar panel. In those, the electron doesn't fly out, but it's freed inside the material. That costs less energy, so red light works there too.
 
-And it's why the ultraviolet light of the Sun burns your skin, while a warm red lamp never does. One photon of ultraviolet has enough energy to break something in a cell. For red photons, it doesn't help that there are so many.
+And it's why the ultraviolet light of the Sun can burn your skin, while a red lamp only makes you warm. One photon of ultraviolet has enough energy to break something in a cell. For red photons, it doesn't help that there are so many.
 
 ## How sure is this?
 
@@ -222,7 +222,7 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 ## Where the numbers come from
 
 - **The measurements:** R. A. Millikan, [A direct photoelectric determination of Planck's "h"](https://resolver.caltech.edu/CaltechAUTHORS:20131203-155712735), Physical Review (1916), figure 6, as read by [Annus Mirabilis](https://annus-mirabilis.com/lab/lq-08/).
-- **What Millikan thought:** [an article](https://physics.aps.org/articles/pdf/10.1103/Physics.18.12) from the American Physical Society.
+- **What Millikan thought:** [an article](https://physics.aps.org/articles/pdf/10.1103/Physics.18.12) from the American Physical Society. His two quotes are in [an article](https://www.europhysicsnews.org/articles/epn/pdf/2000/03/epn00303.pdf) by the historian Gerald Holton, in Europhysics News (2000).
 - **The metals:** [Work function](https://en.wikipedia.org/wiki/Work_function) on Wikipedia.
 - **The history:** [Photoelectric effect](https://en.wikipedia.org/wiki/Photoelectric_effect) on Wikipedia.
 
