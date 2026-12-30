@@ -220,4 +220,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 
 **The same idea, in a car:** [The airbag](../../level-2/6_the_airbag/the_airbag.md).
 
-**Next:** [How old is the mummy?](../../level-2/1_how_old_is_the_mummy/how_old_is_the_mummy.md), the first exercise of level 2.
+**Next:** [How fast is a marathon?](../24_how_fast_is_a_marathon/how_fast_is_a_marathon.md)

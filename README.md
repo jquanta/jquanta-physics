@@ -218,6 +218,7 @@ After that, you use the library:
 21. [What is the Sun made of?](./exercises/docs/level-1/21_what_is_the_sun_made_of/what_is_the_sun_made_of.md) - Nobody ever went there. How can you find out from your own street? About dark lines in sunlight, the ladder of energies in an atom, and a star that was no star.
 22. [Why did the walkway fall?](./exercises/docs/level-1/22_why_did_the_walkway_fall/why_did_the_walkway_fall.md) - Two walkways fall on a dance floor. Somebody had only changed how a rod was attached. About weight, forces in balance, and one nut that carried too much.
 23. [Can a ship knock down a bridge?](./exercises/docs/level-1/23_can_a_ship_knock_down_a_bridge/can_a_ship_knock_down_a_bridge.md) - A ship without power drifts toward a bridge, as slowly as a bike. Does the bridge have a chance? About energy, the room that you need to stop, and small chances that last for years.
+24. [How fast is a marathon?](./exercises/docs/level-1/24_how_fast_is_a_marathon/how_fast_is_a_marathon.md) - How fast do you have to run to finish in 4 hours? About speed, the pace of a runner, and an average that fools you.
 
 Do you want to go further with 17 or 18? They are the start of [JQuanta Climate](https://jquanta.dev/climate/) and [JQuanta Energy](https://jquanta.dev/energy/).
 

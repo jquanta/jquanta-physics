@@ -8,6 +8,7 @@ Not released yet.
 
 ### The exercises
 
+- New in level 1: How fast is a marathon?, about speed, the pace of a runner, an average that fools you, and the real times of the first official marathon in less than 2 hours.
 - We read the first ten exercises of level 1 again and checked every number. They all have a guess at the start now, a part that tells you how sure the answer is, answers to the extra challenges, and the sources on the page itself.
 - Basketball has a new step: does the ball fit? A throw at 35 degrees gets to the hoop first, but it comes in too flat to go through it. The page said that it scored.
 - Mystery metal has a new step: can the king be sure? If you read the jug a little wrong, the goldsmith can be innocent.
