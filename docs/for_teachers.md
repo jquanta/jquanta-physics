@@ -1,6 +1,6 @@
 # For teachers: choose a physics exercise
 
-**Seventy-one exercises in which students discover physics by programming it. This page helps you choose one, prepare it and discuss it.**
+**Seventy-two exercises in which students discover physics by programming it. This page helps you choose one, prepare it and discuss it.**
 
 **Read first:** [For teachers and parents](https://jquanta.dev/docs/for_teachers.html) has everything that is the same for every subject: how you can help, how to install it, and what the three levels mean.
 
@@ -19,7 +19,7 @@ The topics in this table are close to those of the [IB Diploma](https://ibo.org/
 
 | Topic | Exercises | In the library |
 |---|---|---|
-| Motion | [The race](../exercises/docs/level-1/1_the_race/the_race.md), [The big drop](../exercises/docs/level-1/3_the_big_drop/the_big_drop.md), [Basketball](../exercises/docs/level-1/4_basketball/basketball.md), [Faster than sound, without an engine](../exercises/docs/level-3/13_faster_than_sound_without_an_engine/faster_than_sound_without_an_engine.md) | `Kinematics`, `Atmosphere` |
+| Motion | [The race](../exercises/docs/level-1/1_the_race/the_race.md), [How fast is a marathon?](../exercises/docs/level-1/24_how_fast_is_a_marathon/how_fast_is_a_marathon.md), [The big drop](../exercises/docs/level-1/3_the_big_drop/the_big_drop.md), [Basketball](../exercises/docs/level-1/4_basketball/basketball.md), [Faster than sound, without an engine](../exercises/docs/level-3/13_faster_than_sound_without_an_engine/faster_than_sound_without_an_engine.md) | `Kinematics`, `Atmosphere` |
 | Forces and momentum | [Jump with a parachute](../exercises/docs/level-2/3_jump_with_a_parachute/jump_with_a_parachute.md), [The airbag](../exercises/docs/level-2/6_the_airbag/the_airbag.md), [Land on the Moon](../exercises/docs/level-3/1_land_on_the_moon/land_on_the_moon.md), [The perfect golf shot](../exercises/docs/level-3/2_the_perfect_golf_shot/the_perfect_golf_shot.md), [Catch a rocket with chopsticks](../exercises/docs/level-3/11_catch_a_rocket_with_chopsticks/catch_a_rocket_with_chopsticks.md), [When does space junk start a chain reaction?](../exercises/docs/level-3/19_when_does_space_junk_start_a_chain_reaction/when_does_space_junk_start_a_chain_reaction.md) | `Dynamics`, `Collisions`, `Fluids`, `Thermosphere` |
 | Work, energy and power | [The impossible throw](../exercises/docs/level-1/5_the_impossible_throw/the_impossible_throw.md), [Jump over a car](../exercises/docs/level-1/7_jump_over_a_car/jump_over_a_car.md), [Lift a car by yourself](../exercises/docs/level-2/4_lift_a_car_by_yourself/lift_a_car_by_yourself.md), [Dry a lake with windmills](../exercises/docs/level-2/9_dry_a_lake_with_windmills/dry_a_lake_with_windmills.md) | `Dynamics` |
 | Rotation | [Why does a fidget spinner stop?](../exercises/docs/level-2/16_why_does_a_fidget_spinner_stop/why_does_a_fidget_spinner_stop.md), [Why does a spaceship fall on its belly?](../exercises/docs/level-3/12_why_does_a_spaceship_fall_on_its_belly/why_does_a_spaceship_fall_on_its_belly.md) | `Rotation`, `AngularMotion` |
@@ -73,6 +73,7 @@ The exercises go from a program that is almost finished to an empty file.
 | [21. What is the Sun made of?](../exercises/docs/level-1/21_what_is_the_sun_made_of/what_is_the_sun_made_of.md) | Energy levels, photons, spectral lines, redshift | Own methods, a list of records, a search in a loop, a chart | Negative numbers, proportions. The formulas are in the library | Step 3 |
 | [22. Why did the walkway fall?](../exercises/docs/level-1/22_why_did_the_walkway_fall/why_did_the_walkway_fall.md) | Weight, forces in balance, and force on an area | An `enum` with a `switch`, a `while` loop | Percentages, area of a circle | Step 3 |
 | [23. Can a ship knock down a bridge?](../exercises/docs/level-1/23_can_a_ship_knock_down_a_bridge/can_a_ship_knock_down_a_bridge.md) | Kinetic energy, force, and the room to stop | Own methods, a `while` loop, a `for` loop | Square root, chances that you multiply | Step 3 |
+| [24. How fast is a marathon?](../exercises/docs/level-1/24_how_fast_is_a_marathon/how_fast_is_a_marathon.md) | Speed, pace, average speed | Own methods, a `for` loop, a list | Minutes and seconds | Step 3 |
 
 **Do these first:** The big drop before Basketball. It also helps to do The big drop before The impossible throw, Sink or float? before Mystery metal, The impossible throw before Jump over a car, and Charge a phone with lemons before Why does a cable reel get hot?
 
@@ -187,6 +188,7 @@ Many answers can be checked with simple things. Comparing a program with a real 
 | When does the Tower of Pisa fall? | Stand a full bottle on a board, and lift the board slowly at one side. Measure the angle at which it falls. Do it again with the bottle half full. Then put it on a wet sponge | A board, a plastic bottle with a cap, a protractor, a sponge |
 | Why did the walkway fall? | Tie two bags to one string: first each with its own knot, and then the second bag to the handle of the first. Feel what the upper handle carries | String, two bags, two kilograms of sugar |
 | Can a ship knock down a bridge? | Let a toy car roll down a plank against an egg. Then put a sponge in front of the egg. How thick must it be? And if the car starts twice as high? | A toy car, a plank, eggs, sponges |
+| How fast is a marathon? | Run 100 meters in 17 seconds, the pace of the record, and then in 34 seconds, for 4 hours. How many times can the class do it, one after the other? | A tape measure, a stopwatch, some space |
 | How much snow can a roof carry? | Fill a box with fresh snow, and weigh it. Let it melt. How high is the water? No snow? Use crushed ice | A box, a scale, a ruler |
 | Why do soldiers break step on a bridge? | Lay a long, thin plank between two chairs, with a book in the middle. Press on it softly with one finger. Find the rhythm in which it moves the most | A plank, two chairs, a book |
 | How do you build a dome with nothing below it? | Lean inward in a closed circle, shoulder to shoulder. Then let one student step out, very slowly. And put a wooden block on a wet board, and lift the board until it slides | A board, a block, a protractor |
@@ -259,6 +261,7 @@ A program always gives an answer. These are good moments to stop and ask: *can i
 - **Why did the walkway fall?, step 4:** our calculation says that 27 people fit on every piece. There were about 63 on both walkways together. Why did it fall anyway?
 - **Why do soldiers break step on a bridge?, step 1:** nobody measured the bridge in Broughton, so we made one up. What can you still learn from it, and what not?
 - **Can a ship knock down a bridge?, step 5:** the bridge followed the rules of the year in which it was built. Should old bridges follow new rules?
+- **How fast is a marathon?, step 5:** the clock at 40 kilometers shows whole seconds. How wrong can the pace of the last piece be?
 - **What was rusting inside the bridge?, step 4:** we draw a line through two points, from two different towers. How much is that worth? What would you measure?
 - **Which buildings does an earthquake choose?, step 4:** we chose that a building is lost at 5 times. Try 4 and 6. Which part of the answer changes, and which part doesn't?
 - **What holds up a needle of 646 meters?, step 4:** we left out that the cables also pull down. Does that make the real mast safer or less safe than ours?
@@ -313,6 +316,7 @@ And these are questions on which many people guess wrong:
 - **Why do soldiers break step on a bridge?, step 6:** why does breaking step help in step 4, and not on the Millennium Bridge?
 - **How do you build a dome with nothing below it?, step 2:** why is a closed ring safe, and an open one not? Where else do you see that?
 - **Can a ship knock down a bridge?, step 4:** what do an airbag, a rock island and a sponge have in common?
+- **How fast is a marathon?, step 4:** you drive to a city at 50 km/h, and back at 100 km/h. Is your average speed 75 km/h?
 - **What was rusting inside the bridge?, step 2:** thin wires are stronger than one bar, and weaker against rust. Where else is a lot of outside good or bad? Think of ears, sugar and lungs.
 - **Which buildings does an earthquake choose?, step 5:** why does rubber help in one city, and not in another?
 - **What holds up a needle of 646 meters?, step 2:** why are bones, bicycle frames and bamboo hollow?
@@ -330,6 +334,6 @@ Do you want a contest? In Land on the Moon, students can compete for the autopil
 
 The complete programs are on the branch `solutions`: [see the solutions](https://github.com/jquanta/jquanta-physics/tree/solutions/exercises/src/main/java/jquanta/physics/exercises), in a folder for each level, [see their tests](https://github.com/jquanta/jquanta-physics/tree/solutions/exercises/src/test/java/jquanta/physics/exercises), or [download everything](https://github.com/jquanta/jquanta-physics/archive/refs/heads/solutions.zip) to run them yourself.
 
-**Tests for students:** The race, Sink or float?, Basketball, Mystery metal, When does the Tower of Pisa fall?, Why did the walkway fall?, How much snow can a roof carry?, Why do soldiers break step on a bridge?, How do you build a dome with nothing below it?, The student who asked, Can a ship knock down a bridge?, What was rusting inside the bridge?, Which buildings does an earthquake choose?, What holds up a needle of 646 meters?, Why do they dig a tunnel too large? and When does a wind turbine get tired? come with tests that students switch on themselves. From The big drop on, they also learn to write their own.
+**Tests for students:** The race, Sink or float?, Basketball, Mystery metal, When does the Tower of Pisa fall?, Why did the walkway fall?, How much snow can a roof carry?, Why do soldiers break step on a bridge?, How do you build a dome with nothing below it?, The student who asked, Can a ship knock down a bridge?, What was rusting inside the bridge?, Which buildings does an earthquake choose?, What holds up a needle of 646 meters?, How fast is a marathon?, Why do they dig a tunnel too large? and When does a wind turbine get tired? come with tests that students switch on themselves. From The big drop on, they also learn to write their own.
 
 [What it cannot do](https://github.com/jquanta/jquanta-physics#what-it-cannot-do) lists the most important limits of the formulas.
