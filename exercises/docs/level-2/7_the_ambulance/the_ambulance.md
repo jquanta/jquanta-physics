@@ -9,6 +9,8 @@
 - **Java:** turning a formula around, a `record`, and a chart of something that moves
 - **You get:** an empty file
 
+**Guess first:** you stand on the pavement, and an ambulance passes you at 90 km/h. How much lower does the siren get? Less than one key on a piano, two or three keys, or a whole octave?
+
 ## The physics: squeezed waves
 
 A siren sends out waves of sound, hundreds every second. That number is the *frequency*, in hertz (Hz). More waves per second sound higher.
@@ -55,7 +57,7 @@ From 440 to 880 Hz is exactly one octave, so it must be 12.
 <details>
 <summary>The answer</summary>
 
-About 2.6 halftones. You can hear that very well.
+About 2.6 halftones, so two or three keys on a piano. You can hear that very well.
 
 </details>
 
@@ -165,6 +167,24 @@ The closer you stand, the more sudden it is. And when the ambulance is right nex
 
 </details>
 
+## How sure is this?
+
+**From real sources:** the story of Buys Ballot, and how the speed of sound changes with the temperature.
+
+**Our choice:** the siren of 700 Hz, the speeds, and the recording of step 3. A real siren plays two or more tones. Then you have to compare the same tone, before and after.
+
+**Left out:** what else could spoil the work of your detective?
+
+| What we didn't know | Your answer changes by |
+|---|---|
+| The app is 3 Hz off | 5 km/h |
+| It was 10 degrees colder | 1.4 km/h |
+| A strong wind of 36 km/h | 0.1 km/h |
+
+Are you surprised by the wind? It carries the sound, so on one side the sound comes faster, and on the other side slower. That almost cancels out.
+
+You also need to stand close to the road. From far away, the ambulance never drives straight at you, and then you find a speed that is too low. Echoes from houses make it harder as well. So "about 80 km/h" is a fair answer, and "81.4 km/h" is not.
+
 ## Extra challenges
 
 - **A whole octave:** how fast must something drive past you, to drop by exactly one octave?
@@ -182,5 +202,10 @@ The closer you stand, the more sudden it is. And when the ambulance is right nex
 </details>
 
 Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
+
+## Where the numbers come from
+
+- **The trumpets on the train:** the [KNMI](https://www.knmi.nl/over-het-knmi/nieuws/doppler-experiment-buys-ballot-160-jaar-geleden) (in Dutch), the weather institute that Buys Ballot founded, and [Physics Today](https://physicstoday.aip.org/features/the-fall-and-rise-of-the-doppler-effect).
+- **The formulas:** [Doppler effect](https://en.wikipedia.org/wiki/Doppler_effect) on Wikipedia.
 
 **Next:** [A balloon under the sea](../8_a_balloon_under_the_sea/a_balloon_under_the_sea.md).

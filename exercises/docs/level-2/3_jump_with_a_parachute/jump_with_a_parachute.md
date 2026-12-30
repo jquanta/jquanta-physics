@@ -9,6 +9,8 @@
 - **Java:** a simulation in which something changes halfway
 - **You get:** the numbers. You decide which methods you need
 
+**Guess first:** how wide must a round parachute be, to land safely? 3, 7 or 20 meters?
+
 It helps if you have done [The big drop](../../level-1/3_the_big_drop/the_big_drop.md) first. That ball fell without air. Now the air is the most important part.
 
 ## The physics: air pushes back
@@ -38,7 +40,7 @@ What is your terminal speed if your parachute stays closed? Look for a method in
 <details>
 <summary>The answer</summary>
 
-50.6 m/s, or 182 km/h.
+50.6 m/s, or 182 km/h. Real skydivers who fall flat on their belly go about 200 km/h, so you are close.
 
 </details>
 
@@ -56,7 +58,7 @@ You need a method that calculates the area of a circle from its diameter. In DJU
 <details>
 <summary>The answer</summary>
 
-6.9 meters. Let's take one of 7 meters in the next steps.
+6.9 meters. Was that your guess? Let's take one of 7 meters in the next steps.
 
 </details>
 
@@ -96,7 +98,7 @@ Calculate in every step how many times your own weight you feel: *drag ÷ weight
 <details>
 <summary>The answer</summary>
 
-More than 100 times your own weight! For a moment, it is as if you weigh 8500 kg. In a steep roller coaster you feel about 4 times your weight, and that is already a lot.
+More than 100 times your own weight! For a moment, it is as if you weigh 8500 kg. In a wild roller coaster you feel about 4 times your weight, and that is already a lot.
 
 So a parachute that opens at once saves you from the ground, but not from the parachute.
 
@@ -122,7 +124,7 @@ You have to remember *when* you opened the parachute. Then *time since opening �
 1. About 7 times your own weight. Not nice, but only for a moment.
 2. About 47 meters. At that height, you are less than a second away from the ground!
 
-If you open it 10 meters lower, you land at 8 m/s, or 29 km/h. Real skydivers open their parachute hundreds of meters higher. If something goes wrong, they still have time for their second one.
+If you open it 10 meters lower, you land at 8 m/s, or 29 km/h. Real skydivers must open their parachute hundreds of meters higher: at 760 meters or more, and students at more than 900. If something goes wrong, they still have time for their second one.
 
 </details>
 
@@ -154,6 +156,20 @@ The speed doesn't change anymore: this is the terminal speed, now with a parachu
 
 </details>
 
+## How sure is this?
+
+**From real sources:** the density of the air, and the heights at which real skydivers open their parachute.
+
+**Our choice:** your weight and your size, the drag coefficients, and the 3 seconds. For a parachute we took 1.4. NASA uses about 1.75 for the parachute of a model rocket. With that number, yours can be smaller.
+
+**Left out:**
+
+- **Thinner air.** At 1000 meters, the air is about 10% thinner than on the ground. So high up, you fall about 5% faster than your program says.
+- **How a parachute opens.** Ours opens evenly. A real one opens in jerks, so for a moment the load can be higher than 7 times your weight.
+- **The wind,** which takes you with it. And most skydivers now have a parachute that is not round. It works like a wing, and they can steer it.
+
+So the size of about 7 meters is a good estimate. But never use the 47 meters: that only works if nothing goes wrong, and nobody is a second too late.
+
 ## Extra challenges
 
 - **Two people** jump together with one parachute, 160 kg in total. Guess first: must it be twice as wide? And for an elephant of 4000 kg?
@@ -170,5 +186,14 @@ The speed doesn't change anymore: this is the terminal speed, now with a parachu
 </details>
 
 Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
+
+## Where the numbers come from
+
+- **The density of air:** the International Standard Atmosphere, at sea level and 15 degrees.
+- **The speed of a skydiver:** [Terminal velocity](https://en.wikipedia.org/wiki/Terminal_velocity) on Wikipedia.
+- **What you feel in a roller coaster:** [g-force](https://en.wikipedia.org/wiki/G-force) on Wikipedia.
+- **When skydivers open their parachute:** the [safety rules](https://www.uspa.org/sim/2-1) of the American skydivers: 2500 feet, and 3000 feet for students.
+- **The drag of a parachute:** [NASA](https://www.grc.nasa.gov/WWW/k-12/VirtualAero/BottleRocket/airplane/rktvrecv.html), about model rockets.
+- **The air on Mars:** the [fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html) of NASA. It changes with the seasons, and 0.02 kg/m³ is inside that range.
 
 **Next:** [Lift a car by yourself](../4_lift_a_car_by_yourself/lift_a_car_by_yourself.md).

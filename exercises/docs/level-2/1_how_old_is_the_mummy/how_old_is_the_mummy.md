@@ -11,6 +11,8 @@ Tutankhamun lived about 3300 years ago. You can't see that from the outside of a
 - **Java:** your own methods and tests, and finding what you need in a library
 - **You get:** one number. The rest is yours
 
+**Guess first:** the counter in the picture measures how strongly the clock still ticks. When this person was alive, it was 0.226. Now it is 0.152, so two thirds is left. Is this mummy about 300, 3000 or 30,000 years old?
+
 Welcome to level 2! You should know your way around in Java by now. You get fewer hints, and you decide yourself which methods you need.
 
 ## The physics: a clock of carbon
@@ -128,7 +130,32 @@ A good scientist never says only "3279 years", but "3280 years, give or take 30"
 
 </details>
 
-## Step 5: a real mummy
+## Step 5: don't wait, count the atoms
+
+Counting for a week is slow. And 1 gram of carbon is a lot of linen to take from a mummy. Is there a better way?
+
+A click is an atom that falls apart. But how many atoms are there that *don't* click? Physics has a formula for it:
+
+**atoms = activity × half-life ÷ 0.693**
+
+(0.693 is the natural logarithm of 2. In Java, that is `Math.log(2)`.)
+
+1. How many atoms of carbon-14 are there in 1 gram of carbon of mummy A?
+2. In one hour, you heard 547 of them. One in how many is that?
+3. Since the 1970s, there are machines that count the atoms themselves. Take only 1 *milligram* of carbon, and let the machine catch 1 of every 100 atoms of carbon-14. How many years can the age be off now?
+
+<details>
+<summary>The answer</summary>
+
+1. About 40 billion.
+2. One in 72 million. All the others are silent.
+3. The machine counts almost 400,000 atoms, so √N is about 630. That makes the age only 13 years off.
+
+With a thousand times less linen, you get a better answer than after a week of listening. This is how laboratories do it now. They need only a tiny piece.
+
+</details>
+
+## Step 6: a real mummy
 
 In 1991, two people found a man in the ice of the Alps. At first, everybody thought that he was a mountaineer who had an accident. He is called Ötzi, and he turned out to be one of the oldest mummies of Europe. About 57% of his carbon-14 was left.
 
@@ -141,7 +168,7 @@ About 4650 years.
 
 </details>
 
-But scientists say that Ötzi lived between 5100 and 5400 years ago. They counted for long enough, and your formula is right. Still, you are more than 400 years off. What is wrong? Think about what we believed without checking it.
+But scientists say that Ötzi lived between 5100 and 5400 years ago. They counted enough atoms, and your formula is right. Still, you are more than 400 years off. What is wrong? Think about what we believed without checking it.
 
 <details>
 <summary>The answer</summary>
@@ -154,7 +181,7 @@ So a formula can be right, and still give the wrong answer, if what you put into
 
 </details>
 
-## Step 6: draw it
+## Step 7: draw it
 
 Draw how the activity of 1 gram of carbon goes down in 50,000 years, with [`SimpleChart`](../../drawing_a_chart.md). Add the three mummies as dots.
 
@@ -168,6 +195,21 @@ There is one problem: the chart shows time in seconds, and 50,000 years is a lot
 You see the number of half-lives. After 50,000 years, there is almost nothing left to measure. That is why this clock doesn't work for older things.
 
 </details>
+
+## How sure is this?
+
+**From real sources:** the half-life, the activity of something that is alive, and the 57% of Ötzi.
+
+**Our choice:** the three mummies and their measurements. We also chose that the machine catches 1 of every 100 atoms.
+
+**Left out:**
+
+- **The air changed.** You saw in step 6 that this can matter more than 400 years. Your ages of the three mummies are not corrected for it.
+- **Dirt.** Dirt from a later time also has carbon in it, and makes the mummy look too young. A laboratory cleans the linen first.
+- **What you measure.** You measured the linen, not the person. You know when the plant for the linen was cut. A clever faker takes old linen!
+- **The half-life** is not known exactly either. A newer measurement says 5700 years, give or take 30. That is half a percent, so about 17 years for mummy A.
+
+So you can trust that B is much older than A, and that C is a fake. But you can't say in which year somebody died.
 
 ## Extra challenges
 
@@ -187,5 +229,11 @@ You see the number of half-lives. After 50,000 years, there is almost nothing le
 </details>
 
 Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
+
+## Where the numbers come from
+
+- **The clock:** [Radiocarbon dating](https://en.wikipedia.org/wiki/Radiocarbon_dating) on Wikipedia, for the half-life of 5730 years, the tree rings, and the machines that count atoms. The newer half-life, and 226 becquerel for 1 kilogram of carbon, come from [Carbon-14](https://en.wikipedia.org/wiki/Carbon-14).
+- **Tutankhamun:** he was king from about 1332 to 1323 BC, see [Tutankhamun](https://en.wikipedia.org/wiki/Tutankhamun) on Wikipedia.
+- **Ötzi:** the story comes from [Ötzi](https://en.wikipedia.org/wiki/%C3%96tzi) on Wikipedia. The 57% comes from [the measurement of a bit of his body, his bones, and grass that was found with him](https://www.cambridge.org/core/journals/radiocarbon/article/ams-14c-age-determinations-of-tissue-bone-and-grass-samples-from-the-otztal-ice-man/91BC7943558A041387DEEDD6E4A82071) (1994).
 
 **Next:** [Ice in your lemonade](../2_ice_in_your_lemonade/ice_in_your_lemonade.md).

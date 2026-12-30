@@ -226,7 +226,7 @@ A program always gives an answer. These are good moments to stop and ask: *can i
 - **How many bananas is an X-ray?, step 3:** `as()` turns 1 milligray of alpha particles into 1 millisievert, 20 times too little. Why does Java accept that, but refuse to add a gray to a sievert?
 - **How far away is a star?, step 1:** the program says that your thumb is 68 centimeters away, and the tape measure says 60. The formula is right. What did we forget?
 - **Ice in your lemonade, step 4:** many programs say that eight ice cubes make the drink colder than 0 degrees. What did they forget?
-- **How old is the mummy?, step 5:** the formula is right, and still more than 400 years off. How is that possible?
+- **How old is the mummy?, step 6:** the formula is right, and still more than 400 years off. How is that possible?
 - **A balloon under the sea, the deepest place:** at 11 kilometers, the air would be heavier than water. Where does Boyle's law stop working?
 - **A finger in the dike, step 5:** the dike is 20 times as heavy as the push of the sea, and it still breaks. Which question should you have asked?
 - **Build the solar system, step 4:** Mercury is 23 degrees off, and there is no bug. When is a model good enough?

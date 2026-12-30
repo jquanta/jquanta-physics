@@ -151,6 +151,8 @@ code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
 code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
 code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+
+@media print { :root, :root[data-theme] { color-scheme: light only; } }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -174,6 +176,8 @@ measurements, and turning a formula around</li>
 <li><strong>You get:</strong> an empty file. You make your own
 measurements</li>
 </ul>
+<p><strong>Guess first:</strong> you change the small stone for one that
+is twice as heavy. Does it swing faster, slower, or just the same?</p>
 <h2 id="the-physics-a-clock-on-a-string">The physics: a clock on a
 string</h2>
 <p>Something that swings on a string is called a <em>pendulum</em>. In
@@ -192,7 +196,7 @@ wants to know from you.</p>
 <summary>The answer</summary>
 
 <p>2.01 seconds. The method doesn&#39;t ask for the mass, so a heavier stone
-makes no difference. Gravity pulls harder at it, but it is also harder
+swings just the same. Gravity pulls harder at it, but it is also harder
 to get moving.</p>
 </details>
 
@@ -372,6 +376,46 @@ they on the line?</p>
 that is four times as long.</p>
 </details>
 
+<h2 id="how-sure-is-this">How sure is this?</h2>
+<p><strong>From real sources:</strong> the formula, and the real gravity
+of 9.81 m/s².</p>
+<p><strong>Our choice:</strong> the measurements in the table are made
+up. We put in small mistakes on purpose. Your own measurements are
+better, because they are real!</p>
+<p><strong>Left out:</strong> the air slows the stone down a little, and
+the string has some weight too. For a heavy stone on a thin string, you
+don&#39;t notice that.</p>
+<p>There is one mistake left that you can calculate: the length. Suppose
+you measure the string 1 centimeter too long. How far is your gravity
+off, for a string of 25 centimeters? And for one of 150 centimeters?</p>
+<details>
+<summary>The answer</summary>
+
+<table>
+<thead>
+<tr>
+<th>String</th>
+<th>Gravity is off by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>25 cm</td>
+<td>0.39 m/s²</td>
+</tr>
+<tr>
+<td>150 cm</td>
+<td>0.07 m/s²</td>
+</tr>
+</tbody>
+</table>
+<p>One centimeter is 4% of a short string, but less than 1% of a long
+one. So a long string is better. It also swings slower, so your finger
+matters less.</p>
+<p>Look at your own measurements again. Is the shortest string the worst
+one? In our table it is: 9.49 is the furthest from 9.81.</p>
+</details>
+
 <h2 id="extra-challenges">Extra challenges</h2>
 <ul>
 <li><strong>A clock</strong> with a pendulum that takes exactly 1 second
@@ -392,8 +436,9 @@ does it take? Gravity makes it go faster along its circle by <em>g</em>
 <li>99.4 centimeters. That is so close to a meter that people once
 proposed to make it the official meter.</li>
 <li>9.78 m/s². Isaac Newton concluded from this that the Earth is not
-exactly round: at the equator, you are a bit further from its
-center.</li>
+exactly round: at the equator, you are a bit further from its center.
+The Earth also spins the fastest there, and that takes off a bit as
+well.</li>
 <li>2.15 seconds, instead of 2.01. So a swing doesn&#39;t <em>exactly</em>
 always take the same time. That is why the pendulum of a good clock
 swings only a little.</li>
@@ -403,6 +448,17 @@ swings only a little.</li>
 <p>Finished, or really stuck? There is a solution as well. Ask your
 parent or teacher: <a href="https://github.com/jquanta/jquanta-physics#for-parents-and-teachers">this
 is where they find it</a>.</p>
+<h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
+<ul>
+<li><strong>The clock of 1656:</strong> <a href="https://en.wikipedia.org/wiki/Pendulum_clock">Pendulum clock</a>
+on Wikipedia.</li>
+<li><strong>The clock that was too slow:</strong> <a href="https://en.wikipedia.org/wiki/Jean_Richer">Jean Richer</a> on
+Wikipedia.</li>
+<li><strong>A pendulum as the official meter:</strong> <a href="https://en.wikipedia.org/wiki/Seconds_pendulum">Seconds
+pendulum</a> on Wikipedia.</li>
+<li><strong>The real gravity:</strong> <a href="https://en.wikipedia.org/wiki/Gravity_of_Earth">Gravity of
+Earth</a> on Wikipedia. It is a bit different in every place.</li>
+</ul>
 <p><strong>Next:</strong> <a href="../6_the_airbag/the_airbag.html">The
 airbag</a>.</p>
 <nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>

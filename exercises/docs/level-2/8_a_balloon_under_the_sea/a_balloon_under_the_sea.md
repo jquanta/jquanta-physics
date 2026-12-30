@@ -9,6 +9,8 @@
 - **Java:** small methods that build on each other, and a clever way to search
 - **You get:** an empty file
 
+**Guess first:** you tie a bag of stones to a balloon with 5 liters of air. Near the surface, the balloon wins easily. At which depth do the stones win? At about 7, 70 or 700 meters?
+
 ## The physics: squeezing air
 
 All the water above you presses on you. The deeper you go, the more water there is. You can't squeeze water, but you can squeeze air. Twice the pressure gives half the volume. That is *Boyle's law*:
@@ -102,7 +104,7 @@ This is called a *binary search*, or *bisection*. You can use it as long as you 
 <summary>The answer</summary>
 
 1. With 50 N, so the balloon wins easily.
-2. At 6.8 meters. It takes only 16 rounds to find it, instead of 6800 steps.
+2. At 6.8 meters. Was your guess close? It takes only 16 rounds to find it, instead of 6800 steps.
 
 </details>
 
@@ -145,6 +147,20 @@ The same 15 liters hold more air when you are deeper. Real divers stay even shor
 
 </details>
 
+## How sure is this?
+
+**From real sources:** the density of seawater, and Boyle's law.
+
+**Our choice:** a balloon of 5 liters, the stones, 6 liters of air in the lungs, and the numbers of the diving bottle.
+
+**Left out:**
+
+- **Cold water.** Cold air takes less space. If you fill the balloon at 25 degrees and the sea is 15 degrees, the point of no return is at 6.2 meters instead of 6.8.
+- **The rubber.** It squeezes the air as well, but in a party balloon by less than 5%. That moves the point by less than a meter.
+- **Waves.** They lift the water above you up and down, so the pressure changes all the time. Near the point of no return, that can decide where the balloon goes.
+
+So the point is somewhere between 6 and 8 meters. And this exercise is not a diving course: a real diver uses tables or a computer, and never dives alone.
+
 ## Extra challenges
 
 - **Cold water:** you fill the balloon in the sun, at 25 degrees. The water at 10 meters is 5 degrees. How big is the balloon there?
@@ -161,5 +177,14 @@ The same 15 liters hold more air when you are deeper. Real divers stay even shor
 </details>
 
 Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
+
+## Where the numbers come from
+
+- **The density of seawater:** [Seawater](https://en.wikipedia.org/wiki/Seawater) on Wikipedia.
+- **Squeezing air:** [Boyle's law](https://en.wikipedia.org/wiki/Boyle%27s_law) on Wikipedia.
+- **The rubber of a balloon:** [a calculation](https://journals.le.ac.uk/index.php/pst/article/view/2439) by students of the University of Leicester.
+- **The diving bottle:** [Diving cylinder](https://en.wikipedia.org/wiki/Diving_cylinder) on Wikipedia. We rounded the numbers.
+- **The deepest place:** [Challenger Deep](https://en.wikipedia.org/wiki/Challenger_Deep) on Wikipedia: about 10,935 meters.
+- **The bottle with ketchup:** [Cartesian diver](https://en.wikipedia.org/wiki/Cartesian_diver) on Wikipedia.
 
 **Next:** [Dry a lake with windmills](../9_dry_a_lake_with_windmills/dry_a_lake_with_windmills.md).

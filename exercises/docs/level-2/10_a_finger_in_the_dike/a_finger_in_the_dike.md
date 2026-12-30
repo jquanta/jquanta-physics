@@ -9,7 +9,7 @@
 - **Java:** adding up many thin layers
 - **You get:** an empty file
 
-Guess first: how hard must the boy push? As hard as for a cup of tea, a bucket of water, or a car?
+**Guess first:** how hard must the boy push? As hard as for a cup of tea, a bucket of water, or a car?
 
 ## The physics: the deeper, the harder
 
@@ -132,6 +132,22 @@ Your calculation was correct, but it answered the wrong question. That happens t
 
 </details>
 
+## How sure is this?
+
+**From real sources:** the height of the water in 1953, and how dikes break.
+
+**Our choice:** the size of the hole, its depth, and the shape and the sand of the dike.
+
+**Left out:**
+
+- **The waves.** They hit the dike again and again, and throw water over the top.
+- **The water inside the dike.** Wet sand is weaker than dry sand, because the water carries a part of the weight.
+- **The ground below.** If the dike stands on something slippery, it can slide long before the sea is as strong as its weight.
+
+Can a dike really slide away? Yes. In August 2003, a small dike in the Dutch village of Wilnis moved, and the water ran into the streets. There was no storm at all. It had been a very dry summer. This dike was made of peat, and dry peat is very light. So the dike had lost weight, and the water in the canal pushed it aside. By the usual calculations, it had been safe.
+
+So your force is right to within a few percent. But a dike that is heavy enough is not always a safe dike.
+
 ## Extra challenges
 
 - **The jet:** the boy pulls his finger out. The water comes out just as fast as a stone that fell 2 meters. (Look in `Kinematics`.) How much water comes through in a night of 10 hours?
@@ -147,14 +163,14 @@ Your calculation was correct, but it answered the wrong question. That happens t
 
 </details>
 
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
+
 ## Where the numbers come from
 
 - **The story:** [Hans Brinker, or The Silver Skates](https://en.wikipedia.org/wiki/Hans_Brinker,_or_The_Silver_Skates), an American book from 1865. The writer had never been in the Netherlands when she wrote it.
 - **The paradox:** [Simon Stevin](https://en.wikipedia.org/wiki/Simon_Stevin) on Wikipedia.
 - **The flood:** [Rijkswaterstaat](https://www.rijkswaterstaat.nl/water/waterbeheer/bescherming-tegen-het-water/watersnoodramp-1953) (in Dutch), and [North Sea flood of 1953](https://en.wikipedia.org/wiki/North_Sea_flood_of_1953) on Wikipedia.
 - **How dikes break:** [Levee breach](https://en.wikipedia.org/wiki/Levee_breach) on Wikipedia.
-- **Our choice:** the size of the hole, its depth, and the shape and the sand of the dike.
-
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
+- **The dike of Wilnis:** a [letter of the Dutch government](https://zoek.officielebekendmakingen.nl/kst-27625-38.html) (in Dutch).
 
 **Next:** [Build the solar system](../11_build_the_solar_system/build_the_solar_system.md).
