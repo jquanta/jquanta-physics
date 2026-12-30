@@ -76,14 +76,23 @@ public class LandOnTheMoon {
         print("Brave pilot", fly(brave(latest)));
         print("Five meters later", fly(brave(latest.subtract(new Length(5, Length.Unit.m)))));
 
-        // Step 6
+        // Step 6: an engine on a bad day
+        for (double part : new double[] {0.99, 0.95, 0.90, 0.80}) {
+            System.out.printf("With %.0f%% of the power%n", part * 100);
+            print("  Clever pilot", fly(weaker(LandOnTheMoon::clever, part)));
+            print("  Brave pilot", fly(weaker(brave(latest), part)));
+        }
+        Length tenMetersMore = latest.add(new Length(10, Length.Unit.m));
+        print("Brave pilot, 10 meters earlier, 99% of the power", fly(weaker(brave(tenMetersMore), 0.99)));
+
+        // Step 7
         SimpleChart chart = new SimpleChart("Three ways to land on the Moon");
         addLine(chart, "Careful", fly(LandOnTheMoon::careful));
         addLine(chart, "Clever", fly(LandOnTheMoon::clever));
         addLine(chart, "Brave", fly(brave(latest)));
         chart.show();
 
-        // Step 7
+        // Step 8
         SimpleAnimation animation = new SimpleAnimation("Three ways to land on the Moon");
         fly(LandOnTheMoon::careful).forEach(lander -> animation.addPoint("Careful", lander.time(), lander.height()));
         fly(LandOnTheMoon::clever).forEach(lander -> animation.addPoint("Clever", lander.time(), lander.height()));
@@ -134,6 +143,11 @@ public class LandOnTheMoon {
     /** Does nothing until this height. Then it brakes with full power, and keeps 1 m/s for the last bit. */
     static Pilot brave(Length brakingHeight) {
         return lander -> lander.height().gt(brakingHeight) ? 0 : keepSpeed(lander, 1);
+    }
+
+    /** The same pilot, but the engine gives only a part of the power that the pilot asks for. The pilot doesn't know it. */
+    static Pilot weaker(Pilot pilot, double part) {
+        return lander -> part * Math.clamp(pilot.throttle(lander), 0, 1);
     }
 
     /** Begins to brake one meter higher each time, until the landing is safe. */

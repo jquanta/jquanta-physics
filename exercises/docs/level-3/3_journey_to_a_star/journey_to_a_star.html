@@ -151,6 +151,8 @@ code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
 code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
 code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+
+@media print { :root, :root[data-theme] { color-scheme: light only; } }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -175,6 +177,8 @@ of a <code>double</code></li>
 <li><strong>You get:</strong> an empty file. You design the program
 yourself</li>
 </ul>
+<p><strong>Guess first:</strong> when you come home, is your twin just
+as old as you, about 5 years older, or about 50 years older?</p>
 <p>It helps if you have done <a href="../1_land_on_the_moon/land_on_the_moon.html">Land on the Moon</a>
 first.</p>
 <h2 id="the-physics-time-is-not-the-same-for-everybody">The physics:
@@ -354,6 +358,25 @@ back. The fuel is not included either, and the fuel has to come along
 too. That is why nobody has gone yet.</p>
 </details>
 
+<h2 id="how-sure-is-this">How sure is this?</h2>
+<p><strong>From real sources:</strong> the distance to Proxima Centauri,
+the speed of Voyager 1, and the energy that the world uses. That clocks
+go slower when they move is not only an idea. In 1971, two scientists
+flew around the world with atomic clocks, and measured it.</p>
+<p><strong>Our choice:</strong> a ship of 100 tonnes, and an
+acceleration of 9.8 m/s² all the way. A star that doesn&#39;t move is our
+choice too. In reality, it does.</p>
+<p><strong>Left out:</strong></p>
+<ul>
+<li><strong>The fuel,</strong> in the steps. In the extra challenges,
+you find out how bad that is.</li>
+<li><strong>Dust and gas</strong> between the stars. At this speed,
+every grain is dangerous.</li>
+<li><strong>Small steps.</strong> With steps of a day, your ship stops
+0.02 light-years past the star.</li>
+</ul>
+<p>So the ages are right to about a month. That such a ship can be
+built, nobody can promise.</p>
 <h2 id="extra-challenges">Extra challenges</h2>
 <ul>
 <li><strong>The limits of a double:</strong> fly to the Andromeda
@@ -363,6 +386,16 @@ be more precise. Is it?</li>
 <li><strong>A letter home:</strong> halfway to Proxima Centauri, you
 send a message to your twin. It goes at the speed of light. How old is
 your twin when it arrives?</li>
+<li><strong>The perfect fuel:</strong> think of an engine that turns
+<em>all</em> of its fuel into light, and sends it out at the back.
+Nothing can push harder with the same fuel. Then the mass at the start
+is e^(g × time on board ÷ c) times the mass at the end. How much fuel
+does your ship of 100 tonnes need to get to Proxima Centauri? And if you
+also take the fuel to come back? <code>Math.exp</code> does the e^
+part.</li>
+<li><strong>A grain of dust:</strong> at your highest speed, you hit a
+grain of 1 milligram. How much energy does it have, seen from your ship?
+A tonne of the explosive TNT gives 4.184 × 10⁹ joule.</li>
 <li><strong>Less comfortable:</strong> what if you speed up twice as
 fast, so that you feel twice as heavy all the time? How much time does
 it save, for you and for your twin?</li>
@@ -390,6 +423,12 @@ itself.</p>
 <ul>
 <li>Your twin is 20. Halfway, almost 3 years have passed on Earth, and
 the message takes more than 2 years to get back.</li>
+<li>About 3,800 tonnes: 38 times the ship itself. To come back as well,
+it is not twice as much, but about 150,000 tonnes! The fuel for the way
+back has to come along on the way there, and that needs fuel too. And
+nobody knows how to build this engine.</li>
+<li>2 × 10¹¹ joule, as much as 47 tonnes of TNT. So a grain that you can
+hardly see is a bomb. And space is not completely empty.</li>
 <li>You save more than a year: it takes 2.3 years on board, instead of
 3.5. Your twin waits 5.1 years, instead of 5.9. You can&#39;t save much on
 Earth, because light also needs 4.25 years.</li>
@@ -399,6 +438,22 @@ Earth, because light also needs 4.25 years.</li>
 <p>Finished, or really stuck? There is a solution as well. Ask your
 parent or teacher: <a href="https://github.com/jquanta/jquanta-physics#for-parents-and-teachers">this
 is where they find it</a>.</p>
+<h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
+<ul>
+<li><strong>The distance:</strong> <a href="https://en.wikipedia.org/wiki/Proxima_Centauri">Proxima
+Centauri</a> on Wikipedia.</li>
+<li><strong>The speed of 17 km/s:</strong> <a href="https://en.wikipedia.org/wiki/Voyager_1">Voyager 1</a> on
+Wikipedia.</li>
+<li><strong>Clocks in airplanes:</strong> the <a href="https://en.wikipedia.org/wiki/Hafele%E2%80%93Keating_experiment">Hafele–Keating
+experiment</a> on Wikipedia.</li>
+<li><strong>The formula to test your program:</strong> <a href="https://en.wikipedia.org/wiki/Space_travel_under_constant_acceleration">Space
+travel under constant acceleration</a> on Wikipedia.</li>
+<li><strong>The energy that the world uses in a year:</strong> <a href="https://ourworldindata.org/grapher/primary-energy-cons">Our World
+in Data</a>, for 2025.</li>
+<li><strong>The perfect fuel:</strong> <a href="https://en.wikipedia.org/wiki/Relativistic_rocket">Relativistic
+rocket</a> on Wikipedia, and <strong>the energy of TNT:</strong> <a href="https://en.wikipedia.org/wiki/TNT_equivalent">TNT
+equivalent</a>.</li>
+</ul>
 <p><strong>Next:</strong> <a href="../4_what_a_fish_sees/what_a_fish_sees.html">What a fish
 sees</a>.</p>
 <nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>

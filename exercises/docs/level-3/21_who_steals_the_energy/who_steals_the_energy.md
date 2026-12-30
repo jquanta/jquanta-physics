@@ -11,6 +11,8 @@ In the 1920s, this was a crisis. Some of the greatest physicists were ready to g
 - **Java:** records, method references, searching, and random numbers
 - **You get:** an empty file. You design the program yourself
 
+**Guess first:** the thief is real. How much water can it fly through, on average, before it hits something: a swimming pool, a sea as deep as the Earth is wide, or more than 100 light-years?
+
 It helps if you have done [What is a proton made of?](../../level-1/20_what_is_a_proton_made_of/what_is_a_proton_made_of.md) first, and [How old is the mummy?](../../level-2/1_how_old_is_the_mummy/how_old_is_the_mummy.md) about radioactivity.
 
 ## The physics: what must stay the same

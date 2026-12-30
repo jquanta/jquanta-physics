@@ -151,6 +151,8 @@ code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
 code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
 code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+
+@media print { :root, :root[data-theme] { color-scheme: light only; } }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -173,6 +175,8 @@ parameter, and a real map</li>
 <li><strong>You get:</strong> an empty file, and the route of a real
 power line. You design the program yourself</li>
 </ul>
+<p><strong>Guess first:</strong> after how many meters is the field
+weaker than 0.4 microtesla: about 7, 70 or 700?</p>
 <p>It helps if you have done <a href="../4_what_a_fish_sees/what_a_fish_sees.html">What a fish sees</a>
 first, because you search in the same way.</p>
 <p>From Geertruidenberg to Eindhoven, in the Netherlands, a power line
@@ -234,8 +238,7 @@ is not strong enough for that.</p>
 <p>So 0.4 µT is not a border between safe and dangerous. The Dutch
 government chose to be careful, while nobody is sure.</p>
 <p><strong>This exercise is about physics. It can&#39;t tell you anything
-about a real house.</strong> You find out why in <a href="#what-your-map-cant-tell-you">What your map can&#39;t tell
-you</a>.</p>
+about a real house.</strong> You find out why in <a href="#how-sure-is-this">How sure is this?</a></p>
 <h2 id="step-1-how-much-current">Step 1: how much current?</h2>
 <p>The line carries a power of 600 megawatts. We made up that number.
 But the current that you get is close to the one in the official
@@ -439,23 +442,34 @@ thin.</p>
 <p>This is the Moergestels Broek, a swamp near Tilburg.</p>
 </details>
 
-<h2 id="what-your-map-cant-tell-you">What your map can&#39;t tell you</h2>
+<h2 id="how-sure-is-this">How sure is this?</h2>
+<p><strong>From real sources:</strong> the route, the limits, and the
+nine wires of the extra challenge. With those nine wires, your formula
+gives the same answer as the official calculation. So the physics is
+right.</p>
+<p><strong>Our choice:</strong></p>
 <ul>
-<li><strong>We made up the power.</strong> The real current changes all
-day. The Dutch advice is about the average of a whole year.</li>
-<li><strong>We made up the wires.</strong> The real line has nine of
-them, in three groups. In the extra challenges, you calculate with
-those.</li>
-<li><strong>The wires don&#39;t hang at one height.</strong> Between two
-pylons, they hang lower in the middle. We used the lowest point
-everywhere, so our zone is a bit too wide near a pylon.</li>
-<li><strong>Other things are missing:</strong> hills, bends in the line,
-and other power lines close by.</li>
+<li><strong>The power.</strong> The real current changes all day, and
+the Dutch advice is about the average of a whole year. With half the
+power, you have to walk 51 meters. With twice the power, 105.</li>
+<li><strong>The wires.</strong> The real line has nine of them, in three
+groups. Ours has three.</li>
 </ul>
-<p>So don&#39;t use your map to say something about a real house. For that,
-experts calculate with the real wires and currents. The company that
-owns the power line can tell you more. In the Netherlands, <a href="https://www.rivm.nl/hoogspanningslijnen">the RIVM</a> explains the
-rules.</p>
+<p><strong>Left out:</strong></p>
+<ul>
+<li><strong>Wires that hang down.</strong> They are higher at a pylon,
+and lower in the middle. We used the lowest point everywhere. It matters
+less than you think: with the wires at 20 meters instead of 14, it is 72
+meters instead of 74.</li>
+<li><strong>Everything around it:</strong> hills, bends in the line, and
+other power lines close by.</li>
+</ul>
+<p>So the current is what matters most, and that is exactly the number
+that we made up. Don&#39;t use your map to say something about a real house.
+For that, experts calculate with the real wires and currents. The
+company that owns the power line can tell you more. In the Netherlands,
+<a href="https://www.rivm.nl/hoogspanningslijnen">the RIVM</a> explains
+the rules.</p>
 <h2 id="extra-challenges">Extra challenges</h2>
 <ul>
 <li><p><strong>Move the wires.</strong> What happens if they are 3.5

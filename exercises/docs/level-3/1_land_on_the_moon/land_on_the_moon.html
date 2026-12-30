@@ -151,6 +151,8 @@ code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
 code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
 code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+
+@media print { :root, :root[data-theme] { color-scheme: light only; } }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -184,6 +186,10 @@ autopilot</li>
 <li><strong>You get:</strong> an empty file. You design the program
 yourself</li>
 </ul>
+<p><strong>Guess first:</strong> you want to land with as much fuel left
+as possible. What is the best plan: brake gently all the way down, fall
+freely until the very last moment, or doesn&#39;t it matter, because you
+have to lose the same speed anyway?</p>
 <p>It helps if you have done <a href="../../level-1/3_the_big_drop/the_big_drop.html">The big drop</a>
 first. There you made a simulation with small steps, and you need that
 here again.</p>
@@ -397,7 +403,77 @@ as the Falcon 9, do something like this, and everything has to go
 right.</p>
 </details>
 
-<h2 id="step-6-compare-your-pilots">Step 6: compare your pilots</h2>
+<h2 id="step-6-an-engine-on-a-bad-day">Step 6: an engine on a bad
+day</h2>
+<p>Your brave pilot trusts the engine completely. But no engine is
+perfect. What if it gives a bit less power than the pilot asks for, and
+the pilot doesn&#39;t know it?</p>
+<p>Give the engine 99% of its power, and then 95%, 90% and 80%. Don&#39;t
+change your pilots. Who still lands safely?</p>
+<details>
+<summary>Hint</summary>
+
+<p>You don&#39;t have to change the lander. Make a new pilot out of an old
+one. It asks the old pilot how much power it wants, makes a number
+between 0 and 1 of it, and takes only a part:</p>
+<div class="sourceCode" id="cb4"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="dt">static</span> Pilot <span class="fu">weaker</span><span class="op">(</span>Pilot pilot<span class="op">,</span> <span class="dt">double</span> part<span class="op">)</span> <span class="op">{</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> lander <span class="op">-&gt;</span> <span class="kw">...</span><span class="op">;</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
+</details>
+
+<details>
+<summary>The answer</summary>
+
+<p>This is how fast each pilot hits the ground. More than 3 m/s is a
+crash.</p>
+<table>
+<thead>
+<tr>
+<th>Power</th>
+<th>Clever pilot</th>
+<th>Brave pilot</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>100%</td>
+<td>2.4 m/s</td>
+<td>2.5 m/s</td>
+</tr>
+<tr>
+<td>99%</td>
+<td>2.5 m/s</td>
+<td><strong>7.5 m/s</strong></td>
+</tr>
+<tr>
+<td>95%</td>
+<td>2.6 m/s</td>
+<td><strong>15.9 m/s</strong></td>
+</tr>
+<tr>
+<td>90%</td>
+<td>2.9 m/s</td>
+<td><strong>22.3 m/s</strong></td>
+</tr>
+<tr>
+<td>80%</td>
+<td><strong>4.2 m/s</strong></td>
+<td><strong>31.4 m/s</strong></td>
+</tr>
+</tbody>
+</table>
+<p>One percent less power, and the brave pilot crashes! The clever pilot
+survives an engine that is 10% weaker. While it brakes, it uses only
+about 77% of the power. So it can ask for more when it falls too
+fast.</p>
+<p>So the plan with the least fuel is not the best plan. Can you save
+the brave pilot? Let it brake 10 meters earlier. With 99% of the power
+it now lands safely, but it has 67 kg of fuel left, instead of 96.
+Engineers call this a <em>margin</em>: you pay for something that you
+hope you never need.</p>
+</details>
+
+<h2 id="step-7-compare-your-pilots">Step 7: compare your pilots</h2>
 <p>Draw a chart with the speed of your pilots, with <a href="../../drawing_a_chart.html"><code>SimpleChart</code></a>. Can you
 see in it when each pilot begins to brake, and who runs out of fuel?</p>
 <details>
@@ -408,7 +484,7 @@ see in it when each pilot begins to brake, and who runs out of fuel?</p>
 begins to fall.</p>
 </details>
 
-<h2 id="step-7-watch-your-pilots">Step 7: watch your pilots</h2>
+<h2 id="step-8-watch-your-pilots">Step 8: watch your pilots</h2>
 <p>Let your pilots land next to each other, with <a href="../../making_an_animation.html"><code>SimpleAnimation</code></a>.
 Play it 5 times as fast. Who is the first on the ground, and who dares
 to fall the longest?</p>
@@ -423,6 +499,30 @@ still 100 meters apart, and there are only 5 seconds between them.</p>
 you stay calm?</p>
 </details>
 
+<h2 id="how-sure-is-this">How sure is this?</h2>
+<p><strong>From real sources:</strong> the story of Apollo 11, the first
+computer game, and the gravity on the Moon. The mass of 7,000 kg is
+close to the real one: the <em>Eagle</em> had a mass of 15,200 kg, and
+8,200 kg of that was fuel for the landing.</p>
+<p><strong>Our choice:</strong> the height and the speed at the start,
+the 300 kg of fuel, the engine, and the 3 m/s for a safe landing. The
+engine of the <em>Eagle</em> was stronger: 45,000 N at full power. We
+chose numbers that make it exciting.</p>
+<p><strong>Left out:</strong></p>
+<ul>
+<li><strong>Flying to the side.</strong> The <em>Eagle</em> came in
+sideways, very fast, and most of its fuel went into stopping that.</li>
+<li><strong>A real engine.</strong> Ours can give any power, and change
+it at once. The real one could give full power, or something between 10%
+and 60%, but nothing in between.</li>
+<li><strong>The ground.</strong> There are no rocks and no dust that
+takes away your view.</li>
+<li><strong>Gravity gets a bit less</strong> when you are higher. At
+1000 meters it is only 0.1%, so that doesn&#39;t matter.</li>
+</ul>
+<p>So the meters and the kilograms are only true for our lander. But the
+idea is true for every rocket: braking late saves fuel, and leaves no
+room for a mistake.</p>
 <h2 id="extra-challenges">Extra challenges</h2>
 <ul>
 <li><strong>Rocks!</strong> When you are 10 meters above the ground, you
@@ -434,8 +534,7 @@ found a better place. How many seconds do you have?</li>
 your lander a horizontal speed, and an angle for the engine. You need to
 stop in both directions.</li>
 <li><strong>Make a contest.</strong> Who in your class writes the pilot
-that lands safely with the most fuel left? And who still wins if the
-engine suddenly has 10% less power?</li>
+that lands safely with the most fuel left?</li>
 </ul>
 <details>
 <summary>The answers of the first two</summary>
@@ -454,6 +553,21 @@ Mars has some air, so real landers use a parachute first.</li>
 <p>Finished, or really stuck? There is a solution as well. Ask your
 parent or teacher: <a href="https://github.com/jquanta/jquanta-physics#for-parents-and-teachers">this
 is where they find it</a>.</p>
+<h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
+<ul>
+<li><strong>The landing of 1969:</strong> <a href="https://en.wikipedia.org/wiki/Apollo_11">Apollo 11</a> on
+Wikipedia.</li>
+<li><strong>The game:</strong> <a href="https://en.wikipedia.org/wiki/Lunar_Lander_(video_game_genre)">Lunar
+Lander</a> on Wikipedia, about Jim Storer and all the games that came
+after his.</li>
+<li><strong>The mass, the fuel and the engine of the
+<em>Eagle</em>:</strong> <a href="https://en.wikipedia.org/wiki/Apollo_Lunar_Module">Apollo Lunar
+Module</a> on Wikipedia.</li>
+<li><strong>Gravity on the Moon and on Mars:</strong> the <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/">planetary fact
+sheets</a> of NASA.</li>
+<li><strong>A rocket that lands on its tail:</strong> <a href="https://en.wikipedia.org/wiki/Falcon_9">Falcon 9</a> on
+Wikipedia.</li>
+</ul>
 <p><strong>Next:</strong> <a href="../2_the_perfect_golf_shot/the_perfect_golf_shot.html">The perfect
 golf shot</a>.</p>
 <nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>

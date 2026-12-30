@@ -13,6 +13,8 @@ On the ground, it was a strange machine. The panels of its skin fitted loosely, 
 - **Java:** methods that you use for two planes and two metals, binary search, and a chart
 - **You get:** an empty file. You design the program yourself
 
+**Guess first:** what goes wrong if you fly this fast in a plane of aluminum: does it melt, get too weak, or catch fire?
+
 ## Step 1: how much longer?
 
 The Blackbird is 32.74 meters long. In the hangar, it is 20 °C. In flight, its skin gets about 300 °C. It is made almost completely of titanium.

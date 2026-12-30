@@ -82,7 +82,8 @@ Make a `record` for a station, with its name, its place and the two times. Give 
 <summary>Hint</summary>
 
 ```java
-record Station(String name, GeoPlace place, Duration pWave, Duration sWave) {
+record Station(String name, GeoPlace place,
+        Duration pWave, Duration sWave) {
 
     Duration sMinusP() {
         return sWave.subtract(pWave);
@@ -151,7 +152,8 @@ Use two loops, one inside the other, and count with whole numbers:
 ```java
 for (int row = 0; row <= 100; row++) {
     for (int column = 0; column <= 200; column++) {
-        GeoPlace place = new GeoPlace(50.5 + row * 0.01, 5.0 + column * 0.01);
+        GeoPlace place = new GeoPlace(
+                50.5 + row * 0.01, 5.0 + column * 0.01);
         ...
     }
 }

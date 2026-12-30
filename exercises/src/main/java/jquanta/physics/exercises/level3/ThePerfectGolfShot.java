@@ -24,6 +24,9 @@ public class ThePerfectGolfShot {
     static final Speed HARD = metersPerSecond(70);
     static final double SPIN = 0.15;
     static final Speed NO_WIND = Speed.ZERO;
+    static final Speed REAL_SPEED = metersPerSecond(62.6);
+    static final double REAL_ANGLE = 13.2;
+    static final double REAL_DISTANCE = 199;
     private static final Duration STEP = new Duration(0.01, Duration.Unit.s);
 
     /** Where the ball is at one moment, and how fast it goes. */
@@ -49,6 +52,13 @@ public class ThePerfectGolfShot {
         double gentlest = best(angle -> -speedToReach(hole, angle), 5, 60);
         System.out.printf("The hole: %.1f degrees and %.2f m/s%n", gentlest, speedToReach(hole, gentlest));
 
+        // Step 7: the average shot of a professional player in the LPGA
+        double realLift = liftToReach(REAL_DISTANCE, REAL_SPEED, REAL_ANGLE);
+        System.out.printf("With our lift, the shot of a professional gets to %.0f m. For %.0f m, the lift must be %.2f%n",
+                distance(REAL_SPEED, REAL_ANGLE, SPIN, NO_WIND), REAL_DISTANCE, realLift);
+        print("Best shot with that lift", angle -> distance(HARD, angle, realLift, NO_WIND));
+
+        // Step 8
         SimpleChart chart = new SimpleChart("The best angle for every ball");
         Flight.simulate(SMOOTH, HARD, degrees(36), Length.ZERO)
                 .forEach(snapshot -> chart.addPoint("Smooth, 36 degrees", snapshot.distance(), snapshot.height()));
@@ -58,7 +68,7 @@ public class ThePerfectGolfShot {
                 .forEach(snapshot -> chart.addPoint("Dimples and spin, 24 degrees", snapshot.distance(), snapshot.height()));
         chart.show();
 
-        // Step 8
+        // Step 9
         SimpleAnimation animation = new SimpleAnimation("The best angle for every ball");
         Flight.simulate(SMOOTH, HARD, degrees(36), Length.ZERO)
                 .forEach(snapshot -> animation.addPoint("Smooth", snapshot.time(), snapshot.distance(), snapshot.height()));
@@ -138,19 +148,27 @@ public class ThePerfectGolfShot {
         return (from + to) / 2;
     }
 
-    /** The speed in m/s that brings the ball exactly this far. Each time, it halves the range in which the answer must be. */
+    /** The speed in m/s that brings the ball exactly this far. */
     static double speedToReach(double meters, double angle) {
-        double tooSlow = 0;
-        double tooFast = 200;
-        while (tooFast - tooSlow > 0.001) {
-            double middle = (tooSlow + tooFast) / 2;
-            if (distance(metersPerSecond(middle), angle, SPIN, NO_WIND) < meters) {
-                tooSlow = middle;
+        return search(speed -> distance(metersPerSecond(speed), angle, SPIN, NO_WIND), meters, 0, 200);
+    }
+
+    /** The lift coefficient that brings the ball exactly this far. */
+    static double liftToReach(double meters, Speed speed, double angle) {
+        return search(lift -> distance(speed, angle, lift, NO_WIND), meters, 0, 0.4);
+    }
+
+    /** Finds where a line that goes up reaches this value. Each time, it halves the range in which the answer must be. */
+    static double search(DoubleUnaryOperator line, double value, double tooLow, double tooHigh) {
+        while (tooHigh - tooLow > 0.0001) {
+            double middle = (tooLow + tooHigh) / 2;
+            if (line.applyAsDouble(middle) < value) {
+                tooLow = middle;
             } else {
-                tooFast = middle;
+                tooHigh = middle;
             }
         }
-        return tooFast;
+        return tooHigh;
     }
 
     private static void print(String name, DoubleUnaryOperator distance) {

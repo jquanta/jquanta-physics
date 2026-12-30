@@ -19,6 +19,11 @@ Not released yet.
 - The airbag shows what a seat belt does: 14 times gravity instead of 33. The page also said that you fall from the third floor at 50 km/h, but it is the height of a house with three floors.
 - Measure gravity with a string shows why a long string is better, and The ambulance shows that the wind hardly matters.
 - A finger in the dike tells about the dike of Wilnis, which slid away in a dry summer.
+- And for five exercises of level 3, from Land on the Moon to What a fish sees, and Under a power line. Every exercise of JQuanta Physics now has a guess at the start, a part that tells you how sure the answer is, and its sources on the page.
+- Land on the Moon has a new step: an engine on a bad day. With one percent less power, the pilot that saved the most fuel crashes.
+- The perfect golf shot has a new step: check your ball with real players. It needs more lift than we thought, and then the best angle is 19 degrees and not 24.
+- Journey to a star has two new challenges: the perfect fuel, and what one grain of dust does to your ship.
+- Long lines of code are broken into shorter ones, so you can read them on a phone. Five links to sources work again.
 - On many exercise pages, the names of data and of ready-made code are links now. One click shows you the numbers or the code on GitHub.
 
 ## 0.2.0 (29 December 2026)

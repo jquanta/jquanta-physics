@@ -205,7 +205,7 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 ## Where the numbers come from
 
 - **The party, the people, the mass, the rods, the phone call and the wheelbarrows:** [Hyatt Regency walkway collapse](https://en.wikipedia.org/wiki/Hyatt_Regency_walkway_collapse) on Wikipedia.
-- **The 151 kN and the 91 kN:** a [case study](https://www.engr.psu.edu/ae/thesis/failures/MKP/failures/failures.wikispaces.com/Kansas_City_Hyatt_Regency_Walkways.html) of Penn State University.
+- **The 151 kN and the 91 kN:** a [case study](https://web.archive.org/web/20260607115234/https://www.engr.psu.edu/ae/thesis/failures/MKP/failures/failures.wikispaces.com/Kansas_City_Hyatt_Regency_Walkways.html) of Penn State University.
 - **The 60%, the 31%, the 63 people and the 8%:** [the investigation](https://nvlpubs.nist.gov/nistpubs/Legacy/BSS/nbsbuildingscience143.pdf) of the National Bureau of Standards, 1982.
 - **The steel:** [A36 steel](https://en.wikipedia.org/wiki/A36_steel) on Wikipedia.
 

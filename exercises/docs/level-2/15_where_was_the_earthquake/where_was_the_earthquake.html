@@ -151,6 +151,8 @@ code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
 code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
 code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+
+@media print { :root, :root[data-theme] { color-scheme: light only; } }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -296,12 +298,13 @@ them.</p>
 <details>
 <summary>Hint</summary>
 
-<div class="sourceCode" id="cb1"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">record</span> <span class="fu">Station</span><span class="op">(</span><span class="bu">String</span> name<span class="op">,</span> GeoPlace place<span class="op">,</span> <span class="bu">Duration</span> pWave<span class="op">,</span> <span class="bu">Duration</span> sWave<span class="op">)</span> <span class="op">{</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    <span class="bu">Duration</span> <span class="fu">sMinusP</span><span class="op">()</span> <span class="op">{</span></span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> sWave<span class="op">.</span><span class="fu">subtract</span><span class="op">(</span>pWave<span class="op">);</span></span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>    <span class="op">}</span></span>
-<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
+<div class="sourceCode" id="cb1"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">record</span> <span class="fu">Station</span><span class="op">(</span><span class="bu">String</span> name<span class="op">,</span> GeoPlace place<span class="op">,</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>        <span class="bu">Duration</span> pWave<span class="op">,</span> <span class="bu">Duration</span> sWave<span class="op">)</span> <span class="op">{</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>    <span class="bu">Duration</span> <span class="fu">sMinusP</span><span class="op">()</span> <span class="op">{</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> sWave<span class="op">.</span><span class="fu">subtract</span><span class="op">(</span>pWave<span class="op">);</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>    <span class="op">}</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
 </details>
 
 <details>
@@ -349,8 +352,8 @@ if the route is one place twice, the zone is a circle:</p>
 the edges of the circles meet?</p>
 <p>You need internet for the map. Without anything else, it shows
 OpenStreetMap. If you want, you can use Mapbox instead, with a token of
-your own: the <a href="https://jquanta.dev/docs/jquanta_common.html#mapbox">page about JQuanta
-Common</a> tells you how. You don&#39;t need it.</p>
+your own: the <a href="https://jquanta.dev/docs/jquanta_common.html#mapbox">page about
+JQuanta Common</a> tells you how. You don&#39;t need it.</p>
 <details>
 <summary>What the map should look like</summary>
 
@@ -387,10 +390,11 @@ that the Royal Observatory of Belgium found with all its 44 stations, at
 numbers:</p>
 <div class="sourceCode" id="cb3"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> <span class="op">(</span><span class="dt">int</span> row <span class="op">=</span> <span class="dv">0</span><span class="op">;</span> row <span class="op">&lt;=</span> <span class="dv">100</span><span class="op">;</span> row<span class="op">++)</span> <span class="op">{</span></span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> <span class="op">(</span><span class="dt">int</span> column <span class="op">=</span> <span class="dv">0</span><span class="op">;</span> column <span class="op">&lt;=</span> <span class="dv">200</span><span class="op">;</span> column<span class="op">++)</span> <span class="op">{</span></span>
-<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>        GeoPlace place <span class="op">=</span> <span class="kw">new</span> <span class="fu">GeoPlace</span><span class="op">(</span><span class="fl">50.5</span> <span class="op">+</span> row <span class="op">*</span> <span class="fl">0.01</span><span class="op">,</span> <span class="fl">5.0</span> <span class="op">+</span> column <span class="op">*</span> <span class="fl">0.01</span><span class="op">);</span></span>
-<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>        <span class="kw">...</span></span>
-<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>    <span class="op">}</span></span>
-<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>        GeoPlace place <span class="op">=</span> <span class="kw">new</span> <span class="fu">GeoPlace</span><span class="op">(</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>                <span class="fl">50.5</span> <span class="op">+</span> row <span class="op">*</span> <span class="fl">0.01</span><span class="op">,</span> <span class="fl">5.0</span> <span class="op">+</span> column <span class="op">*</span> <span class="fl">0.01</span><span class="op">);</span></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>        <span class="kw">...</span></span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>    <span class="op">}</span></span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
 <p>If you add 0.01 to a <code>double</code> again and again, it gets a
 tiny bit off each time, and you might miss the last row.</p>
 </details>

@@ -15,6 +15,8 @@ First you fly yourself. Then you write a program that does it better than you.
 - **Java:** records, interfaces, simulation and an autopilot
 - **You get:** an empty file. You design the program yourself
 
+**Guess first:** you want to land with as much fuel left as possible. What is the best plan: brake gently all the way down, fall freely until the very last moment, or doesn't it matter, because you have to lose the same speed anyway?
+
 It helps if you have done [The big drop](../../level-1/3_the_big_drop/the_big_drop.md) first. There you made a simulation with small steps, and you need that here again.
 
 ## Your lander
@@ -206,7 +208,45 @@ But if you begin only 5 meters lower, you crash at 7 m/s. At that moment you are
 
 </details>
 
-## Step 6: compare your pilots
+## Step 6: an engine on a bad day
+
+Your brave pilot trusts the engine completely. But no engine is perfect. What if it gives a bit less power than the pilot asks for, and the pilot doesn't know it?
+
+Give the engine 99% of its power, and then 95%, 90% and 80%. Don't change your pilots. Who still lands safely?
+
+<details>
+<summary>Hint</summary>
+
+You don't have to change the lander. Make a new pilot out of an old one. It asks the old pilot how much power it wants, makes a number between 0 and 1 of it, and takes only a part:
+
+```java
+static Pilot weaker(Pilot pilot, double part) {
+    return lander -> ...;
+}
+```
+
+</details>
+
+<details>
+<summary>The answer</summary>
+
+This is how fast each pilot hits the ground. More than 3 m/s is a crash.
+
+| Power | Clever pilot | Brave pilot |
+|---|---|---|
+| 100% | 2.4 m/s | 2.5 m/s |
+| 99% | 2.5 m/s | **7.5 m/s** |
+| 95% | 2.6 m/s | **15.9 m/s** |
+| 90% | 2.9 m/s | **22.3 m/s** |
+| 80% | **4.2 m/s** | **31.4 m/s** |
+
+One percent less power, and the brave pilot crashes! The clever pilot survives an engine that is 10% weaker. While it brakes, it uses only about 77% of the power. So it can ask for more when it falls too fast.
+
+So the plan with the least fuel is not the best plan. Can you save the brave pilot? Let it brake 10 meters earlier. With 99% of the power it now lands safely, but it has 67 kg of fuel left, instead of 96. Engineers call this a *margin*: you pay for something that you hope you never need.
+
+</details>
+
+## Step 7: compare your pilots
 
 Draw a chart with the speed of your pilots, with [`SimpleChart`](../../drawing_a_chart.md). Can you see in it when each pilot begins to brake, and who runs out of fuel?
 
@@ -219,7 +259,7 @@ At the end of the red line, the careful pilot has no fuel left, and begins to fa
 
 </details>
 
-## Step 7: watch your pilots
+## Step 8: watch your pilots
 
 Let your pilots land next to each other, with [`SimpleAnimation`](../../making_an_animation.md). Play it 5 times as fast. Who is the first on the ground, and who dares to fall the longest?
 
@@ -234,12 +274,27 @@ Now play it at normal speed, and look only at the brave one. Would you stay calm
 
 </details>
 
+## How sure is this?
+
+**From real sources:** the story of Apollo 11, the first computer game, and the gravity on the Moon. The mass of 7,000 kg is close to the real one: the *Eagle* had a mass of 15,200 kg, and 8,200 kg of that was fuel for the landing.
+
+**Our choice:** the height and the speed at the start, the 300 kg of fuel, the engine, and the 3 m/s for a safe landing. The engine of the *Eagle* was stronger: 45,000 N at full power. We chose numbers that make it exciting.
+
+**Left out:**
+
+- **Flying to the side.** The *Eagle* came in sideways, very fast, and most of its fuel went into stopping that.
+- **A real engine.** Ours can give any power, and change it at once. The real one could give full power, or something between 10% and 60%, but nothing in between.
+- **The ground.** There are no rocks and no dust that takes away your view.
+- **Gravity gets a bit less** when you are higher. At 1000 meters it is only 0.1%, so that doesn't matter.
+
+So the meters and the kilograms are only true for our lander. But the idea is true for every rocket: braking late saves fuel, and leaves no room for a mistake.
+
 ## Extra challenges
 
 - **Rocks!** When you are 10 meters above the ground, you see that you can't land there. Let your pilot hang still until you have found a better place. How many seconds do you have?
 - **Try it on Mars.** The gravity there is `SolarSystem.MARS.gravity()`. What goes wrong, and why?
 - **Make it real.** Armstrong also flew sideways. Give your lander a horizontal speed, and an angle for the engine. You need to stop in both directions.
-- **Make a contest.** Who in your class writes the pilot that lands safely with the most fuel left? And who still wins if the engine suddenly has 10% less power?
+- **Make a contest.** Who in your class writes the pilot that lands safely with the most fuel left?
 
 <details>
 <summary>The answers of the first two</summary>
@@ -250,5 +305,13 @@ Now play it at normal speed, and look only at the brave one. Would you stay calm
 </details>
 
 Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
+
+## Where the numbers come from
+
+- **The landing of 1969:** [Apollo 11](https://en.wikipedia.org/wiki/Apollo_11) on Wikipedia.
+- **The game:** [Lunar Lander](https://en.wikipedia.org/wiki/Lunar_Lander_(video_game_genre)) on Wikipedia, about Jim Storer and all the games that came after his.
+- **The mass, the fuel and the engine of the *Eagle*:** [Apollo Lunar Module](https://en.wikipedia.org/wiki/Apollo_Lunar_Module) on Wikipedia.
+- **Gravity on the Moon and on Mars:** the [planetary fact sheets](https://nssdc.gsfc.nasa.gov/planetary/factsheet/) of NASA.
+- **A rocket that lands on its tail:** [Falcon 9](https://en.wikipedia.org/wiki/Falcon_9) on Wikipedia.
 
 **Next:** [The perfect golf shot](../2_the_perfect_golf_shot/the_perfect_golf_shot.md).

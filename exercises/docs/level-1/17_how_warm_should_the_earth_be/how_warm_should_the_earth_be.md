@@ -29,7 +29,8 @@ Work in `exercises/src/main/java/jquanta/physics/exercises/level1/HowWarmShouldT
 ```java
 static Power radiated(double degrees) {
     Area area = new Area(1, Area.Unit.m2);
-    Temperature temperature = new Temperature(degrees, Temperature.Unit.degC);
+    Temperature temperature = new Temperature(
+            degrees, Temperature.Unit.degC);
     return Heat.radiatedPower(area, temperature, 1);
 }
 ```

@@ -18,6 +18,7 @@ public class JourneyToAStar {
     private static final Duration YEAR = new Duration(365.25, Duration.Unit.day);
     private static final Duration DAY = new Duration(1, Duration.Unit.day);
     private static final Mass SHIP = new Mass(100_000, Mass.Unit.kg);
+    private static final Energy TONNE_OF_TNT = new Energy(4.184e9, Energy.Unit.J);
 
     /** The spaceship at one moment. The clock on board goes slower than the one on Earth. */
     record Ship(Duration onBoard, Duration onEarth, Length distance, Speed speed) {
@@ -57,6 +58,13 @@ public class JourneyToAStar {
         Energy worldPerYear = new Energy(600e18, Energy.Unit.J);
         System.out.printf("At %.1f%% of the speed of light, the ship has %s, or %.0f years of energy for the world%n",
                 fastest.divide(Constants.LIGHTSPEED).si * 100, energy, energy.divide(worldPerYear).si);
+
+        // Extra challenges: the perfect fuel, and a grain of dust
+        Duration oneWay = travel(PROXIMA).getLast().onBoard();
+        System.out.printf("The perfect fuel: %.0f tonnes to get there, and %.0f tonnes to come back as well%n",
+                fuel(oneWay).getInUnit(Mass.Unit.t), fuel(oneWay.scaleBy(2)).getInUnit(Mass.Unit.t));
+        Energy grain = Relativity.kineticEnergy(new Mass(1, Mass.Unit.mg), fastest);
+        System.out.printf("A grain of 1 milligram hits like %.0f tonnes of TNT%n", grain.divide(TONNE_OF_TNT).si);
 
         SimpleChart chart = new SimpleChart("How old are the twins?");
         chart.setXAxis("Years on Earth");
@@ -106,6 +114,15 @@ public class JourneyToAStar {
             journey.add(ship);
         }
         return journey;
+    }
+
+    /**
+     * How much fuel you need for this time on board, with an engine that turns all of its fuel into light. Nothing can push
+     * harder with the same fuel. The mass at the start is e to the power (g x time / c) times the mass at the end.
+     */
+    static Mass fuel(Duration onBoard) {
+        double part = PhysicalConstants.EARTH_GRAVITY.multiply(onBoard).divide(Constants.LIGHTSPEED).si;
+        return SHIP.scaleBy(Math.exp(part) - 1);
     }
 
     static Speed fastest(List<Ship> journey) {

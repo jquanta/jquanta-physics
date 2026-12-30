@@ -52,8 +52,10 @@ Work in `exercises/src/main/java/jquanta/physics/exercises/level1/HowManyBananas
 <summary>Hint</summary>
 
 ```java
-EquivalentDose banana = new EquivalentDose(0.1, EquivalentDose.Unit.muSv);
-EquivalentDose chestXRay = new EquivalentDose(0.04, EquivalentDose.Unit.mSv);
+EquivalentDose banana = new EquivalentDose(
+        0.1, EquivalentDose.Unit.muSv);
+EquivalentDose chestXRay = new EquivalentDose(
+        0.04, EquivalentDose.Unit.mSv);
 ```
 
 Divide one dose by the other. You get a `Dimensionless`: a plain number without a unit. `.si` gives it to you as a `double`.
@@ -129,7 +131,8 @@ What is the equivalent dose of both? [`Radiation`](https://github.com/jquanta/jq
 
 ```java
 AbsorbedDose absorbed = new AbsorbedDose(1, AbsorbedDose.Unit.mGy);
-EquivalentDose xRays = Radiation.equivalentDose(absorbed, Radiation.PHOTONS);
+EquivalentDose xRays = Radiation.equivalentDose(
+        absorbed, Radiation.PHOTONS);
 ```
 
 X-rays are made of *photons*, little packets of light. For the alpha particles, use `Radiation.ALPHA_PARTICLES`.

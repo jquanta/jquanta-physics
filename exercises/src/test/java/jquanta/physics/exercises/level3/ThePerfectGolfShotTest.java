@@ -18,6 +18,19 @@ import static jquanta.physics.exercises.level3.ThePerfectGolfShot.*;
 public class ThePerfectGolfShotTest {
 
     @Test
+    public void testRealPlayers() {
+        Assertions.assertEquals(181, distance(REAL_SPEED, REAL_ANGLE, SPIN, NO_WIND), 0.5);
+        double lift = liftToReach(REAL_DISTANCE, REAL_SPEED, REAL_ANGLE);
+        Assertions.assertEquals(0.20, lift, 0.005);
+        assertBest(19, 232, angle -> distance(HARD, angle, lift, NO_WIND));
+
+        // The men of the PGA: 74.7 m/s, 10.9 degrees and 251 meters
+        Speed men = new Speed(74.7, Speed.Unit.m_s);
+        Assertions.assertEquals(223, distance(men, 10.9, SPIN, NO_WIND), 0.5);
+        Assertions.assertEquals(243, distance(men, 10.9, lift, NO_WIND), 1);
+    }
+
+    @Test
     public void testWithoutSpin() {
         assertBest(45, 500, angle -> Kinematics.lengthOfThrow(HARD, degrees(angle)).si);
         assertBest(36, 137, angle -> fly(SMOOTH, angle));

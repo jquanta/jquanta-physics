@@ -18,6 +18,18 @@ public class UnderAPowerLineTest {
     private static final Length THREE = searchDistance(UnderAPowerLine::fieldOfThreeWires);
 
     @Test
+    public void testHowSureIsThis() {
+        assertEquals(51, withPower(300), 0.5);
+        assertEquals(105, withPower(1200), 0.5);
+        assertEquals(72, PowerLine.threeWires(CURRENT, BETWEEN_WIRES, meters(20)).distanceForMagneticField(LIMIT).si, 0.5);
+    }
+
+    private static double withPower(double megawatts) {
+        ElectricCurrent current = PowerLine.threePhaseCurrent(new Power(megawatts, Power.Unit.MW), VOLTAGE);
+        return PowerLine.threeWires(current, BETWEEN_WIRES, HEIGHT).distanceForMagneticField(LIMIT).si;
+    }
+
+    @Test
     public void testCurrent() {
         assertEquals(912, CURRENT.si, 0.5);
     }

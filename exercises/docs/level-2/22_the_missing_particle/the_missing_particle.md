@@ -11,6 +11,8 @@ In the 1950s, people found one new particle after another. They got Greek letter
 - **Java:** records with methods, loops in loops, streams, and types that stop a mistake
 - **You get:** the nine particles, and the quarks
 
+**Guess first:** you are going to predict the mass of the missing particle, with only adding and subtracting. How close do you get to the real mass: within 10%, within 1%, or within 0.01%?
+
 It helps if you have done [What is a proton made of?](../../level-1/20_what_is_a_proton_made_of/what_is_a_proton_made_of.md) first.
 
 ## The science: a third quark

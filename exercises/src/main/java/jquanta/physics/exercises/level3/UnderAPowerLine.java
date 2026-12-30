@@ -53,6 +53,15 @@ public class UnderAPowerLine {
         // Step 5
         showMap(one, three);
 
+        // How sure is this? Other currents, and wires that hang higher
+        for (double megawatts : new double[]{300, 1200}) {
+            ElectricCurrent current = PowerLine.threePhaseCurrent(new Power(megawatts, Power.Unit.MW), VOLTAGE);
+            System.out.println("With " + megawatts + " MW: "
+                    + PowerLine.threeWires(current, BETWEEN_WIRES, HEIGHT).distanceForMagneticField(LIMIT));
+        }
+        System.out.println("With the wires at 20 m: "
+                + PowerLine.threeWires(CURRENT, BETWEEN_WIRES, meters(20)).distanceForMagneticField(LIMIT));
+
         // Extra challenges
         for (double apart : new double[]{3.5, 14}) {
             System.out.println("With " + apart + " m between the wires: "

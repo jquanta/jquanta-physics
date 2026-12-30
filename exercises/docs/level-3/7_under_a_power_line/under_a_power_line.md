@@ -9,6 +9,8 @@
 - **Java:** arrows that you add up, a function as a parameter, and a real map
 - **You get:** an empty file, and the route of a real power line. You design the program yourself
 
+**Guess first:** after how many meters is the field weaker than 0.4 microtesla: about 7, 70 or 700?
+
 It helps if you have done [What a fish sees](../4_what_a_fish_sees/what_a_fish_sees.md) first, because you search in the same way.
 
 From Geertruidenberg to Eindhoven, in the Netherlands, a power line of 380,000 volts crosses fields, forests and a motorway. It is 63.5 kilometers long. At the end of this exercise, you see how wide its magnetic field is, on the map.
@@ -38,7 +40,7 @@ Why is the last number so much lower? Researchers compared many children. *Leuke
 
 So 0.4 µT is not a border between safe and dangerous. The Dutch government chose to be careful, while nobody is sure.
 
-**This exercise is about physics. It can't tell you anything about a real house.** You find out why in [What your map can't tell you](#what-your-map-cant-tell-you).
+**This exercise is about physics. It can't tell you anything about a real house.** You find out why in [How sure is this?](#how-sure-is-this)
 
 ## Step 1: how much current?
 
@@ -216,14 +218,21 @@ This is the Moergestels Broek, a swamp near Tilburg.
 
 </details>
 
-## What your map can't tell you
+## How sure is this?
 
-- **We made up the power.** The real current changes all day. The Dutch advice is about the average of a whole year.
-- **We made up the wires.** The real line has nine of them, in three groups. In the extra challenges, you calculate with those.
-- **The wires don't hang at one height.** Between two pylons, they hang lower in the middle. We used the lowest point everywhere, so our zone is a bit too wide near a pylon.
-- **Other things are missing:** hills, bends in the line, and other power lines close by.
+**From real sources:** the route, the limits, and the nine wires of the extra challenge. With those nine wires, your formula gives the same answer as the official calculation. So the physics is right.
 
-So don't use your map to say something about a real house. For that, experts calculate with the real wires and currents. The company that owns the power line can tell you more. In the Netherlands, [the RIVM](https://www.rivm.nl/hoogspanningslijnen) explains the rules.
+**Our choice:**
+
+- **The power.** The real current changes all day, and the Dutch advice is about the average of a whole year. With half the power, you have to walk 51 meters. With twice the power, 105.
+- **The wires.** The real line has nine of them, in three groups. Ours has three.
+
+**Left out:**
+
+- **Wires that hang down.** They are higher at a pylon, and lower in the middle. We used the lowest point everywhere. It matters less than you think: with the wires at 20 meters instead of 14, it is 72 meters instead of 74.
+- **Everything around it:** hills, bends in the line, and other power lines close by.
+
+So the current is what matters most, and that is exactly the number that we made up. Don't use your map to say something about a real house. For that, experts calculate with the real wires and currents. The company that owns the power line can tell you more. In the Netherlands, [the RIVM](https://www.rivm.nl/hoogspanningslijnen) explains the rules.
 
 ## Extra challenges
 

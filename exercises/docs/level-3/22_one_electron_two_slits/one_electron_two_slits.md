@@ -11,6 +11,8 @@ Richard Feynman said that this experiment "has in it the heart of quantum mechan
 - **Java:** adding waves, random numbers, and a simulation on a grid
 - **You get:** an empty file. You design the program yourself
 
+**Guess first:** where on the screen do most electrons land: right behind the left slit, right behind the right slit, or in the middle, behind the wall between them?
+
 It helps if you have done [Why does bright red light do nothing?](../../level-2/21_why_does_bright_red_light_do_nothing/why_does_bright_red_light_do_nothing.md) first.
 
 ## The physics: a wave of chances

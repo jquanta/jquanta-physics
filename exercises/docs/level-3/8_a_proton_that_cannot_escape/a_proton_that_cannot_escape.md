@@ -9,6 +9,8 @@
 - **Java:** a simulation in three directions, a law of nature that your program breaks, and searching
 - **You get:** an empty file. You design the program yourself
 
+**Guess first:** the proton also moves slowly around the whole Earth. How long does one lap take: about half a minute, half an hour, or half a day?
+
 It helps if you have done [Throw a ball around the Earth](../6_throw_a_ball_around_the_earth/throw_a_ball_around_the_earth.md) first. There you also followed something around the Earth in small steps.
 
 On 1 February 1958, the first satellite of the United States went into space: Explorer 1. It carried a counter for cosmic rays, built by the team of James Van Allen. High above South America, the counter suddenly showed nothing at all. Was space empty there? No. So much radiation hit the counter that it couldn't keep up.

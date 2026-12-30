@@ -12,6 +12,7 @@ public class WhatAFishSees {
 
     static final double AIR = 1;
     static final double WATER = 1.33;
+    static final double SEA_WATER = 1.34;
     static final double RED = 1.331;
     static final double VIOLET = 1.339;
     private static final double GLASS = 1.52;
@@ -22,7 +23,8 @@ public class WhatAFishSees {
 
     public static void main(String[] args) {
         // Step 1
-        System.out.println("The window is " + windowAngle() + " wide, and " + windowWidth(DEPTH) + " at the surface");
+        System.out.println("The window is " + windowAngle(WATER) + " wide, and " + windowWidth(DEPTH) + " at the surface");
+        System.out.println("In the sea, it is " + windowAngle(SEA_WATER) + " wide");
 
         // Step 2 and 3
         Length bySnell = entryBySnell(YOUR_EYES, DEPTH, DISTANCE);
@@ -66,8 +68,8 @@ public class WhatAFishSees {
         return degrees(Math.toDegrees(Math.atan2(sideways.si, height.si)));
     }
 
-    static Angle windowAngle() {
-        return Light.criticalAngle(WATER, AIR).scaleBy(2);
+    static Angle windowAngle(double water) {
+        return Light.criticalAngle(water, AIR).scaleBy(2);
     }
 
     static Length windowWidth(Length depth) {

@@ -16,7 +16,8 @@ public class WhatAFishSeesTest {
 
     @Test
     public void testWindow() {
-        assertDegrees(97.5, windowAngle());
+        assertDegrees(97.5, windowAngle(WATER));
+        assertDegrees(96.5, windowAngle(SEA_WATER));
         Assertions.assertEquals(2.28, windowWidth(DEPTH).si, 0.005);
         Assertions.assertEquals(6.8, windowWidth(meters(3)).si, 0.05);
     }

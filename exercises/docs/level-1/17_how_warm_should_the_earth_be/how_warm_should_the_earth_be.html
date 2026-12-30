@@ -194,9 +194,10 @@ and gives back a <code>Power</code>.</p>
 
 <div class="sourceCode" id="cb1"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">static</span> Power <span class="fu">radiated</span><span class="op">(</span><span class="dt">double</span> degrees<span class="op">)</span> <span class="op">{</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    <span class="bu">Area</span> area <span class="op">=</span> <span class="kw">new</span> <span class="bu">Area</span><span class="op">(</span><span class="dv">1</span><span class="op">,</span> <span class="bu">Area</span><span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">m2</span><span class="op">);</span></span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    Temperature temperature <span class="op">=</span> <span class="kw">new</span> <span class="fu">Temperature</span><span class="op">(</span>degrees<span class="op">,</span> Temperature<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">degC</span><span class="op">);</span></span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> Heat<span class="op">.</span><span class="fu">radiatedPower</span><span class="op">(</span>area<span class="op">,</span> temperature<span class="op">,</span> <span class="dv">1</span><span class="op">);</span></span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    Temperature temperature <span class="op">=</span> <span class="kw">new</span> <span class="fu">Temperature</span><span class="op">(</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>            degrees<span class="op">,</span> Temperature<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">degC</span><span class="op">);</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> Heat<span class="op">.</span><span class="fu">radiatedPower</span><span class="op">(</span>area<span class="op">,</span> temperature<span class="op">,</span> <span class="dv">1</span><span class="op">);</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
 <p>The <code>1</code> means that it radiates as well as possible. Skin,
 walls and ground come close to that.</p>
 </details>

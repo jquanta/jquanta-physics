@@ -25,6 +25,38 @@ import java.util.stream.Collectors;
 public class LandOnTheMoonTest {
 
     @Test
+    public void testWeakerEngine() {
+        Length latest = LandOnTheMoon.latestBrakingHeight();
+        Pilot brave = LandOnTheMoon.brave(latest);
+        assertLanding(7.5, false, LandOnTheMoon.weaker(brave, 0.99));
+        assertLanding(15.9, false, LandOnTheMoon.weaker(brave, 0.95));
+        assertLanding(22.3, false, LandOnTheMoon.weaker(brave, 0.90));
+
+        assertLanding(2.5, true, LandOnTheMoon.weaker(LandOnTheMoon::clever, 0.99));
+        assertLanding(2.6, true, LandOnTheMoon.weaker(LandOnTheMoon::clever, 0.95));
+        assertLanding(2.9, true, LandOnTheMoon.weaker(LandOnTheMoon::clever, 0.90));
+        assertLanding(4.2, false, LandOnTheMoon.weaker(LandOnTheMoon::clever, 0.80));
+
+        Pilot earlier = LandOnTheMoon.weaker(LandOnTheMoon.brave(latest.add(new Length(10, Length.Unit.m))), 0.99);
+        assertLanding(1.0, true, earlier);
+        Assertions.assertEquals(67, land(earlier).fuel().si, 1);
+    }
+
+    @Test
+    public void testCleverPilotKeepsSomePower() {
+        for (Lander lander : LandOnTheMoon.fly(LandOnTheMoon::clever)) {
+            if (lander.height().si < 700 && lander.height().si > 100) {
+                Assertions.assertEquals(0.77, LandOnTheMoon.clever(lander), 0.01);
+            }
+        }
+    }
+
+    private static void assertLanding(double speedDown, boolean safe, Pilot pilot) {
+        Assertions.assertEquals(-speedDown, land(pilot).speed().si, 0.06);
+        Assertions.assertEquals(safe, land(pilot).landedSafely());
+    }
+
+    @Test
     public void testFallWithoutEngine() {
         double gravity = SolarSystem.MOON.gravity().si;
         Assertions.assertEquals(-Math.sqrt(40 * 40 + 2 * gravity * 1000), land(lander -> 0).speed().si, 0.05);

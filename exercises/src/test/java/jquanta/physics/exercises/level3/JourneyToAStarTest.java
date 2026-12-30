@@ -20,6 +20,19 @@ public class JourneyToAStarTest {
     private static final Duration SHORT_STEP = new Duration(0.1, Duration.Unit.day);
 
     @Test
+    public void testPerfectFuel() {
+        Duration oneWay = travel(PROXIMA).getLast().onBoard();
+        Assertions.assertEquals(3_800, fuel(oneWay).si / 1000, 100);
+        Assertions.assertEquals(150_000, fuel(oneWay.scaleBy(2)).si / 1000, 7_000);
+    }
+
+    @Test
+    public void testGrainOfDust() {
+        Energy grain = Relativity.kineticEnergy(new Mass(1e-6, Mass.Unit.kg), fastest(travel(PROXIMA)));
+        Assertions.assertEquals(47, grain.si / 4.184e9, 0.6);
+    }
+
+    @Test
     public void testAtOneSpeed() {
         assertReturn(0.1, 85.0, 84.6);
         assertReturn(0.5, 17.0, 14.7);
