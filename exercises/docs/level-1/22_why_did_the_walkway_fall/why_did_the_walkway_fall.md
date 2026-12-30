@@ -13,7 +13,7 @@ On 17 July 1981, about 1,600 people came to a dance party. Some of them watched 
 - **Java:** your own methods, an `enum` with a `switch`, and a `while` loop
 - **You get:** the mass of a walkway, and how strong the beams were
 
-Guess first: the change looked very small. How much more did the upper nut have to carry: a tenth more, half more, or twice as much?
+**Guess first:** the change looked very small. How much more did the upper nut have to carry: a tenth more, half more, or twice as much?
 
 ## The science: follow the force
 
@@ -168,7 +168,7 @@ A chain is as strong as its weakest link, and that is often the place where two 
 
 ## What it means for people
 
-How could this happen? The company asked if it could change the rods. An engineer said yes, by phone. He didn't do the calculation that you did in step 2. The company thought that the engineers would check it, and the engineers thought that the company had done that.
+How could this happen? The company asked if it could change the rods. An engineer said yes, by phone, without the calculation that you did in step 2. The company thought that the engineers would check it, and the engineers thought that the company had done that.
 
 There had also been a warning. While they were building the hotel, workers saw that the beams were bending. They didn't report it. They just took another way with their wheelbarrows.
 

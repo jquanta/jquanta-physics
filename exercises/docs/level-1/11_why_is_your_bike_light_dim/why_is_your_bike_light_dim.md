@@ -11,7 +11,7 @@ Many bikes have a dynamo in the middle of the front wheel: a *hub dynamo*. There
 - **Java:** your own methods, arrays of measurements, and a chart
 - **You get:** an empty file
 
-Guess first: you ride twice as fast. What happens to the voltage of your dynamo?
+**Guess first:** you ride twice as fast. What happens to the voltage of your dynamo? Does it stay the same, is it twice as high, or four times as high?
 
 ## The physics: a magnet that moves
 
@@ -96,7 +96,7 @@ To turn it around, multiply the wheel by the turns a second: `wheel.multiply(tur
 | 15 km/h | 29.2 Hz |
 | 30 km/h | 58.3 Hz |
 
-**50 Hz at 25.7 km/h.** The new German rules ask for at least 6 Hz at 5 km/h for a hub dynamo, so this one is fine.
+**50 Hz at 25.7 km/h.** The newest German rules ask for at least 6 Hz at 5 km/h for a hub dynamo, so this one is fine.
 
 At 5 km/h, the light goes up and down less than 10 times a second. Your eyes can see that, and that's the flicker. Almost all hub dynamos flicker at 5 km/h.
 
@@ -214,6 +214,8 @@ Then the student connected a real headlamp of 6 volts and 2.4 watts, and measure
 | 14.5 km/h | 8.72 V | 0.33 A |
 | 18.0 km/h | 10.43 V | 0.43 A |
 
+Look at 14.5 km/h: the current is lower there than at 12 km/h. That is not a typing mistake. The student also measured at 13.5 km/h, and it was lower there too. Real measurements don't always make a smooth line.
+
 How much power does the lamp get at each speed? Which part is that of the 2.4 watts that it was made for? And from which speed does it get all of it?
 
 <details>
@@ -239,11 +241,11 @@ Power is voltage times current. The library knows that: `Electricity.power(volta
 
 **From 12 km/h.** At walking speed, the lamp gets less than a third. That's why your light is dim.
 
-Look at the voltage: at 5 km/h, only 3.33 volts with the lamp, and almost 5 volts without it. As soon as a current flows, the coil works against it. Even when the student connected the two wires directly, the current was not much more than 0.7 amperes.
+Look at the voltage: at 5 km/h, only 3.33 volts with the lamp, and about 5.5 volts without it: that is between the 4.50 volts at 4.0 km/h and the 6.33 volts at 5.9 km/h of step 4. As soon as a current flows, the coil works against it. Even when the student connected the two wires directly, the current was not much more than 0.7 amperes.
 
 Above 12 km/h, the lamp gets more than it was made for. That's why good bike lights protect themselves: the light in the test of step 6 stopped the voltage at 6.8 volts.
 
-The new German rules ask a dynamo for at least 0.4 watts at 5 km/h. With this lamp, it gives 0.70 watts, so it passes.
+A draft of the newest German rules asked a dynamo for at least 0.4 watts at 5 km/h. With this lamp, it gives 0.70 watts, so that is enough.
 
 </details>
 
@@ -259,14 +261,14 @@ Light is not free. Your legs have to turn the dynamo. A bike magazine measured h
 | 50 km/h | 500 W | 9.0 W | 2.7 W |
 
 1. How many percent more do you have to push with the light on?
-2. The new German rules say that at 15 km/h, a hub dynamo must turn at least half of the power from your legs into electric power, and a dynamo that rubs on the tire at least 30%. How many watts may each of them take from you at most, for 3 watts of light?
+2. The newest German rules say that at 15 km/h, a hub dynamo must turn at least half of the power from your legs into electric power, and a dynamo that rubs on the tire at least 30%. How many watts may each of them take from you at most, for 3 watts of light?
 
 <details>
 <summary>Hint</summary>
 
 `extra.divide(whole)` gives you a number without a unit. Get it with `.si`, and multiply by 100.
 
-If at least half of your power becomes light, your power is at most the light ÷ 0.5.
+If at least half of your power becomes electric power, your power is at most the light ÷ 0.5.
 
 </details>
 
@@ -276,7 +278,7 @@ If at least half of your power becomes light, your power is at most the light ÷
 1. 22.0% at 10 km/h, 10.6% at 20 km/h, 5.2% at 30 km/h, and 1.8% at 50 km/h.
 2. A hub dynamo at most **6 watts**, and one on the tire **10 watts**.
 
-At walking speed, the light costs you more than a fifth extra. You feel that on a hill! When you ride fast, the air costs much more than the light, and you hardly notice it.
+At 10 km/h, the light costs you more than a fifth extra. You feel that on a hill! When you ride fast, the air costs much more than the light, and you hardly notice it.
 
 </details>
 
@@ -284,19 +286,19 @@ At walking speed, the light costs you more than a fifth extra. You feel that on 
 
 - **From real sources:** the 28 poles, the wheel of 2 meters and all measurements of the dynamo in steps 3 to 5, the 6 volts and 3 watts, the German rules, and the measurements of the bike and the SON 28 in step 6.
 - **Our choice:** what is inside the dynamo: 1000 turns, 0.5 tesla and 2.5 square centimeters. We chose them so that our voltage is close to the measured one. A strong magnet has about 1.3 tesla, and the real coil and magnets are different from ours. We also chose the small wheel in the extra challenges.
-- **Left out:** the real voltage is not a nice wave. We calculated the average of half a wave, and the meter of the student shows a slightly different kind of average. We left out why the real dynamo stays below the line at high speed, and why the coil works against the current. Steps 1 to 5 are about one dynamo, and step 6 is about another one. And the new German rules were still a draft in 2024: we could not check if they are final now.
+- **Left out:** the real voltage is not a nice wave. We calculated the average of half a wave, and the meter of the student shows a slightly different kind of average. We left out why the real dynamo stays below the line at high speed, and why the coil works against the current. Steps 1 to 5 are about one dynamo, and step 6 is about another one. The German rules are final since October 2024. But for the power at 5 km/h, they point to an international standard that we have not read (ISO 6742-4). So our 0.4 watts comes from the draft.
 
 ## Extra challenges
 
 - **A small wheel.** A folding bike has a wheel of 1.5 meters around. How many volts and how many waves a second does the same dynamo give at 15 km/h?
-- **No magnets.** The Earth is a magnet too, with 31.2 microtesla at the equator: `Magnetism.EARTH_FIELD_AT_EQUATOR`. How many volts would you get at 15 km/h if the Earth was the only magnet, through the same coil?
+- **No magnets.** The Earth is a magnet too, with 31.2 microtesla at the equator: `Magnetism.EARTH_FIELD_AT_EQUATOR`. Suppose that the Earth was the only magnet, and that its magnetism turned around in your coil just as often as that of the real magnets. How many volts would you get at 15 km/h? And what do you get in reality, if only the wheel turns?
 - **Light off.** The SON 28 also costs a bit when the light is off. How many percent is that at 20 km/h?
 
 <details>
 <summary>Some answers</summary>
 
 - **A small wheel:** 19.4 volts and 38.9 Hz. The small wheel turns faster, so the magnets pass faster. With a bigger wheel it's the other way around. The student found that in a bigger wheel than 2 meters, this dynamo would give too little at 5 km/h for the old German rule.
-- **No magnets:** 0.91 millivolts. That's why a dynamo needs strong magnets.
+- **No magnets:** 0.91 millivolts. That's why a dynamo needs strong magnets. And in reality, you get nothing at all: the coil stands still, and the magnetism of the Earth doesn't turn around. Without a change, there is no voltage.
 - **Light off:** 1.4%. You don't feel that.
 
 </details>
@@ -307,7 +309,7 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 
 - **The measured dynamo:** Mathias Magdowski, [Modellierung eines Nabendynamos](https://hobbielektronika.hu/forum/getfile.php?id=183709), an exam paper of the University of Magdeburg, 2006, in German. A Novatec hub dynamo of 6 volts and 3 watts, with 28 poles, measured on a wheel of 2 meters around.
 - **6 volts and 3 watts:** the old German rule [§ 67 StVZO](https://www.buzer.de/gesetz/10146/al0-40366.htm), until 2013, and the [rule of today](https://www.gesetze-im-internet.de/stvzo_2012/__67.html). Most hub dynamos still give 3 watts at 6 volts: [Hub dynamo](https://en.wikipedia.org/wiki/Hub_dynamo) on Wikipedia.
-- **The new German rules:** the [draft of 2024](https://technical-regulation-information-system.ec.europa.eu/en/notification/26022) for bike dynamos, as Germany sent it to the European Union: at least 0.4 watts at 5 km/h, at least 6 Hz at 5 km/h for hub dynamos, and at least 50% and 30% of your power.
+- **The newest German rules:** the [final text](https://static.krafthand.de/uploads/2025/01/b_3747_ta_bauartpruefung_1024.pdf) of October 2024, in German, part 24: at least 6 Hz at 5 km/h for hub dynamos, and at least 50% and 30% of your power. The 0.4 watts at 5 km/h is in the [draft](https://technical-regulation-information-system.ec.europa.eu/en/notification/26022) that Germany sent to the European Union.
 - **The flicker:** a [test of the SON 28](https://swhs.mijnweb.site/fiets/tests/verlichting/dynamos/Schmidt_son28/index_en.html) by a cyclist.
 - **The power of the bike and the SON 28:** Jan Heine and Andreas Oehler, [Generator Hubs](http://veloweb.ca/resources/VBQgenerator.pdf), Vintage Bicycle Quarterly, 2005.
 - **Faraday:** [Faraday's law of induction](https://en.wikipedia.org/wiki/Faraday%27s_law_of_induction) on Wikipedia.

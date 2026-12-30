@@ -11,7 +11,7 @@ On many cable reels, there is a label with two numbers: how much power you may u
 - **Java:** your own methods that use each other, a loop over an array, and a chart
 - **You get:** an empty file
 
-Guess first: a heater of 1,000 watts leaves a bit of heat in the cable. How much more is it with a heater of 2,000 watts? The same, twice as much, or four times as much?
+**Guess first:** a heater of 1,000 watts leaves a bit of heat in the cable. How much more is it with a heater of 2,000 watts? The same, twice as much, or four times as much?
 
 ## The physics: a wire is a small heater
 
@@ -44,7 +44,7 @@ A `Power` divided by an `ElectricPotential` is an `ElectricCurrent`.
 <details>
 <summary>The answer</summary>
 
-**8.7 ampere.**
+**8.7 amperes.**
 
 </details>
 
@@ -129,7 +129,7 @@ The voltage! With twice the voltage, you need half the current. And how much les
 
 - **From real sources:** the resistance of the wire, and that a cable reel gets hot when it's wound up.
 - **Our choice:** a cable of 40 meters, and the heaters.
-- **Left out:** a warm wire has a bit more resistance, so in real life it gets even hotter. And the heater gets a bit less than 230 volts, because the cable takes some. We don't calculate how hot the cable gets: that depends on how it is wound up.
+- **Left out:** a warm wire has a bit more resistance, so in real life it gets even hotter. And the heater gets a bit less than 230 volts: the cable takes about 9 of them. That is only 4%, so our answer is close. We don't calculate how hot the cable gets: that depends on how it is wound up.
 
 ## Extra challenges
 

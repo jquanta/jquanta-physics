@@ -4,12 +4,16 @@
 
 ![The Sun sends 240 watts to every square meter of the Earth. Red arrows show that the Earth sends heat back into space](in_and_out.svg)
 
+Put a pan of water on a very small flame. The water gets warmer, but after a while it stops: then as much heat leaves the pan as the flame puts in. The Earth is like that pan, and the Sun is the flame.
+
+In this exercise, you find out where the Earth stops getting warmer. Your program will give you an answer that can't be right. And that is the best part, because then you find out what you forgot.
+
 - **Level:** 1, from about 13 years old
 - **Physics:** heat that everything radiates, and a balance
 - **Java:** your own method, a `for` loop, a `while` loop, and a chart
 - **You get:** an empty file
 
-Guess first: if the Sun was the only thing that counts, how warm would the Earth be on average? 30 degrees, 0 degrees, or 30 degrees below zero?
+**Guess first:** if the Sun was the only thing that counts, how warm would the Earth be on average? 30 degrees, 0 degrees, or 30 degrees below zero?
 
 ## The physics: everything glows
 
@@ -42,7 +46,7 @@ The `1` means that it radiates as well as possible. Skin, walls and ground come 
 <details>
 <summary>The answer</summary>
 
-The skin **505 watts**, and the wall **419 watts**. So the cold wall doesn't do nothing: it gives you most of your heat back. Outside on a clear night, nothing does that, and you feel it.
+The skin **505 watts**, and the wall **419 watts**. So the cold wall doesn't do nothing: it gives you most of your heat back. Outside on a clear night, the sky gives you much less back, and you feel it.
 
 </details>
 
@@ -142,7 +146,7 @@ It's the **air**. Water vapor, carbon dioxide and some other gases let the light
 <details>
 <summary>Some answers</summary>
 
-- **A stronger Sun:** -11 °C. So 10% more gives only 7 degrees more.
+- **A stronger Sun:** -11 °C, if you go up in whole degrees. More precisely, the Earth goes from -18.1 to -11.9 °C. So 10% more gives only about 6 degrees more.
 - **Mars:** -63 °C, nearly right! Mars has hardly any air, so there is hardly any blanket to forget.
 
 </details>

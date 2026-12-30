@@ -23,6 +23,11 @@ Not released yet.
 - Land on the Moon has a new step: an engine on a bad day. With one percent less power, the pilot that saved the most fuel crashes.
 - The perfect golf shot has a new step: check your ball with real players. It needs more lift than we thought, and then the best angle is 19 degrees and not 24.
 - Journey to a star has two new challenges: the perfect fuel, and what one grain of dust does to your ship.
+- The other 13 exercises of level 1, from Why is your bike light dim? to Can a ship knock down a bridge?, are read again too, and every number is calculated and compared with its source.
+- Why is your bike light dim? uses the final German rules for dynamos now, not the draft. It also tells what the Earth as a magnet really gives you: nothing, because nothing changes.
+- How far away is a star? has the new number of the Gaia telescope for Proxima Centauri, from December 2026.
+- What is the Sun made of? doesn't give away the answer anymore before you guess.
+- Small corrections: a Sun that is 10% stronger makes the Earth 6 degrees warmer, not 7. And the police closed the bridge in Baltimore less than a minute before the ship came.
 - Long lines of code are broken into shorter ones, so you can read them on a phone. Five links to sources work again.
 - On many exercise pages, the names of data and of ready-made code are links now. One click shows you the numbers or the code on GitHub.
 

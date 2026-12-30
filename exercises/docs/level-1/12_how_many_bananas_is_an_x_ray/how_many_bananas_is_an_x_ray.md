@@ -11,7 +11,7 @@ Your friend says that bananas are radioactive. It's true! A banana has a lot of 
 - **Java:** your own `record`, a list, a chart, searching, and a trap that Java doesn't see
 - **You get:** an empty file
 
-Guess first: how many bananas is one X-ray of your lungs? 4? 400? 40,000?
+**Guess first:** how many bananas is one X-ray of your lungs? 4? 400? 40,000?
 
 ## The physics: how much radiation did you get?
 
@@ -118,7 +118,7 @@ So just by living here, you get about **47 bananas a day**. An X-ray of your lun
 
 </details>
 
-**Did you have an X-ray or a scan?** Then there is no need to worry. A doctor or a dentist only makes one when it helps you more than the small risk of the radiation. An X-ray is like a few days of natural radiation, and everybody gets that anyway. Do you still have a question? Ask your teacher, or the doctor.
+**Did you have an X-ray or a scan?** Then there is no need to worry. A doctor or a dentist only makes one when it helps you more than the small risk of the radiation. An X-ray of your lungs is like a bit more than a week of natural radiation, and everybody gets that anyway. Do you still have a question? Ask your teacher, or the doctor.
 
 ## Step 3: gray or sievert?
 
@@ -181,7 +181,7 @@ How many grams is the potassium? Divide it by a `Mass` of 1 gram, and `.si` give
 <summary>The answer</summary>
 
 1. 12.9 Bq.
-2. 326 bananas. A grown-up is as radioactive as a big box of bananas!
+2. 326 bananas. A grown-up is as radioactive as a few big boxes of bananas!
 3. 1600 bananas a year, so 4.4 a day.
 
 </details>
