@@ -11,7 +11,7 @@ At the end of the 1960s, scientists in California shot very fast electrons at pr
 - **Java:** exact fractions, lists and loops
 - **You get:** the quarks, with their charge and their mass
 
-Guess first: you weigh a proton, and then you weigh its three quarks. How much of the proton do you have? Everything, half of it, or 1%?
+**Guess first:** you weigh a proton, and then you weigh its three quarks. How much of the proton do you have? Everything, half of it, or 1%?
 
 ## The science: two kinds are enough
 

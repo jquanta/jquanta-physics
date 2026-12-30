@@ -37,6 +37,11 @@ public class HowFarAwayIsAStar {
 
     /** Gaia DR3. */
     static final Star PROXIMA_CENTAURI = new Star("Proxima Centauri", milliarcseconds(768.0665));
+    /** The margin of the parallax of Proxima Centauri in Gaia DR3. */
+    static final Angle PROXIMA_MARGIN = milliarcseconds(0.0499);
+    /** Gaia DR4, of December 2026. */
+    static final Star PROXIMA_CENTAURI_IN_2026 = new Star("Proxima Centauri, by Gaia in 2026", milliarcseconds(768.0238));
+    static final Angle PROXIMA_MARGIN_IN_2026 = milliarcseconds(0.0102);
     /** Gaia DR3. */
     static final Star BARNARDS_STAR = new Star("Barnard's Star", milliarcseconds(546.9759));
     /** Hipparcos, the new reduction of 2007. */
@@ -98,7 +103,8 @@ public class HowFarAwayIsAStar {
                 + Parallax.starDistance(new Angle(0.01, Angle.Unit.arcsec)).format(Length.Unit.ly));
 
         // Extra challenges
-        for (Star star : List.of(POLARIS, POLARIS_ACCORDING_TO_TURNER, POLARIS_B, PROXIMA_CENTAURI_BY_HIPPARCOS)) {
+        for (Star star : List.of(POLARIS, POLARIS_ACCORDING_TO_TURNER, POLARIS_B, PROXIMA_CENTAURI_BY_HIPPARCOS,
+                PROXIMA_CENTAURI_IN_2026)) {
             System.out.println(star.name() + ": " + Parallax.starDistance(star.parallax()).format(Length.Unit.ly));
         }
         Length difference = Parallax.starDistance(PROXIMA_CENTAURI.parallax())

@@ -23,6 +23,8 @@ public class WhyDoesACableReelGetHotTest {
         assertEquals(80, heat(HEATER, CABLE).si, 0.5);
         assertEquals(181, heat(watts(3000), CABLE).si, 0.5);
         assertEquals(2, heat(HEATER, CABLE).si / CABLE, 0.05);
+        assertEquals(9, lostVoltage(HEATER, CABLE).si, 0.5);
+        assertEquals(0.04, lostVoltage(HEATER, CABLE).divide(SOCKET).si, 0.0005);
         // Twice the power is twice the current, and four times the heat
         assertEquals(4, heat(HEATER, CABLE).si / heat(watts(1000), CABLE).si, 1e-9);
     }

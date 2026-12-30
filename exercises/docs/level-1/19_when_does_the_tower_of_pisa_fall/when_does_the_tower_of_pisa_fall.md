@@ -11,7 +11,7 @@ People began to build the tower in 1173, on soft clay. It started to lean before
 - **Java:** your own methods that use each other, and a `while` loop
 - **You get:** the size and the weight of the tower
 
-Guess first: in 1990, it leaned 5.5 degrees. How far could it lean before it falls over? 6 degrees, 12 or 23?
+**Guess first:** in 1990, it leaned 5.5 degrees. How far could it lean before it falls over? 6 degrees, 12 or 23?
 
 ## The science: one point that counts
 
@@ -171,7 +171,7 @@ Many old buildings stand on soft ground. In the west of the Netherlands, houses 
 
 - **From real sources:** the weight, the sizes, the 5.5 degrees, the half degree and the 38 cubic meters.
 - **The tower is a bit bent**, like a banana. The builders made one side of the upper floors higher, to straighten it. So the center of mass was really 2.3 meters from the middle, not 2.17.
-- **Other numbers on the internet:** you often read that the tower now leans 3.97 degrees. That's for the tower, and our 5.5 degrees is for its base. They are not the same, because it's bent.
+- **Other numbers on the internet:** you often read that the tower now leans 3.97 degrees. That's for the whole tower, after the work. Our 5.5 degrees is for its base, before the work. And even now, the two are not the same, because the tower is bent.
 - **Our rule for the pressure** says that the ground is like a mattress with equal springs. Real clay is more difficult: it moves slowly, for hundreds of years.
 - **Left out:** wind, earthquakes, and how strong the stones are. The engineers were afraid of that last one too.
 

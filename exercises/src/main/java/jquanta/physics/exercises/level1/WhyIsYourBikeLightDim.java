@@ -89,6 +89,7 @@ public class WhyIsYourBikeLightDim {
             System.out.printf("%.1f km/h: %.2f W, that is %.0f%% of the lamp%n", LAMP_SPEED[i],
                     lampPower(i).getInUnit(Power.Unit.W), percent(lampPower(i), LAMP));
         }
+        System.out.printf("Without the lamp, the real dynamo gives about %.1f V at 5 km/h%n", volts(measuredWithoutLamp(5)));
         System.out.printf("The lamp gets its 2.4 W from %.0f km/h%n", firstFullLight().getInUnit(Speed.Unit.km_h));
 
         // Step 6
@@ -167,6 +168,17 @@ public class WhyIsYourBikeLightDim {
                     ElectricPotential.Unit.V));
         }
         return chart;
+    }
+
+    /** The measured voltage without a lamp at any speed: on the straight line between the two measurements around it. */
+    static ElectricPotential measuredWithoutLamp(double kmh) {
+        int i = 1;
+        while (MEASURED_SPEED[i] < kmh) {
+            i++;
+        }
+        double part = (kmh - MEASURED_SPEED[i - 1]) / (MEASURED_SPEED[i] - MEASURED_SPEED[i - 1]);
+        return new ElectricPotential(MEASURED_VOLTAGE[i - 1] + part * (MEASURED_VOLTAGE[i] - MEASURED_VOLTAGE[i - 1]),
+                ElectricPotential.Unit.V);
     }
 
     /** The power that the lamp got in measurement number i: the voltage times the current. */

@@ -13,7 +13,7 @@ The difference is in the mass. Pluck a string, and a wave runs along it to the e
 - **Java:** your own methods, a `record`, a list, a `for` loop and a chart
 - **You get:** an empty file
 
-Guess first: one meter of the thin string has a mass of less than half a gram. How much heavier is one meter of the thick string? 2 times? 4 times? 16 times?
+**Guess first:** one meter of the thin string has a mass of less than half a gram. How much heavier is one meter of the thick string? 2 times? 4 times? 16 times?
 
 ## The physics: a wave that goes there and back
 

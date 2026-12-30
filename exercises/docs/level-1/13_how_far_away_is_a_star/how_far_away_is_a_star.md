@@ -13,7 +13,7 @@ The closer your thumb is, the bigger the jump. So if you measure the jump, you k
 - **Java:** your own methods, a `record`, a list, a `while` loop and a chart
 - **You get:** an empty file
 
-Guess first: the Sun is 150 million kilometers away. How much further away is the nearest star? 10 times? 1000 times? 100,000 times?
+**Guess first:** the Sun is 150 million kilometers away. How much further away is the nearest star? 10 times? 1000 times? 100,000 times?
 
 ## The physics: a jump is a piece of a circle
 
@@ -234,7 +234,7 @@ A parallax of 0.01 arcseconds is 326 light-years. That's still a star in our nei
 - **From real sources:** the parallaxes of all stars, the astronomical unit, the light-year and the parsec, the eye distance of grown-ups, and the distance to the center of the Milky Way.
 - **Our choice:** the 6 centimeters between your eyes (grown-ups have a bit more), your arm of 60 centimeters, the wall at 5 meters, and the 1 centimeter of step 2. We worked out the 44 centimeters on the wall from those numbers. The small rounding of the jump of Proxima Centauri to 1.536 arcseconds in the text is ours too; the program uses all digits.
 - **Left out:**
-  - Every measurement has a margin. For Proxima Centauri, Gaia is sure to 0.05 milliarcseconds, so the distance is very precise. For Sirius, Hipparcos is sure to 1.6 milliarcseconds: about 0.04 light-years.
+  - Every measurement has a margin. For Proxima Centauri, Gaia is sure to 0.05 milliarcseconds, so the distance is very precise. In December 2026, Gaia gave a new number for this star, and it is about five times as sure. The distance stays 4.25 light-years. For Sirius, Hipparcos is sure to 1.6 milliarcseconds: about 0.04 light-years.
   - The stars also move. Barnard's Star moves more than 10 arcseconds a year across the sky: much more than its parallax. Astronomers measure a star many times, for years, and then take the two movements apart.
   - The jump of a star is really a small circle or oval in the sky, during the whole year. We only used January and July.
 
@@ -247,7 +247,7 @@ A parallax of 0.01 arcseconds is 326 light-years. That's still a star in our nei
 <details>
 <summary>Some answers</summary>
 
-- **The North Star:** 433 light-years with Hipparcos, and 323 light-years according to Turner. That's a difference of more than 100 light-years! Gaia has no parallax for Polaris itself. But it does have one for Polaris B, a small star that turns around Polaris: 7.287 milliarcseconds. That's 448 light-years, so Hipparcos was close.
+- **The North Star:** 433 light-years with Hipparcos, and 323 light-years according to Turner. That's a difference of more than 100 light-years! The third catalogue of Gaia has no parallax for Polaris itself. But it does have one for Polaris B, a small star that turns around Polaris: 7.287 milliarcseconds. That's 448 light-years, so Hipparcos was close.
 - **Gaia or Hipparcos:** 4.23 light-years, so only 0.02 light-years less. But that's still 1244 astronomical units: more than 1000 times the distance to the Sun. It's only half a percent.
 - **The center of the Milky Way:** 0.000125 arcseconds, or 0.125 milliarcseconds. That's 6000 times as small as the parallax of Proxima Centauri.
 
@@ -257,7 +257,8 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 
 ## Where the numbers come from
 
-- **Proxima Centauri and Barnard's Star:** Gaia Data Release 3 of the European Space Agency, from the [Gaia archive](https://gea.esac.esa.int/archive/). About the catalogue: [Gaia DR3](https://www.cosmos.esa.int/web/gaia/dr3), and the paper [Gaia Data Release 3: Summary of the content and survey properties](https://ui.adsabs.harvard.edu/abs/2023A%26A...674A...1G/abstract) by the Gaia Collaboration (2023). Wikipedia gives the same numbers: [Proxima Centauri](https://en.wikipedia.org/wiki/Proxima_Centauri), 4.2465 light-years, and [Barnard's Star](https://en.wikipedia.org/wiki/Barnard%27s_Star), 5.9629 light-years.
+- **Proxima Centauri and Barnard's Star:** Gaia Data Release 3 of the European Space Agency, from the [Gaia archive](https://gea.esac.esa.int/archive/). About the catalogue: [Gaia DR3](https://www.cosmos.esa.int/web/gaia/dr3), and the paper [Gaia Data Release 3: Summary of the content and survey properties](https://ui.adsabs.harvard.edu/abs/2023A%26A...674A...1G/abstract) by the Gaia Collaboration (2023). Wikipedia gives the same distances: [Proxima Centauri](https://en.wikipedia.org/wiki/Proxima_Centauri), 4.2465 light-years, and [Barnard's Star](https://en.wikipedia.org/wiki/Barnard%27s_Star), 5.9629 light-years.
+- **The new number for Proxima Centauri:** 768.024 milliarcseconds, sure to 0.010, from Gaia Data Release 4 of December 2026, in the same [Gaia archive](https://gea.esac.esa.int/archive/). The program still uses Data Release 3.
 - **Sirius, Vega, Polaris, Proxima Centauri by Hipparcos, and how fast Barnard's Star moves:** the new reduction of the Hipparcos data, [Validation of the new Hipparcos reduction](https://ui.adsabs.harvard.edu/abs/2007A%26A...474..653V/abstract) by Floor van Leeuwen (2007), also in the [Gaia archive](https://gea.esac.esa.int/archive/) and on [Hipparcos](https://www.cosmos.esa.int/web/hipparcos) of the ESA. [Vega](https://en.wikipedia.org/wiki/Vega) on Wikipedia gives 25.04 light-years as well. For [Sirius](https://en.wikipedia.org/wiki/Sirius), Wikipedia uses another measurement, 378.9 milliarcseconds: 8.61 light-years.
 - **Polaris, and Turner's 10.10 milliarcseconds:** [Polaris](https://en.wikipedia.org/wiki/Polaris) on Wikipedia. Polaris B is in Gaia DR3, in the [Gaia archive](https://gea.esac.esa.int/archive/). Wikipedia gives 446.5 light-years for it, because it uses a small correction to the Gaia numbers.
 - **The astronomical unit, the light-year and the parsec:** [Astronomical unit](https://en.wikipedia.org/wiki/Astronomical_unit) (exactly 149,597,870,700 meters, since 2012), [Light-year](https://en.wikipedia.org/wiki/Light-year) and [Parsec](https://en.wikipedia.org/wiki/Parsec) on Wikipedia, with the decisions of the International Astronomical Union. DJUnits uses the same numbers.

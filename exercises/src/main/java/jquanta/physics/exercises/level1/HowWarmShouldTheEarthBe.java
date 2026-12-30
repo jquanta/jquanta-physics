@@ -37,6 +37,8 @@ public class HowWarmShouldTheEarthBe {
 
         // Extra challenges
         System.out.println("A Sun that is 10% stronger: " + balance(FROM_THE_SUN.scaleBy(1.1)) + " degrees");
+        System.out.printf("More precisely: from %.1f to %.1f degrees%n", exactBalance(FROM_THE_SUN),
+                exactBalance(FROM_THE_SUN.scaleBy(1.1)));
         System.out.println("Mars: " + balance(MARS) + " degrees");
     }
 
@@ -56,6 +58,15 @@ public class HowWarmShouldTheEarthBe {
             degrees++;
         }
         return degrees;
+    }
+
+    /** The same balance, in steps of a hundredth of a degree. */
+    static double exactBalance(Power in) {
+        int hundredths = -20_000;
+        while (radiated(hundredths / 100.0).lt(in)) {
+            hundredths++;
+        }
+        return hundredths / 100.0;
     }
 
     static SimpleChart chart() {

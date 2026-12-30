@@ -30,7 +30,7 @@ public class WhyIsYourBikeLightDimTest {
         assertEquals(25.7, speedFor(SOCKET).getInUnit(Speed.Unit.km_h), 0.05);
         assertEquals(50, frequency(speedFor(SOCKET), WHEEL).getInUnit(Frequency.Unit.Hz), 1e-9);
 
-        // The new rules: at least 6 Hz at 5 km/h
+        // The newest rules: at least 6 Hz at 5 km/h
         assertTrue(frequency(kmh(5), WHEEL).getInUnit(Frequency.Unit.Hz) >= 6);
     }
 
@@ -83,11 +83,14 @@ public class WhyIsYourBikeLightDimTest {
         }
         assertEquals(12, firstFullLight().getInUnit(Speed.Unit.km_h), 1e-9);
 
-        // The new rules: at least 0.4 W at 5 km/h
+        // The draft of the newest rules: at least 0.4 W at 5 km/h
         assertTrue(lampPower(0).getInUnit(Power.Unit.W) >= 0.4);
 
-        // Without the lamp, almost 5 volts at 5 km/h
-        assertVolts(4.9, voltage(kmh(5)));
+        // Without the lamp, the real dynamo gives about 5.5 volts at 5 km/h
+        assertVolts(5.5, measuredWithoutLamp(5));
+        assertVolts(15.0, measuredWithoutLamp(15));
+        // The current is lower at 14.5 km/h than at 12 km/h
+        assertTrue(LAMP_CURRENT[4] < LAMP_CURRENT[3]);
     }
 
     @Test

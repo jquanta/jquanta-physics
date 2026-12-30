@@ -26,6 +26,7 @@ public class WhyDoesACableReelGetHot {
         System.out.printf("The cable has %.2f ohm%n", resistance(CABLE).si);
         System.out.printf("In the cable stays %.0f W, %.1f W in every meter%n", heat(HEATER, CABLE).si,
                 heat(HEATER, CABLE).si / CABLE);
+        System.out.printf("The cable takes %.0f of the 230 volts%n", lostVoltage(HEATER, CABLE).si);
 
         // Step 3
         for (int watts : new int[] {500, 1000, 2000, 3000}) {
@@ -58,6 +59,11 @@ public class WhyDoesACableReelGetHot {
     static Power heat(Power power, double meters) {
         ElectricCurrent current = current(power);
         return Electricity.power(Electricity.voltage(current, resistance(meters)), current);
+    }
+
+    /** The voltage that the heater doesn't get, because the cable takes it. */
+    static ElectricPotential lostVoltage(Power power, double meters) {
+        return Electricity.voltage(current(power), resistance(meters));
     }
 
     static SimpleChart chart() {

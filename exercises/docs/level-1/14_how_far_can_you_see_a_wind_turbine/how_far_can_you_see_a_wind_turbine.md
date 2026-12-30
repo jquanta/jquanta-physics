@@ -13,7 +13,7 @@ Look closely. Of the nearest turbines, you see almost the whole tower. Of the fa
 - **Java:** your own methods, a `while` loop, a chart and a real map
 - **You get:** a file with the places of the pier and two turbines, and the code for the map
 
-Guess first: the farthest turbine is 37 kilometers away. Up to the middle of its blades, it is 126 meters high. How much of those 126 meters is hidden behind the sea? 1 meter? 10 meters? 80 meters?
+**Guess first:** the farthest turbine is 37 kilometers away. Up to the middle of its blades, it is 126 meters high. How much of those 126 meters is hidden behind the sea? 1 meter? 10 meters? 80 meters?
 
 ## The physics: Pythagoras on the Earth
 

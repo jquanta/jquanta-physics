@@ -86,6 +86,12 @@ public class HowFarAwayIsAStarTest {
         // Half a percent
         assertEquals(0.005, gaia.subtract(hipparcos).divide(gaia).si, 0.0005);
 
+        // The new number of Gaia: the same distance, about five times as sure
+        Length in2026 = Parallax.starDistance(PROXIMA_CENTAURI_IN_2026.parallax());
+        assertLightYears(4.25, in2026, 0.005);
+        assertLightYears(0, in2026.subtract(gaia), 0.0005);
+        assertEquals(5, PROXIMA_MARGIN.divide(PROXIMA_MARGIN_IN_2026).si, 0.2);
+
         Angle center = Parallax.starParallax(CENTER_OF_THE_MILKY_WAY);
         assertEquals(0.000125, center.getInUnit(Angle.Unit.arcsec), 0.0000005);
         assertTrue(PROXIMA_CENTAURI.parallax().divide(center).si > 6000);

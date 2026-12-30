@@ -36,6 +36,9 @@ public class HowWarmShouldTheEarthBeTest {
     @Test
     public void testExtraChallenges() {
         assertEquals(-11, balance(FROM_THE_SUN.scaleBy(1.1)));
+        assertEquals(-18.1, exactBalance(FROM_THE_SUN), 0.05);
+        assertEquals(-11.9, exactBalance(FROM_THE_SUN.scaleBy(1.1)), 0.05);
+        assertEquals(6, exactBalance(FROM_THE_SUN.scaleBy(1.1)) - exactBalance(FROM_THE_SUN), 0.5);
         assertEquals(-63, balance(MARS));
     }
 }

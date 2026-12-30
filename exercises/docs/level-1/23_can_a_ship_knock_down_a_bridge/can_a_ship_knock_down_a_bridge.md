@@ -6,14 +6,14 @@
 
 The Dali was 300 meters long, and full of containers. It left the port of Baltimore in the night of 26 March 2024. Four minutes before the bridge, all the lights went out, and nobody could steer anymore. One small wire had come loose.
 
-The people on the ship did what they could. They called on the radio, and the police closed the road on both sides, about a minute before the bridge fell. That saved many lives. But there were eight people at work on the bridge, to repair holes in the road. Six of them died.
+The people on the ship did what they could. They called on the radio, and the police closed the road on both sides, less than a minute before the ship hit the pillar. That saved many lives. But there were eight people at work on the bridge, to repair holes in the road. Six of them died.
 
 - **Level:** 1, from about 13 years old
 - **Physics:** energy, force, and the room that you need to stop
 - **Java:** your own methods, a `while` loop, and a `for` loop
 - **You get:** the ship, the pillar, and a rule that engineers use
 
-Guess first: how many cars at 100 kilometers per hour have as much energy as this slow ship? 10, 100 or 1,000?
+**Guess first:** how many cars at 100 kilometers per hour have as much energy as this slow ship? 10, 100 or 1,000?
 
 ## Step 1: slow, but heavy
 
@@ -202,7 +202,7 @@ Let a toy car roll down a plank against an egg. Then put a sponge in front of th
 <details>
 <summary>Some answers</summary>
 
-- **A smaller ship:** 32 meganewtons, almost a third. That's still too much for the pillar. The ship of 1980 broke only the edge around it, so it was probably slower.
+- **A smaller ship:** 32 meganewtons, almost a third. That's still too much for the pillar. The ship of 1980 destroyed the edge around the pillar, but only scratched the pillar itself. So the edge took a part of the blow, and the ship was probably slower.
 - **Twice as fast:** four times as much room.
 - **68 bridges:** 7%. A small chance, many times, isn't small.
 
@@ -214,7 +214,7 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 
 - **The ship, its speed, the force, the pillar and the wire:** [the report](https://www-s.ntsb.gov/investigations/AccidentReports/Reports/MIR2540.pdf) of the National Transportation Safety Board, 2025.
 - **The chance, the round islands, the ship of 1980 and the 68 bridges:** [their earlier report](https://safety4sea.com/wp-content/uploads/2025/03/NTSB-Bridges-Vessel-Strikes-2025_03.pdf), 2025.
-- **The radio call and the police:** [Francis Scott Key Bridge collapse](https://en.wikipedia.org/wiki/Francis_Scott_Key_Bridge_collapse) on Wikipedia.
+- **The radio call and the police:** the same report, and [Francis Scott Key Bridge collapse](https://en.wikipedia.org/wiki/Francis_Scott_Key_Bridge_collapse) on Wikipedia.
 - **The new bridge:** [WBAL-TV](https://www.wbaltv.com/article/key-bridge-rebuild-contract-2027-timeline-baltimore/71630294), 2026.
 - **The bridge in Florida:** [Sunshine Skyway Bridge](https://en.wikipedia.org/wiki/Sunshine_Skyway_Bridge) on Wikipedia, and [WUSF](https://www.wusf.org/transportation/2024-03-29/sunshine-skyway-structural-protections-not-present-baltimore) about the protection.
 

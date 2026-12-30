@@ -9,9 +9,9 @@ That thinker was Auguste Comte. The answer was already there, but nobody could r
 - **Level:** 1, from about 13 years old
 - **Physics:** the energy of an electron in an atom, and the color of light
 - **Java:** your own methods, a list of records, and a loop that searches
-- **You get:** 15 dark lines of the Sun, and the energies of hydrogen
+- **You get:** 15 dark lines of the Sun, and a class that knows the energies in an atom
 
-Guess first: which element is there most in the Sun? Iron, oxygen, hydrogen, or gold?
+**Guess first:** which element is there most in the Sun? Iron, oxygen, hydrogen, or gold?
 
 ## The science: a ladder in every atom
 
@@ -132,6 +132,7 @@ The other lines belong to other elements. D1 and D2 are made by sodium, the same
 <summary>The answer</summary>
 
 1. 121.6 nm, which is ultraviolet, and 1876 nm, which is infrared.
+2. It gives `true` for the red line of 656.5 nm, and `false` for the two lines of question 1.
 3. Only the falls to **rung 2**. A fall to rung 1 is always too big, and a fall to rung 3 is always too small.
 
 So Fraunhofer was lucky: a few lines of hydrogen are exactly where people can see.
@@ -157,7 +158,7 @@ It *was* hydrogen, but its light had been stretched on the way. That happens bec
 
 ## What it means for people
 
-The first person who understood *how much* hydrogen there is, was Cecilia Payne. In 1925, she calculated that stars are almost completely made of hydrogen and helium. A famous astronomer told her that this was impossible, so she wrote in her thesis that it was "almost certainly not real". Four years later, he found the same answer himself. She was right: the outside of the Sun is 73% hydrogen and 25% helium.
+Cecilia Payne was the first person who understood *how much* hydrogen there is. In 1925, she calculated that stars are almost completely made of hydrogen and helium. A famous astronomer told her that this was impossible, so she wrote in her thesis that it was "almost certainly not real". Four years later, he found the same answer himself. She was right: the outside of the Sun is 73% hydrogen and 25% helium.
 
 Helium was even found in the Sun first. In 1868, people saw a yellow line that fitted no element. They named it after *helios*, the Greek word for the Sun. Only later, people found it on the Earth.
 

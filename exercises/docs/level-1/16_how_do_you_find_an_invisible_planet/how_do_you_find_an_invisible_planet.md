@@ -15,7 +15,7 @@ In this exercise, you find the planet yourself, in the real measurements of a sp
 - **Java:** your own methods, a `record`, a list, reading a file, and a chart
 - **You get:** an empty file, and [3,758 real measurements](https://github.com/jquanta/jquanta-physics/blob/master/exercises/src/main/resources/exoplanet/hd-209458.csv) of the space telescope TESS
 
-Guess first: if Jupiter moves in front of the Sun, how much of the sunlight disappears? A tenth, a hundredth or a thousandth?
+**Guess first:** if Jupiter moves in front of the Sun, how much of the sunlight disappears? A tenth, a hundredth or a thousandth?
 
 ## Step 1: how much light does a planet take?
 
