@@ -43,6 +43,9 @@ public class IceInYourLemonade {
         }
         chart.show();
 
+        // Step 6: a warm glass
+        System.out.println("3 cubes in a glass of 200 g: " + inCelsius(temperatureInGlass(CUBE.scaleBy(3), new Mass(200, Mass.Unit.g))));
+
         // Extra: cold cubes of iron don't melt
         Energy perKilo = Heat.energyToWarm(kilo, Material.IRON, cold.subtract(FREEZER));
         System.out.println("Iron: " + kilo.scaleBy(energyFromLemonade(cold).divide(perKilo).si));
@@ -80,6 +83,22 @@ public class IceInYourLemonade {
         }
         Energy left = available.subtract(toMeltEverything);
         return MELTING_POINT.add(Heat.warming(left, LEMONADE.add(ice), Material.WATER));
+    }
+
+    /** The same, but now the glass is just as warm as the lemonade, and it has to cool down as well. */
+    static Temperature temperatureInGlass(Mass ice, Mass glass) {
+        Energy available = energyFromLemonade(MELTING_POINT)
+                .add(Heat.energyToWarm(glass, Material.GLASS, WARM_DAY.subtract(MELTING_POINT)));
+        Energy toMeltEverything = energyToMeltFromFreezer(ice);
+
+        if (available.lt(toMeltEverything)) {
+            return MELTING_POINT;
+        }
+        // To warm up one degree, the drink and the glass both need energy
+        TemperatureDifference degree = new TemperatureDifference(1, Temperature.Unit.degC);
+        Energy perDegree = Heat.energyToWarm(LEMONADE.add(ice), Material.WATER, degree)
+                .add(Heat.energyToWarm(glass, Material.GLASS, degree));
+        return MELTING_POINT.add(degree.scaleBy(available.subtract(toMeltEverything).divide(perDegree).si));
     }
 
     /** How much ice still floats in the glass when the lemonade has reached 0 degrees. */

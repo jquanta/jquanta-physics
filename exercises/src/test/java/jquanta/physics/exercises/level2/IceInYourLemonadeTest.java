@@ -1,5 +1,7 @@
 package jquanta.physics.exercises.level2;
 
+import jquanta.physics.matter.Heat;
+import jquanta.physics.matter.Material;
 import org.djunits.quantity.*;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
@@ -10,6 +12,29 @@ import org.junit.jupiter.api.Test;
 public class IceInYourLemonadeTest {
 
     private static final Temperature COLD = IceInYourLemonade.celsius(5);
+
+    @Test
+    public void testWarmGlass() {
+        Mass threeCubes = new Mass(60, Mass.Unit.g);
+        Temperature withGlass = IceInYourLemonade.temperatureInGlass(threeCubes, new Mass(200, Mass.Unit.g));
+        Temperature withoutGlass = IceInYourLemonade.temperatureInGlass(threeCubes, Mass.ZERO);
+
+        Assertions.assertEquals(5.5, IceInYourLemonade.inCelsius(withGlass), 0.05);
+        Assertions.assertEquals(IceInYourLemonade.inCelsius(IceInYourLemonade.temperatureWith(threeCubes)),
+                IceInYourLemonade.inCelsius(withoutGlass), 1e-9);
+    }
+
+    @Test
+    public void testExtraChallenges() {
+        Mass threeCubes = new Mass(60, Mass.Unit.g);
+        Temperature freezing = IceInYourLemonade.celsius(0);
+        Temperature mixed = Heat.mixedTemperature(new Mass(250, Mass.Unit.g), Material.WATER, IceInYourLemonade.celsius(25),
+                threeCubes, Material.WATER, freezing);
+        Energy perKilo = Heat.energyToWarm(new Mass(1, Mass.Unit.kg), Material.IRON, COLD.subtract(IceInYourLemonade.celsius(-18)));
+
+        Assertions.assertEquals(20, IceInYourLemonade.inCelsius(mixed), 0.5);
+        Assertions.assertEquals(2, IceInYourLemonade.energyFromLemonade(COLD).divide(perKilo).si, 0.05);
+    }
 
     @Test
     public void testEnergy() {

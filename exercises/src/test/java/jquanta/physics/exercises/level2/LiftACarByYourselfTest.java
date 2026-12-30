@@ -12,6 +12,13 @@ import org.junit.jupiter.api.Test;
 public class LiftACarByYourselfTest {
 
     @Test
+    public void testBeamBendsButDoesNotBreak() {
+        Length arm = LiftACarByYourself.armWithHeavyBeam();
+        Assertions.assertEquals(5, LiftACarByYourself.bend(arm).getInUnit(Length.Unit.cm), 0.5);
+        Assertions.assertEquals(11, 59.3e6 / LiftACarByYourself.stress(arm).si, 0.5);
+    }
+
+    @Test
     public void testLever() {
         Assertions.assertEquals(3530, LiftACarByYourself.torque(LiftACarByYourself.CAR, LiftACarByYourself.CAR_ARM).si, 1);
         Assertions.assertEquals(7.2, LiftACarByYourself.armNeeded(LiftACarByYourself.CAR, LiftACarByYourself.YOU).si, 1e-9);

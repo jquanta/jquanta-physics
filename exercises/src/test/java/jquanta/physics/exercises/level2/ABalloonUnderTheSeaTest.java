@@ -1,6 +1,7 @@
 package jquanta.physics.exercises.level2;
 
 import jquanta.physics.matter.Fluids;
+import jquanta.physics.matter.Gases;
 import org.djunits.quantity.*;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
@@ -11,6 +12,13 @@ import static jquanta.physics.exercises.level2.ABalloonUnderTheSea.*;
  * Checks the solution, and the answers that the assignment mentions.
  */
 public class ABalloonUnderTheSeaTest {
+
+    @Test
+    public void testColderSea() {
+        AmountOfSubstance air = Gases.amount(AIR, BALLOON, new Temperature(25, Temperature.Unit.degC));
+        Volume cold = Gases.volume(air, AIR, new Temperature(15, Temperature.Unit.degC));
+        Assertions.assertEquals(6.2, pointOfNoReturn(cold).si, 0.05);
+    }
 
     @Test
     public void testVolumes() {

@@ -13,7 +13,7 @@ Yours needs no wheels, and it fits in one file.
 - **Java:** dates, your own `enum`, and calculating with places
 - **You get:** an empty file
 
-Guess first: is Mars always about equally far away from us?
+**Guess first:** Mars comes close to us, and goes away again. How much further is it when it is far away? A bit further, twice as far, or about five times as far?
 
 ## Step 1: where is the Earth?
 
@@ -202,6 +202,15 @@ You need `import org.djunits.vecmat.d2.Vector2;`.
 
 </details>
 
+How far away is Mars at its closest, and how far at its furthest? What was your guess?
+
+<details>
+<summary>The answer</summary>
+
+At its closest, 78 million kilometers. At its furthest, when it is behind the Sun, 378 million kilometers. That is almost 5 times as far. With the real orbits, the difference is even bigger: from 54 to 401 million kilometers.
+
+</details>
+
 On which days is Mars closer than on the day before and the day after? And how many days are there between those?
 
 <details>
@@ -268,6 +277,23 @@ So go outside in February 2027, and look for a bright, orange star that doesn't 
 
 </details>
 
+## How sure is this?
+
+**From real sources:** the angles at the start, the size of the orbits, and the time of one round.
+
+**Our choice:** every orbit is a circle, and all planets stay in one flat plane. You compared that with NASA:
+
+| What you ask your model | How far off it can be |
+|---|---|
+| Where is Venus, the Earth or Neptune? | 1 or 2 degrees |
+| Where is Mercury? | 24 degrees |
+| When is Mars close to us? | three weeks |
+| How far away is Mars then? | 23 million kilometers |
+
+**Left out:** the planets also pull at each other, and that changes their orbits very slowly. For your lifetime, it doesn't matter here. The circles are a much bigger mistake.
+
+So your model is good enough to know in which month you must look for Mars. It is not good enough to send a rocket there.
+
 ## Extra challenges
 
 - **Your age on Mars:** how old are you in years of Mars? And when is your next birthday there?
@@ -286,15 +312,16 @@ So go outside in February 2027, and look for a bright, orange star that doesn't 
 
 **What if you have to build it with real wheels?** That is another puzzle: a wheel can't have half a tooth. Try it in [How many teeth?](https://jquanta.dev/maths/exercises/docs/level-2/6_how_many_teeth/how_many_teeth.html) of JQuanta Maths.
 
+Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
+
 ## Where the numbers come from
 
 - **The angles at the start:** [Approximate positions of the planets](https://ssd.jpl.nasa.gov/planets/approx_pos.html) of JPL, a part of NASA, rounded. They are made for circles, so they are not exactly where the planets really were.
 - **The real places:** the [Horizons system](https://ssd.jpl.nasa.gov/horizons/), also of JPL.
 - **The orbits:** the [fact sheets](https://nssdc.gsfc.nasa.gov/planetary/factsheet/) of NASA. They are in [`SolarSystem`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/space/SolarSystem.java).
 - **The models with wheels:** [Orrery](https://en.wikipedia.org/wiki/Orrery), [Eise Eisinga Planetarium](https://en.wikipedia.org/wiki/Eise_Eisinga_Planetarium) and [Christiaan Huygens](https://en.wikipedia.org/wiki/Christiaan_Huygens) on Wikipedia. You can visit [the one in Franeker](https://eisinga-planetarium.nl/en/).
+- **How far away Mars is:** [Mars](https://en.wikipedia.org/wiki/Mars) on Wikipedia.
 - **The ellipse:** [Johannes Kepler](https://en.wikipedia.org/wiki/Johannes_Kepler) on Wikipedia.
 - **The loops:** [Apparent retrograde motion](https://en.wikipedia.org/wiki/Apparent_retrograde_motion) on Wikipedia.
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
-
-**Next:** [Make your own sundial](../13_make_your_own_sundial/make_your_own_sundial.md)
+**Next:** [Make your own sundial](../13_make_your_own_sundial/make_your_own_sundial.md).

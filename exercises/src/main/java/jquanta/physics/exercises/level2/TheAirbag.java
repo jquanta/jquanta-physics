@@ -17,10 +17,9 @@ public class TheAirbag {
     static final Length DASHBOARD = new Length(2, Length.Unit.cm);
     static final Length AIRBAG = new Length(30, Length.Unit.cm);
 
-    private static final Length CRUMPLE_ZONE = new Length(70, Length.Unit.cm);
+    static final Length CRUMPLE_ZONE = new Length(70, Length.Unit.cm);
     private static final Length ROOM_IN_FRONT = new Length(30, Length.Unit.cm);
     private static final Duration AIRBAG_FULL = new Duration(40, Duration.Unit.ms);
-
 
     public static void main(String[] args) {
         // Step 1
@@ -36,6 +35,8 @@ public class TheAirbag {
         // Step 3
         System.out.println("You reach the airbag after " + timeToReachAirbag(CITY).format(Duration.Unit.ms));
         System.out.println("You are too early from " + tooFastForAirbag());
+
+        System.out.println("With a belt, you stop together with the car: " + timesGravity(CITY, CRUMPLE_ZONE) + " g");
 
         // Step 4
         Mass small = new Mass(1000, Mass.Unit.kg);

@@ -78,6 +78,10 @@ public class LiftACarByYourself {
         }
         chart.show();
 
+        // How sure is this? The beam bends, but it doesn't break
+        System.out.println("Your end hangs " + bend(heavy).format(Length.Unit.cm) + " lower, and the wood feels "
+                + Math.round(stress(heavy).si / 1e6) + " MPa. It breaks at about 59 MPa");
+
         // Extra: Archimedes wanted to move the Earth, with a fulcrum at one meter from it
         Length earthArm = new Length(1, Length.Unit.m);
         Length yourArm = earthArm.scaleBy(SolarSystem.EARTH.mass().divide(YOU).si);
@@ -106,8 +110,25 @@ public class LiftACarByYourself {
 
     /** The weight of one side of the beam acts in the middle of that side. */
     private static Torque torqueOfBeam(Length side) {
-        Mass mass = Material.PINE.density().multiply(BEAM.multiply(side));
-        return torque(mass, side.scaleBy(0.5));
+        return torque(massOfBeam(side), side.scaleBy(0.5));
+    }
+
+    private static Mass massOfBeam(Length side) {
+        return Material.PINE.density().multiply(BEAM.multiply(side));
+    }
+
+    /** How far your end bends down, because of your weight and because of the weight of the beam itself. */
+    static Length bend(Length arm) {
+        double stiffness = 8.55e9 * 0.1 * Math.pow(0.2, 3) / 12;
+        double you = Dynamics.weight(YOU).si * Math.pow(arm.si, 3) / (3 * stiffness);
+        double beam = Dynamics.weight(massOfBeam(arm)).si * Math.pow(arm.si, 3) / (8 * stiffness);
+        return new Length(you + beam, Length.Unit.m);
+    }
+
+    /** How hard the wood is pulled at the top of the beam, above the fixed point. */
+    static Pressure stress(Length arm) {
+        double torque = torque(YOU, arm).add(torqueOfBeam(arm)).si;
+        return new Pressure(torque * 6 / (0.1 * 0.2 * 0.2), Pressure.Unit.Pa);
     }
 
     private static Area circle(Length diameter) {

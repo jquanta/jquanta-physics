@@ -151,6 +151,8 @@ code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
 code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
 code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+
+@media print { :root, :root[data-theme] { color-scheme: light only; } }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -173,6 +175,8 @@ special cases</li>
 <li><strong>You get:</strong> the numbers. You decide which methods you
 need</li>
 </ul>
+<p><strong>Guess first:</strong> how many cubes bring a glass of
+lemonade from 25 to 5 degrees? 1, 3 or 10?</p>
 <h2 id="the-physics-where-does-the-heat-go">The physics: where does the
 heat go?</h2>
 <p>Cold is not something that goes from the ice to the lemonade. It is
@@ -209,7 +213,8 @@ temperature of your drink.</li>
 </tbody>
 </table>
 <p>Lemonade is almost completely water, so we calculate with water. We
-also forget that the air and the glass warm your drink a bit.</p>
+also forget the air and the glass for now. You add the glass in step
+6.</p>
 <h2 id="step-1-the-lemonade">Step 1: the lemonade</h2>
 <p>How much energy must the lemonade lose to get from 25 to 5 degrees?
 The class <code>Heat</code> in the library has a method for it, and
@@ -280,7 +285,7 @@ what you know about 1 kilogram.</p>
 <details>
 <summary>The answer</summary>
 
-<p>53 grams. That is 2.7 cubes, so you need 3.</p>
+<p>53 grams. That is 2.7 cubes, so you need 3. Was your guess right?</p>
 </details>
 
 <h2 id="step-4-the-other-way-around">Step 4: the other way around</h2>
@@ -395,6 +400,46 @@ and so is the air in the kitchen. Maybe your freezer is also not exactly
 -18 degrees. A thermometer in the freezer tells you.</p>
 </details>
 
+<p>So put the glass in your program. It weighs 200 grams, and it is just
+as warm as the lemonade. <code>Material.GLASS</code> is in the library.
+The glass has to cool down together with the drink. How cold is your
+drink with 3 cubes now? Guess first: does the glass matter much?</p>
+<details>
+<summary>Hint</summary>
+
+<p>The glass gives energy when it cools down to 0 degrees, just like the
+lemonade. But when everything warms up again, the glass warms up as
+well. So count the energy for 1 degree: for the lemonade, for the melted
+ice, and for the glass.</p>
+</details>
+
+<details>
+<summary>The answer</summary>
+
+<p>5.5 degrees, instead of 3.0. So 3 cubes are not enough anymore!</p>
+<p>The glass weighs almost as much as the lemonade, but glass needs 5
+times less energy than water to warm up. That is why it doesn&#39;t matter
+even more. A glass from the fridge helps, so now you know what you can
+do.</p>
+</details>
+
+<h2 id="how-sure-is-this">How sure is this?</h2>
+<p><strong>From real sources:</strong> how much energy it takes to warm
+water, ice and glass, and to melt ice.</p>
+<p><strong>Our choice:</strong> the size of your drink, the cubes and
+the glass, and a freezer of -18 degrees.</p>
+<p><strong>Left out:</strong></p>
+<ul>
+<li><strong>The air</strong> warms your drink all the time. If you wait
+for half an hour, it is a lot warmer than your program says.</li>
+<li><strong>The sugar.</strong> Lemonade is not only water. With sugar
+in it, it needs a bit less energy for each degree.</li>
+<li><strong>Wet cubes.</strong> If the ice has already begun to melt
+before you put it in, a part of its best work is gone.</li>
+</ul>
+<p>The glass alone makes a difference of 2.5 degrees. So don&#39;t trust the
+numbers behind the decimal point. But one thing stays true: melting does
+most of the work.</p>
 <h2 id="extra-challenges">Extra challenges</h2>
 <ul>
 <li><strong>Just cold water:</strong> what if you add 60 grams of water
@@ -422,6 +467,14 @@ in your drink, so it misses the best part.</li>
 <p>Finished, or really stuck? There is a solution as well. Ask your
 parent or teacher: <a href="https://github.com/jquanta/jquanta-physics#for-parents-and-teachers">this
 is where they find it</a>.</p>
+<h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
+<ul>
+<li><strong>The energy for warming and melting:</strong> the tables in
+<a href="https://openstax.org/details/books/university-physics-volume-1">University
+Physics</a> by OpenStax. You can read this book for free. They are in <a href="https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/matter/Material.java"><code>Material</code></a>.</li>
+<li><strong>Why melting takes energy:</strong> <a href="https://en.wikipedia.org/wiki/Enthalpy_of_fusion">Enthalpy of
+fusion</a> on Wikipedia.</li>
+</ul>
 <p><strong>Next:</strong> <a href="../3_jump_with_a_parachute/jump_with_a_parachute.html">Jump with a
 parachute</a>.</p>
 <nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>

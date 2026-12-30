@@ -50,6 +50,17 @@ public class BuildTheSolarSystemTest {
     }
 
     @Test
+    public void testFurthestFromMars() {
+        LocalDate start = LocalDate.of(2027, 1, 1);
+        double furthest = 0;
+        for (int day = 0; day < 800; day++) {
+            Length away = distance(Planet.EARTH, Planet.MARS, time(start.plusDays(day)));
+            furthest = Math.max(furthest, away.getInUnit(Length.Unit.km) / 1e6);
+        }
+        assertEquals(378, furthest, 0.5);
+    }
+
+    @Test
     public void testMarsGoesBack() {
         assertFalse(goesBack(Planet.MARS, LocalDate.of(2027, 1, 12)));
         assertTrue(goesBack(Planet.MARS, LocalDate.of(2027, 1, 13)));

@@ -86,6 +86,8 @@ code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
 code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
 code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+
+@media print { :root, :root[data-theme] { color-scheme: light only; } }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -110,6 +112,9 @@ and searching for an answer</li>
 <li><strong>You get:</strong> the numbers. You decide which methods you
 need</li>
 </ul>
+<p><strong>Guess first:</strong> the car is on the short end of a beam,
+30 centimeters from the point where it turns. You hang on the other end.
+How long must your side be? 2, 7 or 20 meters?</p>
 <p><strong>Never try this with a real car.</strong> It can slip, and
 that is deadly. Use a ruler on a pencil, with coins on both ends. One
 coin at 10 centimeters from the pencil lifts two coins at 5
@@ -142,8 +147,9 @@ test.</p>
 <details>
 <summary>The answer</summary>
 
-<p>7.2 meters. For your test, you can use two people who weigh the same:
-then both sides must be equally long.</p>
+<p>7.2 meters: 24 times as far as the car, because you are 24 times as
+light. For your test, you can use two people who weigh the same: then
+both sides must be equally long.</p>
 </details>
 
 <h2 id="step-3-the-beam-itself">Step 3: the beam itself</h2>
@@ -238,6 +244,27 @@ Where do the lines cross?</p>
 <p>They cross at 7.2 meters: your answer of step 2.</p>
 </details>
 
+<h2 id="how-sure-is-this">How sure is this?</h2>
+<p><strong>From real sources:</strong> how heavy and how strong pine
+wood is, and the laws of the lever and the oil.</p>
+<p><strong>Our choice:</strong> the car, your weight, the beam, and the
+sizes of the jack.</p>
+<p><strong>Left out:</strong></p>
+<ul>
+<li><strong>The beam bends.</strong> Your end hangs about 5 centimeters
+lower than a stiff beam. That is not much for 5.2 meters.</li>
+<li><strong>Can the beam break?</strong> The wood at the fixed point is
+pulled with 5 megapascal, and good pine breaks at about 59. So it can
+carry you both. But a real beam has knots and cracks, and then it is
+weaker.</li>
+<li><strong>Friction.</strong> In a real jack, the oil and the pistons
+rub. You have to push a bit harder than you calculated.</li>
+<li><strong>One wheel.</strong> To change a tire, you only lift one
+corner of the car. That takes much less than 1200 kilograms.</li>
+</ul>
+<p>So the lengths are right to within a few percent. The big lesson
+doesn&#39;t depend on any of these: less force always costs more
+distance.</p>
 <h2 id="extra-challenges">Extra challenges</h2>
 <ul>
 <li><strong>Move the Earth:</strong> let&#39;s help Archimedes. Put the
@@ -272,6 +299,20 @@ harder than the weight in your hand.</li>
 <p>Finished, or really stuck? There is a solution as well. Ask your
 parent or teacher: <a href="https://github.com/jquanta/jquanta-physics#for-parents-and-teachers">this
 is where they find it</a>.</p>
+<h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
+<ul>
+<li><strong>Archimedes:</strong> <a href="https://en.wikipedia.org/wiki/Archimedes">Archimedes</a> on
+Wikipedia. Other writers wrote down his words, long after he lived.</li>
+<li><strong>The book of 1586:</strong> <a href="https://en.wikipedia.org/wiki/Simon_Stevin">Simon Stevin</a> on
+Wikipedia.</li>
+<li><strong>The wood:</strong> <a href="https://www.wood-database.com/eastern-white-pine/">Eastern White
+Pine</a> in The Wood Database, for its strength and for how much it
+bends. Its density is in <a href="https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/matter/Material.java"><code>Material</code></a>,
+from <a href="https://openstax.org/details/books/university-physics-volume-1">University
+Physics</a>.</li>
+<li><strong>The jack:</strong> <a href="https://en.wikipedia.org/wiki/Jack_(device)">Jack</a> on
+Wikipedia.</li>
+</ul>
 <p><strong>Next:</strong> <a href="../5_measure_gravity_with_a_string/measure_gravity_with_a_string.html">Measure
 gravity with a string</a>.</p>
 <nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>

@@ -151,6 +151,8 @@ code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
 code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
 code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+
+@media print { :root, :root[data-theme] { color-scheme: light only; } }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -170,6 +172,9 @@ lower. Can you find out how fast it was, only by listening?</strong></p>
 <code>record</code>, and a chart of something that moves</li>
 <li><strong>You get:</strong> an empty file</li>
 </ul>
+<p><strong>Guess first:</strong> you stand on the pavement, and an
+ambulance passes you at 90 km/h. How much lower does the siren get? Less
+than one key on a piano, two or three keys, or a whole octave?</p>
 <h2 id="the-physics-squeezed-waves">The physics: squeezed waves</h2>
 <p>A siren sends out waves of sound, hundreds every second. That number
 is the <em>frequency</em>, in hertz (Hz). More waves per second sound
@@ -217,7 +222,8 @@ have it, but you can make it:
 <details>
 <summary>The answer</summary>
 
-<p>About 2.6 halftones. You can hear that very well.</p>
+<p>About 2.6 halftones, so two or three keys on a piano. You can hear
+that very well.</p>
 </details>
 
 <h2 id="step-3-be-a-detective">Step 3: be a detective</h2>
@@ -333,6 +339,43 @@ is right next to you, you don&#39;t hear the real tone of the siren yet: at
 10 meters, that sound arrives 29 milliseconds later.</p>
 </details>
 
+<h2 id="how-sure-is-this">How sure is this?</h2>
+<p><strong>From real sources:</strong> the story of Buys Ballot, and how
+the speed of sound changes with the temperature.</p>
+<p><strong>Our choice:</strong> the siren of 700 Hz, the speeds, and the
+recording of step 3. A real siren plays two or more tones. Then you have
+to compare the same tone, before and after.</p>
+<p><strong>Left out:</strong> what else could spoil the work of your
+detective?</p>
+<table>
+<thead>
+<tr>
+<th>What we didn&#39;t know</th>
+<th>Your answer changes by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The app is 3 Hz off</td>
+<td>5 km/h</td>
+</tr>
+<tr>
+<td>It was 10 degrees colder</td>
+<td>1.4 km/h</td>
+</tr>
+<tr>
+<td>A strong wind of 36 km/h</td>
+<td>0.1 km/h</td>
+</tr>
+</tbody>
+</table>
+<p>Are you surprised by the wind? It carries the sound, so on one side
+the sound comes faster, and on the other side slower. That almost
+cancels out.</p>
+<p>You also need to stand close to the road. From far away, the
+ambulance never drives straight at you, and then you find a speed that
+is too low. Echoes from houses make it harder as well. So &quot;about 80
+km/h&quot; is a fair answer, and &quot;81.4 km/h&quot; is not.</p>
 <h2 id="extra-challenges">Extra challenges</h2>
 <ul>
 <li><strong>A whole octave:</strong> how fast must something drive past
@@ -361,6 +404,14 @@ and then all the sound arrives at once: a sonic boom.</li>
 <p>Finished, or really stuck? There is a solution as well. Ask your
 parent or teacher: <a href="https://github.com/jquanta/jquanta-physics#for-parents-and-teachers">this
 is where they find it</a>.</p>
+<h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
+<ul>
+<li><strong>The trumpets on the train:</strong> the <a href="https://www.knmi.nl/over-het-knmi/nieuws/doppler-experiment-buys-ballot-160-jaar-geleden">KNMI</a>
+(in Dutch), the weather institute that Buys Ballot founded, and <a href="https://physicstoday.aip.org/features/the-fall-and-rise-of-the-doppler-effect">Physics
+Today</a>.</li>
+<li><strong>The formulas:</strong> <a href="https://en.wikipedia.org/wiki/Doppler_effect">Doppler effect</a>
+on Wikipedia.</li>
+</ul>
 <p><strong>Next:</strong> <a href="../8_a_balloon_under_the_sea/a_balloon_under_the_sea.html">A
 balloon under the sea</a>.</p>
 <nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>

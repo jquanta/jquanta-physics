@@ -16,6 +16,11 @@ public class TheAirbagTest {
     private static final Mass BIG = new Mass(2000, Mass.Unit.kg);
 
     @Test
+    public void testSeatBelt() {
+        Assertions.assertEquals(14, TheAirbag.timesGravity(TheAirbag.CITY, TheAirbag.CRUMPLE_ZONE), 0.5);
+    }
+
+    @Test
     public void testFalling() {
         Assertions.assertEquals(9.8, sameAsFallingFrom(CITY).si, 0.05);
         Assertions.assertEquals(39.3, sameAsFallingFrom(CITY.scaleBy(2)).si, 0.05);

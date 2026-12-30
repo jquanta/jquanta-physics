@@ -11,6 +11,8 @@ More than 2000 years ago, Archimedes said: "Give me a place to stand, and I will
 - **Java:** your own `record` with methods, and searching for an answer
 - **You get:** the numbers. You decide which methods you need
 
+**Guess first:** the car is on the short end of a beam, 30 centimeters from the point where it turns. You hang on the other end. How long must your side be? 2, 7 or 20 meters?
+
 **Never try this with a real car.** It can slip, and that is deadly. Use a ruler on a pencil, with coins on both ends. One coin at 10 centimeters from the pencil lifts two coins at 5 centimeters.
 
 ## The physics: twice as far counts double
@@ -41,7 +43,7 @@ You hang on the other end with your whole weight. How long must your side of the
 <details>
 <summary>The answer</summary>
 
-7.2 meters. For your test, you can use two people who weigh the same: then both sides must be equally long.
+7.2 meters: 24 times as far as the car, because you are 24 times as light. For your test, you can use two people who weigh the same: then both sides must be equally long.
 
 </details>
 
@@ -129,6 +131,21 @@ They cross at 7.2 meters: your answer of step 2.
 
 </details>
 
+## How sure is this?
+
+**From real sources:** how heavy and how strong pine wood is, and the laws of the lever and the oil.
+
+**Our choice:** the car, your weight, the beam, and the sizes of the jack.
+
+**Left out:**
+
+- **The beam bends.** Your end hangs about 5 centimeters lower than a stiff beam. That is not much for 5.2 meters.
+- **Can the beam break?** The wood at the fixed point is pulled with 5 megapascal, and good pine breaks at about 59. So it can carry you both. But a real beam has knots and cracks, and then it is weaker.
+- **Friction.** In a real jack, the oil and the pistons rub. You have to push a bit harder than you calculated.
+- **One wheel.** To change a tire, you only lift one corner of the car. That takes much less than 1200 kilograms.
+
+So the lengths are right to within a few percent. The big lesson doesn't depend on any of these: less force always costs more distance.
+
 ## Extra challenges
 
 - **Move the Earth:** let's help Archimedes. Put the Earth at 1 meter from the fixed point, and imagine that it has a weight, just like the car. How long must his side be? And how far must he go down to lift the Earth by 1 centimeter? `SolarSystem.EARTH.mass()` helps you, and `Length.Unit.ly` is a light-year.
@@ -145,5 +162,12 @@ They cross at 7.2 meters: your answer of step 2.
 </details>
 
 Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
+
+## Where the numbers come from
+
+- **Archimedes:** [Archimedes](https://en.wikipedia.org/wiki/Archimedes) on Wikipedia. Other writers wrote down his words, long after he lived.
+- **The book of 1586:** [Simon Stevin](https://en.wikipedia.org/wiki/Simon_Stevin) on Wikipedia.
+- **The wood:** [Eastern White Pine](https://www.wood-database.com/eastern-white-pine/) in The Wood Database, for its strength and for how much it bends. Its density is in [`Material`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/matter/Material.java), from [University Physics](https://openstax.org/details/books/university-physics-volume-1).
+- **The jack:** [Jack](https://en.wikipedia.org/wiki/Jack_(device)) on Wikipedia.
 
 **Next:** [Measure gravity with a string](../5_measure_gravity_with_a_string/measure_gravity_with_a_string.md).

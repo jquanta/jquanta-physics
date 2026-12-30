@@ -13,6 +13,12 @@ Not released yet.
 - Mystery metal has a new step: can the king be sure? If you read the jug a little wrong, the goldsmith can be innocent.
 - Jump over a car has a new step: on the Moon you need a space suit, and with 96 kg extra you don't get over the car.
 - Charge a phone with lemons shows why 11 lemons in a row is best: half of the voltage is lost inside.
+- We did the same for ten exercises of level 2, from How old is the mummy? to Build the solar system.
+- How old is the mummy? has a new step: count the atoms instead of the clicks. With a thousand times less linen, you get a better answer than after a week of listening.
+- Ice in your lemonade has a new part: put the warm glass in your program. Then 3 cubes are not enough anymore.
+- The airbag shows what a seat belt does: 14 times gravity instead of 33. The page also said that you fall from the third floor at 50 km/h, but it is the height of a house with three floors.
+- Measure gravity with a string shows why a long string is better, and The ambulance shows that the wind hardly matters.
+- A finger in the dike tells about the dike of Wilnis, which slid away in a dry summer.
 - On many exercise pages, the names of data and of ready-made code are links now. One click shows you the numbers or the code on GitHub.
 
 ## 0.2.0 (29 December 2026)

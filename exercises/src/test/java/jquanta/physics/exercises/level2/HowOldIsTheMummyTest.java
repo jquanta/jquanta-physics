@@ -10,6 +10,16 @@ import org.junit.jupiter.api.Test;
 public class HowOldIsTheMummyTest {
 
     @Test
+    public void testCountTheAtoms() {
+        double atoms = HowOldIsTheMummy.atoms(becquerel(0.152));
+
+        Assertions.assertEquals(40e9, atoms, 0.5e9);
+        Assertions.assertEquals(72e6, atoms / (0.152 * 3600), 0.8e6);
+        Assertions.assertEquals(400_000, atoms / 1000 / 100, 5000);
+        Assertions.assertEquals(13, HowOldIsTheMummy.yearsOff(becquerel(0.152), atoms / 1000 / 100), 0.5);
+    }
+
+    @Test
     public void testKnownAges() {
         assertAge(0, HowOldIsTheMummy.ALIVE, 0.001);
         assertAge(5730, HowOldIsTheMummy.ALIVE.scaleBy(0.5), 0.001);

@@ -86,6 +86,8 @@ code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
 code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
 code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+
+@media print { :root, :root[data-theme] { color-scheme: light only; } }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -106,6 +108,9 @@ Where?</strong></p>
 clever way to search</li>
 <li><strong>You get:</strong> an empty file</li>
 </ul>
+<p><strong>Guess first:</strong> you tie a bag of stones to a balloon
+with 5 liters of air. Near the surface, the balloon wins easily. At
+which depth do the stones win? At about 7, 70 or 700 meters?</p>
 <h2 id="the-physics-squeezing-air">The physics: squeezing air</h2>
 <p>All the water above you presses on you. The deeper you go, the more
 water there is. You can&#39;t squeeze water, but you can squeeze air. Twice
@@ -240,8 +245,8 @@ can use it as long as you know which half to keep.</p>
 
 <ol type="1">
 <li>With 50 N, so the balloon wins easily.</li>
-<li>At 6.8 meters. It takes only 16 rounds to find it, instead of 6800
-steps.</li>
+<li>At 6.8 meters. Was your guess close? It takes only 16 rounds to find
+it, instead of 6800 steps.</li>
 </ol>
 </details>
 
@@ -317,6 +322,26 @@ stay even shorter: they also have to go up slowly, and there are other
 dangers that we didn&#39;t calculate.</p>
 </details>
 
+<h2 id="how-sure-is-this">How sure is this?</h2>
+<p><strong>From real sources:</strong> the density of seawater, and
+Boyle&#39;s law.</p>
+<p><strong>Our choice:</strong> a balloon of 5 liters, the stones, 6
+liters of air in the lungs, and the numbers of the diving bottle.</p>
+<p><strong>Left out:</strong></p>
+<ul>
+<li><strong>Cold water.</strong> Cold air takes less space. If you fill
+the balloon at 25 degrees and the sea is 15 degrees, the point of no
+return is at 6.2 meters instead of 6.8.</li>
+<li><strong>The rubber.</strong> It squeezes the air as well, but in a
+party balloon by less than 5%. That moves the point by less than a
+meter.</li>
+<li><strong>Waves.</strong> They lift the water above you up and down,
+so the pressure changes all the time. Near the point of no return, that
+can decide where the balloon goes.</li>
+</ul>
+<p>So the point is somewhere between 6 and 8 meters. And this exercise
+is not a diving course: a real diver uses tables or a computer, and
+never dives alone.</p>
 <h2 id="extra-challenges">Extra challenges</h2>
 <ul>
 <li><strong>Cold water:</strong> you fill the balloon in the sun, at 25
@@ -347,6 +372,21 @@ easily anymore.</li>
 <p>Finished, or really stuck? There is a solution as well. Ask your
 parent or teacher: <a href="https://github.com/jquanta/jquanta-physics#for-parents-and-teachers">this
 is where they find it</a>.</p>
+<h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
+<ul>
+<li><strong>The density of seawater:</strong> <a href="https://en.wikipedia.org/wiki/Seawater">Seawater</a> on
+Wikipedia.</li>
+<li><strong>Squeezing air:</strong> <a href="https://en.wikipedia.org/wiki/Boyle%27s_law">Boyle&#39;s law</a> on
+Wikipedia.</li>
+<li><strong>The rubber of a balloon:</strong> <a href="https://journals.le.ac.uk/index.php/pst/article/view/2439">a
+calculation</a> by students of the University of Leicester.</li>
+<li><strong>The diving bottle:</strong> <a href="https://en.wikipedia.org/wiki/Diving_cylinder">Diving cylinder</a>
+on Wikipedia. We rounded the numbers.</li>
+<li><strong>The deepest place:</strong> <a href="https://en.wikipedia.org/wiki/Challenger_Deep">Challenger Deep</a>
+on Wikipedia: about 10,935 meters.</li>
+<li><strong>The bottle with ketchup:</strong> <a href="https://en.wikipedia.org/wiki/Cartesian_diver">Cartesian diver</a>
+on Wikipedia.</li>
+</ul>
 <p><strong>Next:</strong> <a href="../9_dry_a_lake_with_windmills/dry_a_lake_with_windmills.html">Dry
 a lake with windmills</a>.</p>
 <nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>

@@ -86,6 +86,8 @@ code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
 code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
 code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+
+@media print { :root, :root[data-theme] { color-scheme: light only; } }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -107,6 +109,8 @@ halfway</li>
 <li><strong>You get:</strong> the numbers. You decide which methods you
 need</li>
 </ul>
+<p><strong>Guess first:</strong> how wide must a round parachute be, to
+land safely? 3, 7 or 20 meters?</p>
 <p>It helps if you have done <a href="../../level-1/3_the_big_drop/the_big_drop.html">The big drop</a>
 first. That ball fell without air. Now the air is the most important
 part.</p>
@@ -153,7 +157,8 @@ gives you the density of air.</p>
 <details>
 <summary>The answer</summary>
 
-<p>50.6 m/s, or 182 km/h.</p>
+<p>50.6 m/s, or 182 km/h. Real skydivers who fall flat on their belly go
+about 200 km/h, so you are close.</p>
 </details>
 
 <h2 id="step-2-how-big">Step 2: how big?</h2>
@@ -172,7 +177,8 @@ circle.</p>
 <details>
 <summary>The answer</summary>
 
-<p>6.9 meters. Let&#39;s take one of 7 meters in the next steps.</p>
+<p>6.9 meters. Was that your guess? Let&#39;s take one of 7 meters in the
+next steps.</p>
 </details>
 
 <h2 id="step-3-the-whole-jump">Step 3: the whole jump</h2>
@@ -231,7 +237,7 @@ twice as hard, you feel twice as heavy.</p>
 <summary>The answer</summary>
 
 <p>More than 100 times your own weight! For a moment, it is as if you
-weigh 8500 kg. In a steep roller coaster you feel about 4 times your
+weigh 8500 kg. In a wild roller coaster you feel about 4 times your
 weight, and that is already a lot.</p>
 <p>So a parachute that opens at once saves you from the ground, but not
 from the parachute.</p>
@@ -263,8 +269,9 @@ can&#39;t get more than 1.</p>
 from the ground!</li>
 </ol>
 <p>If you open it 10 meters lower, you land at 8 m/s, or 29 km/h. Real
-skydivers open their parachute hundreds of meters higher. If something
-goes wrong, they still have time for their second one.</p>
+skydivers must open their parachute hundreds of meters higher: at 760
+meters or more, and students at more than 900. If something goes wrong,
+they still have time for their second one.</p>
 </details>
 
 <h2 id="step-6-draw-it">Step 6: draw it</h2>
@@ -295,6 +302,28 @@ with a parachute. There are 49 meters between two marks, and 10 seconds.
 So the speed is 4.9 m/s.</p>
 </details>
 
+<h2 id="how-sure-is-this">How sure is this?</h2>
+<p><strong>From real sources:</strong> the density of the air, and the
+heights at which real skydivers open their parachute.</p>
+<p><strong>Our choice:</strong> your weight and your size, the drag
+coefficients, and the 3 seconds. For a parachute we took 1.4. NASA uses
+about 1.75 for the parachute of a model rocket. With that number, yours
+can be smaller.</p>
+<p><strong>Left out:</strong></p>
+<ul>
+<li><strong>Thinner air.</strong> At 1000 meters, the air is about 10%
+thinner than on the ground. So high up, you fall about 5% faster than
+your program says.</li>
+<li><strong>How a parachute opens.</strong> Ours opens evenly. A real
+one opens in jerks, so for a moment the load can be higher than 7 times
+your weight.</li>
+<li><strong>The wind,</strong> which takes you with it. And most
+skydivers now have a parachute that is not round. It works like a wing,
+and they can steer it.</li>
+</ul>
+<p>So the size of about 7 meters is a good estimate. But never use the
+47 meters: that only works if nothing goes wrong, and nobody is a second
+too late.</p>
 <h2 id="extra-challenges">Extra challenges</h2>
 <ul>
 <li><strong>Two people</strong> jump together with one parachute, 160 kg
@@ -324,6 +353,22 @@ check this for every simulation that you write.</li>
 <p>Finished, or really stuck? There is a solution as well. Ask your
 parent or teacher: <a href="https://github.com/jquanta/jquanta-physics#for-parents-and-teachers">this
 is where they find it</a>.</p>
+<h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
+<ul>
+<li><strong>The density of air:</strong> the International Standard
+Atmosphere, at sea level and 15 degrees.</li>
+<li><strong>The speed of a skydiver:</strong> <a href="https://en.wikipedia.org/wiki/Terminal_velocity">Terminal
+velocity</a> on Wikipedia.</li>
+<li><strong>What you feel in a roller coaster:</strong> <a href="https://en.wikipedia.org/wiki/G-force">g-force</a> on
+Wikipedia.</li>
+<li><strong>When skydivers open their parachute:</strong> the <a href="https://www.uspa.org/sim/2-1">safety rules</a> of the American
+skydivers: 2500 feet, and 3000 feet for students.</li>
+<li><strong>The drag of a parachute:</strong> <a href="https://www.grc.nasa.gov/WWW/k-12/VirtualAero/BottleRocket/airplane/rktvrecv.html">NASA</a>,
+about model rockets.</li>
+<li><strong>The air on Mars:</strong> the <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html">fact
+sheet</a> of NASA. It changes with the seasons, and 0.02 kg/m³ is inside
+that range.</li>
+</ul>
 <p><strong>Next:</strong> <a href="../4_lift_a_car_by_yourself/lift_a_car_by_yourself.html">Lift a
 car by yourself</a>.</p>
 <nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>

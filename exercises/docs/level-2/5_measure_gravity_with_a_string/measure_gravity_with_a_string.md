@@ -9,6 +9,8 @@
 - **Java:** your own `record`, a list of measurements, and turning a formula around
 - **You get:** an empty file. You make your own measurements
 
+**Guess first:** you change the small stone for one that is twice as heavy. Does it swing faster, slower, or just the same?
+
 ## The physics: a clock on a string
 
 Something that swings on a string is called a *pendulum*. In 1656, Christiaan Huygens built the first good clock with one, because a pendulum has a wonderful property: every swing takes the same time, even when the swings get smaller.
@@ -24,7 +26,7 @@ And what happens if you take a heavier stone? Look at what the method wants to k
 <details>
 <summary>The answer</summary>
 
-2.01 seconds. The method doesn't ask for the mass, so a heavier stone makes no difference. Gravity pulls harder at it, but it is also harder to get moving.
+2.01 seconds. The method doesn't ask for the mass, so a heavier stone swings just the same. Gravity pulls harder at it, but it is also harder to get moving.
 
 </details>
 
@@ -139,6 +141,30 @@ The line bends: to make a swing take twice as long, you need a string that is fo
 
 </details>
 
+## How sure is this?
+
+**From real sources:** the formula, and the real gravity of 9.81 m/s².
+
+**Our choice:** the measurements in the table are made up. We put in small mistakes on purpose. Your own measurements are better, because they are real!
+
+**Left out:** the air slows the stone down a little, and the string has some weight too. For a heavy stone on a thin string, you don't notice that.
+
+There is one mistake left that you can calculate: the length. Suppose you measure the string 1 centimeter too long. How far is your gravity off, for a string of 25 centimeters? And for one of 150 centimeters?
+
+<details>
+<summary>The answer</summary>
+
+| String | Gravity is off by |
+|---|---|
+| 25 cm | 0.39 m/s² |
+| 150 cm | 0.07 m/s² |
+
+One centimeter is 4% of a short string, but less than 1% of a long one. So a long string is better. It also swings slower, so your finger matters less.
+
+Look at your own measurements again. Is the shortest string the worst one? In our table it is: 9.49 is the furthest from 9.81.
+
+</details>
+
 ## Extra challenges
 
 - **A clock** with a pendulum that takes exactly 1 second to go there, and 1 second to come back: how long must it be?
@@ -149,11 +175,18 @@ The line bends: to make a swing take twice as long, you need a string that is fo
 <summary>The answers</summary>
 
 - 99.4 centimeters. That is so close to a meter that people once proposed to make it the official meter.
-- 9.78 m/s². Isaac Newton concluded from this that the Earth is not exactly round: at the equator, you are a bit further from its center.
+- 9.78 m/s². Isaac Newton concluded from this that the Earth is not exactly round: at the equator, you are a bit further from its center. The Earth also spins the fastest there, and that takes off a bit as well.
 - 2.15 seconds, instead of 2.01. So a swing doesn't *exactly* always take the same time. That is why the pendulum of a good clock swings only a little.
 
 </details>
 
 Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
+
+## Where the numbers come from
+
+- **The clock of 1656:** [Pendulum clock](https://en.wikipedia.org/wiki/Pendulum_clock) on Wikipedia.
+- **The clock that was too slow:** [Jean Richer](https://en.wikipedia.org/wiki/Jean_Richer) on Wikipedia.
+- **A pendulum as the official meter:** [Seconds pendulum](https://en.wikipedia.org/wiki/Seconds_pendulum) on Wikipedia.
+- **The real gravity:** [Gravity of Earth](https://en.wikipedia.org/wiki/Gravity_of_Earth) on Wikipedia. It is a bit different in every place.
 
 **Next:** [The airbag](../6_the_airbag/the_airbag.md).

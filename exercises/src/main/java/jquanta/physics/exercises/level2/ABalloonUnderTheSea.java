@@ -46,6 +46,10 @@ public class ABalloonUnderTheSea {
             System.out.println("At " + depth + " m, the bottle lasts " + divingTime(meters(depth)).format(Duration.Unit.min));
         }
 
+        // How sure is this? Fill the balloon in the sun, at 25 degrees, and the sea is 15 degrees
+        Volume cold = Gases.volume(Gases.amount(AIR, BALLOON, new Temperature(25, Temperature.Unit.degC)), AIR, WATER_TEMPERATURE);
+        System.out.println("In a colder sea, it sinks by itself from " + pointOfNoReturn(cold));
+
         // Extra challenges
         System.out.println("From 25 to 5 degrees, at 10 m: " + coldVolume(meters(10)).format(Volume.Unit.L));
         System.out.println("The air in a full bottle: " + airInBottle());
@@ -76,11 +80,15 @@ public class ABalloonUnderTheSea {
 
     /** Above this depth, the balloon pulls the stones up. Below it, the stones pull the balloon down. */
     static Length pointOfNoReturn() {
+        return pointOfNoReturn(BALLOON);
+    }
+
+    static Length pointOfNoReturn(Volume balloon) {
         Length goesUp = Length.ZERO;
         Length goesDown = meters(40);
         while (goesDown.subtract(goesUp).gt(new Length(1, Length.Unit.mm))) {
             Length middle = goesUp.add(goesDown).scaleBy(0.5);
-            if (Fluids.buoyancy(SEA_WATER, volume(BALLOON, middle)).gt(STONES)) {
+            if (Fluids.buoyancy(SEA_WATER, volume(balloon, middle)).gt(STONES)) {
                 goesUp = middle;
             } else {
                 goesDown = middle;

@@ -15,6 +15,24 @@ public class TheAmbulanceTest {
     private static final Frequency BEFORE = Waves.dopplerFrequency(SIREN, AMBULANCE, SOUND);
     private static final Frequency AFTER = Waves.dopplerFrequency(SIREN, AMBULANCE.negate(), SOUND);
 
+    /** The wind carries the sound: it comes faster from one side, and slower from the other. */
+    @Test
+    public void testStrongWindHardlyMatters() {
+        Speed wind = new Speed(36, Speed.Unit.km_h);
+        Frequency withTheWind = Waves.dopplerFrequency(SIREN, AMBULANCE, SOUND.add(wind));
+        Frequency againstTheWind = Waves.dopplerFrequency(SIREN, AMBULANCE.negate(), SOUND.subtract(wind));
+
+        Assertions.assertEquals(90, speedFrom(withTheWind, againstTheWind).getInUnit(Speed.Unit.km_h), 0.2);
+    }
+
+    @Test
+    public void testTenDegreesColder() {
+        Speed cold = Waves.speedOfSound(new Temperature(5, Temperature.Unit.degC));
+        double difference = speedFrom(hertz(818), hertz(716)).subtract(speedFrom(hertz(818), hertz(716), cold))
+                .getInUnit(Speed.Unit.km_h);
+        Assertions.assertEquals(1.4, difference, 0.1);
+    }
+
     @Test
     public void testPrediction() {
         Assertions.assertEquals(340, SOUND.si, 0.5);

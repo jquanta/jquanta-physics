@@ -14,6 +14,12 @@ import static jquanta.physics.exercises.level2.MeasureGravityWithAString.*;
 public class MeasureGravityWithAStringTest {
 
     @Test
+    public void testStringMeasuredOneCentimeterWrong() {
+        Assertions.assertEquals(0.39, gravityOffByLength(new Length(25, Length.Unit.cm)).si, 0.005);
+        Assertions.assertEquals(0.07, gravityOffByLength(new Length(150, Length.Unit.cm)).si, 0.005);
+    }
+
+    @Test
     public void testPrediction() {
         Assertions.assertEquals(2.01, Oscillations.pendulumPeriod(ONE_METER).si, 0.005);
     }

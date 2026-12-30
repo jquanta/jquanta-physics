@@ -30,12 +30,19 @@ public class HowOldIsTheMummy {
         printHowSure("A, after a week", a, new Duration(1, Duration.Unit.wk));
         System.out.println("For 50 years, you must count for " + timeToCount(a, 50).format(Duration.Unit.day));
 
-        // Step 5: 57% is left
+        // Step 5: count the atoms, and don't wait for them
+        System.out.printf("Atoms in 1 gram of mummy A: %.1e%n", atoms(a));
+        System.out.println("In an hour, 1 in " + Math.round(atoms(a) / a.multiply(new Duration(1, Duration.Unit.h)).si) + " falls apart");
+        double caught = atoms(a) / 1000 / 100;
+        System.out.println("From 1 milligram, the machine catches " + Math.round(caught) + ", so the age is "
+                + Math.round(yearsOff(a, caught)) + " years off");
+
+        // Step 6: 57% is left
         RadioActivity otzi = ALIVE.scaleBy(0.57);
         print("Otzi", otzi);
         System.out.println("With 8% more at the start: " + Math.round(inYears(age(otzi, ALIVE.scaleBy(1.08)))) + " years");
 
-        // Step 6. DJUnits has no unit for years, so we count in half-lives
+        // Step 7. DJUnits has no unit for years, so we count in half-lives
         SimpleChart chart = new SimpleChart("Carbon-14 in 1 gram of carbon");
         chart.setXAxis("Half-lives");
         chart.setYAxis("Activity", RadioActivity.Unit.Bq);
@@ -78,11 +85,21 @@ public class HowOldIsTheMummy {
                 + " and " + Math.round(inYears(oldest)) + " years");
     }
 
+    /** How many atoms of carbon-14 there are: activity times half-life, divided by the natural logarithm of 2. */
+    static double atoms(RadioActivity measured) {
+        return measured.multiply(HALF_LIFE).si / Math.log(2);
+    }
+
+    /** How many years the age can be off, if you counted this many clicks or atoms. */
+    static double yearsOff(RadioActivity measured, double counted) {
+        return inYears(age(measured.scaleBy(1 - 1 / Math.sqrt(counted))).subtract(age(measured)));
+    }
+
     /** How long you must count, to know the age with this precision. It tries one hour more each time. */
     static Duration timeToCount(RadioActivity measured, double yearsOff) {
         Duration hour = new Duration(1, Duration.Unit.h);
         Duration time = hour;
-        while (inYears(age(measured.scaleBy(1 - 1 / Math.sqrt(measured.multiply(time).si))).subtract(age(measured))) > yearsOff) {
+        while (yearsOff(measured, measured.multiply(time).si) > yearsOff) {
             time = time.add(hour);
         }
         return time;

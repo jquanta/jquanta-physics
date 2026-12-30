@@ -66,6 +66,11 @@ public class MeasureGravityWithAString {
         }
         chart.show();
 
+        // How sure is this? Measure the string 1 cm too long
+        for (int cm : new int[]{25, 150}) {
+            System.out.println("A string of " + cm + " cm, measured 1 cm wrong: " + gravityOffByLength(new Length(cm, Length.Unit.cm)));
+        }
+
         // Extra challenges
         System.out.println("The pendulum of a clock: " + lengthFor(new Duration(2, Duration.Unit.s)).format(Length.Unit.cm));
         Duration tooSlow = new Duration(2 * 60 + 28, Duration.Unit.s);
@@ -94,6 +99,12 @@ public class MeasureGravityWithAString {
     static Acceleration gravityWithMistake(int swings, Duration mistake) {
         Duration measured = Oscillations.pendulumPeriod(ONE_METER).scaleBy(swings).add(mistake);
         return gravity(ONE_METER, measured.scaleBy(1.0 / swings));
+    }
+
+    /** How much your gravity is off, if you measure the string 1 centimeter too long. */
+    static Acceleration gravityOffByLength(Length length) {
+        Duration swing = Oscillations.pendulumPeriod(length);
+        return gravity(length.add(new Length(1, Length.Unit.cm)), swing).subtract(gravity(length, swing));
     }
 
     /** Turned around once more: l = g * T^2 / (4 * pi^2). */

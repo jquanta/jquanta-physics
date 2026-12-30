@@ -86,6 +86,8 @@ code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
 code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
 code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+
+@media print { :root, :root[data-theme] { color-scheme: light only; } }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -105,6 +107,8 @@ life? And why do you still need a seat belt?</strong></p>
 with two movements at once</li>
 <li><strong>You get:</strong> an empty file</li>
 </ul>
+<p><strong>Guess first:</strong> hitting a wall at 50 km/h is like
+falling from a building. From which height? 1, 4 or 10 meters?</p>
 <p>It helps if you have done <a href="../../level-1/3_the_big_drop/the_big_drop.html">The big drop</a>
 first, because you simulate something again.</p>
 <h2 id="step-1-how-bad-is-50-kmh">Step 1: how bad is 50 km/h?</h2>
@@ -121,8 +125,8 @@ matter which one?</p>
 <details>
 <summary>The answer</summary>
 
-<p>From 9.8 meters. That is out of a window on the third floor. The mass
-makes no difference.</p>
+<p>From 9.8 meters. That is about as high as a house with three floors.
+The mass makes no difference.</p>
 </details>
 
 <h2 id="step-2-the-same-stop-but-slower">Step 2: the same stop, but
@@ -199,8 +203,8 @@ you. It was made for cars, but a head brakes in the same way.</p>
 <h2 id="step-3-a-race-against-the-airbag">Step 3: a race against the
 airbag</h2>
 <p>An airbag is not there before the crash. A sensor has to notice the
-crash, and then the bag has to fill up. We assume that it is full 40
-milliseconds after the car touches the wall. Is that fast enough?</p>
+crash, and then the bag has to fill up. It is full about 40 milliseconds
+after the car touches the wall. Is that fast enough?</p>
 <p>A real car doesn&#39;t stand still at once. Its front crumples, and here
 that takes 70 cm. During that time, the car slows down evenly. You are
 not wearing a seat belt, so you don&#39;t slow down: you fly on at 50 km/h.
@@ -238,6 +242,18 @@ shooting towards you.</li>
 <p>That is why an airbag doesn&#39;t replace a seat belt. The belt holds you
 back, so that the airbag has time to fill up, and you have room to
 stop.</p>
+</details>
+
+<p>Now put on your seat belt. It ties you to the car, so you stop
+together with the car, over the same 70 cm. How many times gravity is
+that? Compare it with the airbag in step 2.</p>
+<details>
+<summary>The answer</summary>
+
+<p>14 times gravity. With only the airbag, it was 33. So the belt is
+less than half as bad, and it works from the very first moment.</p>
+<p>The front of the car is made to crumple. It breaks, so that you
+don&#39;t. The belt lets you use all of those 70 centimeters.</p>
 </details>
 
 <h2 id="step-4-two-cars">Step 4: two cars</h2>
@@ -281,6 +297,25 @@ the dashboard and the airbag as dots.</p>
 works, although the foam in it is only a few centimeters thick.</p>
 </details>
 
+<h2 id="how-sure-is-this">How sure is this?</h2>
+<p><strong>From real sources:</strong> the 40 milliseconds of the
+airbag, the weight of a head, and the rule of 80 times gravity.</p>
+<p><strong>Our choice:</strong> the distances: 2 cm for the dashboard,
+30 cm for the airbag and 70 cm for the front of the car. They are
+different for every car.</p>
+<p><strong>Left out:</strong></p>
+<ul>
+<li><strong>Stopping evenly.</strong> We calculated an average. In a
+real crash, the force goes up and down, and the highest moment is worse
+than the average.</li>
+<li><strong>The belt stretches,</strong> so you don&#39;t stop exactly
+together with the car.</li>
+<li><strong>Your body is not only a head.</strong> Your neck, your chest
+and your legs can be hurt as well.</li>
+</ul>
+<p>So don&#39;t use these numbers to say who survives a crash. But the
+comparison is right: ten times as much room to stop is ten times less
+force.</p>
 <h2 id="extra-challenges">Extra challenges</h2>
 <ul>
 <li><strong>Twice as fast:</strong> from which height must you fall, to
@@ -307,6 +342,15 @@ at a level crossing.</li>
 <p>Finished, or really stuck? There is a solution as well. Ask your
 parent or teacher: <a href="https://github.com/jquanta/jquanta-physics#for-parents-and-teachers">this
 is where they find it</a>.</p>
+<h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
+<ul>
+<li><strong>How fast an airbag is:</strong> <a href="https://en.wikipedia.org/wiki/Airbag">Airbag</a> on
+Wikipedia.</li>
+<li><strong>The weight of a head:</strong> <a href="https://en.wikipedia.org/wiki/Human_head">Human head</a> on
+Wikipedia: between 2.3 and 5 kilograms.</li>
+<li><strong>80 times gravity for 3 milliseconds:</strong> the <a href="https://www.law.cornell.edu/cfr/text/49/571.201">American rule</a>
+for dashboards.</li>
+</ul>
 <p><strong>Next:</strong> <a href="../7_the_ambulance/the_ambulance.html">The ambulance</a>.</p>
 <nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>
 </body>

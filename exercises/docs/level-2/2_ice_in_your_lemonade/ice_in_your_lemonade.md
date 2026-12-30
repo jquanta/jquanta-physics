@@ -9,6 +9,8 @@
 - **Java:** splitting a problem in small methods, and special cases
 - **You get:** the numbers. You decide which methods you need
 
+**Guess first:** how many cubes bring a glass of lemonade from 25 to 5 degrees? 1, 3 or 10?
+
 ## The physics: where does the heat go?
 
 Cold is not something that goes from the ice to the lemonade. It is the other way around: *heat* goes from the lemonade to the ice. The lemonade loses energy, the ice gets that energy, and nothing disappears:
@@ -31,7 +33,7 @@ Which of the three takes the most energy, do you think?
 | One ice cube | 20 grams, -18 °C |
 | You want to drink it at | 5 °C |
 
-Lemonade is almost completely water, so we calculate with water. We also forget that the air and the glass warm your drink a bit.
+Lemonade is almost completely water, so we calculate with water. We also forget the air and the glass for now. You add the glass in step 6.
 
 ## Step 1: the lemonade
 
@@ -91,7 +93,7 @@ Write a method `iceNeeded` that gets the temperature that you want. Twice as muc
 <details>
 <summary>The answer</summary>
 
-53 grams. That is 2.7 cubes, so you need 3.
+53 grams. That is 2.7 cubes, so you need 3. Was your guess right?
 
 </details>
 
@@ -169,6 +171,38 @@ That is probably because of what we forgot: the glass was warm too, and so is th
 
 </details>
 
+So put the glass in your program. It weighs 200 grams, and it is just as warm as the lemonade. `Material.GLASS` is in the library. The glass has to cool down together with the drink. How cold is your drink with 3 cubes now? Guess first: does the glass matter much?
+
+<details>
+<summary>Hint</summary>
+
+The glass gives energy when it cools down to 0 degrees, just like the lemonade. But when everything warms up again, the glass warms up as well. So count the energy for 1 degree: for the lemonade, for the melted ice, and for the glass.
+
+</details>
+
+<details>
+<summary>The answer</summary>
+
+5.5 degrees, instead of 3.0. So 3 cubes are not enough anymore!
+
+The glass weighs almost as much as the lemonade, but glass needs 5 times less energy than water to warm up. That is why it doesn't matter even more. A glass from the fridge helps, so now you know what you can do.
+
+</details>
+
+## How sure is this?
+
+**From real sources:** how much energy it takes to warm water, ice and glass, and to melt ice.
+
+**Our choice:** the size of your drink, the cubes and the glass, and a freezer of -18 degrees.
+
+**Left out:**
+
+- **The air** warms your drink all the time. If you wait for half an hour, it is a lot warmer than your program says.
+- **The sugar.** Lemonade is not only water. With sugar in it, it needs a bit less energy for each degree.
+- **Wet cubes.** If the ice has already begun to melt before you put it in, a part of its best work is gone.
+
+The glass alone makes a difference of 2.5 degrees. So don't trust the numbers behind the decimal point. But one thing stays true: melting does most of the work.
+
 ## Extra challenges
 
 - **Just cold water:** what if you add 60 grams of water of 0 degrees, instead of 3 ice cubes? Guess first, and then use `Heat.mixedTemperature`.
@@ -185,5 +219,10 @@ That is probably because of what we forgot: the glass was warm too, and so is th
 </details>
 
 Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
+
+## Where the numbers come from
+
+- **The energy for warming and melting:** the tables in [University Physics](https://openstax.org/details/books/university-physics-volume-1) by OpenStax. You can read this book for free. They are in [`Material`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/matter/Material.java).
+- **Why melting takes energy:** [Enthalpy of fusion](https://en.wikipedia.org/wiki/Enthalpy_of_fusion) on Wikipedia.
 
 **Next:** [Jump with a parachute](../3_jump_with_a_parachute/jump_with_a_parachute.md).
