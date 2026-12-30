@@ -22,5 +22,9 @@
             <groupId>dev.jquanta</groupId>
             <artifactId>jquanta-common</artifactId>
         </dependency>
+        <dependency>
+            <groupId>dev.jquanta</groupId>
+            <artifactId>jquanta-units</artifactId>
+        </dependency>
     </dependencies>
 </project>
