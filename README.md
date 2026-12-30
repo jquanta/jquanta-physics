@@ -307,7 +307,9 @@ There is a solution for every exercise. To make cheating a bit less easy, they a
 
 Made by [Mark Hissink Muller](https://github.com/markhm) and [Claude Code](https://claude.com/claude-code).
 
-JQuanta Physics is built on [DJUnits](https://djunits.org/manual/) by Alexander Verbraeck, Peter Knoppers and Wouter Schakel, and draws its charts with [JFreeChart](https://www.jfree.org/jfreechart/) by David Gilbert and contributors. [Thanks and sources](./docs/credits.md) has everything we use, with the licenses, and tells you where our numbers come from.
+JQuanta Physics is built on [DJUnits](https://djunits.org/manual/) by Alexander Verbraeck, Peter Knoppers and Wouter Schakel, and draws its charts with [JFreeChart](https://www.jfree.org/jfreechart/) by David Gilbert and contributors. The website [thanks the people who made them](https://jquanta.dev/docs/about.html#acknowledgments), and has [all libraries with their licenses](https://jquanta.dev/docs/development.html#libraries).
+
+The sources of our numbers are at the bottom of every exercise page, and in the comments of the library. The data of others are in `exercises/src/main/resources`: the first lines of every file tell you who made them, and which license they have.
 
 ## License
 

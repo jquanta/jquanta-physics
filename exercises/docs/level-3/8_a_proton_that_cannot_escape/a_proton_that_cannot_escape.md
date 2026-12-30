@@ -270,6 +270,6 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **The middle of the magnet:** we calculated the 600 kilometers from the first eight numbers of [IGRF-14](https://www.ngdc.noaa.gov/IAGA/vmod/coeffs/igrf14coeffs.txt), the model of the field of the Earth, for the year 2025.
 - **The belt above the South Atlantic:** [South Atlantic Anomaly](https://en.wikipedia.org/wiki/South_Atlantic_Anomaly) on Wikipedia.
 - **The field of the Earth:** the [dipole model](https://en.wikipedia.org/wiki/Dipole_model_of_Earth%27s_magnetic_field) on Wikipedia.
-- **The map of the Earth:** the Blue Marble of NASA. See [the credits](../../../../docs/credits.md).
+- **The map of the Earth:** the [Blue Marble](https://commons.wikimedia.org/wiki/File:Whole_world_-_land_and_oceans.jpg) of NASA Earth Observatory, in the public domain. We made it smaller.
 
 **Next:** [Three stars that pull at each other](../9_three_stars_that_pull_at_each_other/three_stars_that_pull_at_each_other.md)

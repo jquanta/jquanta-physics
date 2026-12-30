@@ -84,7 +84,7 @@ public class PowerLineTest {
 
     /**
      * The 380 kV line from Geertruidenberg to Eindhoven, between pylons 17 and 18. DNV calculated a zone of 80 m on both sides,
-     * rounded to 5 m. See docs/credits.md.
+     * rounded to 5 m. The report is on the page of the exercise Under a power line.
      */
     @Test
     public void testRealPowerLine() {

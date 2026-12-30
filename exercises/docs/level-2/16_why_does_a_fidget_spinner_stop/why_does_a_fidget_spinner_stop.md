@@ -261,7 +261,7 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 ## Where the numbers come from
 
 - **The spinner of Allain:** [The Physics of Fidget Spinners](https://www.wired.com/2017/05/the-phyiscs-of-fidget-spinners/), by Rhett Allain in Wired, May 2017.
-- **The measurement in Szeged:** Somogyi, Kelemen, Mellár and Mingesz, [Investigation of the Rotational Motion of the Fidget Spinner by Means of Technical Informatics](https://doi.org/10.36427/CEJNTREP.3.1.515), Central-European Journal of New Technologies in Research, Education and Practice, 2021. The points are from figure 7, the first run in air.
+- **The measurement in Szeged:** Somogyi, Kelemen, Mellár and Mingesz, [Investigation of the Rotational Motion of the Fidget Spinner by Means of Technical Informatics](https://doi.org/10.36427/CEJNTREP.3.1.515), Central-European Journal of New Technologies in Research, Education and Practice, 2021 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The points are from figure 7, the first run in air.
 - **The 608 ball bearing:** [608 deep groove ball bearing](https://www.skf.com/group/products/rolling-bearings/ball-bearings/deep-groove-ball-bearings/productid-608) of SKF: 22 mm across, 7 mm wide, 10.9 grams.
 - **The world record:** [Cambridge student cracks formula for Guinness World Record-breaking fidget spinner](https://www.cam.ac.uk/stories/cambridge-fidget-spinner-guinness-record), University of Cambridge, May 2026.
 - **Slow motion on a phone:** [iPhone 16e technical specifications](https://support.apple.com/en-us/122208) of Apple: slow motion at 120 or 240 frames per second.

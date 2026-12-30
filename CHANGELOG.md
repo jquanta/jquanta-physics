@@ -51,6 +51,10 @@ Not released yet.
 - Long lines of code are broken into shorter ones, so you can read them on a phone. Five links to sources work again.
 - On many exercise pages, the names of data and of ready-made code are links now. One click shows you the numbers or the code on GitHub.
 
+### The website
+
+- The page Thanks and sources is gone. The website [thanks the makers of the libraries](https://jquanta.dev/docs/about.html#acknowledgments) for all subjects together, and lists [the libraries with their licenses](https://jquanta.dev/docs/development.html#libraries). Every exercise has its own sources, and the license tells that the data of others have a license of their own.
+
 ## 0.2.0 (29 December 2026)
 
 71 exercises now, with new themes about space, structures, and quantum physics.
