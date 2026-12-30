@@ -151,7 +151,7 @@ LeMessurier asked an expert for the weather of New York. This is what he found:
 | With the damper | once in 55 years |
 | After the repair | once in 700 years |
 
-The damper is a block of concrete of 370 tons at the top, that slows down the swinging of the tower. But it needs electricity. And when does the power go out? In a storm.
+The damper is a block of concrete at the top, that slows down the swinging of the tower. With its machines, it weighs about 360 tons. But it needs electricity. And when does the power go out? In a storm.
 
 Finish the method `chance`. What is the chance that the wind comes at least once: in 1 year, in 10 years, and in the 50 years that a building should at least stand?
 
@@ -224,7 +224,7 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 ## Where the numbers come from
 
 - **The story, the weight that helps the bolts, the 40% and the 160%:** Joe Morgenstern, [The Fifty-Nine-Story Crisis](https://people.duke.edu/~hpgavin/cee421/citicorp1.htm), The New Yorker, 1995.
-- **The students, the 16, 55 and 700 years, and the rules of New York:** [Citicorp Center engineering crisis](https://en.wikipedia.org/wiki/Citicorp_Center_engineering_crisis) on Wikipedia. The damper and the repair: [Engineers Ireland](https://www.engineersireland.ie/Engineers-Journal/Civil/citicorp-center-tower-how-failure-was-averted).
+- **The students, the 16, 55 and 700 years, and the rules of New York:** [Citicorp Center engineering crisis](https://en.wikipedia.org/wiki/Citicorp_Center_engineering_crisis) on Wikipedia. The damper and the repair: [Citigroup Center](https://en.wikipedia.org/wiki/Citigroup_Center), also on Wikipedia.
 - **The width, and the new calculation:** S. Park and others of NIST, [the article](https://pmc.ncbi.nlm.nih.gov/articles/PMC7909585), and [their own story about it](https://www.nist.gov/blogs/taking-measure/blown-away-revisiting-famous-engineering-case).
 - **The hotel in Las Vegas:** [The Harmon](https://en.wikipedia.org/wiki/The_Harmon) on Wikipedia.
 

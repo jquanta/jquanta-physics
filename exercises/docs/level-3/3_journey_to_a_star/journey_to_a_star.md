@@ -11,6 +11,8 @@ The nearest star after the Sun is Proxima Centauri. Its light takes 4.25 years t
 - **Java:** a simulation with two clocks, and the limits of a `double`
 - **You get:** an empty file. You design the program yourself
 
+**Guess first:** when you come home, is your twin just as old as you, about 5 years older, or about 50 years older?
+
 It helps if you have done [Land on the Moon](../1_land_on_the_moon/land_on_the_moon.md) first.
 
 ## The physics: time is not the same for everybody
@@ -151,10 +153,26 @@ And that is only to speed up once. You also have to brake, and fly back. The fue
 
 </details>
 
+## How sure is this?
+
+**From real sources:** the distance to Proxima Centauri, the speed of Voyager 1, and the energy that the world uses. That clocks go slower when they move is not only an idea. In 1971, two scientists flew around the world with atomic clocks, and measured it.
+
+**Our choice:** a ship of 100 tonnes, and an acceleration of 9.8 m/s² all the way. A star that doesn't move is our choice too. In reality, it does.
+
+**Left out:**
+
+- **The fuel,** in the steps. In the extra challenges, you find out how bad that is.
+- **Dust and gas** between the stars. At this speed, every grain is dangerous.
+- **Small steps.** With steps of a day, your ship stops 0.02 light-years past the star.
+
+So the ages are right to about a month. That such a ship can be built, nobody can promise.
+
 ## Extra challenges
 
 - **The limits of a double:** fly to the Andromeda galaxy, 2.5 million light-years away. According to the formula, it takes 28.6 years on board. Now make your steps 10 times as small. That should be more precise. Is it?
 - **A letter home:** halfway to Proxima Centauri, you send a message to your twin. It goes at the speed of light. How old is your twin when it arrives?
+- **The perfect fuel:** think of an engine that turns *all* of its fuel into light, and sends it out at the back. Nothing can push harder with the same fuel. Then the mass at the start is e^(g × time on board ÷ c) times the mass at the end. How much fuel does your ship of 100 tonnes need to get to Proxima Centauri? And if you also take the fuel to come back? `Math.exp` does the e^ part.
+- **A grain of dust:** at your highest speed, you hit a grain of 1 milligram. How much energy does it have, seen from your ship? A tonne of the explosive TNT gives 4.184 × 10⁹ joule.
 - **Less comfortable:** what if you speed up twice as fast, so that you feel twice as heavy all the time? How much time does it save, for you and for your twin?
 
 <details>
@@ -172,10 +190,21 @@ Computers calculate very precisely, but not perfectly. Scientists solve this by 
 <summary>The other answers</summary>
 
 - Your twin is 20. Halfway, almost 3 years have passed on Earth, and the message takes more than 2 years to get back.
+- About 3,800 tonnes: 38 times the ship itself. To come back as well, it is not twice as much, but about 150,000 tonnes! The fuel for the way back has to come along on the way there, and that needs fuel too. And nobody knows how to build this engine.
+- 2 × 10¹¹ joule, as much as 47 tonnes of TNT. So a grain that you can hardly see is a bomb. And space is not completely empty.
 - You save more than a year: it takes 2.3 years on board, instead of 3.5. Your twin waits 5.1 years, instead of 5.9. You can't save much on Earth, because light also needs 4.25 years.
 
 </details>
 
 Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
+
+## Where the numbers come from
+
+- **The distance:** [Proxima Centauri](https://en.wikipedia.org/wiki/Proxima_Centauri) on Wikipedia.
+- **The speed of 17 km/s:** [Voyager 1](https://en.wikipedia.org/wiki/Voyager_1) on Wikipedia.
+- **Clocks in airplanes:** the [Hafele–Keating experiment](https://en.wikipedia.org/wiki/Hafele%E2%80%93Keating_experiment) on Wikipedia.
+- **The formula to test your program:** [Space travel under constant acceleration](https://en.wikipedia.org/wiki/Space_travel_under_constant_acceleration) on Wikipedia.
+- **The energy that the world uses in a year:** [Our World in Data](https://ourworldindata.org/grapher/primary-energy-cons), for 2025.
+- **The perfect fuel:** [Relativistic rocket](https://en.wikipedia.org/wiki/Relativistic_rocket) on Wikipedia, and **the energy of TNT:** [TNT equivalent](https://en.wikipedia.org/wiki/TNT_equivalent).
 
 **Next:** [What a fish sees](../4_what_a_fish_sees/what_a_fish_sees.md).

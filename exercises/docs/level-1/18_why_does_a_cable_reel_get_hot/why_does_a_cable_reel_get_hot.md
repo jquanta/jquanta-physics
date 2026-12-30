@@ -33,7 +33,8 @@ Work in `exercises/src/main/java/jquanta/physics/exercises/level1/WhyDoesACableR
 <summary>Hint</summary>
 
 ```java
-ElectricPotential socket = new ElectricPotential(230, ElectricPotential.Unit.V);
+ElectricPotential socket = new ElectricPotential(
+        230, ElectricPotential.Unit.V);
 ```
 
 A `Power` divided by an `ElectricPotential` is an `ElectricCurrent`.
@@ -60,7 +61,8 @@ The cable is 40 meters long. Inside are copper wires of 1.5 square millimeters, 
 The current goes to the heater through one wire, and comes back through another one. So it goes through 80 meters of wire.
 
 ```java
-ElectricalResistance oneMeter = new ElectricalResistance(0.0133, ElectricalResistance.Unit.ohm);
+ElectricalResistance oneMeter = new ElectricalResistance(
+        0.0133, ElectricalResistance.Unit.ohm);
 ```
 
 </details>

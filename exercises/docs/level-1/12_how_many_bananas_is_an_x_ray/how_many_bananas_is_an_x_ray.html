@@ -258,8 +258,10 @@ number of bananas.</p>
 <details>
 <summary>Hint</summary>
 
-<div class="sourceCode" id="cb1"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>EquivalentDose banana <span class="op">=</span> <span class="kw">new</span> <span class="fu">EquivalentDose</span><span class="op">(</span><span class="fl">0.1</span><span class="op">,</span> EquivalentDose<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">muSv</span><span class="op">);</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>EquivalentDose chestXRay <span class="op">=</span> <span class="kw">new</span> <span class="fu">EquivalentDose</span><span class="op">(</span><span class="fl">0.04</span><span class="op">,</span> EquivalentDose<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">mSv</span><span class="op">);</span></span></code></pre></div>
+<div class="sourceCode" id="cb1"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>EquivalentDose banana <span class="op">=</span> <span class="kw">new</span> <span class="fu">EquivalentDose</span><span class="op">(</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>        <span class="fl">0.1</span><span class="op">,</span> EquivalentDose<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">muSv</span><span class="op">);</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>EquivalentDose chestXRay <span class="op">=</span> <span class="kw">new</span> <span class="fu">EquivalentDose</span><span class="op">(</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>        <span class="fl">0.04</span><span class="op">,</span> EquivalentDose<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">mSv</span><span class="op">);</span></span></code></pre></div>
 <p>Divide one dose by the other. You get a <code>Dimensionless</code>: a
 plain number without a unit. <code>.si</code> gives it to you as a
 <code>double</code>.</p>
@@ -364,7 +366,8 @@ in the library knows the formula and the weighting factors.</p>
 <summary>Hint</summary>
 
 <div class="sourceCode" id="cb4"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>AbsorbedDose absorbed <span class="op">=</span> <span class="kw">new</span> <span class="fu">AbsorbedDose</span><span class="op">(</span><span class="dv">1</span><span class="op">,</span> AbsorbedDose<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">mGy</span><span class="op">);</span></span>
-<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>EquivalentDose xRays <span class="op">=</span> Radiation<span class="op">.</span><span class="fu">equivalentDose</span><span class="op">(</span>absorbed<span class="op">,</span> Radiation<span class="op">.</span><span class="fu">PHOTONS</span><span class="op">);</span></span></code></pre></div>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>EquivalentDose xRays <span class="op">=</span> Radiation<span class="op">.</span><span class="fu">equivalentDose</span><span class="op">(</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>        absorbed<span class="op">,</span> Radiation<span class="op">.</span><span class="fu">PHOTONS</span><span class="op">);</span></span></code></pre></div>
 <p>X-rays are made of <em>photons</em>, little packets of light. For the
 alpha particles, use <code>Radiation.ALPHA_PARTICLES</code>.</p>
 </details>

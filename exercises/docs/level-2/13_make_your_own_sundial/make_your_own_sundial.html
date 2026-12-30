@@ -151,6 +151,8 @@ code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
 code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
 code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+
+@media print { :root, :root[data-theme] { color-scheme: light only; } }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -253,8 +255,9 @@ turned since noon at 9:00, at 12:00 and at 15:30, by the Sun?</p>
 
 <p>How fast an angle changes is a quantity as well: an
 <code>AngularVelocity</code>.</p>
-<div class="sourceCode" id="cb3"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>AngularVelocity turning <span class="op">=</span> Angle<span class="op">.</span><span class="fu">TWO_PI</span><span class="op">.</span><span class="fu">divide</span><span class="op">(</span><span class="kw">new</span> <span class="bu">Duration</span><span class="op">(</span><span class="dv">24</span><span class="op">,</span> <span class="bu">Duration</span><span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">h</span><span class="op">));</span></span>
-<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>Angle turned <span class="op">=</span> time<span class="op">.</span><span class="fu">multiply</span><span class="op">(</span>turning<span class="op">);</span></span></code></pre></div>
+<div class="sourceCode" id="cb3"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>AngularVelocity turning <span class="op">=</span> Angle<span class="op">.</span><span class="fu">TWO_PI</span><span class="op">.</span><span class="fu">divide</span><span class="op">(</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>        <span class="kw">new</span> <span class="bu">Duration</span><span class="op">(</span><span class="dv">24</span><span class="op">,</span> <span class="bu">Duration</span><span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">h</span><span class="op">));</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>Angle turned <span class="op">=</span> time<span class="op">.</span><span class="fu">multiply</span><span class="op">(</span>turning<span class="op">);</span></span></code></pre></div>
 <p>For the angle since noon, take 12 hours off the time first.</p>
 </details>
 
@@ -303,8 +306,12 @@ the morning, and positive in the afternoon.</p>
 <p>In the afternoon, the Sun is in the west, so the shadow points to the
 east of north. A compass counts clockwise. DJUnits counts the other way
 around, like in mathematics. That is why you need a minus sign:</p>
-<div class="sourceCode" id="cb4"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>Direction shadow <span class="op">=</span> <span class="kw">new</span> <span class="fu">Direction</span><span class="op">(</span>line<span class="op">.</span><span class="fu">negate</span><span class="op">(),</span> Direction<span class="op">.</span><span class="fu">Reference</span><span class="op">.</span><span class="fu">NORTH</span><span class="op">);</span></span>
-<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="dt">double</span> compass <span class="op">=</span> <span class="op">-</span>shadow<span class="op">.</span><span class="fu">relativeTo</span><span class="op">(</span>Direction<span class="op">.</span><span class="fu">Reference</span><span class="op">.</span><span class="fu">NORTH</span><span class="op">).</span><span class="fu">getQuantity</span><span class="op">().</span><span class="fu">getInUnit</span><span class="op">(</span>Angle<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">deg</span><span class="op">);</span></span></code></pre></div>
+<div class="sourceCode" id="cb4"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>Direction shadow <span class="op">=</span> <span class="kw">new</span> <span class="fu">Direction</span><span class="op">(</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>        line<span class="op">.</span><span class="fu">negate</span><span class="op">(),</span> Direction<span class="op">.</span><span class="fu">Reference</span><span class="op">.</span><span class="fu">NORTH</span><span class="op">);</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="dt">double</span> compass <span class="op">=</span> <span class="op">-</span>shadow</span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>        <span class="op">.</span><span class="fu">relativeTo</span><span class="op">(</span>Direction<span class="op">.</span><span class="fu">Reference</span><span class="op">.</span><span class="fu">NORTH</span><span class="op">)</span></span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>        <span class="op">.</span><span class="fu">getQuantity</span><span class="op">()</span></span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>        <span class="op">.</span><span class="fu">getInUnit</span><span class="op">(</span>Angle<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">deg</span><span class="op">);</span></span></code></pre></div>
 <p>A negative compass direction, such as -38 degrees, is the same as 360
 - 38 = 322 degrees. <code>Math.floorMod(Math.round(compass), 360)</code>
 does that for you.</p>

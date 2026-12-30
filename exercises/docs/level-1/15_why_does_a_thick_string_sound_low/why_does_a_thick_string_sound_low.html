@@ -299,7 +299,9 @@ You need the frequencies of the notes in step 3.</p>
 <p>Make a mass of the pounds, and divide it by one inch. Then ask
 DJUnits to give the answer as a mass per meter:</p>
 <div class="sourceCode" id="cb1"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>Mass oneInch <span class="op">=</span> <span class="kw">new</span> <span class="fu">Mass</span><span class="op">(</span><span class="fl">0.0000221639</span><span class="op">,</span> Mass<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">lb</span><span class="op">);</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>LinearDensity thin <span class="op">=</span> oneInch<span class="op">.</span><span class="fu">divide</span><span class="op">(</span><span class="kw">new</span> <span class="fu">Length</span><span class="op">(</span><span class="dv">1</span><span class="op">,</span> Length<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">in</span><span class="op">)).</span><span class="fu">as</span><span class="op">(</span>LinearDensity<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">kg_m</span><span class="op">);</span></span></code></pre></div>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>LinearDensity thin <span class="op">=</span> oneInch</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>        <span class="op">.</span><span class="fu">divide</span><span class="op">(</span><span class="kw">new</span> <span class="fu">Length</span><span class="op">(</span><span class="dv">1</span><span class="op">,</span> Length<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">in</span><span class="op">))</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>        <span class="op">.</span><span class="fu">as</span><span class="op">(</span>LinearDensity<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">kg_m</span><span class="op">);</span></span></code></pre></div>
 <p>By hand: a pound is 0.45359237 kilograms and an inch is 0.0254
 meters. So multiply by 0.45359237 and divide by 0.0254. That&#39;s 17.858
 times the number of pounds per inch. Check that your program agrees.</p>
@@ -346,7 +348,8 @@ in a room of 20 °C.</p>
 <summary>Hint</summary>
 
 <div class="sourceCode" id="cb3"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>Speed speed <span class="op">=</span> VibratingString<span class="op">.</span><span class="fu">waveSpeed</span><span class="op">(</span>tension<span class="op">,</span> thin<span class="op">);</span></span>
-<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>Speed sound <span class="op">=</span> Waves<span class="op">.</span><span class="fu">speedOfSound</span><span class="op">(</span><span class="kw">new</span> <span class="fu">Temperature</span><span class="op">(</span><span class="dv">20</span><span class="op">,</span> Temperature<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">degC</span><span class="op">));</span></span></code></pre></div>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>Speed sound <span class="op">=</span> Waves<span class="op">.</span><span class="fu">speedOfSound</span><span class="op">(</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>        <span class="kw">new</span> <span class="fu">Temperature</span><span class="op">(</span><span class="dv">20</span><span class="op">,</span> Temperature<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">degC</span><span class="op">));</span></span></code></pre></div>
 <p><code>speed.getInUnit(Speed.Unit.m_s)</code> gives the meters per
 second.</p>
 </details>

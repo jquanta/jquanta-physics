@@ -15,6 +15,8 @@ A professor filmed it, so you can still watch it. Search for *Tacoma Narrows Bri
 - **Java:** an interface with a lambda, a simulation, a chart and an animation
 - **You get:** an empty file. You design the program yourself
 
+**Guess first:** what made the twisting grow: gusts of wind in exactly the right rhythm, whirls of air behind the bridge in the rhythm of the bridge, or the twisting itself?
+
 ## The bridge
 
 | | |

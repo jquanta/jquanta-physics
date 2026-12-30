@@ -9,6 +9,8 @@
 - **Java:** two completely different ways to search, which must find the same answer
 - **You get:** an empty file. You design the program yourself
 
+**Guess first:** you stand next to a pond, and a fish looks at your face. Does it see your face lower than it really is, higher, or exactly where it is?
+
 It helps if you have done [A balloon under the sea](../../level-2/8_a_balloon_under_the_sea/a_balloon_under_the_sea.md) first. There you learned a smart way to search.
 
 ## The physics: light bends
@@ -158,6 +160,21 @@ The lowest 10 degrees get only 1.0 degree, at the very edge of the window. The h
 
 </details>
 
+## How sure is this?
+
+**From real sources:** the refractive index of water, the two laws, and the archerfish.
+
+**Our choice:** your height, the depth of the fish, and the distance.
+
+**Left out:**
+
+- **Salt.** Our 1.33 is for fresh water. In the sea it is about 1.34, and the window is 96.5 degrees wide instead of 97.5. So that hardly matters.
+- **Waves.** We use water that is as flat as glass. Even small waves break up the window.
+- **How bright it is.** At the edge of the window, most light bounces off the water. The lowest 10 degrees are not only narrow for the fish, but also dark.
+- **Two eyes.** We say how deep the fish *seems* to be: straight above the real fish. With two eyes, you can get another answer.
+
+So your angles are right to about one degree, as long as the water is flat.
+
 ## Extra challenges
 
 - **An aquarium:** the light goes from the water through glass, with a refractive index of 1.52, and then into the air. It has an angle of 30 degrees in the water. What is its angle in the air? And if there were no glass?
@@ -176,5 +193,12 @@ The lowest 10 degrees get only 1.0 degree, at the very edge of the window. The h
 </details>
 
 Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
+
+## Where the numbers come from
+
+- **The window:** [Snell's window](https://en.wikipedia.org/wiki/Snell%27s_window) on Wikipedia, also about waves and the dark edge.
+- **The fastest way:** [Fermat's principle](https://en.wikipedia.org/wiki/Fermat%27s_principle) on Wikipedia.
+- **The archerfish:** [Archerfish](https://en.wikipedia.org/wiki/Archerfish) on Wikipedia.
+- **The refractive index of water:** [Optical properties of water and ice](https://en.wikipedia.org/wiki/Optical_properties_of_water_and_ice) on Wikipedia, also for red and violet light. For the sea: [Christopher Parrish](https://research.engr.oregonstate.edu/parrish/node/16), Oregon State University.
 
 **Next:** [Throw a ball around the Earth](../6_throw_a_ball_around_the_earth/throw_a_ball_around_the_earth.md).

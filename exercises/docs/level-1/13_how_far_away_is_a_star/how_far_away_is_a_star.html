@@ -151,6 +151,8 @@ code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
 code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
 code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+
+@media print { :root, :root[data-theme] { color-scheme: light only; } }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -411,8 +413,9 @@ telescope before Gaia.</p>
 <div class="sourceCode" id="cb3"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="kw">record</span> <span class="fu">Star</span><span class="op">(</span><span class="bu">String</span> name<span class="op">,</span> Angle parallax<span class="op">)</span> <span class="op">{</span></span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>Star proxima <span class="op">=</span> <span class="kw">new</span> <span class="fu">Star</span><span class="op">(</span><span class="st">&quot;Proxima Centauri&quot;</span><span class="op">,</span> <span class="kw">new</span> <span class="fu">Angle</span><span class="op">(</span><span class="fl">768.0665</span> <span class="op">/</span> <span class="dv">1000</span><span class="op">,</span> Angle<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">arcsec</span><span class="op">));</span></span>
-<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>Length distance <span class="op">=</span> Parallax<span class="op">.</span><span class="fu">starDistance</span><span class="op">(</span>proxima<span class="op">.</span><span class="fu">parallax</span><span class="op">());</span></span></code></pre></div>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>Star proxima <span class="op">=</span> <span class="kw">new</span> <span class="fu">Star</span><span class="op">(</span><span class="st">&quot;Proxima Centauri&quot;</span><span class="op">,</span></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>        <span class="kw">new</span> <span class="fu">Angle</span><span class="op">(</span><span class="fl">768.0665</span> <span class="op">/</span> <span class="dv">1000</span><span class="op">,</span> Angle<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">arcsec</span><span class="op">));</span></span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>Length distance <span class="op">=</span> Parallax<span class="op">.</span><span class="fu">starDistance</span><span class="op">(</span>proxima<span class="op">.</span><span class="fu">parallax</span><span class="op">());</span></span></code></pre></div>
 <p><code>Length.Unit.pc</code> is a parsec.
 <code>distance.getInUnit(Length.Unit.pc)</code> gives you the number of
 parsecs as a <code>double</code>.</p>

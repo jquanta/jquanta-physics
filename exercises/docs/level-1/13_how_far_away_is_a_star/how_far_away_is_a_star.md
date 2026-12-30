@@ -170,7 +170,8 @@ A milliarcsecond is a thousandth of an arcsecond. That's how the catalogues of t
 record Star(String name, Angle parallax) {
 }
 
-Star proxima = new Star("Proxima Centauri", new Angle(768.0665 / 1000, Angle.Unit.arcsec));
+Star proxima = new Star("Proxima Centauri",
+        new Angle(768.0665 / 1000, Angle.Unit.arcsec));
 Length distance = Parallax.starDistance(proxima.parallax());
 ```
 

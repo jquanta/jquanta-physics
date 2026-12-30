@@ -84,7 +84,8 @@ How many degrees does the Sun turn in one hour? And how far has it turned since 
 How fast an angle changes is a quantity as well: an `AngularVelocity`.
 
 ```java
-AngularVelocity turning = Angle.TWO_PI.divide(new Duration(24, Duration.Unit.h));
+AngularVelocity turning = Angle.TWO_PI.divide(
+        new Duration(24, Duration.Unit.h));
 Angle turned = time.multiply(turning);
 ```
 
@@ -122,8 +123,12 @@ Calculate the angle of each hour line, from 6 to 18 o'clock. Which way does the 
 In the afternoon, the Sun is in the west, so the shadow points to the east of north. A compass counts clockwise. DJUnits counts the other way around, like in mathematics. That is why you need a minus sign:
 
 ```java
-Direction shadow = new Direction(line.negate(), Direction.Reference.NORTH);
-double compass = -shadow.relativeTo(Direction.Reference.NORTH).getQuantity().getInUnit(Angle.Unit.deg);
+Direction shadow = new Direction(
+        line.negate(), Direction.Reference.NORTH);
+double compass = -shadow
+        .relativeTo(Direction.Reference.NORTH)
+        .getQuantity()
+        .getInUnit(Angle.Unit.deg);
 ```
 
 A negative compass direction, such as -38 degrees, is the same as 360 - 38 = 322 degrees. `Math.floorMod(Math.round(compass), 360)` does that for you.

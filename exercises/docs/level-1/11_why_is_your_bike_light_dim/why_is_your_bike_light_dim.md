@@ -115,7 +115,8 @@ Calculate the voltage at 15 km/h, like Faraday:
 <summary>Hint: the flux</summary>
 
 ```java
-MagneticFluxDensity magnets = new MagneticFluxDensity(0.5, MagneticFluxDensity.Unit.T);
+MagneticFluxDensity magnets = new MagneticFluxDensity(
+        0.5, MagneticFluxDensity.Unit.T);
 Area core = new Area(2.5, Area.Unit.cm2);
 MagneticFlux flux = magnets.multiply(core);
 ```
@@ -132,7 +133,8 @@ The time of one wave is 1 ÷ the frequency: `frequency.reciprocal()` gives you a
 From one way to the other way is twice the flux:
 
 ```java
-ElectricPotential voltage = Magnetism.inducedVoltage(1000, flux.scaleBy(2), halfWave);
+ElectricPotential voltage = Magnetism.inducedVoltage(
+        1000, flux.scaleBy(2), halfWave);
 ```
 
 </details>
@@ -156,9 +158,12 @@ Make a method that gets a speed, and gives back the voltage. What does it give a
 Then show it in a [chart](../../drawing_a_chart.md), from 1 to 50 km/h. Add the measurements of the real dynamo as a second line:
 
 ```java
-double[] measuredSpeed = {4.0, 5.9, 7.3, 9.0, 10.1, 12.7, 15.0, 18.7, 22.3, 25.4, 28.4, 30.7, 33.4, 37.1, 39.3, 47.2};
-double[] measuredVoltage = {4.50, 6.33, 7.71, 9.45, 10.51, 12.87, 15.00, 18.20, 21.29, 23.75, 26.24, 28.00, 30.20,
-        33.08, 34.70, 40.50};
+double[] measuredSpeed = {
+        4.0, 5.9, 7.3, 9.0, 10.1, 12.7, 15.0, 18.7,
+        22.3, 25.4, 28.4, 30.7, 33.4, 37.1, 39.3, 47.2};
+double[] measuredVoltage = {
+        4.50, 6.33, 7.71, 9.45, 10.51, 12.87, 15.00, 18.20,
+        21.29, 23.75, 26.24, 28.00, 30.20, 33.08, 34.70, 40.50};
 ```
 
 The speeds are in km/h, and the voltages in volts. They were measured without a lamp.

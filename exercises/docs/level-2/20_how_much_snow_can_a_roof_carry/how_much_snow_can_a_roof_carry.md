@@ -232,7 +232,7 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **The people and the court:** [RMF24](https://www.rmf24.pl/regiony/slaskie/news-bledy-kosztowaly-zycie-65-osob-to-byla-najwieksza-katastrofa,nId,8058064) and [Onet](https://wiadomosci.onet.pl/slask/katastrofa-hali-miedzynarodowych-targow-katowickich-20-lat-po-tragedii/hrm9lwt), in Polish.
 - **The snow of every day:** [ERA5](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels), from the Copernicus Climate Change Service ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Contains modified Copernicus Climate Change Service information 2026.
 - **How heavy snow and ice are, and the warnings of a roof:** [Managing Snow Loads on Roofs](https://basc.pnnl.gov/resource-guides/managing-snow-loads-roofs-and-decks), from a laboratory of the American government.
-- **Hartford:** [Another look at Hartford Civic Center Coliseum collapse](https://engagedscholarship.csuohio.edu/cgi/viewcontent.cgi?article=1036&context=encee_facpub), and the [case study](https://www.engr.psu.edu/ae/thesis/failures/MKP/failures/failures.wikispaces.com/Hartford_Civic_Center.html) of Penn State University.
+- **Hartford:** [Another look at Hartford Civic Center Coliseum collapse](https://engagedscholarship.csuohio.edu/cgi/viewcontent.cgi?article=1036&context=encee_facpub), and the [case study](https://web.archive.org/web/20260316182339/https://www.engr.psu.edu/ae/thesis/failures/MKP/failures/failures.wikispaces.com/Hartford_Civic_Center.html) of Penn State University.
 
 **More structures:** [The student who asked](../../level-3/20_the_student_who_asked/the_student_who_asked.md), about a skyscraper that was repaired in secret.
 

@@ -116,7 +116,9 @@ Make a `record` for a metal, with its name, its resistivity and its relative per
 A resistivity of 0.23 µΩ·m is a resistance times a length:
 
 ```java
-SIQuantity steel = new ElectricalResistance(0.23, ElectricalResistance.Unit.muohm).multiply(new Length(1, Length.Unit.m));
+SIQuantity steel = new ElectricalResistance(
+        0.23, ElectricalResistance.Unit.muohm)
+        .multiply(new Length(1, Length.Unit.m));
 ```
 
 `AlternatingCurrent.skinDepth(resistivity, relativePermeability, frequency)` gives the skin depth. For the heat, `layer.divide(depth).si` gives d ÷ δ as a plain number, and `Math.exp` does the e^ part.

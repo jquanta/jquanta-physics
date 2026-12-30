@@ -9,6 +9,8 @@
 - **Java:** a simulation in two directions, functions as parameters, and clever ways to search
 - **You get:** an empty file. You design the program yourself
 
+**Guess first:** what is the best angle for a real golf ball that spins: about 25, 45 or 60 degrees?
+
 It helps if you have done [Basketball](../../level-1/4_basketball/basketball.md) and [The impossible throw](../../level-1/5_the_impossible_throw/the_impossible_throw.md) first.
 
 ## Your ball
@@ -22,7 +24,7 @@ It helps if you have done [Basketball](../../level-1/4_basketball/basketball.md)
 | Drag coefficient, ball with dimples | 0.25 |
 | Lift coefficient, with spin | 0.15 |
 
-In reality, the two coefficients change with the speed and the spin. We keep them the same during the whole flight.
+The lift is our own estimate. In step 7, you check it with real players.
 
 ## Step 1: the physics book
 
@@ -161,7 +163,41 @@ The best angle is not 24 degrees now. The ball flies more slowly, so there is le
 
 </details>
 
-## Step 7: draw it
+## Step 7: check it with real players
+
+The drag and the lift in our table are not exact. Is our ball any good? Ask the professionals. Radar measures every shot at their tournaments. This is the average of the women of the LPGA, when they hit as far as they can:
+
+| | |
+|---|---|
+| Speed of the ball | 62.6 m/s |
+| Angle | 13.2 degrees |
+| Distance through the air | 199 m |
+
+1. How far does your program say that this shot flies?
+2. Which lift coefficient do you need to get exactly 199 meters? Leave the drag as it is.
+3. Use that lift for your own shot of 70 m/s. What are the best angle and the distance now?
+
+<details>
+<summary>Hint</summary>
+
+You halved the range in step 6 to find a speed. Now do the same to find the lift: more lift, and the ball lands further away. Can you write one search that works for both?
+
+</details>
+
+<details>
+<summary>The answer</summary>
+
+1. 181 meters. That is 18 meters too short.
+2. 0.20, instead of our 0.15.
+3. The best angle is 19 degrees, and the ball flies 232 meters.
+
+Look at what changed. The distance is only 7 meters more, but the best angle went from 24 to 19 degrees. Near the top of the hill, it is almost flat: a few degrees more or less hardly matter for the distance. So your program knows the distance much better than the angle.
+
+Is 0.20 the truth? Test it with somebody else. The men of the PGA hit the ball at 74.7 m/s and 10.9 degrees, and it flies 251 meters. With a lift of 0.20, you get 243 meters. With 0.15, it was 223. Better, but still not perfect.
+
+</details>
+
+## Step 8: draw it
 
 Draw the best shot of the smooth ball, the ball with dimples, and the ball with dimples and spin, with [`SimpleChart`](../../drawing_a_chart.md).
 
@@ -172,7 +208,7 @@ Draw the best shot of the smooth ball, the ball with dimples, and the ball with 
 
 </details>
 
-## Step 8: see it fly
+## Step 9: see it fly
 
 Now let the three balls fly at the same time, with [`SimpleAnimation`](../../making_an_animation.md). You hit them all equally hard. Which one lands first, and which one last? Where are the marks close together, and why?
 
@@ -186,6 +222,20 @@ The smooth ball lands first, after 5.5 seconds. The ball with dimples takes 6.7 
 The marks get closer together along the way. The balls leave at 70 m/s, and the air takes away more than half of that speed.
 
 </details>
+
+## How sure is this?
+
+**From real sources:** the size and the mass of the ball, that dimples halve the drag, and the shots of the professionals.
+
+**Our choice:** the speed of 70 m/s, and the lift of 0.15. Step 7 shows that 0.20 is closer to real players.
+
+**Left out:**
+
+- **Drag and lift that change.** In reality, they depend on the speed, and the spin gets slower during the flight. We keep both numbers the same all the time.
+- **Rolling.** We stop when the ball touches the ground. A real ball bounces and rolls on.
+- **A choice that a golfer doesn't have.** The angle, the speed and the spin all come from one swing. If you change one, the others change too.
+
+So believe that the best angle is far below 45 degrees. But whether it is 24 or 19, our program can't tell. The distance can be wrong by about 10%.
 
 ## Extra challenges
 
@@ -204,5 +254,13 @@ The marks get closer together along the way. The balls leave at 70 m/s, and the 
 </details>
 
 Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
+
+## Where the numbers come from
+
+- **Dimples:** [How do dimples in golf balls affect their flight?](https://www.scientificamerican.com/article/how-do-dimples-in-golf-ba/), Scientific American. A smooth ball has about twice as much drag.
+- **The size and the mass:** [Golf ball](https://en.wikipedia.org/wiki/Golf_ball) on Wikipedia, from the rules of golf.
+- **Why a spinning ball goes up:** [Magnus effect](https://en.wikipedia.org/wiki/Magnus_effect) on Wikipedia.
+- **The professionals:** the averages of the radar company Trackman for 2019, in [Golfmagic](https://www.golfmagic.com/pga-tour/revealed-trackman-launches-2019-pga-tour-and-lpga-tour-stats), and [in meters](https://support.trackmangolf.com/hc/en-us/article_attachments/7349802113051) for the men. A mile per hour is 0.447 m/s, and a yard is 0.914 meters.
+- **Golf on the Moon:** [Alan Shepard](https://en.wikipedia.org/wiki/Alan_Shepard) on Wikipedia. He hit his balls with one hand, in a space suit.
 
 **Next:** [Journey to a star](../3_journey_to_a_star/journey_to_a_star.md).

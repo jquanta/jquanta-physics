@@ -61,7 +61,9 @@ Make a mass of the pounds, and divide it by one inch. Then ask DJUnits to give t
 
 ```java
 Mass oneInch = new Mass(0.0000221639, Mass.Unit.lb);
-LinearDensity thin = oneInch.divide(new Length(1, Length.Unit.in)).as(LinearDensity.Unit.kg_m);
+LinearDensity thin = oneInch
+        .divide(new Length(1, Length.Unit.in))
+        .as(LinearDensity.Unit.kg_m);
 ```
 
 By hand: a pound is 0.45359237 kilograms and an inch is 0.0254 meters. So multiply by 0.45359237 and divide by 0.0254. That's 17.858 times the number of pounds per inch. Check that your program agrees.
@@ -100,7 +102,8 @@ Use `VibratingString.waveSpeed(tension, massPerMeter)` from the library to work 
 
 ```java
 Speed speed = VibratingString.waveSpeed(tension, thin);
-Speed sound = Waves.speedOfSound(new Temperature(20, Temperature.Unit.degC));
+Speed sound = Waves.speedOfSound(
+        new Temperature(20, Temperature.Unit.degC));
 ```
 
 `speed.getInUnit(Speed.Unit.m_s)` gives the meters per second.
