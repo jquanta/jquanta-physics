@@ -21,12 +21,12 @@ Something that moves has energy:
 
 **energy = ½ × mass × speed × speed**
 
-The ship and its containers had a mass of 112,383 tons: `DALI`. Its speed was 6.4 knots: `SPEED`. That's 12 kilometers per hour.
+The ship and its containers had a mass of 112,383 tons: [`DALI`](https://github.com/jquanta/jquanta-physics/blob/master/exercises/src/main/java/jquanta/physics/exercises/level1/CanAShipKnockDownABridge.java#L15). Its speed was 6.4 knots: [`SPEED`](https://github.com/jquanta/jquanta-physics/blob/master/exercises/src/main/java/jquanta/physics/exercises/level1/CanAShipKnockDownABridge.java#L19). That's 12 kilometers per hour.
 
 Open `exercises/src/main/java/jquanta/physics/exercises/level1/CanAShipKnockDownABridge.java`.
 
 1. Finish the method `energy`. How much energy did the ship have, in megajoules? That's `energy.si / 1000000`.
-2. How much has a `CAR` on the `HIGHWAY`?
+2. How much has a [`CAR`](https://github.com/jquanta/jquanta-physics/blob/master/exercises/src/main/java/jquanta/physics/exercises/level1/CanAShipKnockDownABridge.java#L20) on the [`HIGHWAY`](https://github.com/jquanta/jquanta-physics/blob/master/exercises/src/main/java/jquanta/physics/exercises/level1/CanAShipKnockDownABridge.java#L21)?
 3. How many cars is one ship?
 
 <details>
@@ -58,10 +58,10 @@ When a ship hits something hard, its front is crushed. Scientists did tests with
 
 **force in meganewtons = 0.12 × speed × √(cargo in tons)**
 
-The speed is in meters per second. The cargo is everything that the ship carries, without the ship itself: 66,229 tons, `CARGO`.
+The speed is in meters per second. The cargo is everything that the ship carries, without the ship itself: 66,229 tons, [`CARGO`](https://github.com/jquanta/jquanta-physics/blob/master/exercises/src/main/java/jquanta/physics/exercises/level1/CanAShipKnockDownABridge.java#L17).
 
 1. Finish the method `push`. How hard did the ship push?
-2. The pillar could take 24.5 meganewtons: `PILLAR`. How many times too much was it?
+2. The pillar could take 24.5 meganewtons: [`PILLAR`](https://github.com/jquanta/jquanta-physics/blob/master/exercises/src/main/java/jquanta/physics/exercises/level1/CanAShipKnockDownABridge.java#L23). How many times too much was it?
 3. Finish the method `room`: the energy divided by the force. That's how far the ship still goes while it stops. How far is the front pushed in?
 
 <details>
@@ -140,9 +140,9 @@ This bridge had some protection: a wooden and concrete edge, and four round conc
 
 A ship that loses its power right there, right then: isn't that just bad luck?
 
-Engineers can calculate the chance. They look at how many ships pass, how large they are, and how often something goes wrong. Important bridges in the United States must follow this rule: the chance that a ship destroys the bridge may not be more than 1 in 10,000 every year. That's `RULE`.
+Engineers can calculate the chance. They look at how many ships pass, how large they are, and how often something goes wrong. Important bridges in the United States must follow this rule: the chance that a ship destroys the bridge may not be more than 1 in 10,000 every year. That's [`RULE`](https://github.com/jquanta/jquanta-physics/blob/master/exercises/src/main/java/jquanta/physics/exercises/level1/CanAShipKnockDownABridge.java#L27).
 
-After the accident, they did it for this bridge. The chance was almost 30 times as large: 0.3% each year, `KEY_BRIDGE`. That still sounds small.
+After the accident, they did it for this bridge. The chance was almost 30 times as large: 0.3% each year, [`KEY_BRIDGE`](https://github.com/jquanta/jquanta-physics/blob/master/exercises/src/main/java/jquanta/physics/exercises/level1/CanAShipKnockDownABridge.java#L26). That still sounds small.
 
 The bridge stood there for 47 years. Finish the method `chance`: how large is the chance that it goes wrong *at least once* in all those years? And in 100 years?
 
