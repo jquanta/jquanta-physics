@@ -13,7 +13,7 @@ Those four dots are enough to weigh Jupiter. You only need to know how far away 
 - **Java:** your own `record` with a method, a list, and a chart with dots and a line
 - **You get:** an empty file
 
-Guess first: Callisto is about 4.5 times as far from Jupiter as Io. How many times as long does it take for one round?
+**Guess first:** Callisto is about 4.5 times as far from Jupiter as Io. How many times as long does it take for one round? Also about 4.5 times, about 9 times, or about 20 times?
 
 ## The physics: a moon on a string of gravity
 
@@ -178,6 +178,8 @@ The distance is worse: it's in the formula to the third power. 5% too far makes 
 
 The formula only works if the moon is much lighter than the planet. Ganymede is the largest moon in the solar system: it's wider than the planet Mercury. Is it still light enough? Calculate for each moon what part of Jupiter it is, in percent.
 
+Then look back at step 2. Io said 0.09% too much. Can the mass of Io be the reason?
+
 <details>
 <summary>The answer</summary>
 
@@ -188,7 +190,14 @@ The formula only works if the moon is much lighter than the planet. Ganymede is 
 | Ganymede | 0.0078% |
 | Callisto | 0.0057% |
 
-Ganymede is not even a hundredth of a percent of Jupiter. That is much less than the differences of step 2, so it's not why they differ. Those come from the rounding: NASA gives the distances in thousands of kilometers, with one decimal. So 421.8 could be 50 km more or less, and that is already 0.04% in the mass.
+Ganymede is not even a hundredth of a percent of Jupiter. So yes, all four are light enough.
+
+Io is only 0.0047% of Jupiter, and that is much less than 0.09%. So where does the rest come from?
+
+- **Jupiter has a waist.** It turns around in less than 10 hours, and that makes it wider in the middle. A moon close by feels the extra pull of that waist. For Io, that makes Jupiter look **0.063%** heavier. For Callisto, far away, it is only 0.003%.
+- **Rounding.** NASA gives the distances in thousands of kilometers, with one decimal. So 421.8 could be 50 km more or less, and that is up to 0.04% in the mass.
+
+And Callisto? It goes around Jupiter *and* the three other moons. Together, those three are 0.015% of Jupiter, and Callisto weighs them too. That is most of its 0.02%.
 
 Ganymede is wider than Mercury, but less than half as heavy. It's made of rock and ice, about half and half.
 
@@ -198,7 +207,7 @@ Ganymede is wider than Mercury, but less than half as heavy. It's made of rock a
 
 - **From real sources:** the distances, times and masses of the four moons, the masses of Jupiter, the Sun, the Earth, the Moon and Mars, the orbits in the extra challenges, the constant G, and the history of Galileo, Kepler and Rømer.
 - **Our choice:** what you "measured" in step 4: 42 hours for one round, 424.5 hours for ten, and a distance 5% too large.
-- **Left out:** the mass of the moon itself (that is step 5). Jupiter is not a perfect ball, but a bit flattened, and the moons pull at each other as well. That changes the orbits a little. The orbits are not exactly circles either. That doesn't matter much: Kepler's law also works for an ellipse, if you take the average of its shortest and longest distance.
+- **Left out:** the mass of the moon itself (that is step 5). Your formula also forgets the waist of Jupiter. We calculated its pull with 1.5 × J₂ × (R ÷ r)². R is the radius of Jupiter at its equator, 71,492 km, and J₂ = 0.014736 tells how flattened it is. The moons pull at each other as well, and that changes the orbits a little. The orbits are not exactly circles either. That doesn't matter much: Kepler's law also works for an ellipse, if you take the average of its shortest and longest distance.
 
 One more thing. The fact sheet of NASA also gives *G × M* for Jupiter: 126.687 × 10⁶ km³/s². Astronomers measure that from the orbits of moons and spacecraft, very precisely. The mass in kg is that number divided by G, and nobody knows G better than to 0.002%. So the mass of Jupiter is never better known than G itself.
 
@@ -225,6 +234,7 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 
 - **The four moons:** the [Jovian Satellite Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/joviansatfact.html) of NASA.
 - **Jupiter, the Sun, the Earth, the Moon, Mars and Phobos:** the fact sheets of NASA for [Jupiter](https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html), [the Sun](https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html), [the Earth](https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html), [the Moon](https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html), [Mars](https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html) and [Mercury](https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html). Most of them are in `SolarSystem`.
+- **The waist of Jupiter:** its J₂, its radius and its day of 9.9 hours are in the same fact sheet of Jupiter. The formula comes from the [geopotential model](https://en.wikipedia.org/wiki/Geopotential_model) on Wikipedia.
 - **The constant G:** [Newtonian constant of gravitation](https://physics.nist.gov/cgi-bin/cuu/Value?bg) of NIST.
 - **Galileo and the moons:** [Galilean moons](https://en.wikipedia.org/wiki/Galilean_moons) and [Ganymede](https://en.wikipedia.org/wiki/Ganymede_(moon)) on Wikipedia.
 - **Kepler and Newton:** [Kepler's laws of planetary motion](https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion) on Wikipedia.

@@ -13,7 +13,7 @@ That year, Rhett Allain measured one for Wired. He pointed a laser through the a
 - **Java:** the DJUnits quantities `AngularVelocity`, `AngularAcceleration`, `Angle` and `Torque`, a `record`, a loop with small time steps, and a chart
 - **You get:** an empty file
 
-Guess first: from one flick until it stops, how many rounds does a fidget spinner make? About 100, about 1000, or about 10,000?
+**Guess first:** from one flick until it stops, how many rounds does a fidget spinner make? About 100, about 1000, or about 10,000?
 
 ## The physics: turning instead of moving
 

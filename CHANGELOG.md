@@ -28,6 +28,11 @@ Not released yet.
 - How far away is a star? has the new number of the Gaia telescope for Proxima Centauri, from December 2026.
 - What is the Sun made of? doesn't give away the answer anymore before you guess.
 - Small corrections: a Sun that is 10% stronger makes the Earth 6 degrees warmer, not 7. And the police closed the bridge in Baltimore less than a minute before the ship came.
+- Eight more exercises of level 2, from Make your own sundial to How do you aim at Mars? and Dry a lake with windmills, are read again too.
+- Weigh Jupiter explains the small differences between the four moons now: Jupiter is wider in the middle, and Callisto weighs the other three moons too. The page said that it was only rounding.
+- Does your phone need Einstein? has a new question to guess at the start: how wrong would your phone be?
+- How do you aim at Mars? knows the newest rocket: MMX from Japan, launched in October 2026.
+- Why does induction not heat an aluminum pan? uses 90 kHz for the hob that heats every metal. That is the number of Panasonic itself.
 - Long lines of code are broken into shorter ones, so you can read them on a phone. Five links to sources work again.
 - On many exercise pages, the names of data and of ready-made code are links now. One click shows you the numbers or the code on GitHub.
 

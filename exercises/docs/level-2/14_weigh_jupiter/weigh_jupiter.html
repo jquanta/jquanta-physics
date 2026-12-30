@@ -151,6 +151,8 @@ code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
 code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
 code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+
+@media print { :root, :root[data-theme] { color-scheme: light only; } }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -178,8 +180,9 @@ how a small mistake grows</li>
 list, and a chart with dots and a line</li>
 <li><strong>You get:</strong> an empty file</li>
 </ul>
-<p>Guess first: Callisto is about 4.5 times as far from Jupiter as Io.
-How many times as long does it take for one round?</p>
+<p><strong>Guess first:</strong> Callisto is about 4.5 times as far from
+Jupiter as Io. How many times as long does it take for one round? Also
+about 4.5 times, about 9 times, or about 20 times?</p>
 <h2 id="the-physics-a-moon-on-a-string-of-gravity">The physics: a moon
 on a string of gravity</h2>
 <p>Swing a ball on a string around your head. The faster it goes, the
@@ -436,6 +439,8 @@ enough?</h2>
 Ganymede is the largest moon in the solar system: it&#39;s wider than the
 planet Mercury. Is it still light enough? Calculate for each moon what
 part of Jupiter it is, in percent.</p>
+<p>Then look back at step 2. Io said 0.09% too much. Can the mass of Io
+be the reason?</p>
 <details>
 <summary>The answer</summary>
 
@@ -465,11 +470,23 @@ part of Jupiter it is, in percent.</p>
 </tr>
 </tbody>
 </table>
-<p>Ganymede is not even a hundredth of a percent of Jupiter. That is
-much less than the differences of step 2, so it&#39;s not why they differ.
-Those come from the rounding: NASA gives the distances in thousands of
+<p>Ganymede is not even a hundredth of a percent of Jupiter. So yes, all
+four are light enough.</p>
+<p>Io is only 0.0047% of Jupiter, and that is much less than 0.09%. So
+where does the rest come from?</p>
+<ul>
+<li><strong>Jupiter has a waist.</strong> It turns around in less than
+10 hours, and that makes it wider in the middle. A moon close by feels
+the extra pull of that waist. For Io, that makes Jupiter look
+<strong>0.063%</strong> heavier. For Callisto, far away, it is only
+0.003%.</li>
+<li><strong>Rounding.</strong> NASA gives the distances in thousands of
 kilometers, with one decimal. So 421.8 could be 50 km more or less, and
-that is already 0.04% in the mass.</p>
+that is up to 0.04% in the mass.</li>
+</ul>
+<p>And Callisto? It goes around Jupiter <em>and</em> the three other
+moons. Together, those three are 0.015% of Jupiter, and Callisto weighs
+them too. That is most of its 0.02%.</p>
 <p>Ganymede is wider than Mercury, but less than half as heavy. It&#39;s
 made of rock and ice, about half and half.</p>
 </details>
@@ -483,11 +500,13 @@ history of Galileo, Kepler and Rømer.</li>
 <li><strong>Our choice:</strong> what you &quot;measured&quot; in step 4: 42 hours
 for one round, 424.5 hours for ten, and a distance 5% too large.</li>
 <li><strong>Left out:</strong> the mass of the moon itself (that is step
-5). Jupiter is not a perfect ball, but a bit flattened, and the moons
-pull at each other as well. That changes the orbits a little. The orbits
-are not exactly circles either. That doesn&#39;t matter much: Kepler&#39;s law
-also works for an ellipse, if you take the average of its shortest and
-longest distance.</li>
+5). Your formula also forgets the waist of Jupiter. We calculated its
+pull with 1.5 × J₂ × (R ÷ r)². R is the radius of Jupiter at its
+equator, 71,492 km, and J₂ = 0.014736 tells how flattened it is. The
+moons pull at each other as well, and that changes the orbits a little.
+The orbits are not exactly circles either. That doesn&#39;t matter much:
+Kepler&#39;s law also works for an ellipse, if you take the average of its
+shortest and longest distance.</li>
 </ul>
 <p>One more thing. The fact sheet of NASA also gives <em>G × M</em> for
 Jupiter: 126.687 × 10⁶ km³/s². Astronomers measure that from the orbits
@@ -549,6 +568,10 @@ Earth</a>, <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.htm
 Moon</a>, <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html">Mars</a>
 and <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html">Mercury</a>.
 Most of them are in <code>SolarSystem</code>.</li>
+<li><strong>The waist of Jupiter:</strong> its J₂, its radius and its
+day of 9.9 hours are in the same fact sheet of Jupiter. The formula
+comes from the <a href="https://en.wikipedia.org/wiki/Geopotential_model">geopotential
+model</a> on Wikipedia.</li>
 <li><strong>The constant G:</strong> <a href="https://physics.nist.gov/cgi-bin/cuu/Value?bg">Newtonian constant
 of gravitation</a> of NIST.</li>
 <li><strong>Galileo and the moons:</strong> <a href="https://en.wikipedia.org/wiki/Galilean_moons">Galilean moons</a>

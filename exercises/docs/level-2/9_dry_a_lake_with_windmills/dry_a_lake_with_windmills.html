@@ -86,6 +86,8 @@ code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
 code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
 code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+
+@media print { :root, :root[data-theme] { color-scheme: light only; } }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -107,7 +109,8 @@ farms, roads and villages, and it&#39;s on the World Heritage List.</p>
 searching</li>
 <li><strong>You get:</strong> an empty file</li>
 </ul>
-<p>Guess first: how many windmills did they need in the end?</p>
+<p><strong>Guess first:</strong> how many windmills did they need in the
+end? Were 16 enough, or did they need about 25, or more than 40?</p>
 <h2 id="the-lake">The lake</h2>
 <table>
 <tbody>
@@ -241,8 +244,9 @@ that to your simulation, and draw how much water is left, with <a href="../../dr
 <p>With few windmills, most of what they pump out is rain that fell in
 the meantime. Look at the line for 16: it gets flatter each time the
 rows get longer.</p>
-<p>In real life, the builders soon found out that 16 was not enough. In
-the end, there were <strong>43 windmills</strong>.</p>
+<p>In real life, the builders soon found out that 16 was not enough.
+First the plan grew to 25, and in the end there were <strong>43
+windmills</strong>.</p>
 <p>And how long did it take? In January 1610, when part of the bottom
 was already dry, a storm broke the dike, and the lake filled up again.
 They started over, and about two years later, the lake was empty. Your
@@ -263,21 +267,27 @@ empty?</p>
 <li><strong>1 year:</strong> 96.</li>
 <li><strong>To keep it dry:</strong> 12, four rows of three.</li>
 </ul>
-<p>In real life, the Beemster had about 50 windmills at its peak. Why so
-many more than 12? Because rain doesn&#39;t fall equally over the year. In a
-wet winter week without wind, the water still has to go somewhere. Water
-also comes up through the ground.</p>
+<p>In real life, a map from 1640 shows <strong>51 windmills</strong>
+around the Beemster, and by then the lake had been dry for 28 years. Why
+so many more than 12? Because rain doesn&#39;t fall equally over the year.
+In a wet winter week without wind, the water still has to go somewhere.
+Water also comes up through the ground.</p>
 </details>
 
 <h2 id="how-sure-is-this">How sure is this?</h2>
 <ul>
-<li><strong>From history:</strong> the 16 and 43 windmills, the area,
-1.5 meters for each windmill, rows of three, and the wind that is right
-for a quarter of the time.</li>
-<li><strong>Our choice:</strong> the depth of 3.5 meters, the canal that
-is 1 meter higher, and 30 centimeters of rain. The 50 m³ per minute is
-rounded: a windmill of this size can lift 60 to 70 m³ a bit more than 1
-meter, which takes about the same power.</li>
+<li><strong>From history:</strong> the 16, 25, 43 and 51 windmills, the
+area, 1.5 meters for each windmill, windmills in a row, and the wind
+that is right for a quarter of the time.</li>
+<li><strong>Not sure:</strong> the 43. Old maps and papers don&#39;t agree,
+and another source says 42. For your program, that hardly matters: both
+make 14 rows of three.</li>
+<li><strong>Our choice:</strong> all rows are three windmills long, and
+the sails are 27 meters wide. The sources say &quot;over 25 meters&quot; for the
+windmills of the Beemster. Also our choice: the depth of 3.5 meters, the
+canal that is 1 meter higher, and 30 centimeters of rain. The 50 m³ per
+minute is rounded: a windmill of this size can lift 60 to 70 m³ a bit
+more than 1 meter, which takes about the same power.</li>
 <li><strong>Left out:</strong> the storm, the seasons, the water that
 comes up through the ground, and windmills that break.</li>
 </ul>
@@ -308,11 +318,14 @@ parent or teacher: <a href="https://github.com/jquanta/jquanta-physics#for-paren
 is where they find it</a>.</p>
 <h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
 <ul>
-<li><strong>The 16 and 43 windmills, and the area:</strong> <a href="https://www.flevolandsgeheugen.nl/page/12584/the-beemster-polder---unesco-world-heritage-site">The
+<li><strong>The 16, 25 and 43 windmills, and the area:</strong> <a href="https://www.flevolandsgeheugen.nl/page/12584/the-beemster-polder---unesco-world-heritage-site">The
 Beemster Polder</a>, and the <a href="https://www.canonvannederland.nl/en/beemster">Canon of the
 Netherlands</a>.</li>
 <li><strong>Stevin, 1.5 meters, and the right wind:</strong> <a href="https://www.flevolandsgeheugen.nl/page/12815/discharge-from-polders-by-windmills">Discharge
 from polders by windmills</a>.</li>
+<li><strong>The 42 windmills, and the 51 on the map of 1640:</strong>
+the <a href="https://whc.unesco.org/uploads/nominations/899.pdf">nomination of
+the Beemster</a> for the World Heritage List, page 22.</li>
 <li><strong>How much a windmill lifts:</strong> <a href="https://nl.wikipedia.org/wiki/Poldermolen">Poldermolen</a> on the
 Dutch Wikipedia.</li>
 <li><strong>The years, and the storm:</strong> <a href="https://en.wikipedia.org/wiki/Beemster">Beemster</a> on Wikipedia,

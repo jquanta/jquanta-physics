@@ -13,7 +13,7 @@ In the Netherlands, you can read a sundial only about 16% of the time: at night 
 - **Java:** angles and directions, times of the day, and a chart
 - **You get:** an empty file
 
-Guess first: in summer, when your clock says 12:00, what does a sundial in Utrecht say?
+**Guess first:** in summer, when your clock says 12:00, what does a sundial in Utrecht say? About 10:20, 11:20, 12:00 or 13:40?
 
 ## The physics: a stick parallel to the Earth's axis
 
