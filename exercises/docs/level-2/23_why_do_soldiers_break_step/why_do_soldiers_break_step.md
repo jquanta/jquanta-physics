@@ -13,7 +13,7 @@ After that, the British army got a new rule: break step on a bridge.
 - **Java:** a simulation with small steps, lambdas, and chance
 - **You get:** a bridge of our own, and the types of the simulation
 
-Guess first: 74 soldiers in step shake a bridge. How much less does it shake when they break step? Half as much, a tenth, or a twentieth?
+**Guess first:** 74 soldiers in step shake a bridge. How much less does it shake when they break step? Half as much, a tenth, or a twentieth?
 
 ## The science: a bridge has a rhythm
 
@@ -139,7 +139,7 @@ return time -> most.scaleBy(all.stream()
 <details>
 <summary>The answer</summary>
 
-2. About **3.5 centimeters**, instead of 67. That's 19 times less, with the same people and the same weight.
+2. About **3.6 centimeters**, instead of 67. That's 19 times less, with the same people and the same weight.
 3. 7 centimeters. Four times as many people, but only twice as much.
 
 </details>
@@ -210,7 +210,7 @@ When a bridge sways a little, you want to keep your balance. So you put your fee
 | 150 | 0.1 mm |
 | 165 | 1.0 mm |
 | 180 | 8.4 mm |
-| 200 | **140 mm** |
+| 200 | **141 mm** |
 
 2. **No.** The people were already out of step. The drag is below zero, so every small movement grows by itself.
 3. 6,600 people. So many don't fit on it: it was very full with 2,000.

@@ -11,7 +11,7 @@ In the hall, near Katowice, people showed their pigeons to each other. At a quar
 - **Java:** streams, `Optional`, a `record`, and a simulation of a whole winter
 - **You get:** the snow of every day of that winter, and the roof
 
-Guess first: how much did the snow and the ice on that roof weigh together? As much as 10 cars, 100 cars, or 1,000 cars?
+**Guess first:** how much did the snow and the ice on that roof weigh together? As much as 10 cars, 100 cars, or 1,000 cars?
 
 ## Step 1: snow is not just snow
 
@@ -153,7 +153,7 @@ We don't know on which day the drains froze: 17 December is our choice. With 27 
 People can take the snow off a roof. But when? It costs money, and it's dangerous work. Make a plan: as soon as the snow is heavier than a limit, people clear the roof, until 10 kilograms are left: `LEFT_BEHIND`.
 
 1. Finish the method `clear`. It gives you a `RoofDay` for every day.
-2. Try a limit of 57, 30 and 20 kilograms, from 17 December to 28 January. How often do they have to come? And what is the heaviest moment, just before they come?
+2. Try a limit of 57, 50, 30 and 20 kilograms, from 17 December to 28 January. How often do they have to come? And what is the heaviest moment, just before they come?
 3. Would one of these limits have saved this roof?
 
 <details>
@@ -162,10 +162,11 @@ People can take the snow off a roof. But when? It costs money, and it's dangerou
 | Limit | How often | The heaviest moment |
 |---|---|---|
 | 57 kg/m² | 2 times | 65 kg/m² |
+| 50 kg/m² | 2 times | 53 kg/m² |
 | 30 kg/m² | 4 times | 41 kg/m² |
 | 20 kg/m² | 8 times | 31 kg/m² |
 
-A good roof, one that follows the rule, needs people only twice, with a limit that is a bit lower than 57. For this roof, even 30 is too late: a day with a lot of snow brings 12 kilograms at once. With a limit of 20, it comes to 31, and that is exactly what it could carry. So even with people on the roof 8 times in six weeks, it isn't safe. And nobody knew that this roof was so weak.
+A good roof, one that follows the rule, needs people only twice, if they come at 50 and not at 57. Then the snow never gets heavier than the rule. For this roof, even 30 is too late: a day with a lot of snow brings almost 13 kilograms at once. With a limit of 20, it comes to 31, and that is exactly what it could carry. So even with people on the roof 8 times in six weeks, it isn't safe. And nobody knew that this roof was so weak.
 
 </details>
 

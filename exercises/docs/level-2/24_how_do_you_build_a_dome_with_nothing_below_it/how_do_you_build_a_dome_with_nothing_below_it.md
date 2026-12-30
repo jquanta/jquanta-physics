@@ -11,7 +11,7 @@ The goldsmith was Filippo Brunelleschi. People thought that he was crazy, and he
 - **Java:** a sum in small steps, and types that keep your units right
 - **You get:** the shape and the mass of the dome
 
-Guess first: at the bottom, the dome pushes its walls outward. An iron ring could hold it together. How thick must that ring be? As thick as a finger, an arm, or a tree?
+**Guess first:** at the bottom, the dome pushes its walls outward. An iron ring could hold it together. How thick must that ring be? As thick as a finger, an arm, or a tree?
 
 ## The science: a slope, and a ring
 

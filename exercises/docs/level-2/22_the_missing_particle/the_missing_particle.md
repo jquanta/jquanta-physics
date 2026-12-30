@@ -4,7 +4,7 @@
 
 ![Ten places in a triangle, with four, three, two and one particle in a row. Every particle has three quarks: up, down or strange. The last place has a question mark](pattern.svg)
 
-In the 1950s, people found one new particle after another. They got Greek letters, and soon there were too many to remember. It was a zoo. Then Murray Gell-Mann, and in Israel Yuval Ne'eman, saw a pattern in it. In July 1962, Gell-Mann stood up at a meeting and said which particle was still missing. In New York, a team started to search for it.
+In the 1950s, people found one new particle after another. They got Greek letters, and soon there were too many to remember. It was a zoo. Then Murray Gell-Mann from the United States and Yuval Ne'eman from Israel, each on their own, saw a pattern in it. In July 1962, Gell-Mann stood up at a meeting and said which particle was still missing. In New York, a team started to search for it.
 
 - **Level:** 2, from about 15 years old
 - **Physics:** quarks, antiquarks, charge and strangeness
@@ -17,7 +17,7 @@ It helps if you have done [What is a proton made of?](../../level-1/20_what_is_a
 
 ## The science: a third quark
 
-You know the up quark, with a charge of 2/3, and the down quark, with -1/3. There is also a **strange** quark. It has a charge of -1/3 too, but it's heavier. A particle with a strange quark in it lives much longer than expected, and that was strange. So physicists count it: the *strangeness* is -1 for every strange quark. That it's minus one, and not one, is just an old habit.
+You know the up quark, with a charge of 2/3, and the down quark, with -1/3. There is also a **strange** quark. It has a charge of -1/3 too, but it's heavier. The first particles with a strange quark in them lived much longer than expected, and that was strange. So physicists count it: the *strangeness* is -1 for every strange quark. That it's minus one, and not one, is just an old habit.
 
 A particle of three quarks is called a **baryon**. The proton is one of them.
 
@@ -228,7 +228,7 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **The nine particles:** [List of baryons](https://en.wikipedia.org/wiki/List_of_baryons) on Wikipedia, with the numbers of the Particle Data Group.
 - **The omega-minus now:** the [Particle Data Group](https://pdg.lbl.gov/2025/tables/rpp2025-tab-baryons-Omega.pdf), 2025.
 - **The search:** the [article of 1964](https://uebungen.physik.uni-heidelberg.de/c/image/exp/f/vorlesung/20202/1189/PhysRevLett.12.204.pdf) in Physical Review Letters, and [Physics Today](https://physicstoday.aip.org/news/omega-minus-theory-and-fact).
-- **The prediction in 1962:** [Eightfold way](https://en.wikipedia.org/wiki/Eightfold_way_(physics)) on Wikipedia.
+- **The prediction in 1962:** [Eightfold way](https://en.wikipedia.org/wiki/Eightfold_way_(physics)) and [Yuval Ne'eman](https://en.wikipedia.org/wiki/Yuval_Ne%27eman) on Wikipedia.
 - **The name, and the top quark:** [Quark](https://en.wikipedia.org/wiki/Quark) on Wikipedia.
 - **The four quarks with a charge of 2:** the [article of the LHCb team](https://arxiv.org/abs/2212.02716).
 

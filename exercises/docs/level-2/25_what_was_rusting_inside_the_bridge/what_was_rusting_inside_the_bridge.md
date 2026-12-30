@@ -13,7 +13,7 @@ On 14 August 2018, one of the stays broke in heavy rain. The tower fell, and too
 - **Java:** small methods that use each other, a `record`, and a `while` loop
 - **You get:** the numbers of the stay, and what people found when they opened it
 
-Guess first: rust takes a layer of steel that is thinner than a sheet of paper each year. How many years does it take to break this bridge? 40, 400 or 4,000?
+**Guess first:** the bridge opened in 1967 and fell in 2018. When did the rust begin to eat its steel? In the first ten years, after about 25 years, or only in the last ten years?
 
 ## Step 1: a new stay
 
@@ -124,9 +124,9 @@ Use the *depth*, and not the part that is gone. From 1992 to 2018, the depth gre
 <details>
 <summary>The answer</summary>
 
-0.017 millimeters each year. That's 1 millimeter in 60 years.
+0.017 millimeters each year. That's much thinner than a sheet of paper: 1 millimeter in 60 years.
 
-It began in **1972**. The bridge was only five years old!
+It began in **1972**. The bridge was only five years old! Was that your guess?
 
 </details>
 
@@ -208,7 +208,7 @@ But rust is not always the reason. In 2021, a building in Surfside, in Florida, 
 <summary>Some answers</summary>
 
 - **Thicker wires:** 34%.
-- **Slower rust:** in 2051, and not in 2012.
+- **Slower rust:** in 2052, and not in 2012.
 - **Look inside:** there is no right answer. Too early, and you see nothing. Too late, and it's too late. That's why bridges are checked again and again.
 
 </details>
@@ -219,7 +219,7 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 
 - **The strands and the steel:** G. Calvi and others, [Once upon a Time in Italy: The Tale of the Morandi Bridge](https://www.academia.edu/77069108/Once_upon_a_Time_in_Italy_The_Tale_of_the_Morandi_Bridge), 2019.
 - **The load, the 59% and 63%, and the wires that broke earlier:** [an article about the stay that broke](https://www.sciencedirect.com/science/article/pii/S2352012423007178), 2023.
-- **The 30%, the meeting, and what Morandi wrote:** [Ponte Morandi](https://en.wikipedia.org/wiki/Ponte_Morandi) on Wikipedia, and [ITV News](https://itv.com/news/2018-08-19/italy-bridge-designer-warned-in-1979-of-corrosion-risk).
+- **The 30%, the meeting, and what Morandi wrote:** [Ponte Morandi](https://en.wikipedia.org/wiki/Ponte_Morandi) on Wikipedia, and [ITV News](https://www.itv.com/news/2018-08-19/italy-bridge-designer-warned-in-1979-of-corrosion-risk).
 - **The judges and the experts:** [Engineering News-Record](https://www.enr.com/articles/63330-italian-court-convicts-32-in-morandi-bridge-collapse-case) and [Al Jazeera](https://www.aljazeera.com/news/2026/7/16/ex-ceo-of-italian-motorway-sentenced-to-12-years-for-genoa-bridge-collapse), 2026.
 - **The trucks:** [a study](https://staff.polito.it/alberto.carpinteri/papers/938_CARPINTERI_MOD.pdf) of the Polytechnic of Turin.
 - **Surfside:** [the findings of the government](https://www.nist.gov/disaster-and-failure-studies/video-transcript-nists-technical-findings-ncst-investigation-june-24), 2026.
