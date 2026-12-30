@@ -13,7 +13,7 @@ Aluminum carries a current very well: power lines are made of it. So why does an
 - **Java:** the DJUnits quantities `ElectricalInductance`, `ElectricalCapacitance` and `Frequency`, a `record`, loops, and a chart
 - **You get:** an empty file
 
-Guess first: on the same hob, with the same current in the coil, a steel pan gets 2450 watts. How much does an aluminum pan get? About half of that, about a tenth, or even less?
+**Guess first:** on the same hob, with the same current in the coil, a steel pan gets 2450 watts. How much does an aluminum pan get? About half of that, about a tenth, or even less?
 
 ## The physics: a coil, a capacitor, and a thin skin
 
@@ -199,7 +199,7 @@ At **40.6 MHz**: 40.6 million times per second. A higher frequency helps aluminu
 
 ## How sure is this?
 
-- **From real sources:** the coil, the capacitors, and the 2450 W at 24.7 kHz of the hob of onsemi. The resistivity and permeability of the three metals from the table of Moreland (1973). The 20 kHz of hearing, the 3 mm of the steel pan, the 0.016 mm of aluminum foil, the 120 kHz of Panasonic, and the 100 kHz of the switches.
+- **From real sources:** the coil, the capacitors, and the 2450 W at 24.7 kHz of the hob of onsemi. The resistivity and permeability of the three metals from the table of Moreland (1973). The 20 kHz of hearing, the 3 mm of the steel pan, the 0.016 mm of aluminum foil, the 90 kHz of Panasonic, and the 100 kHz of the switches.
 - **Our choice:** the same current in the coil for every pan, and full power at 25.1 kHz instead of at 24.7 kHz. A real hob changes its frequency, and so its current, to give the power that you want. That is why the steel line in the chart keeps going up: at 100 kHz, a real hob would give less current.
 - **Left out:** the permeability of steel is not a fixed number. It depends on how strong the field is: another table gives 100 for carbon steel, for a weak field. Hot metal has a higher resistivity. The pan also changes the coil: onsemi writes that L and the resistance of the load change with the pan, its temperature, and how close it is. Steel also makes some heat by turning its magnetism around all the time (hysteresis), but that is less than a tenth of the heat.
 - **A mistake in a source:** in the table of Moreland on Wikipedia, copper has 0.00173 µΩ·m. But its skin depth and resistance only fit 0.0173, and other tables give about 0.017 for copper too. So we use 0.0173.
@@ -208,14 +208,14 @@ At **40.6 MHz**: 40.6 million times per second. A higher frequency helps aluminu
 
 - **A mistake in the note.** The note of onsemi actually writes "a resonant coil of 29.5 mH": millihenry, a thousand times more. Which frequency would that give, with the same capacitors? How do you know that the note means 29.5 µH?
 - **Aluminum foil.** Household foil is only 0.016 mm thick, much thinner than the skin depth. Then the current fills the whole foil, and the resistance of a square is ρ ÷ d, with d the thickness. `AlternatingCurrent.surfaceResistance` has a version with a thickness. How much heat would a piece of foil get, with the same current as in step 4?
-- **An all-metal hob.** In 2009, Panasonic made a hob that works with aluminum pans too. It uses frequencies up to 120 kHz. With the same current as in step 4, how much heat does an aluminum pan get at 120 kHz? How many times the current does it need for 2450 W?
+- **An all-metal hob.** Panasonic makes a hob for restaurants that works with aluminum pans too. It uses frequencies up to 90 kHz. With the same current as in step 4, how much heat does an aluminum pan get at 90 kHz? How many times the current does it need for 2450 W?
 
 <details>
 <summary>Some answers</summary>
 
 - **A mistake in the note:** **795 Hz**. That is a loud whistle, right in the middle of what you hear. And the note itself measured the most power at 24.7 kHz. So the coil must be 29.5 µH.
 - **Aluminum foil:** a square has 1.78 mΩ, so the foil gets **2043 W**, almost as much as the steel pan! But a thin foil can't hold that much heat. It melts. That is why makers of hobs say: never put aluminum foil on an induction hob.
-- **An all-metal hob:** **133 W**, a bit more than twice as much as at 25.1 kHz. For 2450 W, it still needs **4.3 times** the current. So such a hob needs a stronger circuit too, not only a higher frequency.
+- **An all-metal hob:** **115 W**, almost twice as much as at 25.1 kHz. For 2450 W, it still needs **4.6 times** the current. So such a hob needs a stronger circuit too, not only a higher frequency.
 
 </details>
 
@@ -225,7 +225,8 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 
 - **The hob, its coil and its capacitors:** onsemi, [Induction Cooking: Everything You Need to Know](https://www.onsemi.com/pub/Collateral/AND9166-D.PDF), application note AND9166/D, 2014. It gives the coil and the capacitors, the power at 24.7 and 45 kHz, and the switches that approach 100 kHz.
 - **Not below 20 kHz:** Infineon, [Reverse-conducting IGBTs for induction cooking and resonant applications](https://www.infineon.com/dgdl/Infineon-AN2014_01_Reverse_Conducting_IGBT-ApplicationNotes-v03_01-EN.pdf), application note AN2014-01, 2021.
-- **The metals at 24 kHz:** the table "Skin depth at 24 kHz" in [Induction cooking](https://en.wikipedia.org/wiki/Induction_cooking) on Wikipedia. It comes from W. C. Moreland, [The Induction Range: Its Performance and Its Development Problems](https://doi.org/10.1109/TIA.1973.349892), IEEE Transactions on Industry Applications, 1973. The same article tells about the coil getting as hot as the pan, the hysteresis, aluminum foil, and the all-metal hob of Panasonic.
+- **The metals at 24 kHz:** the table "Skin depth at 24 kHz" in [Induction cooking](https://en.wikipedia.org/wiki/Induction_cooking) on Wikipedia. It comes from W. C. Moreland, [The Induction Range: Its Performance and Its Development Problems](https://doi.org/10.1109/TIA.1973.349892), IEEE Transactions on Industry Applications, 1973. The same article tells about the coil getting as hot as the pan, the hysteresis, and aluminum foil.
+- **The all-metal hob:** [the press release of Panasonic](https://www.prnewswire.com/news-releases/panasonic-introduces-groundbreaking-new-induction-cooktop-providing-extraordinary-commercial-cooking-performance-with-all-kinds-of-metal-cookware-300404902.html), 2017.
 - **The highest sound that you hear:** [Hearing range](https://en.wikipedia.org/wiki/Hearing_range) on Wikipedia.
 - **The steel pan:** [Steel frying pan MINERAL B Ø26cm](https://www.debuyer.com/en/steel-frying-pan-mineral-b-o26cm-1457.html) of de Buyer.
 - **Aluminum foil:** [Aluminium foil](https://en.wikipedia.org/wiki/Aluminium_foil) on Wikipedia.

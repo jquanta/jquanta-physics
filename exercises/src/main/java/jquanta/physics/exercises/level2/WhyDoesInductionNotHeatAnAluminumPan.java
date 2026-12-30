@@ -29,8 +29,8 @@ public class WhyDoesInductionNotHeatAnAluminumPan {
     /** Household aluminum foil. */
     static final Length FOIL = new Length(0.016, Length.Unit.mm);
 
-    /** The highest frequency of the "all-metal" hobs of Panasonic. */
-    static final Frequency ALL_METAL_HOB = new Frequency(120, Frequency.Unit.kHz);
+    /** The highest frequency of the hob for all metals of Panasonic. */
+    static final Frequency ALL_METAL_HOB = new Frequency(90, Frequency.Unit.kHz);
 
     /** A metal for the bottom of a pan: how hard a current gets through it, and how magnetic it is. */
     record Metal(String name, SIQuantity resistivity, double relativePermeability) {
@@ -85,7 +85,7 @@ public class WhyDoesInductionNotHeatAnAluminumPan {
         System.out.printf("With 29.5 mH: %.0f Hz%n", frequencyWith(ElectricalInductance.of(29.5, "mH"), capacitance()).si);
         System.out.printf("Foil: %.2f milliohm, %.0f W%n", foilResistance().getInUnit(ElectricalResistance.Unit.mohm),
                 heatInFoil().getInUnit(Power.Unit.W));
-        System.out.printf("Aluminum at 120 kHz: %.0f W. For full power, it needs %.1f times the current%n",
+        System.out.printf("Aluminum at 90 kHz: %.0f W. For full power, it needs %.1f times the current%n",
                 heatWithSameCurrent(ALUMINUM, ALL_METAL_HOB).getInUnit(Power.Unit.W), timesTheCurrent(ALUMINUM, ALL_METAL_HOB));
     }
 

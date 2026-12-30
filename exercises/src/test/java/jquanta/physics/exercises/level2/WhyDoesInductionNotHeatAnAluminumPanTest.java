@@ -99,10 +99,10 @@ public class WhyDoesInductionNotHeatAnAluminumPanTest {
         assertWatts(2043, heatInFoil());
 
         // An all-metal hob
-        assertWatts(133, heatWithSameCurrent(ALUMINUM, ALL_METAL_HOB));
-        assertEquals(2, heatWithSameCurrent(ALUMINUM, ALL_METAL_HOB).divide(heatWithSameCurrent(ALUMINUM, frequency())).si,
-                0.25);
-        assertEquals(4.3, timesTheCurrent(ALUMINUM, ALL_METAL_HOB), 0.05);
+        assertWatts(115, heatWithSameCurrent(ALUMINUM, ALL_METAL_HOB));
+        assertEquals(1.9, heatWithSameCurrent(ALUMINUM, ALL_METAL_HOB).divide(heatWithSameCurrent(ALUMINUM, frequency())).si,
+                0.05);
+        assertEquals(4.6, timesTheCurrent(ALUMINUM, ALL_METAL_HOB), 0.05);
     }
 
     private static ElectricalCapacitance microfarad(double value) {

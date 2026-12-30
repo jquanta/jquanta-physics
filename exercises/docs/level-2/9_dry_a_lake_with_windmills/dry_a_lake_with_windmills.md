@@ -11,7 +11,7 @@ The lake was the Beemster, north of Amsterdam. Today it's land, with farms, road
 - **Java:** small methods, a simulation day by day, and searching
 - **You get:** an empty file
 
-Guess first: how many windmills did they need in the end?
+**Guess first:** how many windmills did they need in the end? Were 16 enough, or did they need about 25, or more than 40?
 
 ## The lake
 
@@ -118,7 +118,7 @@ So, could the builders do it with 16 windmills?
 
 With few windmills, most of what they pump out is rain that fell in the meantime. Look at the line for 16: it gets flatter each time the rows get longer.
 
-In real life, the builders soon found out that 16 was not enough. In the end, there were **43 windmills**.
+In real life, the builders soon found out that 16 was not enough. First the plan grew to 25, and in the end there were **43 windmills**.
 
 And how long did it take? In January 1610, when part of the bottom was already dry, a storm broke the dike, and the lake filled up again. They started over, and about two years later, the lake was empty. Your program is close!
 
@@ -138,14 +138,15 @@ And how many do you need to *keep* it dry, when the lake is empty?
 - **1 year:** 96.
 - **To keep it dry:** 12, four rows of three.
 
-In real life, the Beemster had about 50 windmills at its peak. Why so many more than 12? Because rain doesn't fall equally over the year. In a wet winter week without wind, the water still has to go somewhere. Water also comes up through the ground.
+In real life, a map from 1640 shows **51 windmills** around the Beemster, and by then the lake had been dry for 28 years. Why so many more than 12? Because rain doesn't fall equally over the year. In a wet winter week without wind, the water still has to go somewhere. Water also comes up through the ground.
 
 </details>
 
 ## How sure is this?
 
-- **From history:** the 16 and 43 windmills, the area, 1.5 meters for each windmill, rows of three, and the wind that is right for a quarter of the time.
-- **Our choice:** the depth of 3.5 meters, the canal that is 1 meter higher, and 30 centimeters of rain. The 50 m³ per minute is rounded: a windmill of this size can lift 60 to 70 m³ a bit more than 1 meter, which takes about the same power.
+- **From history:** the 16, 25, 43 and 51 windmills, the area, 1.5 meters for each windmill, windmills in a row, and the wind that is right for a quarter of the time.
+- **Not sure:** the 43. Old maps and papers don't agree, and another source says 42. For your program, that hardly matters: both make 14 rows of three.
+- **Our choice:** all rows are three windmills long, and the sails are 27 meters wide. The sources say "over 25 meters" for the windmills of the Beemster. Also our choice: the depth of 3.5 meters, the canal that is 1 meter higher, and 30 centimeters of rain. The 50 m³ per minute is rounded: a windmill of this size can lift 60 to 70 m³ a bit more than 1 meter, which takes about the same power.
 - **Left out:** the storm, the seasons, the water that comes up through the ground, and windmills that break.
 
 ## Extra challenges
@@ -166,8 +167,9 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 
 ## Where the numbers come from
 
-- **The 16 and 43 windmills, and the area:** [The Beemster Polder](https://www.flevolandsgeheugen.nl/page/12584/the-beemster-polder---unesco-world-heritage-site), and the [Canon of the Netherlands](https://www.canonvannederland.nl/en/beemster).
+- **The 16, 25 and 43 windmills, and the area:** [The Beemster Polder](https://www.flevolandsgeheugen.nl/page/12584/the-beemster-polder---unesco-world-heritage-site), and the [Canon of the Netherlands](https://www.canonvannederland.nl/en/beemster).
 - **Stevin, 1.5 meters, and the right wind:** [Discharge from polders by windmills](https://www.flevolandsgeheugen.nl/page/12815/discharge-from-polders-by-windmills).
+- **The 42 windmills, and the 51 on the map of 1640:** the [nomination of the Beemster](https://whc.unesco.org/uploads/nominations/899.pdf) for the World Heritage List, page 22.
 - **How much a windmill lifts:** [Poldermolen](https://nl.wikipedia.org/wiki/Poldermolen) on the Dutch Wikipedia.
 - **The years, and the storm:** [Beemster](https://en.wikipedia.org/wiki/Beemster) on Wikipedia, and the [water board](https://en.hhnk.nl/de-beemster).
 - **The limit of 59%:** [Wind power](https://en.wikipedia.org/wiki/Wind_power) on Wikipedia.

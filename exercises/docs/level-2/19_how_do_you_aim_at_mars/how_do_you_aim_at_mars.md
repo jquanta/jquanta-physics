@@ -15,7 +15,7 @@ That is why rockets to Mars always leave in small groups, with two years of noth
 
 Do [Build the solar system](../11_build_the_solar_system/build_the_solar_system.md) first. You need its angles again.
 
-Guess first: how many days does the flight take? And can you leave every month?
+**Guess first:** how many days does the flight take: about 30, about 260 or about 1000? And how often can you leave: every month, every year, or every two years?
 
 ## The physics: half an ellipse
 
@@ -141,10 +141,12 @@ In 780 days, the Earth catches up 360 degrees. How many days for 254.9 − 44.4 
 | 19 June 2020 | Hope on 19 July, Tianwen-1 on 23 July and Perseverance on 30 July 2020 |
 | 8 August 2022 | Nobody |
 | 26 September 2024 | Nobody that wanted to stay at Mars |
-| 14 November 2026 | ESCAPADE left the Earth on 7 and 9 November 2026 |
+| 14 November 2026 | MMX, from Japan, on 19 October 2026. ESCAPADE left the Earth on 7 and 9 November 2026 |
 | 2 January 2029 | You? |
 
 With two circles and one ellipse, you predict 25 years of space travel. In 2016 and 2018, you are only a few days off.
+
+MMX is on its way to Phobos, a moon of Mars. It wants to bring a bit of that moon back to the Earth.
 
 The two spacecraft of ESCAPADE were launched a year too early, in November 2025. They waited at a parking place in space until your good day came. In level 3, you find that place: [Where do you park a space telescope?](../../level-3/18_where_do_you_park_a_space_telescope/where_do_you_park_a_space_telescope.md)
 
@@ -226,7 +228,7 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 
 ## Where the numbers come from
 
-- **The launch dates:** [List of missions to Mars](https://en.wikipedia.org/wiki/List_of_missions_to_Mars) and [ESCAPADE](https://en.wikipedia.org/wiki/ESCAPADE) on Wikipedia.
+- **The launch dates:** [List of missions to Mars](https://en.wikipedia.org/wiki/List_of_missions_to_Mars) , [ESCAPADE](https://en.wikipedia.org/wiki/ESCAPADE) and [MMX](https://en.wikipedia.org/wiki/Martian_Moons_eXploration) on Wikipedia.
 - **Perseverance:** [Mars 2020](https://en.wikipedia.org/wiki/Mars_2020) on Wikipedia.
 - **26.3 degrees:** the [Horizons system](https://ssd.jpl.nasa.gov/horizons/) of NASA's Jet Propulsion Laboratory, for 30 July 2020.
 - **The orbits:** the [fact sheets](https://nssdc.gsfc.nasa.gov/planetary/factsheet/) of NASA.

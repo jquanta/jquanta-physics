@@ -1,6 +1,6 @@
 # Does your phone need Einstein?
 
-**The clocks in GPS satellites tick faster than yours. Many websites say that without Einstein, your phone would be 11 kilometers wrong after one day. Is that true?**
+**Your phone knows where you are, thanks to clocks in space. Many websites say that without Einstein, your phone would be 11 kilometers wrong after one day. Is that true?**
 
 ![A phone on the Earth and four GPS satellites. Their clocks gain 38.5 microseconds a day](gps.svg)
 
@@ -13,7 +13,7 @@ That only works with very good clocks. In a millionth of a second, light goes 30
 - **Java:** very small numbers, small methods, searching, a chart, and adding up small steps
 - **You get:** an empty file
 
-Guess first: does a clock in a satellite go faster or slower than yours? And why?
+**Guess first:** how wrong would your place on the map be after one day without Einstein? About 11 kilometers, about 1 kilometer, or only some meters?
 
 ## Step 1: the satellite
 
@@ -189,7 +189,7 @@ At most **22.9 nanoseconds**, and that is **6.9 meters**.
 
 ![A wave: the clock is 23 nanoseconds behind after 3 hours, and 23 ahead after 9 hours](ellipse_chart.png)
 
-That is enough to put you on the wrong side of the street. So your phone corrects this for every satellite, with Einstein's formulas. It really does need him.
+So what about your guess? Without Einstein, your place would be wrong by **some meters**, not by 11 kilometers. But some meters are enough to put you on the wrong side of the street. So your phone corrects this for every satellite, with Einstein's formulas. It really does need him.
 
 </details>
 

@@ -88,12 +88,26 @@ public class WeighJupiterTest {
         assertEquals(0.0057, percentOfJupiter(CALLISTO), 0.00005);
 
         // 50 km more or less for Io is already 0.04% in the mass
-        Mass further = Gravitation.centralMass(IO.orbitRadius().add(km(50)), IO.period());
-        assertEquals(0.04, 100 * (further.divide(IO.jupiter()).si - 1), 0.005);
+        assertEquals(0.04, percentFromRounding(IO), 0.005);
 
         // Ganymede is wider than Mercury, but less than half as heavy
         assertTrue(new Length(2631.2, Length.Unit.km).gt(SolarSystem.MERCURY.radius()));
         assertTrue(GANYMEDE.mass().si < 0.5 * SolarSystem.MERCURY.mass().si);
+    }
+
+    @Test
+    public void testWhereTheDifferencesComeFrom() {
+        assertEquals(0.063, percentFromWaist(IO), 0.0005);
+        assertEquals(0.003, percentFromWaist(CALLISTO), 0.0005);
+        assertEquals(0, percentOfMoonsInside(IO), 1e-12);
+        assertEquals(0.015, percentOfMoonsInside(CALLISTO), 0.0005);
+        assertTrue(percentOfMoonsInside(CALLISTO) > 0.5 * percentOff(CALLISTO.jupiter()));
+
+        // The waist, the moon itself and the moons closer by explain all four differences, up to the rounding
+        for (Moon moon : MOONS) {
+            double explained = percentFromWaist(moon) + percentOfJupiter(moon) + percentOfMoonsInside(moon);
+            assertEquals(explained, percentOff(moon.jupiter()), percentFromRounding(moon), moon.name());
+        }
     }
 
     @Test

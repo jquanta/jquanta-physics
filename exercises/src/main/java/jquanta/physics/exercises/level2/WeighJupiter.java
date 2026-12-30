@@ -36,6 +36,10 @@ public class WeighJupiter {
     static final Mass JUPITER = SolarSystem.JUPITER.mass();
     static final Mass EARTH = SolarSystem.EARTH.mass();
 
+    /** How flattened Jupiter is, and its radius at the equator. Source: the Jupiter Fact Sheet of NASA. */
+    static final double FLATTENED = 0.014736;
+    static final Length EQUATOR_RADIUS = km(71_492);
+
     /** Our choice: what you "measured" for Io, for one round and for ten rounds. */
     static final Duration ONE_ROUND_MEASURED = hours(42);
     static final Duration TEN_ROUNDS_MEASURED = hours(424.5);
@@ -77,6 +81,10 @@ public class WeighJupiter {
         // Step 5
         for (Moon moon : MOONS) {
             System.out.printf("%-9s is %.4f%% of Jupiter%n", moon.name(), percentOfJupiter(moon));
+        }
+        for (Moon moon : MOONS) {
+            System.out.printf("%-9s: the waist of Jupiter gives %.3f%%, the moons closer by %.3f%%, rounding %.3f%%%n",
+                    moon.name(), percentFromWaist(moon), percentOfMoonsInside(moon), percentFromRounding(moon));
         }
 
         // Extra challenges
@@ -124,6 +132,24 @@ public class WeighJupiter {
 
     static double percentOfJupiter(Moon moon) {
         return 100 * moon.mass().divide(JUPITER).si;
+    }
+
+    /** Jupiter is wider in the middle. How many percent heavier does that make it look for this moon? */
+    static double percentFromWaist(Moon moon) {
+        double radii = EQUATOR_RADIUS.divide(moon.orbitRadius()).si;
+        return 100 * 1.5 * FLATTENED * radii * radii;
+    }
+
+    /** The moons that are closer to Jupiter than this one: together, how many percent of Jupiter are they? */
+    static double percentOfMoonsInside(Moon moon) {
+        return MOONS.stream().filter(other -> other.orbitRadius().lt(moon.orbitRadius()))
+                .mapToDouble(WeighJupiter::percentOfJupiter).sum();
+    }
+
+    /** The distances are rounded to 100 km, so they can be 50 km off. How many percent is that in the mass? */
+    static double percentFromRounding(Moon moon) {
+        Mass further = Gravitation.centralMass(moon.orbitRadius().add(km(50)), moon.period());
+        return percentMore(further, moon.jupiter());
     }
 
     /** The distance of a moon to the third power, as a plain number in (millions of km)³. */

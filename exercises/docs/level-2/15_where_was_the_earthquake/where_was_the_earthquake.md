@@ -13,7 +13,7 @@ Nobody saw where it started. It was 19 kilometers deep under the ground. But sei
 - **Java:** your own `record` with a method, a list, a search over a grid of places, a chart, and a real map
 - **You get:** an empty file
 
-Guess first: in Bensberg, near Cologne in Germany, the second wave came 10.6 seconds after the first one. How far away was the earthquake: about 10 km, 90 km or 400 km?
+**Guess first:** in Bensberg, near Cologne in Germany, the second wave came 10.6 seconds after the first one. How far away was the earthquake: about 10 km, 90 km or 400 km?
 
 ## The physics: two waves in a race
 
