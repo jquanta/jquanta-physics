@@ -74,6 +74,9 @@ public class ThePlaneThatGrows {
             System.out.printf("Skin of %d degrees: %.1f mm left%n", skin, mm(gapLeft(skin)));
         }
 
+        // Extra challenges
+        System.out.printf("Mach 5: the nose is %.0f degrees%n", celsius(nose(HIGH, 5)));
+
         chart().show();
     }
 

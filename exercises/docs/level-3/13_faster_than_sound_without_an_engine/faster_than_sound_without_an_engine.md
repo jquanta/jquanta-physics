@@ -13,6 +13,8 @@ He had no engine and no wings. Even so, he became the first person to break the 
 - **Java:** a record, a simulation with small steps, streams, and charts
 - **You get:** an empty file and the numbers of the real jump. You design the program yourself
 
+**Guess first:** when does the air brake him the hardest: before he reaches his top speed, at his top speed, or after it?
+
 ## The real jump
 
 | | |
@@ -28,7 +30,7 @@ Don't use the time of the fall and the last two lines in your program. You use t
 
 ## Step 1: without air
 
-Guess first: how long does it take to reach 1,357.6 km/h, when nothing slows you down?
+**Guess first:** how long does it take to reach 1,357.6 km/h, when nothing slows you down: about 20, 40 or 60 seconds?
 
 Then let your jumper fall without air, in steps of 0.01 seconds. Gravity is a bit weaker up there. `Gravitation.surfaceGravity` can tell you how much: use the mass of the Earth, and the radius of the Earth plus the height.
 
@@ -169,13 +171,15 @@ How long does your jumper fall until the parachute opens, and how fast does he g
 ## Extra challenges
 
 - **How low can you start?** With a drag area of 0.6 m², what is the lowest balloon from which you still reach Mach 1?
-- **Jump on Mars.** The air on the ground there is about as thin as the air on Earth at 35 km. Which comes first, the ground or the speed of sound? You have to find out how cold it is, and what the air is made of.
+- **Jump on Mars.** The air on the ground there is about as thin as the air on Earth at 31 km. Which comes first, the ground or the speed of sound? You have to find out how cold it is, and what the air is made of.
 - **Change the step.** Use steps of 1 second instead of 0.01. How much does your top speed change?
 
 <details>
-<summary>An answer</summary>
+<summary>The answers</summary>
 
 - From 32.5 km. Joseph Kittinger jumped from 31.3 km in 1960, so he was just too low. He also had a small parachute to keep him steady, and reached 988 km/h.
+- The speed of sound comes first. The air of Mars is carbon dioxide, and it is about 59 °C below zero. So sound goes only 830 km/h there. If you jump from the same height, with the gravity of Mars, you get there after 64 seconds, at 31.6 km. And then nothing slows you down enough: you hit the ground at about 1,400 km/h.
+- Only 3 km/h: 1,360 instead of 1,357. His speed changes slowly, so big steps are fine here.
 
 </details>
 
@@ -187,5 +191,6 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **The times, the heights at those times, and the spin:** [Supersonic skydiver fell faster than previously thought](https://www.nbcnews.com/id/wbna50700999), NBC News, 2013.
 - **The mass, the areas, the drag coefficients and the jump of Kittinger:** [Dynamics of a skydiver's epic free fall](https://physicstoday.aip.org/quick-study/dynamics-of-a-skydivers-epic-free-fall), Physics Today.
 - **The air:** the [U.S. Standard Atmosphere, 1976](https://ntrs.nasa.gov/citations/19770009539) of NOAA, NASA and the U.S. Air Force.
+- **Mars:** the [Mars Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html) of NASA, for the air, its temperature and how fast it gets thinner. We kept the temperature the same at every height.
 
 **Next:** [What broke the Tacoma Narrows Bridge?](../14_what_broke_the_tacoma_narrows_bridge/what_broke_the_tacoma_narrows_bridge.md)

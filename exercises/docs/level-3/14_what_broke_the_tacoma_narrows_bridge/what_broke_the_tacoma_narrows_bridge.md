@@ -214,9 +214,11 @@ Now watch it, with [`SimpleAnimation`](../../making_an_animation.md). Show the t
 - **A damper.** Engineers sometimes hang a heavy, slow weight in a tower or a bridge. Give your bridge a damping of 0.02, while the wind takes away just as much as before. What happens to the critical wind?
 
 <details>
-<summary>An answer</summary>
+<summary>The answers</summary>
 
 - 0.93 Hz, so 21 times as stiff. The new bridge of 1950 got an open frame of steel instead of a flat wall, and openings in the road, so the wind can blow through it.
+- 56 meters, 4.6 times as wide. All that extra steel makes the bridge much heavier and more expensive, and the cables and towers must carry it.
+- It goes up from 35 to 138 km/h. Four times as much damping needs four times as much wind. That morning, the wind was only 68 km/h, so the bridge would not have started to twist.
 
 </details>
 

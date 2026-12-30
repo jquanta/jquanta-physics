@@ -86,7 +86,8 @@ public class WhyDoesASpaceshipFallOnItsBellyTest {
             Assertions.assertEquals(row[1], thrustToWeight((int) row[0], LOWEST_THROTTLE), 0.006);
             Assertions.assertEquals(row[2], thrustToWeight((int) row[0], 1), 0.006);
         }
-        Assertions.assertEquals(1, thrustToWeight(1, 0.565), 0.005);
+        // One engine carries the ship at 57% of its power
+        Assertions.assertEquals(57, 100 / thrustToWeight(1, 1), 0.5);
     }
 
     @Test

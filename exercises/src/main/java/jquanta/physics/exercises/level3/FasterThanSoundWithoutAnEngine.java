@@ -31,12 +31,24 @@ public class FasterThanSoundWithoutAnEngine {
 
     static final Duration STEP = seconds(0.01);
 
+    /** Extra challenge: the air on Mars, from the fact sheet of NASA. It is almost all carbon dioxide. */
+    static final Density MARS_AIR = new Density(0.016, Density.Unit.kg_m3);
+    static final Length MARS_SCALE_HEIGHT = new Length(11.0, Length.Unit.km);
+    static final double MARS_KELVIN = 214;
+    static final double MARS_KG_PER_MOLE = 0.04349;
+    /** The square of the speed of sound is 1.3 × gas constant × temperature ÷ mass of a mole, for carbon dioxide. */
+    static final Speed SOUND_ON_MARS = new Speed(Math.sqrt(1.3 * 8.314 * MARS_KELVIN / MARS_KG_PER_MOLE), Speed.Unit.m_s);
+
     /** The jumper at one moment. */
     record Jumper(Duration time, Length height, Speed speed) {
 
         Jumper next(Area dragArea) {
-            Speed faster = speed.add(acceleration(dragArea).multiply(STEP));
-            return new Jumper(time.add(STEP), height.subtract(faster.multiply(STEP)), faster);
+            return next(acceleration(dragArea), STEP);
+        }
+
+        Jumper next(Acceleration acceleration, Duration step) {
+            Speed faster = speed.add(acceleration.multiply(step));
+            return new Jumper(time.add(step), height.subtract(faster.multiply(step)), faster);
         }
 
         Acceleration acceleration(Area dragArea) {
@@ -94,6 +106,11 @@ public class FasterThanSoundWithoutAnEngine {
 
         // Extra challenges
         System.out.printf("The lowest start that reaches Mach 1: %.1f km%n", lowestSupersonicStart().getInUnit(Length.Unit.km));
+        List<Jumper> mars = jumpOnMars();
+        Jumper sound = firstAtSpeed(mars, SOUND_ON_MARS);
+        System.out.printf("On Mars, sound goes %.0f km/h. He gets there after %.0f s, at %.1f km, and hits the ground with %.0f km/h%n",
+                kmPerHour(SOUND_ON_MARS), sound.time().si, sound.height().getInUnit(Length.Unit.km), kmPerHour(mars.getLast().speed()));
+        System.out.printf("Top speed with steps of 1 second: %.0f km/h%n", kmPerHour(topSpeed(seconds(1))));
 
         showCharts(vacuum, jump);
     }
@@ -155,6 +172,33 @@ public class FasterThanSoundWithoutAnEngine {
             }
         }
         return high;
+    }
+
+    /** Extra challenge: the same jump, but on Mars. */
+    static List<Jumper> jumpOnMars() {
+        List<Jumper> path = new ArrayList<>();
+        Jumper jumper = new Jumper(Duration.ZERO, START, Speed.ZERO);
+        while (jumper.height().gt(Length.ZERO)) {
+            path.add(jumper);
+            Density air = MARS_AIR.scaleBy(Math.exp(-jumper.height().divide(MARS_SCALE_HEIGHT).si));
+            Acceleration braking = Fluids.drag(air, jumper.speed(), HEAD_DOWN, 1).divide(JUMPER);
+            Acceleration gravity = Gravitation.surfaceGravity(SolarSystem.MARS.mass(),
+                    SolarSystem.MARS.radius().add(jumper.height()));
+            jumper = jumper.next(gravity.subtract(braking), STEP);
+        }
+        path.add(jumper);
+        return path;
+    }
+
+    /** Extra challenge: the top speed when you take other steps. */
+    static Speed topSpeed(Duration step) {
+        Jumper jumper = new Jumper(Duration.ZERO, START, Speed.ZERO);
+        Jumper next = jumper.next(jumper.acceleration(HEAD_DOWN), step);
+        while (next.speed().gt(jumper.speed())) {
+            jumper = next;
+            next = jumper.next(jumper.acceleration(HEAD_DOWN), step);
+        }
+        return jumper.speed();
     }
 
     private static void showCharts(List<Jumper> vacuum, List<Jumper> jump) {

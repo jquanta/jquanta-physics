@@ -86,6 +86,24 @@ public class FasterThanSoundWithoutAnEngineTest {
         assertEquals(32.5, lowestSupersonicStart().getInUnit(Length.Unit.km), 0.05);
     }
 
+    @Test
+    public void testJumpOnMars() {
+        // The air on the ground of Mars is as thin as that on Earth at 31 km
+        assertEquals(MARS_AIR.si, Atmosphere.density(new Length(31, Length.Unit.km)).si, 0.0005);
+        List<Jumper> mars = jumpOnMars();
+        assertEquals(830, kmPerHour(SOUND_ON_MARS), 1);
+        Jumper sound = firstAtSpeed(mars, SOUND_ON_MARS);
+        assertEquals(64, sound.time().si, 0.5);
+        assertEquals(31.6, km(sound), 0.05);
+        assertEquals(1400, kmPerHour(mars.getLast().speed()), 50);
+    }
+
+    @Test
+    public void testOtherSteps() {
+        assertEquals(1357, kmPerHour(topSpeed(STEP)), 0.6);
+        assertEquals(1360, kmPerHour(topSpeed(seconds(1))), 0.6);
+    }
+
     private static double km(Jumper jumper) {
         return jumper.height().getInUnit(Length.Unit.km);
     }

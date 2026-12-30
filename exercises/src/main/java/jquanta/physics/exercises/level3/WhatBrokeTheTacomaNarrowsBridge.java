@@ -95,6 +95,8 @@ public class WhatBrokeTheTacomaNarrowsBridge {
         Speed design = kmPerHour(160);
         System.out.printf("To be safe at 160 km/h: %.2f Hz, so %.0f times as stiff%n", frequencyFor(design).si,
                 Math.pow(frequencyFor(design).divide(TWISTS).si, 2));
+        System.out.printf("Or %.0f m wide, so %.1f times as wide%n", widthFor(design).si, widthFor(design).divide(WIDTH).si);
+        System.out.printf("With a damping of 0.02, the critical wind is %.0f km/h%n", kmPerHour(criticalWind(0.02)));
 
         showAnimation();
     }
@@ -191,6 +193,16 @@ public class WhatBrokeTheTacomaNarrowsBridge {
     /** Extra challenge: the frequency of the twisting that makes this wind the critical one. */
     static Frequency frequencyFor(Speed wind) {
         return wind.divide(WIDTH).scaleBy(1.0 / 4);
+    }
+
+    /** Extra challenge: the width that makes this wind the critical one, with the same rhythm. */
+    static Length widthFor(Speed wind) {
+        return wind.divide(TWISTS).scaleBy(1.0 / 4);
+    }
+
+    /** Extra challenge: the wind that takes away all of this damping. It takes away as much as before. */
+    static Speed criticalWind(double damping) {
+        return CRITICAL_WIND.scaleBy(damping / DAMPING);
     }
 
     static Duration timeBelow(List<Deck> path, double degrees) {

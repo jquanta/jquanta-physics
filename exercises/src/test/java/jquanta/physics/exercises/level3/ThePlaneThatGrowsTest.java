@@ -32,6 +32,7 @@ public class ThePlaneThatGrowsTest {
         assertDegrees(344, nose(HIGH, 3));
         assertDegrees(399, nose(HIGH, CRUISE));
         assertDegrees(605, nose(Length.ZERO, CRUISE));
+        assertEquals(1050, celsius(nose(HIGH, 5)), 5);
     }
 
     @Test

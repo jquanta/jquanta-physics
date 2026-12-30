@@ -39,6 +39,10 @@ Not released yet.
 - What was rusting inside the bridge? has a new question to guess at the start: when did the rust begin?
 - Why does bright red light do nothing? has a source for the two quotes of Millikan.
 - Small corrections: the Warsaw Radio Mast was almost twice as high as the Eiffel Tower, not twice. And with rust that is half as fast, the bridge breaks in 2052, not in 2051.
+- Nine exercises of level 3, Throw a ball around the Earth and the eight from A proton that cannot escape to The plane that grows, are read again too. All of them have a guess at the start with answers to choose from.
+- The pictures of Three stars that pull at each other and Why does a plane fly a curve? don't give away the answer anymore.
+- Faster than sound, without an engine, What broke the Tacoma Narrows Bridge? and The plane that grows have answers to all their extra challenges now, such as a jump on Mars.
+- Small corrections: the magnet in the Earth is tilted about 9 degrees, not 11, and its middle is about 600 km away from the middle of the Earth. And Starship hangs still on one engine at 57% of its power, not 56%.
 - Long lines of code are broken into shorter ones, so you can read them on a phone. Five links to sources work again.
 - On many exercise pages, the names of data and of ready-made code are links now. One click shows you the numbers or the code on GitHub.
 

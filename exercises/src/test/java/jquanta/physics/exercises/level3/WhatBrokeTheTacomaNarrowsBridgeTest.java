@@ -91,4 +91,16 @@ public class WhatBrokeTheTacomaNarrowsBridgeTest {
         assertEquals(0.93, frequencyFor(kmPerHour(160)).si, 0.005);
         assertEquals(21, Math.pow(frequencyFor(kmPerHour(160)).divide(TWISTS).si, 2), 0.5);
     }
+
+    @Test
+    public void testWiderBridge() {
+        assertEquals(56, widthFor(kmPerHour(160)).si, 0.5);
+        assertEquals(4.6, widthFor(kmPerHour(160)).divide(WIDTH).si, 0.05);
+    }
+
+    @Test
+    public void testDamper() {
+        assertEquals(138, kmPerHour(criticalWind(0.02)), 0.5);
+        assertEquals(CRITICAL_WIND.si, criticalWind(DAMPING).si, 1e-9);
+    }
 }

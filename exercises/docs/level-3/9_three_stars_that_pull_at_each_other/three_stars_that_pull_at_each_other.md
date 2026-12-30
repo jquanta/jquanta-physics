@@ -2,7 +2,11 @@
 
 **Two stars go around each other forever, always in the same oval. What happens when there are three?**
 
-![On the left, three stars chase each other along one figure eight. On the right, three stars of 3, 4 and 5 Suns make a tangle of loops, until the lightest one is thrown out](three_stars.svg)
+![On the left, three stars chase each other along one figure eight. On the right, three stars of 3, 4 and 5 Suns make a tangle of loops, until one of them is thrown out](three_stars.svg)
+
+The stars closest to us are three: Alpha Centauri A, Alpha Centauri B and the small red Proxima Centauri. They are a bit more than 4 light-years away. A and B go around each other once every 80 years. In the novel *The Three-Body Problem* by Liu Cixin, aliens from Alpha Centauri come to the Earth.
+
+The book is named after a real problem. For two stars, Newton found the answer: they go around each other in an oval, forever. For three stars, nobody found a formula, and in the end mathematicians proved that there is no general one. So you can only do what a computer does: follow the stars in small steps. That sounds easy. It isn't.
 
 - **Level:** 3, from about 17 years old
 - **Physics:** gravity between several stars, energy that must stay the same, and chaos
@@ -11,11 +15,7 @@
 
 It helps if you have done [Throw a ball around the Earth](../6_throw_a_ball_around_the_earth/throw_a_ball_around_the_earth.md) and [A proton that cannot escape](../8_a_proton_that_cannot_escape/a_proton_that_cannot_escape.md) first. There you also followed something in small steps, and counted with vectors.
 
-The stars closest to us are three: Alpha Centauri A, Alpha Centauri B and the small red Proxima Centauri. They are a bit more than 4 light-years away. A and B go around each other once every 80 years. In the novel *The Three-Body Problem* by Liu Cixin, aliens from Alpha Centauri come to the Earth.
-
-The book is named after a real problem. For two stars, Newton found the answer: they go around each other in an oval, forever. For three stars, nobody found a formula, and in the end mathematicians proved that there is no general one. So you can only do what a computer does: follow the stars in small steps. That sounds easy. It isn't.
-
-Guess first: three stars of 3, 4 and 5 Suns stand still, at the corners of a triangle. They start to fall toward each other. After a while, one of them flies away and never comes back. Which one: the lightest, the heaviest, or can you not say?
+**Guess first:** three stars of 3, 4 and 5 Suns stand still, at the corners of a triangle. They start to fall toward each other. After a while, one of them flies away and never comes back. Which one: the lightest, the heaviest, or can you not say?
 
 ## The physics: everybody pulls at everybody
 
@@ -262,7 +262,7 @@ Alpha Centauri is calm, because it is built like a family: a tight pair, and a t
 - **Measured:** the masses of A and B, their oval and their round of 79.762 years. The mass of Proxima, its distance, its speed and its orbit.
 - **Calculated:** the start of the figure eight is not measured, but computed very precisely by Carles Simó. Nobody has seen a real figure eight of stars. Its stable region is small, so it would be very rare.
 - **Our choice:** A and B at their farthest point, and everything in a flat plane. One Sun and one AU for the figure eight, and Suns and AU for the triangle of 3, 4 and 5. Steps of a week, of an hour, and of 1/20,000 of a round. Thrown out means more than 20 AU, and we check once a day. A year of 365.25 days. Proxima going sideways.
-- **Our choice:** chaos makes our endings in steps 4 and 5 uncertain after the first close passes. Only the start, the closest pass, and the lightest star leaving, agree with Szebehely and Peters.
+- **Not certain:** our endings in steps 4 and 5. Because of the chaos, they depend on the tiniest detail after the first close passes. Only the start, the closest pass, and the lightest star leaving agree with Szebehely and Peters.
 - **Left out:** stars are not points. The closest pass of 61,907 km is less than the radius of the Sun, 695,700 km. Real stars of 4 and 5 Suns are even larger, so they would crash into each other.
 - **Left out:** Proxima's orbit is tilted about 30 degrees to that of A and B. And the rest of the Milky Way also pulls at a star that is so far away.
 

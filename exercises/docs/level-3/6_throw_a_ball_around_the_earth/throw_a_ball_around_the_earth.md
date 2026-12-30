@@ -15,11 +15,11 @@ Newton could only imagine it. You can do it.
 
 It helps if you have done [Land on the Moon](../1_land_on_the_moon/land_on_the_moon.md) first. There you also made a simulation in small steps.
 
-Guess first, and write it down: how fast must the ball go? And how long does it take to go around the Earth?
+**Guess first**, and write it down: how fast must the ball go: about 1, 8 or 30 kilometers per second? And how long does it take to go around the Earth: an hour and a half, 12 hours, or a whole day?
 
 ## The physics: down is not always the same direction
 
-In the basketball exercise, gravity always pointed down, and it was always equally strong. That is fine for a hoop. But the Earth is a ball:
+In [Basketball](../../level-1/4_basketball/basketball.md), gravity always pointed down, and it was always equally strong. That is fine for a hoop. But the Earth is a ball:
 
 - Gravity points to the **center** of the Earth. On the other side of the world, that is the other way.
 - It gets **weaker** if you go up.

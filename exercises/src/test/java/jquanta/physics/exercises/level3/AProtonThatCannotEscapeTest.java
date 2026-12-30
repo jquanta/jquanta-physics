@@ -171,6 +171,27 @@ public class AProtonThatCannotEscapeTest {
         assertTrue(stays.contains(String.format("%.0f", firstMillisecond.highest().si / 1000)), stays);
     }
 
+    /**
+     * The real magnet in the Earth, from the first eight numbers of the field model IGRF-14 for 2025, in nanotesla. The
+     * formulas for its middle are those of A. C. Fraser-Smith, "Centered and eccentric geomagnetic dipoles and their poles",
+     * Reviews of Geophysics 25 (1987).
+     */
+    @Test
+    public void testTheRealMagnetIsTiltedAndNotInTheMiddle() {
+        double g10 = -29350.0, g11 = -1410.3, h11 = 4545.5;
+        double g20 = -2556.2, g21 = 2950.9, h21 = -3133.6, g22 = 1648.7, h22 = -814.2;
+        double square = g10 * g10 + g11 * g11 + h11 * h11;
+        assertEquals(9.2, Math.toDegrees(Math.acos(-g10 / Math.sqrt(square))), 0.05);
+
+        double root = Math.sqrt(3);
+        double l0 = 2 * g10 * g20 + root * (g11 * g21 + h11 * h21);
+        double l1 = -g11 * g20 + root * (g10 * g21 + g11 * g22 + h11 * h22);
+        double l2 = -h11 * g20 + root * (g10 * h21 - h11 * g22 + g11 * h22);
+        double e = (l0 * g10 + l1 * g11 + l2 * h11) / (4 * square);
+        double part = Math.sqrt(Math.pow(l0 - g10 * e, 2) + Math.pow(l1 - g11 * e, 2) + Math.pow(l2 - h11 * e, 2)) / (3 * square);
+        assertEquals(600, 6371.2 * part, 10);
+    }
+
     /** What print shows for this trip. */
     private static String printed(String name, Trip trip) {
         ByteArrayOutputStream text = new ByteArrayOutputStream();

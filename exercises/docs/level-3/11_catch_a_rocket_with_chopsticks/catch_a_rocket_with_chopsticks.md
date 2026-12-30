@@ -1,6 +1,6 @@
 # Catch a rocket with chopsticks
 
-**A rocket booster as high as a 20-floor building falls from space, at four times the speed of sound. It has no legs. Can you stop it exactly between the two arms of a tower?**
+**A rocket booster as high as a 20-floor building falls from the edge of space, at four times the speed of sound. It has no legs. Can you stop it exactly between the two arms of a tower?**
 
 ![At sunrise, a silver booster of 71 meters high comes down on its flame, between the two arms of a launch tower. A dashed line shows its way back from 96 km high](booster.svg)
 
@@ -14,6 +14,8 @@ Now you fly it. You begin at the highest point, 96 km up, and you have the numbe
 - **Physics:** air drag from space to the ground, the speed of sound, thrust and weight, and the force of a catch
 - **Java:** records, interfaces, an autopilot, reading a file with real measurements, and an animation that you can zoom into
 - **You get:** an empty file, the numbers of the real flight, and pictures of the booster and the tower. You design the program yourself
+
+**Guess first:** the engines must start at exactly the right moment. Too early, and the fuel runs out. Too late, and you crash. How many seconds do you have to press the button: about 2, 15 or 60?
 
 It helps if you have done [Land on the Moon](../1_land_on_the_moon/land_on_the_moon.md) first. This is the same idea, but with air, and with a lot more rocket.
 
@@ -71,7 +73,7 @@ record Booster(Duration time, Length distance, Length height,
 }
 ```
 
-In a flight from space, only `up` changes. `Math.hypot` gives you the total speed.
+Without air, only `up` changes. `Math.hypot` gives you the total speed.
 
 </details>
 
@@ -120,20 +122,20 @@ You have just found out something that SpaceX never told you, from the numbers o
 
 Without air, you arrive at 5,276 km/h. With air, it is only about 1,300. So the air does most of the braking, and it costs no fuel at all!
 
+**Guess first:** does the air push the hardest where the booster is fastest?
+
 Let your program find out:
 
 1. How many times faster than sound does the booster go? Use `Atmosphere.machNumber`.
 2. Where does the air push the hardest, and how hard? Compare the force with the weight of the booster.
 3. If the engines stay off, where does it become slower than sound?
 
-Guess first: does the air push the hardest where the booster is fastest?
-
 <details>
 <summary>The answer</summary>
 
 1. 4.1 times.
 2. At 10.9 km, about as high as an airliner flies. The booster has already slowed down to 3,196 km/h there. But the air is much thicker than at 26 km, and that matters more. The air pushes with 14 million newtons, 5.7 times the weight of the booster.
-3. Only at about 1,280 meters. So when the engines start, it is still a little faster than sound. That is why people near the tower hear a sonic boom.
+3. Only at about 1,280 meters. So when the engines start, it is still a little faster than sound. People near the tower hear a loud sonic boom.
 
 </details>
 
