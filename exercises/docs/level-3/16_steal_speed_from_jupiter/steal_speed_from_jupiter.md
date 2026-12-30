@@ -4,7 +4,7 @@
 
 ![Voyager 1 comes toward Jupiter with 13.2 km/s, bends around it, and leaves with 23.6 km/s](voyager.svg)
 
-In 1977, a rocket launched Voyager 1, a spacecraft as heavy as a small car. When it came near Jupiter, in 1979, it had been slowing down for a year and a half, because the Sun kept pulling it back. A few weeks later, it went almost twice as fast. And that was not because of its engines.
+In 1977, a rocket launched Voyager 1, a spacecraft as heavy as a small car. When it came near Jupiter, in 1979, it had been slowing down for a year and a half, because the Sun kept pulling it back. Two months later, it went almost twice as fast. And that was not because of its engines.
 
 Today it is farther away than anything else that people ever made. In this exercise, you find out how that works. And at the end, you calculate where it is right now.
 
@@ -13,13 +13,13 @@ Today it is farther away than anything else that people ever made. In this exerc
 - **Java:** vectors, reading a file with real measurements, a simulation with steps that change their size, and an animation
 - **You get:** an empty file, and the real positions of Voyager 1, Jupiter and Saturn. You design the program yourself
 
+**Guess first:** a train comes toward you with 30 m/s, and you throw a tennis ball at it with 10 m/s. How fast does the ball come back: with 10, 40 or 70 m/s? (Only do this in your head. Never throw anything at a real train.)
+
 Do [Three stars that pull at each other](../9_three_stars_that_pull_at_each_other/three_stars_that_pull_at_each_other.md) first. You need its `Body` and its leapfrog steps again.
 
 ## Step 1: a tennis ball and a train
 
-A train of 400 tons comes toward you with 30 m/s. In your program, you throw a tennis ball of 58 grams at it, with 10 m/s.
-
-Guess first: how fast does the ball come back? Then check it with `Collisions.speedAfterBounce`. We say that no energy is lost.
+Check your guess. The train of 30 m/s weighs 400 tons, and the tennis ball of 10 m/s weighs 58 grams. How fast does the ball come back? Use `Collisions.speedAfterBounce`. We say that no energy is lost.
 
 <details>
 <summary>The answer</summary>
@@ -29,8 +29,6 @@ Guess first: how fast does the ball come back? Then check it with `Collisions.sp
 Look at it from the train. The ball comes at 10 + 30 = 40 m/s, and bounces back with 40 m/s. For the train, nothing special happens. But the train itself moves with 30 m/s, so you see 40 + 30 = 70.
 
 So: **new speed = old speed + 2 × speed of the train**. The ball stole speed from the train, and the train doesn't notice.
-
-(Only do this in your program. Never throw anything at a real train.)
 
 </details>
 
@@ -163,6 +161,8 @@ The Sun is a `Body` as well. Put it at (0, 0, 0), standing still.
 
 What went wrong? Your program is fine. But a mistake of 2,000 km at Jupiter becomes much larger after a year and a half, because Jupiter bends the path differently. We left out the moons of Jupiter, for example, and they pull too. And the real Voyager 1 corrected its path with small thrusters on the way.
 
+It also matters where you pass. Saturn made the real Voyager 1 a bit faster. In your program, it passes at the wrong place, and Saturn makes it slower: from 20.1 to 18.7 km/s.
+
 ![Voyager goes from 14 to 37 km/s at Jupiter, and leaves with 24 km/s, above the line that it needs to leave the Sun. Without Jupiter, it stays below that line, and is down to 4 km/s at 9 AU](voyager_chart.png)
 
 In this chart, 1 AU is the distance from the Earth to the Sun.
@@ -193,7 +193,7 @@ To 9.1 AU, not even as far as Saturn. After 4.4 years, it turns around and falls
 
 ## Step 8: where is it now?
 
-Start on 12 December 1980, a month after Saturn. The file has the positions of that day. You only need the Sun, Saturn and Voyager 1. How far away is it today? And how long does a radio signal need to get there?
+Start on 12 December 1980, a month after Saturn. The file has the positions of that day. You only need the Sun, Saturn and Voyager 1. How far is it from the Sun today? And how long does a radio signal need to get there?
 
 <details>
 <summary>The answer</summary>
@@ -212,9 +212,18 @@ After 46 years, you are 0.2% off. And a radio signal, at the speed of light, nee
 
 ## Extra challenges
 
-- **Brake instead.** A spacecraft that wants to go to Mercury must lose speed. Let Voyager 1 fly past the other side of Jupiter, by moving its start a little. Can you make it slower?
-- **Reach Saturn.** Change the speed of Voyager 1 on 1 January 1979 a tiny bit, by a few meters per second. Can you bring it to 184,000 km from Saturn?
+- **Brake instead.** A spacecraft that wants to go to Mercury must lose speed. Let Voyager 1 fly past the other side of Jupiter, by moving its start a few million kilometers. Can you make it slower?
+- **Reach Saturn.** Change the speed of Voyager 1 on 1 January 1979 a tiny bit. Can you bring it to 184,000 km from Saturn?
 - **Your birthday.** How far was Voyager 1 when you were born?
+
+<details>
+<summary>The answers</summary>
+
+- **Brake instead:** yes. We took 3 million kilometers off the x of its start. Then it passes in front of Jupiter, and not behind it, at 1.26 million km. On 11 April 1979, it goes only 2.1 km/s. After that, it falls toward the Sun, until it is five times closer to the Sun than Mercury.
+- **Reach Saturn:** it goes 14 km/s, and with only 0.765 m/s less, it comes to 183,000 km. When you walk, you go faster than that! With 0.59 m/s less, it comes almost as close, but on the other side. There, Saturn brakes it to 12 km/s.
+- **Your birthday:** on 1 January 2010, it was 16.80 billion km from the Sun. On 1 January 2012, it was 17.87 billion km, and on 1 January 2014 18.95 billion km. So for every year, add 0.54 billion km.
+
+</details>
 
 Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
 

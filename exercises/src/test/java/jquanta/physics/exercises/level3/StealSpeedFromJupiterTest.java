@@ -1,8 +1,12 @@
 package jquanta.physics.exercises.level3;
 
+import jquanta.physics.space.Body;
 import jquanta.physics.space.SolarSystem;
+import org.djunits.quantity.Duration;
+import org.djunits.quantity.Length;
 import org.djunits.quantity.Mass;
 import org.djunits.quantity.Speed;
+import org.djunits.vecmat.d3.Vector3;
 import org.junit.jupiter.api.Test;
 
 import java.time.LocalDate;
@@ -87,6 +91,61 @@ public class StealSpeedFromJupiterTest {
         assertEquals(25.89e9, km(now.distance(0)), 0.01e9);
         assertEquals(173, au(now.distance(0)), 0.5);
         assertSpeed(16.94, now.speed());
+    }
+
+    /** In the simulation, Voyager 1 passes Saturn at the wrong place, and gets slower. */
+    @Test
+    public void testSaturnBrakes() {
+        Duration atSaturn = closest(PATH, 2).time();
+        assertSpeed(20.1, at(PATH, atSaturn.subtract(days(30))).speed(), 0.05);
+        assertSpeed(18.7, at(PATH, atSaturn.add(days(30))).speed(), 0.05);
+        assertTrue(speedSeenFrom(sun(), VOYAGER_AFTER_SATURN).gt(speedSeenFrom(sun(), VOYAGER_BEFORE_SATURN)));
+    }
+
+    @Test
+    public void testBrakeInstead() {
+        List<Sky> path = follow(startMoved(km(-3e6)), days(1100));
+        Sky atJupiter = closest(path, 1);
+        assertEquals(1.26e6, km(atJupiter.distance(1)), 0.005e6);
+        assertTrue(ahead(atJupiter) > 0);
+        assertTrue(ahead(closest(PATH, 1)) < 0);
+        Sky braked = at(path, days(100));
+        assertEquals(LocalDate.of(1979, 4, 11), START.plusDays(100));
+        assertSpeed(2.1, braked.speed(), 0.05);
+        assertTrue(braked.speed().lt(escapeSpeed(braked.voyager())));
+        double closestToSun = path.stream().mapToDouble(sky -> au(sky.distance(0))).min().orElseThrow();
+        assertEquals(5, au(SolarSystem.MERCURY.orbitRadius()) / closestToSun, 0.5);
+    }
+
+    /** More than zero if Voyager 1 is in front of Jupiter, and less than zero if it is behind it. */
+    private static double ahead(Sky sky) {
+        Body jupiter = sky.bodies().get(1);
+        Vector3.Col<Length> place = sky.voyager().position().subtract(jupiter.position());
+        Vector3.Col<Speed> velocity = jupiter.velocity();
+        return place.xSi() * velocity.xSi() + place.ySi() * velocity.ySi() + place.zSi() * velocity.zSi();
+    }
+
+    @Test
+    public void testReachSaturn() {
+        assertSpeed(14, VOYAGER_AT_START.velocity().normL2(), 0.5);
+        Sky near = closest(follow(startFaster(new Speed(-0.765, Speed.Unit.m_s)), days(700)), 2);
+        assertEquals(183_000, km(near.distance(2)), 1000);
+
+        List<Sky> otherSide = follow(startFaster(new Speed(-0.59, Speed.Unit.m_s)), days(720));
+        Sky nearToo = closest(otherSide, 2);
+        assertEquals(190_000, km(nearToo.distance(2)), 5000);
+        assertSpeed(12, at(otherSide, nearToo.time().add(days(30))).speed(), 0.5);
+    }
+
+    @Test
+    public void testBirthday() {
+        assertEquals(16.80e9, km(on(LocalDate.of(2010, 1, 1)).distance(0)), 0.005e9);
+        assertEquals(17.87e9, km(on(LocalDate.of(2012, 1, 1)).distance(0)), 0.005e9);
+        assertEquals(18.95e9, km(on(LocalDate.of(2014, 1, 1)).distance(0)), 0.005e9);
+    }
+
+    private static Sky at(List<Sky> path, Duration time) {
+        return path.stream().filter(sky -> !sky.time().lt(time)).findFirst().orElseThrow();
     }
 
     private static void assertSpeed(double expected, Speed speed) {

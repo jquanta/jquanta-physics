@@ -93,6 +93,10 @@ public class WhereDoYouParkASpaceTelescope {
             System.out.printf("Start %.0f km off: 10,000 km off after %.0f days, and 100,000 km after %.0f days%n", off,
                     days(whenOff(flight, parking, km(10_000))), days(whenOff(flight, parking, km(100_000))));
         }
+        for (double off : new double[] {-1000, -100, 0, 100, 1000}) {
+            System.out.printf("Start %.0f km off: after 150 days, it is %.2f million km away%n", off,
+                    km(follow(park(parking.add(km(off))), days(150)).getLast().distance()) / 1e6);
+        }
         driftChart(parking).show();
 
         // Step 4

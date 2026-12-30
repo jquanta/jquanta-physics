@@ -43,6 +43,11 @@ Not released yet.
 - The pictures of Three stars that pull at each other and Why does a plane fly a curve? don't give away the answer anymore.
 - Faster than sound, without an engine, What broke the Tacoma Narrows Bridge? and The plane that grows have answers to all their extra challenges now, such as a jump on Mars.
 - Small corrections: the magnet in the Earth is tilted about 9 degrees, not 11, and its middle is about 600 km away from the middle of the Earth. And Starship hangs still on one engine at 57% of its power, not 56%.
+- The last nine exercises of level 3, from Steal speed from Jupiter to When does a wind turbine get tired?, are read again too. All of them have a guess at the start with answers to choose from.
+- Steal speed from Jupiter has answers to its extra challenges now: brake at Jupiter, reach Saturn with a change of less than 1 m/s, and see how far Voyager 1 was on your birthday.
+- Who steals the energy? shows which decays your own program finds, and why nobody has ever seen some of them.
+- Where do you park a space telescope? tells how far the telescope is after 150 days for every place where you park it.
+- Small corrections: The student who asked tells it better now, because the engineer had looked at wind from other directions before. And a stiff wind turbine lives 178 years, not 177.
 - Long lines of code are broken into shorter ones, so you can read them on a phone. Five links to sources work again.
 - On many exercise pages, the names of data and of ready-made code are links now. One click shows you the numbers or the code on GitHub.
 

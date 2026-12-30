@@ -77,4 +77,18 @@ public class WhoStealsTheEnergyTest {
         assertEquals(0.11, slow, 0.005);
         assertEquals(230_000, 1 / arrives(), 5_000);
     }
+
+    @Test
+    public void testYourOwnDecay() {
+        Decay pair = new Decay(Particle.PHOTON, Particle.ELECTRON, Particle.POSITRON);
+        assertTrue(pair.balances());
+        assertEquals(-1.022, inMev(pair.energy()), 0.0005);
+
+        assertEquals(List.of(
+                new Decay(Particle.MUON, Particle.ELECTRON, Particle.PHOTON),
+                new Decay(Particle.PION, Particle.ELECTRON, Particle.POSITRON),
+                new Decay(Particle.PION, Particle.POSITRON, Particle.MUON),
+                new Decay(Particle.PION, Particle.NEUTRINO, Particle.ANTINEUTRINO),
+                new Decay(Particle.PION, Particle.PHOTON, Particle.PHOTON)), possibleIntoTwo());
+    }
 }

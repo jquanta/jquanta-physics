@@ -4,7 +4,7 @@
 
 ![The Sun, the Earth, and a space telescope 1.5 million kilometers behind the Earth](webb.svg)
 
-Webb looks at the heat of the first stars. So the telescope itself must be ice-cold, colder than −223 °C. But the Sun, the Earth and the Moon are all warm. Close to the Earth, Webb would need a parasol on every side.
+Webb looks for the light of the first stars. When it gets here, it is infrared: you can't see it, but it is the kind of light that you feel as heat. Everything warm gives infrared light, also a telescope. So Webb itself must be ice-cold, colder than −223 °C. But the Sun, the Earth and the Moon are all warm. Close to the Earth, Webb would need a parasol on every side.
 
 There is one place where the Sun, the Earth and the Moon are always on the same side. Then one parasol is enough. In this exercise you find that place, you find out what is wrong with it, and in the end you fly an orbit that looks a lot like the real one.
 
@@ -47,7 +47,7 @@ Search between 100,000 km and 10 million km, and halve the piece again and again
 <details>
 <summary>The answer</summary>
 
-**1,501,500 km**, four times as far as the Moon. That is where the "1.5 million kilometers" in the news comes from.
+**1,501,500 km**, almost four times as far as the Moon. That is where the "1.5 million kilometers" in the news comes from.
 
 </details>
 
@@ -103,7 +103,15 @@ Now the Earth is always at (0, 0), and the Sun is always on the left.
 
 ![Four lines start together at 1.5 million km. After 100 days they bend away: too far goes farther, and too close comes closer](drift_chart.png)
 
-At first, it seems to work. But 1,000 km too far becomes 10,000 km after 62 days, and 100,000 km after 116 days. Every 16 days, the mistake gets twice as large. If you parked too close, you fall toward the Earth.
+| You park it | After 150 days |
+|---|---|
+| 1,000 km too close | 1.08 million km |
+| 100 km too close | 1.47 million km |
+| **At the point** | **1.51 million km** |
+| 100 km too far | 1.54 million km |
+| 1,000 km too far | 1.86 million km |
+
+At the point, it seems to work. But 1,000 km too far becomes 10,000 km after 62 days, and 100,000 km after 116 days. Every 16 days, the mistake gets twice as large. If you parked too close, you fall toward the Earth.
 
 Compare it with a ball. The ball isn't in a bowl, but on top of a hill. You can put it there, but it won't stay by itself.
 
@@ -195,7 +203,7 @@ How does it go around nothing? Seen from the Sun, it doesn't. It just goes aroun
 - **A bowl instead of a hill.** Park the telescope on the orbit of the Earth, but 60 degrees ahead of it. That is L4. Make a mistake of 1,000 km again. What happens in 300 days?
 
 <details>
-<summary>Some answers</summary>
+<summary>The answers</summary>
 
 - **With the Moon:** 1,507,700 km, about 6,000 km farther.
 - **The other side:** 1,491,600 km from the Earth, almost as far as L2. There, the Earth pulls *against* the Sun, so the telescope goes around slower than a planet would.

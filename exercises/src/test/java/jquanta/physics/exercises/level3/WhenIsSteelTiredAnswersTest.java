@@ -63,6 +63,6 @@ public class WhenIsSteelTiredAnswersTest {
     @Test
     public void testExtraChallenges() {
         assertEquals(70, life(OURS, 1 / 1.1), 0.5);
-        assertEquals(177, life(hertz(0.26)), 1);
+        assertEquals(178, life(hertz(0.26)), 0.5);
     }
 }

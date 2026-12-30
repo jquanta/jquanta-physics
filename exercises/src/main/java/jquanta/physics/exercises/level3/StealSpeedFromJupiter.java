@@ -142,9 +142,20 @@ public class StealSpeedFromJupiter {
 
         // Step 8
         for (LocalDate date : new LocalDate[] {LocalDate.of(2012, 8, 25), LocalDate.of(2026, 12, 28)}) {
-            Sky then = follow(leavingSaturn(), days(ChronoUnit.DAYS.between(AFTER_SATURN, date))).getLast();
+            Sky then = on(date);
             System.out.printf("On %s: %.2f billion km, %.1f AU, with %.2f km/s. Light takes %.1f hours%n", date,
                     km(then.distance(0)) / 1e9, au(then.distance(0)), kmPerSecond(then.speed()), then.distance(0).si / 299_792_458 / 3600);
+        }
+
+        // Extra challenges
+        Sky braked = follow(startMoved(km(-3e6)), days(100)).getLast();
+        System.out.printf("On the other side of Jupiter, it brakes to %.1f km/s%n", kmPerSecond(braked.speed()));
+        for (double extra : new double[] {-0.765, -0.59}) {
+            Sky near = closest(follow(startFaster(new Speed(extra, Speed.Unit.m_s)), days(730)), 2);
+            System.out.printf("With %.3f m/s more, it comes to %.0f km from Saturn%n", extra, km(near.distance(2)));
+        }
+        for (int year : new int[] {2010, 2012, 2014}) {
+            System.out.printf("On 1 January %d: %.2f billion km%n", year, km(on(LocalDate.of(year, 1, 1)).distance(0)) / 1e9);
         }
 
         speedChart(path, alone).show();
@@ -220,6 +231,29 @@ public class StealSpeedFromJupiter {
 
     static Sky leavingSaturn() {
         return new Sky(Duration.ZERO, List.of(sun(), SATURN_AFTER, VOYAGER_AFTER_SATURN));
+    }
+
+    /** Step 8: where everything is on a day after Saturn. */
+    static Sky on(LocalDate date) {
+        return follow(leavingSaturn(), days(ChronoUnit.DAYS.between(AFTER_SATURN, date))).getLast();
+    }
+
+    /** Extra challenge: Voyager 1 starts a bit farther along the x-axis. */
+    static Sky startMoved(Length x) {
+        Vector3.Col<Length> place = VOYAGER_AT_START.position().add(Vector3.Col.of(km(x), 0, 0, Length.Unit.km));
+        return startWith(new Body(VOYAGER, place, VOYAGER_AT_START.velocity()));
+    }
+
+    /** Extra challenge: Voyager 1 starts a bit faster, in the same direction. */
+    static Sky startFaster(Speed extra) {
+        Vector3.Col<Speed> velocity = VOYAGER_AT_START.velocity();
+        double times = 1 + extra.divide(velocity.normL2()).si;
+        return startWith(new Body(VOYAGER, VOYAGER_AT_START.position(), Vector3.Col.of(velocity.xSi() * times,
+                velocity.ySi() * times, velocity.zSi() * times, Speed.Unit.m_s)));
+    }
+
+    private static Sky startWith(Body voyager) {
+        return new Sky(Duration.ZERO, List.of(sun(), JUPITER_AT_START, SATURN_AT_START, voyager));
     }
 
     static List<Sky> follow(Sky start, Duration until) {

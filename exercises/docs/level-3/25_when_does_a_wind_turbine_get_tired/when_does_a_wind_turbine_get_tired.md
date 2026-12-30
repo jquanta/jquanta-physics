@@ -13,7 +13,7 @@ This is *fatigue*. At a weld, there is always a tiny crack. Each time that the s
 - **Java:** a method with two rules, powers, sums over many waves, and a search
 - **You get:** a rule for tired steel, and `Oscillations.drivenSwing` from the library
 
-Guess first: which waves wear out the turbine the most? The small ones that come all day, those of 3 meters, or the few giants of 10 meters?
+**Guess first:** which waves wear out the turbine the most: the small ones that come all day, those of 3 to 4 meters, or the few giants of 10 meters?
 
 ## Step 1: count the waves
 
@@ -215,10 +215,10 @@ Take ten paper clips of the same kind, and unfold them. Bend some of them back a
 - **Another sea.** In the Mediterranean, the waves are lower, but they come faster. Make your own sea. When is it worse than the North Sea?
 
 <details>
-<summary>Some answers</summary>
+<summary>The answers</summary>
 
 - **More steel:** 70 years. With 10% more steel, you get almost 50% more life.
-- **A stiff turbine:** 177 years.
+- **A stiff turbine:** 178 years.
 - **Another sea:** if the waves come every 4.5 seconds, that's 0.22 times each second: exactly the rhythm of the turbine. Then even low waves are bad.
 
 </details>

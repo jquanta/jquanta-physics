@@ -23,7 +23,7 @@ After that, engineers looked at the damaged buildings. How many were almost gone
 - **Java:** a simulation in small steps, records, and one method for many questions
 - **You get:** the ground of Mexico City, and a building that swings
 
-Guess first: which building feels an earthquake of 2 seconds the most? One of 5, 10 or 20 floors?
+**Guess first:** the ground swings back and forth in 2 seconds. Which building feels that the most: one of 5, 10 or 20 floors?
 
 ## Step 1: a building has a rhythm
 
@@ -131,7 +131,7 @@ if (Math.abs(leans) > furthest) {
 <details>
 <summary>What the chart should look like</summary>
 
-![A chart of the damage against the number of floors. For weak buildings, it jumps from 1 to 16 at 9 floors, and then goes down slowly to below 1 at 29 floors. For stronger buildings, it jumps to 6 at 13 floors](damage_chart.png)
+![A chart of the damage against the number of floors. For weak buildings, it jumps from 1 to 16 at 9 floors, and then goes down slowly to below 1 at 29 floors. For stronger buildings, it jumps to more than 6 at 13 floors](damage_chart.png)
 
 `damageChart().show()` draws it.
 
@@ -198,7 +198,7 @@ The tower of 44 floors, the Torre Latinoamericana, had been through a strong ear
 - **Softer rubber.** Can you make a hospital that is safe on the mud, with rubber? How slowly must it swing?
 
 <details>
-<summary>Some answers</summary>
+<summary>The answers</summary>
 
 - **Stronger buildings:** only 13 to 15 floors.
 - **More damping:** 50% instead of 99%. That's why towers in earthquake countries have dampers.

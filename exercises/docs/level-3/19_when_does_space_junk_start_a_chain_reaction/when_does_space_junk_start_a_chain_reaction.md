@@ -13,7 +13,7 @@ In 1978, Donald Kessler of NASA had already warned that this could become a chai
 - **Java:** records with methods, a simulation of a hundred years, random numbers, and charts
 - **You get:** an empty file. You design the program yourself
 
-Guess first: a satellite breaks at 550 km high, and another one at 1000 km. How long do the pieces stay up there?
+**Guess first:** a satellite breaks at 550 km high, and another one at 1000 km. How much longer do the pieces of the highest one stay up there: twice as long, 20 times as long, or more than 200 times as long?
 
 ## Step 1: how dangerous is a marble?
 
@@ -130,7 +130,7 @@ At 550 km, the air cleans up. At 1000 km, there is no cleaner, and a few hundred
 
 ## Step 5: a hundred years
 
-Simulate it. In a layer with 1,000 satellites, two have just hit each other. For every broken satellite, a new one is launched. How many pieces are there after 10, 50 and 100 years, at 550, 800 and 1000 km?
+Simulate it. In a layer with 1,000 satellites, two have just hit each other. They weighed 1,000 kg together, so with the rule of step 3, that makes 912 pieces. For every broken satellite, a new one is launched. How many pieces are there after 10, 50 and 100 years, at 550, 800 and 1000 km?
 
 <details>
 <summary>Hint</summary>
@@ -177,7 +177,7 @@ With `new Random(1)`, you get the same dice every time. That's handy for finding
 <details>
 <summary>The answer</summary>
 
-![Five lines start together at 912 pieces. One gets to 5,000, and another one only goes down](futures_chart.png)
+![Five lines start together at 912 pieces. One gets to more than 5,000, and another one only goes down](futures_chart.png)
 
 Your numbers will be different, because your dice are. Ours were:
 
@@ -226,7 +226,7 @@ This is a model to understand the idea, not to predict the future.
 - **A sail.** Give the dead satellite a sail of 50 m² at 800 km. How fast does it fall now?
 
 <details>
-<summary>Some answers</summary>
+<summary>The answers</summary>
 
 - **Stop launching:** it doesn't help enough. After 200 years, there are 121,000 pieces.
 - **Clean up:** half as many satellites. Then every number in the formula is half as large. With half the mass, each satellite still makes 59% of the pieces.

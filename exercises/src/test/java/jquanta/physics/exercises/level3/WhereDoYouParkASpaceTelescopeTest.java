@@ -43,6 +43,16 @@ public class WhereDoYouParkASpaceTelescopeTest {
     }
 
     @Test
+    public void testAfter150Days() {
+        double[] off = {-1000, -100, 0, 100, 1000};
+        double[] expected = {1.08, 1.47, 1.51, 1.54, 1.86};
+        for (int i = 0; i < off.length; i++) {
+            assertEquals(expected[i], km(follow(park(PARKING.add(km(off[i]))), days(150)).getLast().distance()) / 1e6, 0.005);
+        }
+        assertEquals(3.9, PARKING.divide(SolarSystem.MOON.orbitRadius()).si, 0.05);
+    }
+
+    @Test
     public void testRescue() {
         Flight late = park(PARKING.add(km(1000)));
         for (double expected : new double[] {0.72, 1.76, 4.32, 10.57, 25.73}) {

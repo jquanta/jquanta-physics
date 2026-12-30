@@ -229,7 +229,7 @@ First calculate how many of those protons are in a cubic meter of water. The uni
 <details>
 <summary>The answer</summary>
 
-**251 light years** of water. For an antineutrino, the Earth is as clear as glass.
+**251 light-years** of water. For an antineutrino, the Earth is as clear as glass.
 
 </details>
 
@@ -256,9 +256,20 @@ There is something else to learn. Two things were possible: a law that had alway
 - **Fifteen minutes.** Use `Decay` from the library, in `jquanta.physics.modern`. A neutron has a half-life of 608 seconds. A neutron from the Sun with 1 MeV needs about three hours to get here. Which part arrives?
 
 <details>
-<summary>Some answers</summary>
+<summary>The answers</summary>
 
 - **Slow electrons:** 11%.
+- **Your own decay:** a photon that becomes an electron and a positron. The books balance, but it costs 1.022 MeV. A loose photon can't do that by itself. Your program finds five decays into two particles that are possible:
+
+  | Before | After |
+  |---|---|
+  | muon | electron, photon |
+  | pion | photon, photon |
+  | pion | electron, positron |
+  | pion | neutrino, antineutrino |
+  | pion | muon, positron |
+
+  A pion almost always becomes two photons, and very rarely an electron and a positron. The other three, nobody has ever seen. For the muon, scientists in Switzerland really looked: if it happens at all, it is less than once in 6 million million times. So a book is missing in our program. An electron and a muon each have their *own* lepton number.
 - **Fifteen minutes:** three hours is almost 18 half-lives, so about 1 in 230,000.
 
 </details>
@@ -268,9 +279,10 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 ## Where the numbers come from
 
 - **The letter:** [Pauli's letter of 4 December 1930](https://www.pp.rhul.ac.uk/~ptd/TEACHING/PH2510/pauli-letter.html), in English.
-- **The experiment of 1927:** Allan Franklin, [a history of the neutrino](https://apc.u-paris.fr/APC_CS/Conferences/neutrino_history2018/proceedings/franklin.pdf) (2018).
+- **The experiment of 1927:** Allan Franklin, [The Machine Speaks Falsely](https://www.colorado.edu/physics/sites/default/files/attached-files/themachinespeaksfalsely.pdf) (2010), page 9 to 12. The 1.05 MeV: [the introduction of a thesis](https://arxiv.org/abs/1006.0960) (2010), which tells the story of the neutrino.
 - **The neutron:** [Free neutron decay](https://en.wikipedia.org/wiki/Free_neutron_decay) on Wikipedia.
 - **The formula of step 5:** [Beta decay](https://en.wikipedia.org/wiki/Beta_decay) on Wikipedia, without the correction for the pull of the proton.
+- **The decays of the pion:** [Pion](https://en.wikipedia.org/wiki/Pion) on Wikipedia. The muon that nobody has seen: [the MEG II experiment](https://arxiv.org/abs/2504.15711) (2025).
 - **The catch, and the target:** [Cowan–Reines neutrino experiment](https://en.wikipedia.org/wiki/Cowan%E2%80%93Reines_neutrino_experiment) on Wikipedia.
 
 **Next:** [One electron, two slits](../22_one_electron_two_slits/one_electron_two_slits.md)

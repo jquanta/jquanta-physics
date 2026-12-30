@@ -7,6 +7,7 @@ import jquanta.physics.particles.Particle;
 import jquanta.physics.space.SolarSystem;
 import org.djunits.quantity.*;
 
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
 import java.util.function.ToIntFunction;
@@ -99,6 +100,7 @@ public class WhoStealsTheEnergy {
         // Extra challenges
         System.out.printf("Below 0.1 MeV: %.0f%%%n", 100 * DoubleStream.generate(() -> throwEnergy(random)).limit(100_000)
                 .filter(energy -> energy < 0.1).count() / 100_000.0);
+        possibleIntoTwo().forEach(decay -> System.out.println("Possible: " + decay.before() + " to " + decay.after()));
         System.out.printf("Neutrons from the Sun that arrive: 1 in %.0f%n", 1 / arrives());
     }
 
@@ -171,6 +173,23 @@ public class WhoStealsTheEnergy {
         double protons = 2 * new Mass(1000, Mass.Unit.kg).divide(new Mass(18.015, Mass.Unit.Da)).si;
         double target = 6.3e-48;
         return new Length(1 / (protons * target), Length.Unit.m);
+    }
+
+    /** Extra challenge: all decays into two particles that are possible, if you believe our three books. */
+    static List<Decay> possibleIntoTwo() {
+        List<Decay> possible = new ArrayList<>();
+        for (Particle before : Particle.values()) {
+            for (Particle one : Particle.values()) {
+                for (Particle other : Particle.values()) {
+                    Decay decay = new Decay(before, one, other);
+                    // Electron and photon is the same as photon and electron
+                    if (one.compareTo(other) <= 0 && decay.possible()) {
+                        possible.add(decay);
+                    }
+                }
+            }
+        }
+        return possible;
     }
 
     /** Extra challenge: which part of the neutrons with 1 MeV gets from the Sun to the Earth. */
