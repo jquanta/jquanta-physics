@@ -13,6 +13,8 @@ You are going to write a *simulation*: a program that follows the ball on its wa
 
 It helps if you have done [The race](../1_the_race/the_race.md) and [Sink or float?](../2_sink_or_float/sink_or_float.md) first.
 
+**Guess first:** on the Moon, gravity is 6 times as weak as on Earth. Does the ball also fall 6 times as long?
+
 ## The physics: gravity
 
 When you let go of a ball, it doesn't fall at the same speed all the time. Gravity keeps pulling, so it goes faster and faster. On Earth, its speed goes up by 9.8 m/s *every second*:
@@ -26,9 +28,9 @@ When you let go of a ball, it doesn't fall at the same speed all the time. Gravi
 
 Speeding up like this is called *acceleration*. You write it as 9.8 m/s²: "9.8 meters per second, every second".
 
-Does a heavy ball fall faster than a light one? For almost 2000 years, most people thought so. But in 1586, Simon Stevin and his friend Jan Cornets de Groot dropped two balls of lead from a church tower in Delft. One was ten times as heavy as the other, and they landed at the same time.
+Does a heavy ball fall faster than a light one? For almost 2000 years, most people thought so. But around 1586, Simon Stevin and his friend Jan Cornets de Groot dropped two balls of lead from a church tower in Delft. One was ten times as heavy as the other, and they landed at the same time.
 
-In 1971, the astronaut David Scott did it again on the Moon, with a hammer and a feather. They landed at the same time as well. On Earth, the air slows the feather down. We leave out the air in this exercise.
+In 1971, the astronaut David Scott did it again on the Moon, with a hammer and a feather. They landed at the same time as well. On Earth, the air slows the feather down. We leave out the air in this exercise. At the end, you see how much that matters.
 
 ## First on paper
 
@@ -207,7 +209,7 @@ Is that faster than a car in the city?
 
 ## Step 7: to the Moon
 
-On the Moon, gravity is much weaker: 1.6 m/s². First guess: how long does the ball fall from the same tower? Then use your method to find out.
+On the Moon, gravity is much weaker: 1.6 m/s². How long does the ball fall from the same tower? Use your method to find out, and look at your guess again.
 
 <details>
 <summary>The answers</summary>
@@ -216,6 +218,8 @@ On the Moon, gravity is much weaker: 1.6 m/s². First guess: how long does the b
 |---|---|---|
 | Earth | 2.66 seconds | about 94 km/h |
 | Moon | 6.6 seconds | about 38 km/h |
+
+Gravity is 6 times as weak, but the ball falls only 2.5 times as long. How is that possible? A ball that falls longer also gets more time to speed up. So it catches up a bit.
 
 </details>
 
@@ -259,12 +263,48 @@ In every half second, the ball falls further than in the one before. That is wha
 
 </details>
 
+## How sure is this?
+
+**From real sources:** the height of the tower, and the gravity on the Earth and the Moon.
+
+**Left out:** the air. Is that allowed? It depends on your ball! The library can follow a ball through the air. This is what it says for the same tower:
+
+| Ball | Falls for | Lands with |
+|---|---|---|
+| Your program, no air | 2.66 s | 94 km/h |
+| Lead, 8 cm wide | 2.67 s | 93 km/h |
+| Basketball | 3.0 s | 67 km/h |
+| Table tennis ball | 4.8 s | 30 km/h |
+
+So for a heavy ball of lead your answer is almost perfect, but for a basketball it is not. With air, a heavy ball really does land first. Stevin and De Groot were clever: they used lead, and their tower was only about 9 meters high. Then you can't see the difference.
+
+On the Moon there is no air. There, your program is right for every ball, and even for a feather.
+
+**Never try this from a real tower.** Even a small ball can hurt somebody badly.
+
 ## Extra challenges
 
 - Gravity is 3.7 m/s² on Mars and 24.8 m/s² on Jupiter. Add them to your chart.
 - How high must a tower be, if the ball should fall for exactly 5 seconds on Earth? Try different heights, or let a loop search for you.
 - What if you don't drop the ball, but throw it *up* at 10 m/s first? You only have to change one line in your loop method. What speed does the ball start with?
 
+<details>
+<summary>Some answers</summary>
+
+- On Mars it falls for 4.3 seconds, and on Jupiter for 1.7 seconds. On Jupiter it lands with 150 km/h. (There is no ground on Jupiter, so imagine one.)
+- About 122.5 meters.
+- The speed starts at -10 m/s, because in this program *down* is plus. The ball first goes up to almost 40 meters. It lands after 3.9 seconds with 100 km/h.
+
+</details>
+
 Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
 
-**You now know everything you need for the big one:** the [basketball exercise](../4_basketball/basketball.md). That is also a ball that falls, but this time it flies forward as well.
+## Where the numbers come from
+
+- **The tower:** 34.8 meters, from [Rundetaarn](https://en.wikipedia.org/wiki/Rundetaarn) on Wikipedia.
+- **Stevin and De Groot:** [Delft tower experiment](https://en.wikipedia.org/wiki/Delft_tower_experiment) on Wikipedia. The balls fell 30 feet, which is about 9 meters.
+- **The hammer and the feather:** [Apollo 15](https://en.wikipedia.org/wiki/Apollo_15) on Wikipedia.
+- **The gravity:** the [planetary fact sheets](https://nssdc.gsfc.nasa.gov/planetary/factsheet/) of NASA, rounded.
+- **The falls through air:** calculated with [`Flight`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/simulation/Flight.java) from the library. You use it yourself in [The impossible throw](../5_the_impossible_throw/the_impossible_throw.md).
+
+**Next:** [Basketball](../4_basketball/basketball.md). You now know everything you need for this big one. It is also a ball that falls, but this time it flies forward as well.

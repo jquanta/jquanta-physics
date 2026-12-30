@@ -151,6 +151,8 @@ code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
 code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
 code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+
+@media print { :root, :root[data-theme] { color-scheme: light only; } }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -177,6 +179,8 @@ and your own test</li>
 <p>It helps if you have done <a href="../1_the_race/the_race.html">The
 race</a> and <a href="../2_sink_or_float/sink_or_float.html">Sink or
 float?</a> first.</p>
+<p><strong>Guess first:</strong> on the Moon, gravity is 6 times as weak
+as on Earth. Does the ball also fall 6 times as long?</p>
 <h2 id="the-physics-gravity">The physics: gravity</h2>
 <p>When you let go of a ball, it doesn&#39;t fall at the same speed all the
 time. Gravity keeps pulling, so it goes faster and faster. On Earth, its
@@ -210,14 +214,14 @@ speed goes up by 9.8 m/s <em>every second</em>:</p>
 <p>Speeding up like this is called <em>acceleration</em>. You write it
 as 9.8 m/s²: &quot;9.8 meters per second, every second&quot;.</p>
 <p>Does a heavy ball fall faster than a light one? For almost 2000
-years, most people thought so. But in 1586, Simon Stevin and his friend
-Jan Cornets de Groot dropped two balls of lead from a church tower in
-Delft. One was ten times as heavy as the other, and they landed at the
-same time.</p>
+years, most people thought so. But around 1586, Simon Stevin and his
+friend Jan Cornets de Groot dropped two balls of lead from a church
+tower in Delft. One was ten times as heavy as the other, and they landed
+at the same time.</p>
 <p>In 1971, the astronaut David Scott did it again on the Moon, with a
 hammer and a feather. They landed at the same time as well. On Earth,
-the air slows the feather down. We leave out the air in this
-exercise.</p>
+the air slows the feather down. We leave out the air in this exercise.
+At the end, you see how much that matters.</p>
 <h2 id="first-on-paper">First on paper</h2>
 <p>Follow the ball yourself, in steps of 1 second. Let&#39;s say that its
 speed goes up by 10 m/s every second, because that is easier. In every
@@ -429,9 +433,9 @@ seconds the ball falls. So you can calculate the speed at the end. Print
 it in km/h, like you did for Usain Bolt.</p>
 <p>Is that faster than a car in the city?</p>
 <h2 id="step-7-to-the-moon">Step 7: to the Moon</h2>
-<p>On the Moon, gravity is much weaker: 1.6 m/s². First guess: how long
-does the ball fall from the same tower? Then use your method to find
-out.</p>
+<p>On the Moon, gravity is much weaker: 1.6 m/s². How long does the ball
+fall from the same tower? Use your method to find out, and look at your
+guess again.</p>
 <details>
 <summary>The answers</summary>
 
@@ -456,6 +460,9 @@ out.</p>
 </tr>
 </tbody>
 </table>
+<p>Gravity is 6 times as weak, but the ball falls only 2.5 times as
+long. How is that possible? A ball that falls longer also gets more time
+to speed up. So it catches up a bit.</p>
 </details>
 
 <h2 id="step-8-draw-it">Step 8: draw it</h2>
@@ -492,6 +499,51 @@ That is what <em>faster and faster</em> looks like. On the Moon it
 happens too, but much more slowly.</p>
 </details>
 
+<h2 id="how-sure-is-this">How sure is this?</h2>
+<p><strong>From real sources:</strong> the height of the tower, and the
+gravity on the Earth and the Moon.</p>
+<p><strong>Left out:</strong> the air. Is that allowed? It depends on
+your ball! The library can follow a ball through the air. This is what
+it says for the same tower:</p>
+<table>
+<thead>
+<tr>
+<th>Ball</th>
+<th>Falls for</th>
+<th>Lands with</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Your program, no air</td>
+<td>2.66 s</td>
+<td>94 km/h</td>
+</tr>
+<tr>
+<td>Lead, 8 cm wide</td>
+<td>2.67 s</td>
+<td>93 km/h</td>
+</tr>
+<tr>
+<td>Basketball</td>
+<td>3.0 s</td>
+<td>67 km/h</td>
+</tr>
+<tr>
+<td>Table tennis ball</td>
+<td>4.8 s</td>
+<td>30 km/h</td>
+</tr>
+</tbody>
+</table>
+<p>So for a heavy ball of lead your answer is almost perfect, but for a
+basketball it is not. With air, a heavy ball really does land first.
+Stevin and De Groot were clever: they used lead, and their tower was
+only about 9 meters high. Then you can&#39;t see the difference.</p>
+<p>On the Moon there is no air. There, your program is right for every
+ball, and even for a feather.</p>
+<p><strong>Never try this from a real tower.</strong> Even a small ball
+can hurt somebody badly.</p>
 <h2 id="extra-challenges">Extra challenges</h2>
 <ul>
 <li>Gravity is 3.7 m/s² on Mars and 24.8 m/s² on Jupiter. Add them to
@@ -503,13 +555,41 @@ you.</li>
 first? You only have to change one line in your loop method. What speed
 does the ball start with?</li>
 </ul>
+<details>
+<summary>Some answers</summary>
+
+<ul>
+<li>On Mars it falls for 4.3 seconds, and on Jupiter for 1.7 seconds. On
+Jupiter it lands with 150 km/h. (There is no ground on Jupiter, so
+imagine one.)</li>
+<li>About 122.5 meters.</li>
+<li>The speed starts at -10 m/s, because in this program <em>down</em>
+is plus. The ball first goes up to almost 40 meters. It lands after 3.9
+seconds with 100 km/h.</li>
+</ul>
+</details>
+
 <p>Finished, or really stuck? There is a solution as well. Ask your
 parent or teacher: <a href="https://github.com/jquanta/jquanta-physics#for-parents-and-teachers">this
 is where they find it</a>.</p>
-<p><strong>You now know everything you need for the big one:</strong>
-the <a href="../4_basketball/basketball.html">basketball exercise</a>.
-That is also a ball that falls, but this time it flies forward as
-well.</p>
+<h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
+<ul>
+<li><strong>The tower:</strong> 34.8 meters, from <a href="https://en.wikipedia.org/wiki/Rundetaarn">Rundetaarn</a> on
+Wikipedia.</li>
+<li><strong>Stevin and De Groot:</strong> <a href="https://en.wikipedia.org/wiki/Delft_tower_experiment">Delft tower
+experiment</a> on Wikipedia. The balls fell 30 feet, which is about 9
+meters.</li>
+<li><strong>The hammer and the feather:</strong> <a href="https://en.wikipedia.org/wiki/Apollo_15">Apollo 15</a> on
+Wikipedia.</li>
+<li><strong>The gravity:</strong> the <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/">planetary fact
+sheets</a> of NASA, rounded.</li>
+<li><strong>The falls through air:</strong> calculated with <a href="https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/simulation/Flight.java"><code>Flight</code></a>
+from the library. You use it yourself in <a href="../5_the_impossible_throw/the_impossible_throw.html">The
+impossible throw</a>.</li>
+</ul>
+<p><strong>Next:</strong> <a href="../4_basketball/basketball.html">Basketball</a>. You now know
+everything you need for this big one. It is also a ball that falls, but
+this time it flies forward as well.</p>
 <nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>
 </body>
 </html>

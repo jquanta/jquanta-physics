@@ -15,6 +15,8 @@ You are going to write a program that predicts what sinks and what floats.
 
 It helps if you have done [The race](../1_the_race/the_race.md) first.
 
+**Guess first:** you have two bowling balls of exactly the same size. One weighs 4 kg and the other 7 kg. Which of them float?
+
 ## The physics: density
 
 Density tells you how heavy something is *for its size*. Take 1 liter of different things and weigh it:
@@ -161,7 +163,7 @@ for (Thing thing : things) {
 
 The `for` loop does the same for every thing in the list. At first it only prints the names. Change it, so that it prints whether each thing sinks or floats.
 
-Then add two bowling balls to the list. They are the same size, with a radius of 10.8 cm, but one weighs 4 kg and the other 7 kg. **Before you run it: what do you think will happen?**
+Then add two bowling balls to the list. They are the same size, with a radius of 10.8 cm, but one weighs 4 kg and the other 7 kg. What was your guess? Run it to see if you were right.
 
 <details>
 <summary>The answer</summary>
@@ -179,7 +181,26 @@ Find some things in the kitchen that are allowed to get wet: an apple, a potato,
 3. Add it to your list and let your program predict: sink or float?
 4. Let go of it. Was your program right?
 
-Try the orange twice: first with its peel, then without. You may be surprised.
+Try the orange twice: first with its peel, then without. Guess first!
+
+<details>
+<summary>What happens with the orange?</summary>
+
+With its peel, it floats. Without its peel, it sinks! The peel is full of tiny holes with air in them, so it is very light for its size. The orange got *lighter* when you peeled it, and now it sinks. So it is really not about weight.
+
+</details>
+
+## How sure is this?
+
+**From real sources:** the sizes and weights of the balls, and the density of the Dead Sea.
+
+**Our choice:** both bowling balls are exactly the same size, and they have no holes for your fingers. Real ones have holes. Water runs into them, and then the ball sinks a bit more easily.
+
+**Left out:**
+
+- Salt water is heavier than fresh water, and warm water is a bit lighter than cold water. That only matters for a ball that weighs almost as much as the water.
+- Your kitchen scale and your measuring jug are never perfect. If your answer is very close to 1000 kg/m³, your program can be wrong. An egg is a good example.
+- A ship is made of iron, and still it floats. It is full of air, so you have to divide its mass by the volume of the *whole* ship.
 
 ## Extra challenges
 
@@ -204,6 +225,21 @@ Everything above the line is heavier than the same amount of water, so it sinks.
 
 </details>
 
+<details>
+<summary>Some answers</summary>
+
+- **The Dead Sea:** nothing changes for these balls. The golf ball has a density of about 1140 kg/m³, so it floats there, and in normal water it doesn't. The bowling ball of 7 kg has 1330 kg/m³, and it sinks even there.
+- **The heaviest bowling ball that floats:** 5.28 kg. Bowling balls go up to 7.3 kg. So in a bowling alley, some float and some sink.
+
+</details>
+
 Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
 
-Next exercise: [The big drop](../3_the_big_drop/the_big_drop.md)
+## Where the numbers come from
+
+- **The balls:** [Basketball](https://en.wikipedia.org/wiki/Basketball_(ball)), [Golf ball](https://en.wikipedia.org/wiki/Golf_ball) and [Bowling ball](https://en.wikipedia.org/wiki/Bowling_ball) on Wikipedia, rounded.
+- **The Dead Sea:** 1.24 kg per liter, from [Dead Sea](https://en.wikipedia.org/wiki/Dead_Sea) on Wikipedia.
+- **Cork, ice and iron:** [Density](https://en.wikipedia.org/wiki/Density) on Wikipedia.
+- **The orange:** [Orange life jacket](https://blog.doublehelix.csiro.au/orange-life-jacket), by the Australian science organization CSIRO.
+
+**Next:** [The big drop](../3_the_big_drop/the_big_drop.md)

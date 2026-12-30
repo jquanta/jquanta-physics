@@ -151,6 +151,8 @@ code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
 code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
 code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+
+@media print { :root, :root[data-theme] { color-scheme: light only; } }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -175,6 +177,8 @@ closer to the finish. But how much closer?</p>
 <li><strong>You get:</strong> a program that is almost finished. Only
 the calculations are missing.</li>
 </ul>
+<p><strong>Guess first:</strong> how far ahead of Bolt must you start?
+10 meters, 30 meters or 60 meters?</p>
 <h2 id="the-physics-speed">The physics: speed</h2>
 <p>Speed tells you how far you get in a certain time. If you walk 10
 meters in 5 seconds, you walk 2 meters every second. We write that as 2
@@ -339,7 +343,7 @@ and save that in a <code>Length</code>. Subtract it from
 </details>
 
 <p>With 15 km/h, you need a head start of about 60 meters. So you only
-have to run 40 of the 100 meters!</p>
+have to run 40 of the 100 meters! Was your guess close?</p>
 <h2 id="step-5-see-the-race">Step 5: see the race</h2>
 <p>In <code>main</code>, remove the <code>//</code> in front of
 <code>drawRace</code>. Run the program, and a chart opens.</p>
@@ -364,18 +368,82 @@ thing about DJUnits: it finds this mistake before your program runs.
 With normal numbers, Java would happily calculate 100 + 9.58 = 109.58,
 and nobody would notice that it means nothing.</p>
 <p>Remove the line again when you are done.</p>
+<h2 id="how-sure-is-this">How sure is this?</h2>
+<p><strong>From real sources:</strong> the time of Bolt, and the speed
+of a cheetah.</p>
+<p><strong>Our choice:</strong> you run 15 km/h. With your own speed,
+the answer is about you.</p>
+<p><strong>Left out:</strong> nobody runs at the same speed all the
+time. At the start, you stand still. A study with a laser shows how much
+that matters for Bolt:</p>
+<table>
+<thead>
+<tr>
+<th>Part of the race</th>
+<th>Time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The first 10 meters</td>
+<td>1.46 s</td>
+</tr>
+<tr>
+<td>From 60 to 70 meters</td>
+<td>0.81 s</td>
+</tr>
+</tbody>
+</table>
+<p>Calculate his speed from 60 to 70 meters with your own method
+<code>averageSpeed</code>. Then look at your chart again. What would his
+real line look like?</p>
+<details>
+<summary>The answer</summary>
+
+<p>12.3 m/s, or 44 km/h. That is a lot faster than his average of 37.6
+km/h. His real line is a curve: flat at the start, and then steeper and
+steeper.</p>
+<p>Is your head start wrong now? No! For the finish, only his total time
+counts, and that is still 9.58 seconds. But look out with your
+<em>own</em> speed. You measured it over 20 meters, and a large part of
+that was your start.</p>
+</details>
+
 <h2 id="extra-challenges">Extra challenges</h2>
 <ul>
 <li>A cheetah runs about 100 km/h. How much of a head start does Usain
 Bolt need? You don&#39;t need a new method for this.</li>
 <li>You can cycle faster than you can run. How much head start do you
 need on a bike?</li>
+<li>What if the race is 200 meters, and you both keep the same speed?
+Guess first: is your head start the same, or twice as long?</li>
 </ul>
+<details>
+<summary>Some answers</summary>
+
+<ul>
+<li>Bolt needs 62 meters. So against a cheetah, he is about as slow as
+you are against him!</li>
+<li>With 20 km/h, you need 47 meters.</li>
+<li>Twice as long: 120 meters. In twice the time, you fall behind twice
+as much.</li>
+</ul>
+</details>
+
 <p>Finished, or really stuck? There is a solution as well. Ask your
 parent or teacher: <a href="https://github.com/jquanta/jquanta-physics#for-parents-and-teachers">this
 is where they find it</a>.</p>
-<p>Next exercise: <a href="../2_sink_or_float/sink_or_float.html">Sink
-or float?</a></p>
+<h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
+<ul>
+<li><strong>Usain Bolt:</strong> the <a href="https://en.wikipedia.org/wiki/Men%27s_100_metres_world_record_progression">world
+record of 9.58 seconds</a> on Wikipedia. The times of the parts of the
+race come from <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10669785/">a study of his
+race with a laser</a> (2023). They don&#39;t count the time before he starts
+to move.</li>
+<li><strong>The cheetah:</strong> <a href="https://en.wikipedia.org/wiki/Cheetah">Cheetah</a> on Wikipedia:
+93 to 104 km/h.</li>
+</ul>
+<p><strong>Next:</strong> <a href="../2_sink_or_float/sink_or_float.html">Sink or float?</a></p>
 <nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>
 </body>
 </html>

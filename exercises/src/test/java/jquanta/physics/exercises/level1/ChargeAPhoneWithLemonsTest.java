@@ -49,6 +49,26 @@ public class ChargeAPhoneWithLemonsTest {
     }
 
     @Test
+    public void testBestRowLosesHalf() {
+        Assertions.assertEquals(9.9, LEMON.si * 11, 1e-9);
+        Assertions.assertEquals(4.9, LEMON.si * 11 - phoneVoltage(11, rowsNeeded(11)).si, 0.01);
+    }
+
+    @Test
+    public void testWeakLemons() {
+        // With 0.5 mA, the resistance inside is twice as large: 44,451 lemons are enough, and one row less is not
+        Assertions.assertTrue(withWeakLemons(11, 44_451 / 11) >= 5);
+        for (int perRow = 6; perRow <= 30; perRow++) {
+            Assertions.assertTrue(withWeakLemons(perRow, 44_450 / perRow) < 5);
+        }
+    }
+
+    private static double withWeakLemons(int perRow, int rows) {
+        double inside = 2 * INSIDE_LEMON.si * perRow / rows;
+        return LEMON.si * perRow * INSIDE_PHONE.si / (inside + INSIDE_PHONE.si);
+    }
+
+    @Test
     public void testTooFewInARow() {
         Assertions.assertThrows(IllegalArgumentException.class, () -> rowsNeeded(5));
     }

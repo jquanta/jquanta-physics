@@ -13,6 +13,8 @@ In [The big drop](../3_the_big_drop/the_big_drop.md), you followed a ball that f
 
 Do The big drop first. You need what you learned there.
 
+**Guess first:** at which angle can you throw the softest, and still score? 30 degrees, 50 degrees or 70 degrees?
+
 ## The physics: two directions
 
 A ball that flies through the air looks difficult, but there is a trick. Look at both directions separately:
@@ -150,7 +152,7 @@ return speed;
 
 ## Step 5: another angle
 
-Until now, you threw at 45 degrees. But is that the best angle? At which angle do you need the *lowest* speed? Guess first. Then let `main` print the speed for every angle from 25 to 75 degrees, in steps of 5.
+Until now, you threw at 45 degrees. But is that the best angle? At which angle do you need the *lowest* speed? Let `main` print the speed for every angle from 25 to 75 degrees, in steps of 5.
 
 <details>
 <summary>Hint</summary>
@@ -222,7 +224,7 @@ chart.addPoint(name, distance, height);
 
 ## Step 7: see it fly
 
-Your second chart shows three balls that all score. But which one reaches the hoop first? The chart doesn't tell you, because there is no time in it. Guess first!
+Your second chart shows three balls that all get to the hoop. But which one reaches the hoop first? The chart doesn't tell you, because there is no time in it. Guess first!
 
 Then make an animation of the same three throws, with `SimpleAnimation`. Write a method that looks like the one that draws a throw. This one also needs to keep track of the time:
 
@@ -265,6 +267,64 @@ A steep ball has to go all the way up first, and less of its speed goes forward.
 
 </details>
 
+## Step 8: does the ball fit?
+
+So is the flat throw the best one? Not so fast. Until now, you only looked at the *middle* of the ball. But a ball is 24 cm wide, and the hoop is 45 cm wide.
+
+If a ball comes straight down, it sees the whole hoop. If it comes in flat, it sees only a narrow slit:
+
+![Two balls that fly to the same hoop. The ball of 35 degrees comes in flat, and the opening that it sees is narrower than the ball. The ball of 50 degrees comes in steeper, and it fits](fit.svg)
+
+How wide is that opening? You need to know how much of the speed goes *down* at the hoop:
+
+**opening = 45 cm × (speed down ÷ total speed)**
+
+Write a method `opening` that gets a speed and an angle. It starts just like `heightAtHoop`. At the end of the loop, you know `forward` and `up`. The ball is falling, so `up` is less than zero.
+
+Which of your three throws fit? And from which angle does the ball just fit?
+
+<details>
+<summary>Hint: the total speed</summary>
+
+The speed forward and the speed up are two sides of a triangle with a right angle. The total speed is the long side. That is what Pythagoras is for, and Java can do it for you:
+
+```java
+double total = Math.hypot(forward.si, up.si);
+return HOOP_WIDTH.scaleBy(-up.si / total);
+```
+
+`HOOP_WIDTH` is a new constant of 45 cm that you make at the top.
+
+</details>
+
+<details>
+<summary>The answer</summary>
+
+| You throw at | The opening | Does it fit? |
+|---|---|---|
+| 35 degrees | 14 cm | no |
+| 45 degrees | 24.1 cm | only just |
+| 50 degrees | 29 cm | yes |
+| 65 degrees | 39 cm | yes |
+
+The flat throw was the first at the hoop, but it hits the ring. From this distance you need at least 45 degrees.
+
+And the throw of 50 degrees? It is the softest one, *and* it fits with 5 cm to spare. A steeper ball has even more room, but then you must throw harder. So choosing an angle is always a compromise.
+
+</details>
+
+## How sure is this?
+
+**From real sources:** the height and the width of the hoop, and the size of the ball.
+
+**Our choice:** you stand 8 meters away, and the ball leaves your hands at 1.6 meters.
+
+**Left out:**
+
+- **The air.** The library can calculate with air. Then you need 10.5 m/s at 50 degrees, and not 9.7. That is 8% faster. But the best angle hardly changes.
+- **The ring and the board.** A ball that touches the ring can still fall in. So a throw below 45 degrees is not always a miss, but it needs luck.
+- **Spin.** Good players let the ball turn backwards. It helps when the ball bounces on the ring or the board.
+
 ## Extra challenges
 
 - **Free throw:** the middle of the hoop is then only 4.2 meters away. How fast must you throw?
@@ -280,6 +340,21 @@ A steep ball has to go all the way up first, and less of its speed goes forward.
 
 </details>
 
+<details>
+<summary>Some answers</summary>
+
+- **Free throw:** about 7.7 m/s at 50 degrees.
+- **Taller players:** at 50 degrees, they need 9.4 m/s and you need 9.7. That is not a big difference.
+- **On the Moon:** yes, with only 3.9 m/s, or 14 km/h. Start your search at 1 m/s, or you never see it.
+- **A very flat throw:** the ball is still going *up* when it gets to the hoop. It must fall through it from above.
+
+</details>
+
 Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
+
+## Where the numbers come from
+
+- **The hoop and the ball:** the [equipment rules of FIBA](https://assets.fiba.basketball/image/upload/documents-corporate-fiba-official-rules-2026-equipment-v1-0.pdf), the world basketball organization. The hoop is 45.0 to 45.9 cm wide inside, and a large ball is 75 to 77 cm around. That makes it about 24 cm wide.
+- **The throws with air:** calculated with [`Flight`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/simulation/Flight.java) from the library.
 
 **Next:** [The impossible throw](../5_the_impossible_throw/the_impossible_throw.md), about a program that makes a mistake.

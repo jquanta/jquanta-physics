@@ -13,6 +13,8 @@ More than 2000 years ago, a king had the same problem. He had ordered a crown of
 
 It helps if you have done [Sink or float?](../2_sink_or_float/sink_or_float.md) first.
 
+**Guess first:** how big is 1 kilogram of pure gold? As big as an egg, an orange or a football?
+
 ## The physics: measure with water
 
 Every metal has its own density. If you know the density, you know the metal. You need the mass and the volume:
@@ -126,7 +128,7 @@ The crown weighs exactly 1 kilogram, as it should. The water goes up by 60 milli
 <details>
 <summary>The answer</summary>
 
-No! Its density is about 16,700 kg/m³, and that of gold is 19,300 kg/m³. A crown of pure gold would push the water up by only 52 milliliters.
+No! Its density is about 16,700 kg/m³, and that of gold is 19,300 kg/m³. A crown of pure gold would push the water up by only 52 milliliters. That is about as big as an egg!
 
 `closestMetal` still says "gold", because that is the closest one. A program always gives an answer. You have to decide if it makes sense.
 
@@ -134,7 +136,7 @@ No! Its density is about 16,700 kg/m³, and that of gold is 19,300 kg/m³. A cro
 
 ## Step 5: how much did the goldsmith steal?
 
-The goldsmith replaced some of the gold by copper. How much gold is left?
+The goldsmith replaced some of the gold by another metal. In the old story it was silver. We take copper, because the library knows it. How much gold is left?
 
 Let your program search. Start with 0% gold, and calculate the volume of that crown. It is too large, because copper is much lighter for its size. So try 1%, 2%, 3%, until the volume is 60 milliliters or less.
 
@@ -162,19 +164,73 @@ while (percentage < 100 && volumeOfMix(crown, percentage).gt(volume)) {
 
 </details>
 
+## Step 6: can the king be sure?
+
+Before you put somebody in prison, you want to be very sure. So look at your measuring jug again. It has a line for every 10 milliliters. You can easily be 5 milliliters wrong, and you read it *twice*: before and after.
+
+In the worst case, the crown is not 60 milliliters, but 50 or 70.
+
+1. How much gold is in the crown in both cases?
+2. Do the same with the three blocks. Which ones do you still know for sure?
+
+<details>
+<summary>The answer</summary>
+
+1. With 50 milliliters it is 100% gold, and with 70 milliliters only 70%. So with this jug, the goldsmith can be innocent!
+2. Only block A. It is always closest to aluminum. Block B can be iron or copper, and block C can be lead or copper.
+
+Block A is the largest one. A mistake of 10 milliliters is small if you measure 185 milliliters. But it is a lot if you measure 44.
+
+</details>
+
+Can you think of a better way to measure the crown? Some people think that Archimedes did it like this:
+
+1. Hang the crown on one side of a balance, and 1 kg of pure gold on the other side. They are equally heavy.
+2. Now lower both into water. The water pushes them up, and it pushes hardest against the largest one.
+
+How many grams is the difference? One milliliter of water weighs 1 gram.
+
+<details>
+<summary>The answer</summary>
+
+8 grams. The crown gets 60 grams lighter, and the gold only 52. The balance tips over, and everybody can see it. You don't have to read a jug at all, so there is nothing to read wrong.
+
+</details>
+
+## How sure is this?
+
+**From real sources:** the densities of the metals.
+
+**Our choice:** the three blocks and the crown. We made up their weights, and how far the water goes up.
+
+**The old story:** nobody knows if it is true. The first one who wrote it down was the Roman Vitruvius, about 200 years after Archimedes. Archimedes himself never wrote about a crown, as far as we know.
+
+**Left out:**
+
+- Many metals are a mix. Brass and steel are not in our list, but `closestMetal` always chooses one of the five.
+- If you mix two metals, the volume can change a tiny bit. We just add both volumes.
+- Air bubbles stick to a block under water. Then it looks larger than it is.
+
 ## Extra challenges
 
 - There is another way to recognize a metal. Heat the block to 100 degrees, and drop it in 500 grams of water of 20 degrees. How warm does the water get? `Heat.mixedTemperature` calculates it. Which metals can you tell apart like this, and which ones not?
-- Add silver to your search. It is not in the library, so you have to look up its density, and find your own way to compare it.
+- In the story, the goldsmith used silver. It is not in the library, so you have to look up its density. How much gold is in the crown then?
 - Find something small of metal at home, such as a key or a spoon. Measure it with a kitchen scale and a measuring jug. What does your program say?
 
 <details>
-<summary>The answer of the first one</summary>
+<summary>Some answers</summary>
 
-The water gets 34 degrees with aluminum, 28 with iron, 27 with copper, and 22 with gold or lead. So you can't tell gold and lead apart like this. With their density, that is easy.
+**A hot block:** the water gets 34 degrees with aluminum, 28 with iron, 27 with copper, and 22 with gold or lead. So you can't tell gold and lead apart like this. With their density, that is easy.
+
+**Silver:** its density is 10,500 kg/m³. Then the crown has 82% gold.
 
 </details>
 
 Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
+
+## Where the numbers come from
+
+- **The densities:** the tables in [University Physics](https://openstax.org/details/books/university-physics-volume-1) of OpenStax. Silver comes from [Silver](https://en.wikipedia.org/wiki/Silver) on Wikipedia.
+- **The story of the crown:** [the text of Vitruvius](https://math.nyu.edu/Archimedes/Crown/Vitruvius.html), and why the balance works better: [The Golden Crown](https://math.nyu.edu/Archimedes/Crown/CrownIntro.html) by Chris Rorres.
 
 **Next:** [Jump over a car](../7_jump_over_a_car/jump_over_a_car.md), on another planet.

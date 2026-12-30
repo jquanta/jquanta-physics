@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" font-size="18" role="img" aria-label="The hoop from the side, with two balls of 24 centimeters. A ball that you throw at 35 degrees comes in flat and sees an opening of only 14 centimeters. At 50 degrees it comes in steeper and sees 29 centimeters, so it fits.">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#222"/></marker></defs>
+  <rect width="800" height="420" rx="12" fill="#f4f7fb"/>
+  <text x="400" y="46" text-anchor="middle" font-weight="bold" font-size="24" fill="#222">Does the ball fit?</text>
+  <path d="M155 292L41 255L58 203L335 292Z" fill="#c8452f" opacity="0.18"/>
+  <path d="M155 292L41 255M335 292L58 203" stroke="#c8452f" stroke-width="2" stroke-dasharray="7 6"/>
+  <circle cx="88" cy="242" r="48" fill="#e0813a" stroke="#222" stroke-width="2"/>
+  <text x="88" y="248" text-anchor="middle" font-weight="bold" fill="#222">24 cm</text>
+  <path d="M142 259L201 278" stroke="#222" stroke-width="3" marker-end="url(#a)"/>
+  <path d="M155 292H335" stroke="#6b7280" stroke-width="3" stroke-dasharray="4 5"/>
+  <circle cx="155" cy="292" r="8" fill="#c8452f"/><circle cx="335" cy="292" r="8" fill="#c8452f"/>
+  <g fill="#222" text-anchor="middle"><text x="245" y="326">hoop: 45 cm</text><text x="245" y="360" font-weight="bold" font-size="20">Throw at 35°</text><text x="245" y="388">The ball sees 14 cm: too narrow</text></g>
+  <path d="M530 292L438 216L511 127L710 292Z" fill="#3f7d4e" opacity="0.18"/>
+  <path d="M530 292L438 216M710 292L511 127" stroke="#3f7d4e" stroke-width="2" stroke-dasharray="7 6"/>
+  <circle cx="493" cy="187" r="48" fill="#e0813a" stroke="#222" stroke-width="2"/>
+  <text x="493" y="193" text-anchor="middle" font-weight="bold" fill="#222">24 cm</text>
+  <path d="M537 223L585 263" stroke="#222" stroke-width="3" marker-end="url(#a)"/>
+  <path d="M530 292H710" stroke="#6b7280" stroke-width="3" stroke-dasharray="4 5"/>
+  <circle cx="530" cy="292" r="8" fill="#c8452f"/><circle cx="710" cy="292" r="8" fill="#c8452f"/>
+  <g fill="#222" text-anchor="middle"><text x="620" y="326">hoop: 45 cm</text><text x="620" y="360" font-weight="bold" font-size="20">Throw at 50°</text><text x="620" y="388">The ball sees 29 cm: it fits</text></g>
+</svg>

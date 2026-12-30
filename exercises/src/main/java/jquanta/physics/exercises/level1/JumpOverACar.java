@@ -11,6 +11,7 @@ import org.djunits.quantity.*;
 public class JumpOverACar {
 
     private static final Mass YOU = new Mass(50, Mass.Unit.kg);
+    private static final Mass SPACE_SUIT = new Mass(96, Mass.Unit.kg);
     private static final Length JUMP_ON_EARTH = new Length(40, Length.Unit.cm);
     private static final Length CAR = new Length(1.5, Length.Unit.m);
 
@@ -27,6 +28,9 @@ public class JumpOverACar {
             }
         }
 
+        System.out.println("On the Moon with a space suit: "
+                + jumpHeightInSuit(SolarSystem.MOON.gravity()).format(Length.Unit.cm));
+
         System.out.println("You can jump off an asteroid with a radius of " + largestAsteroidToJumpOff());
     }
 
@@ -37,6 +41,11 @@ public class JumpOverACar {
 
     public static Length jumpHeight(Acceleration gravity) {
         return Dynamics.heightFromEnergy(jumpEnergy(), YOU, gravity);
+    }
+
+    /** The energy is still the same, but now it must lift you and the suit. */
+    public static Length jumpHeightInSuit(Acceleration gravity) {
+        return Dynamics.heightFromEnergy(jumpEnergy(), YOU.add(SPACE_SUIT), gravity);
     }
 
     /**

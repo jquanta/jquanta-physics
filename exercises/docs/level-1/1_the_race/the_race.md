@@ -13,6 +13,8 @@ You are going to write a program that calculates it.
 - **Java:** variables, methods and `return`
 - **You get:** a program that is almost finished. Only the calculations are missing.
 
+**Guess first:** how far ahead of Bolt must you start? 10 meters, 30 meters or 60 meters?
+
 ## The physics: speed
 
 Speed tells you how far you get in a certain time. If you walk 10 meters in 5 seconds, you walk 2 meters every second. We write that as 2 m/s.
@@ -146,7 +148,7 @@ Use `raceTime` to calculate how far the slow runner gets, and save that in a `Le
 
 </details>
 
-With 15 km/h, you need a head start of about 60 meters. So you only have to run 40 of the 100 meters!
+With 15 km/h, you need a head start of about 60 meters. So you only have to run 40 of the 100 meters! Was your guess close?
 
 ## Step 5: see the race
 
@@ -177,11 +179,50 @@ IntelliJ makes it red, and the program won't start. That is the best thing about
 
 Remove the line again when you are done.
 
+## How sure is this?
+
+**From real sources:** the time of Bolt, and the speed of a cheetah.
+
+**Our choice:** you run 15 km/h. With your own speed, the answer is about you.
+
+**Left out:** nobody runs at the same speed all the time. At the start, you stand still. A study with a laser shows how much that matters for Bolt:
+
+| Part of the race | Time |
+|---|---|
+| The first 10 meters | 1.46 s |
+| From 60 to 70 meters | 0.81 s |
+
+Calculate his speed from 60 to 70 meters with your own method `averageSpeed`. Then look at your chart again. What would his real line look like?
+
+<details>
+<summary>The answer</summary>
+
+12.3 m/s, or 44 km/h. That is a lot faster than his average of 37.6 km/h. His real line is a curve: flat at the start, and then steeper and steeper.
+
+Is your head start wrong now? No! For the finish, only his total time counts, and that is still 9.58 seconds. But look out with your *own* speed. You measured it over 20 meters, and a large part of that was your start.
+
+</details>
+
 ## Extra challenges
 
 - A cheetah runs about 100 km/h. How much of a head start does Usain Bolt need? You don't need a new method for this.
 - You can cycle faster than you can run. How much head start do you need on a bike?
+- What if the race is 200 meters, and you both keep the same speed? Guess first: is your head start the same, or twice as long?
+
+<details>
+<summary>Some answers</summary>
+
+- Bolt needs 62 meters. So against a cheetah, he is about as slow as you are against him!
+- With 20 km/h, you need 47 meters.
+- Twice as long: 120 meters. In twice the time, you fall behind twice as much.
+
+</details>
 
 Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-physics#for-parents-and-teachers).
 
-Next exercise: [Sink or float?](../2_sink_or_float/sink_or_float.md)
+## Where the numbers come from
+
+- **Usain Bolt:** the [world record of 9.58 seconds](https://en.wikipedia.org/wiki/Men%27s_100_metres_world_record_progression) on Wikipedia. The times of the parts of the race come from [a study of his race with a laser](https://pmc.ncbi.nlm.nih.gov/articles/PMC10669785/) (2023). They don't count the time before he starts to move.
+- **The cheetah:** [Cheetah](https://en.wikipedia.org/wiki/Cheetah) on Wikipedia: 93 to 104 km/h.
+
+**Next:** [Sink or float?](../2_sink_or_float/sink_or_float.md)

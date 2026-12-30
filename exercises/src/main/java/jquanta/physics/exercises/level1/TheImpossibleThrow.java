@@ -33,6 +33,10 @@ public class TheImpossibleThrow {
         System.out.println("A bowling ball reaches "
                 + maximumHeight(kineticEnergy(bowlingBall, speed), bowlingBall, EARTH));
 
+        // Also step 5: twice as fast is four times as high
+        System.out.println("At 100 km/h, the ball reaches "
+                + maximumHeight(kineticEnergy(mass, speed.scaleBy(2)), mass, EARTH));
+
         // Step 6: with air
         Ball basketball = new Ball(mass, new Length(12, Length.Unit.cm), 0.5);
         List<Flight.Snapshot> flight = Flight.simulate(basketball, speed, STRAIGHT_UP, Length.ZERO);

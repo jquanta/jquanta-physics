@@ -39,6 +39,16 @@ public class MysteryMetal {
         // Step 5: how much gold is in it?
         System.out.println("The crown has " + percentageOfGold(crown, crownVolume) + "% gold");
 
+        // Step 6: the jug can be 10 milliliters wrong
+        for (Block block : blocks) {
+            for (double mistake : new double[] {-10, 10}) {
+                Density density = density(block.mass(), water, block.waterAfter().add(milliliters(mistake)));
+                System.out.println(block.name() + " can also be " + closestMetal(density));
+            }
+        }
+        System.out.println("The crown has " + percentageOfGold(crown, milliliters(70)) + "% to "
+                + percentageOfGold(crown, milliliters(50)) + "% gold");
+
         // Extra: a hot block in cold water
         for (Material metal : METALS) {
             Temperature mixed = Heat.mixedTemperature(halfKilo, metal, new Temperature(100, Temperature.Unit.degC),

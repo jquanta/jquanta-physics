@@ -151,6 +151,8 @@ code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
 code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
 code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 @media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+
+@media print { :root, :root[data-theme] { color-scheme: light only; } }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
@@ -172,6 +174,8 @@ are used to</li>
 </ul>
 <p>It helps if you have done <a href="../5_the_impossible_throw/the_impossible_throw.html">The
 impossible throw</a> first.</p>
+<p><strong>Guess first:</strong> on how many of the other planets can
+you jump over a car?</p>
 <h2 id="the-physics-your-legs-dont-know-where-they-are">The physics:
 your legs don&#39;t know where they are</h2>
 <p>When you jump, your legs give you energy. They give you the same
@@ -211,7 +215,7 @@ energy, your mass and the gravity. You jump 2.4 meters high!</p>
 <p><code>SolarSystem.values()</code> gives you the Sun, all planets and
 the Moon. Go through them with a loop, and print how high you jump. Also
 print a message where you can jump over a car of 1.5 meters high.</p>
-<p>Guess first: on how many planets can you do it?</p>
+<p>What was your guess: on how many planets can you do it?</p>
 <details>
 <summary>The answer</summary>
 
@@ -270,7 +274,37 @@ that Jupiter, Saturn, Uranus and Neptune have no ground to stand on.</p>
 </details>
 
 <p>Does your mass make a difference? Change it and see.</p>
-<h2 id="step-4-never-come-back">Step 4: never come back</h2>
+<h2 id="step-4-put-on-your-space-suit">Step 4: put on your space
+suit</h2>
+<p>You did something very dangerous in step 2: you jumped on the Moon
+without a space suit! The suit of the astronauts, with everything on
+their back, was 96 kg. That is a lot more than you.</p>
+<p>Your legs still give the same energy. But now they must lift you
+<em>and</em> the suit. How high do you jump on the Moon now?</p>
+<details>
+<summary>Hint</summary>
+
+<p>The energy stays the same, so calculate it with only
+<code>you</code>. For the height, you need the mass of both:
+<code>you.add(suit)</code>.</p>
+</details>
+
+<details>
+<summary>The answer</summary>
+
+<p>83 centimeters. So you <em>can&#39;t</em> jump over a car on the
+Moon!</p>
+<p>In step 3 your mass made no difference, and now it does. Why? If you
+weigh more, your own legs are stronger too: you measured your jump with
+your own body. But a suit is only extra weight. It doesn&#39;t make your
+legs stronger.</p>
+<p>In 1972, the astronauts John Young and Charlie Duke really tried who
+could jump highest on the Moon. Duke thought that they got about 120
+centimeters high. Then he fell on his back, and was very scared: the
+pack with his air was there.</p>
+</details>
+
+<h2 id="step-5-never-come-back">Step 5: never come back</h2>
 <p>If you throw something up, it falls down again. But if it goes fast
 enough, it never does. That is the <em>escape speed</em>. On Earth, it
 is 11.2 km/s: even a rocket needs a lot of fuel for that.</p>
@@ -306,6 +340,25 @@ with a radius of up to about 2.3 kilometers. So be careful if you ever
 walk on one!</p>
 </details>
 
+<h2 id="how-sure-is-this">How sure is this?</h2>
+<p><strong>From real sources:</strong> the gravity everywhere, and the
+mass of the space suit.</p>
+<p><strong>Our choice:</strong> you are 50 kg and you jump 40 cm. The
+asteroid is a perfect ball of rock.</p>
+<p><strong>Left out:</strong></p>
+<ul>
+<li>Your legs also have to lift you while you stretch them. On the Moon
+that takes less energy, so more is left for the jump. You get a bit
+higher than we say.</li>
+<li>A space suit is stiff. You can&#39;t bend your knees well, so you get
+less high than we say.</li>
+<li>On Jupiter, Saturn, Uranus and Neptune there is no ground. On the
+Sun it is 5500 °C. On Venus it is hot enough to melt lead. So please
+stay at home.</li>
+</ul>
+<p>You see: one thing makes the answer higher, and the other makes it
+lower. The real jump of the astronauts was about what you expect for two
+strong adults. So our simple idea is not bad at all.</p>
 <h2 id="extra-challenges">Extra challenges</h2>
 <ul>
 <li>How high must your jump be on Earth, to get over a car on Mars?</li>
@@ -317,17 +370,31 @@ ball.</li>
 <code>Dynamics</code> are your tools.</li>
 </ul>
 <details>
-<summary>The answer of the first one</summary>
+<summary>Some answers</summary>
 
-<p>57 centimeters. Gravity on Mars is 2.63 times as weak, so you need
-1.5 m ÷ 2.63.</p>
+<p><strong>Over a car on Mars:</strong> 57 centimeters. Gravity on Mars
+is 2.63 times as weak, so you need 1.5 m ÷ 2.63.</p>
+<p><strong>The long jump:</strong> the Moon. With 2.8 m/s at 45 degrees
+you get 80 centimeters far on Earth, and 4.8 meters on the Moon. (Real
+long jumpers run first, so they are much faster.)</p>
 </details>
 
 <p>Finished, or really stuck? There is a solution as well. Ask your
 parent or teacher: <a href="https://github.com/jquanta/jquanta-physics#for-parents-and-teachers">this
 is where they find it</a>.</p>
+<h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
+<ul>
+<li><strong>The planets, the Sun and the Moon:</strong> the <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/">planetary fact
+sheets</a> of NASA.</li>
+<li><strong>The space suit:</strong> 96.2 kg for Apollo 15 to 17, from
+<a href="https://en.wikipedia.org/wiki/Apollo/Skylab_spacesuit">Apollo/Skylab
+spacesuit</a> on Wikipedia.</li>
+<li><strong>The high jump on the Moon:</strong> <a href="https://www.moonhoaxdebunked.com/2017/07/67-why-did-astronauts-only-make-miserly.html">Why
+did the astronauts only make such low jumps?</a> by Paolo Attivissimo,
+with the words of Duke himself.</li>
+</ul>
 <p><strong>Next:</strong> <a href="../8_charge_a_phone_with_lemons/charge_a_phone_with_lemons.html">Charge
-a phone with lemons</a>.</p>
+a phone with lemons</a>, about a very weak battery.</p>
 <nav><a class="home" href="../../../../index.html">← JQuanta Physics</a></nav>
 </body>
 </html>

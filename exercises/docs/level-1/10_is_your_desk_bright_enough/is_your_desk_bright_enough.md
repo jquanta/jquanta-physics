@@ -9,7 +9,7 @@
 - **Java:** your own methods, a loop and a chart
 - **You get:** an empty file
 
-Guess first: you hold a lamp twice as far from your book. How much darker does it get?
+**Guess first:** you hold a lamp twice as far from your book. How much darker does it get?
 
 ## The physics: lumen and lux are not the same
 
@@ -211,6 +211,20 @@ Far away, it's brighter than you calculated. That's the light that comes back fr
 </details>
 
 And how many lux do you have on your own desk?
+
+## How sure is this?
+
+**From real sources:** how bright places are, the 800 lumen, and the candle.
+
+**Our choice:** 500 lux for homework, the shade that uses a quarter of all directions, and the spotlight.
+
+**Left out:**
+
+- **The walls and the ceiling.** They send light back, so your desk is brighter than we say. In a small white room, that can be a lot.
+- **The lamp.** A real one doesn't shine equally in all directions: there is no light at the side of the screw. And a real shade keeps a bit of the light for itself.
+- **The angle.** Light that comes from the side covers more desk, so it is weaker. We always put the lamp right above your book.
+
+You can check it yourself: step 7 is a real measurement. If your number is *higher* than ours, you probably found your walls.
 
 ## Extra challenges
 

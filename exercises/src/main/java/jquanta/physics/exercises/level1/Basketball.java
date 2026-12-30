@@ -12,6 +12,7 @@ public class Basketball {
 
     private static final Length HOOP_DISTANCE = new Length(8, Length.Unit.m);
     private static final Length HOOP_HEIGHT = new Length(3.05, Length.Unit.m);
+    private static final Length HOOP_WIDTH = new Length(45, Length.Unit.cm);
     private static final Length START_HEIGHT = new Length(1.6, Length.Unit.m);
     private static final Acceleration GRAVITY = new Acceleration(9.8, Acceleration.Unit.m_s2);
     private static final Duration STEP = new Duration(0.001, Duration.Unit.s);
@@ -19,7 +20,8 @@ public class Basketball {
     public static void main(String[] args) {
         for (int degrees = 25; degrees <= 75; degrees += 5) {
             Speed speed = scoringSpeed(new Angle(degrees, Angle.Unit.deg));
-            System.out.println(degrees + " degrees: " + speed);
+            Length opening = opening(speed, new Angle(degrees, Angle.Unit.deg));
+            System.out.println(degrees + " degrees: " + speed + ", and the ball sees " + opening.format(Length.Unit.cm));
         }
 
         drawDifferentSpeeds(new Angle(50, Angle.Unit.deg));
@@ -84,6 +86,22 @@ public class Basketball {
             speed = speed.add(new Speed(0.1, Speed.Unit.m_s));
         }
         return speed;
+    }
+
+    /**
+     * How wide the hoop is for a ball that comes in like this. Straight down, it is the whole hoop. Flat, it is only a slit.
+     */
+    public static Length opening(Speed speed, Angle angle) {
+        Speed forward = speed.scaleBy(Math.cos(angle.si));
+        Speed up = speed.scaleBy(Math.sin(angle.si));
+        Length distance = Length.ZERO;
+
+        while (distance.lt(HOOP_DISTANCE)) {
+            distance = distance.add(forward.multiply(STEP));
+            up = up.subtract(GRAVITY.multiply(STEP));
+        }
+        double total = Math.hypot(forward.si, up.si);
+        return HOOP_WIDTH.scaleBy(-up.si / total);
     }
 
     /**
