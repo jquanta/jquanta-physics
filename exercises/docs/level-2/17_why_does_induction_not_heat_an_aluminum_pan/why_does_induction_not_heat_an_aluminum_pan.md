@@ -43,7 +43,7 @@ At one skin depth, the current is only 37% of the current at the surface. The he
 
 That is true for a square of 1 cm, and for a square of 1 m. A larger square is a wider road for the current, but also a longer one, so the size makes no difference. The same current makes more heat where R is higher. That is the secret of this exercise.
 
-You don't have to type these formulas. They are in `AlternatingCurrent`, in the `jquanta.physics.electricity` package: `resonantFrequency`, `skinDepth` and `surfaceResistance`. DJUnits has no quantity for a resistivity, so you make it yourself, as a resistance times a length: Ω times m.
+You don't have to type these formulas. They are in [`AlternatingCurrent`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/electricity/AlternatingCurrent.java), in the `jquanta.physics.electricity` package: `resonantFrequency`, `skinDepth` and `surfaceResistance`. DJUnits has no quantity for a resistivity, so you make it yourself, as a resistance times a length: Ω times m.
 
 ## The numbers
 

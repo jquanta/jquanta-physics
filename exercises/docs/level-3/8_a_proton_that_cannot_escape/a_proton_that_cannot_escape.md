@@ -39,7 +39,7 @@ Work in `exercises/src/main/java/jquanta/physics/exercises/level3/AProtonThatCan
 <details>
 <summary>Hint</summary>
 
-The mass and the charge of a proton are `Constants.PROTONMASS` and `Constants.PROTONCHARGE`. DJUnits knows the unit: `new Energy(50, Energy.Unit.MeV)`. At this speed, you need the formula of Einstein: `Relativity.speed(mass, energy)` uses it. The radius of the Earth is in `SolarSystem.EARTH`.
+The mass and the charge of a proton are `Constants.PROTONMASS` and `Constants.PROTONCHARGE`. DJUnits knows the unit: `new Energy(50, Energy.Unit.MeV)`. At this speed, you need the formula of Einstein: `Relativity.speed(mass, energy)` uses it. The radius of the Earth is in [`SolarSystem.EARTH`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/space/SolarSystem.java#L23).
 
 A place is a vector, with three lengths. [Making a 3D animation](../../making_a_3d_animation.md#counting-with-vectors) shows you how to count with vectors.
 

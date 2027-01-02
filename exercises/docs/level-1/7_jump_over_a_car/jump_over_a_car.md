@@ -25,7 +25,7 @@ If gravity is half as strong, you get twice as high.
 
 Stand next to a wall and reach up as high as you can. Remember that place. Now jump, and touch the wall at the highest point. The distance between both places is your jump. The answers below are for a jump of 40 centimeters.
 
-Make the class in `JumpOverACar.java`. Calculate the energy of your jump. The library can help you: look at the methods in `Dynamics`.
+Make the class in `JumpOverACar.java`. Calculate the energy of your jump. The library can help you: look at the methods in [`Dynamics`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/mechanics/Dynamics.java).
 
 <details>
 <summary>Hint</summary>
@@ -154,7 +154,7 @@ You see: one thing makes the answer higher, and the other makes it lower. The re
 
 - How high must your jump be on Earth, to get over a car on Mars?
 - What is the best place for the long jump? Use `Kinematics.lengthOfThrow`: for a formula, you are just a ball.
-- Think of your own question about another planet, and answer it. `SolarSystem`, `Gravitation` and `Dynamics` are your tools.
+- Think of your own question about another planet, and answer it. [`SolarSystem`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/space/SolarSystem.java), [`Gravitation`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/space/Gravitation.java) and `Dynamics` are your tools.
 
 <details>
 <summary>Some answers</summary>

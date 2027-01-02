@@ -19,7 +19,7 @@ That time depends on only two things: the length of the string, and gravity. So 
 
 ## Step 1: predict
 
-How long does a string of 1 meter take to swing once, back and forth? Look in the class `Oscillations` of the library.
+How long does a string of 1 meter take to swing once, back and forth? Look in the class [`Oscillations`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/mechanics/Oscillations.java) of the library.
 
 And what happens if you take a heavier stone? Look at what the method wants to know from you.
 

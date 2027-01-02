@@ -21,7 +21,7 @@ Light is 1.33 times as slow in water as in air. That number is the *refractive i
 
 Take care: you measure these angles from the line that stands *straight up* on the water, not from the water itself. Light that comes straight from above has an angle of 0, and doesn't bend.
 
-The class `Light` in the library knows this law.
+The class [`Light`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/waves/Light.java) in the library knows this law.
 
 ## Step 1: the window
 

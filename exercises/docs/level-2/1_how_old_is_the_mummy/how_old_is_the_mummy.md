@@ -47,7 +47,7 @@ DJUnits knows seconds, days and weeks, but no years. A year has about 365.25 day
 
 ## Step 2: the age
 
-Write a method that gets the activity of 1 gram of carbon, and returns how old it is. The class `Decay` in the library can do the difficult part. Look at its methods and their comments. What do you have to give it?
+Write a method that gets the activity of 1 gram of carbon, and returns how old it is. The class [`Decay`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/modern/Decay.java) in the library can do the difficult part. Look at its methods and their comments. What do you have to give it?
 
 How do you know that your method is right? Write a test. You need a mummy of which you already know the age.
 

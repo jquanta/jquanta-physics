@@ -31,7 +31,7 @@ If there is too little wind, a windmill stands still. If there is too much, it w
 2. The sails make a circle of 27 meters wide. How much power does the wind bring through that circle, at 8 m/s?
 3. Which part of the wind does the windmill use?
 
-Look in `Dynamics` and `Material`. For the second question, think of all the air that flies through the circle in one second. How much mass is that? And how much energy does it have?
+Look in [`Dynamics`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/mechanics/Dynamics.java) and [`Material`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/matter/Material.java). For the second question, think of all the air that flies through the circle in one second. How much mass is that? And how much energy does it have?
 
 <details>
 <summary>Hint: how much air?</summary>

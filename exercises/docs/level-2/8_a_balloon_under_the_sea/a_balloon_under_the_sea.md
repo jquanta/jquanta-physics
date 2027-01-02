@@ -21,7 +21,7 @@ All the water above you presses on you. The deeper you go, the more water there 
 
 You blow up a balloon until there are 5 liters of air in it, and go down. How big is it at 10, 20, 30 and 40 meters? Seawater has a density of 1025 kg/m³. The air at the surface has a pressure of 1 atmosphere (`Pressure.Unit.atm`).
 
-Look in `Fluids` and `Gases`, and read the comments well. What presses on the balloon, besides the water?
+Look in [`Fluids`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/matter/Fluids.java) and [`Gases`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/matter/Gases.java), and read the comments well. What presses on the balloon, besides the water?
 
 We forget the rubber of the balloon, which presses a little bit as well.
 

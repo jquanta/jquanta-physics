@@ -27,7 +27,7 @@ Simon Stevin wrote a whole book about things like this in 1586: *The Principles 
 
 ## Step 1: the car
 
-The whole car rests on one end of the lever, 30 centimeters from the fixed point. What is its torque? Look in the class `Rotation` of the library. `Dynamics.weight` makes a force of a mass.
+The whole car rests on one end of the lever, 30 centimeters from the fixed point. What is its torque? Look in the class [`Rotation`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/mechanics/Rotation.java) of the library. `Dynamics.weight` makes a force of a mass.
 
 <details>
 <summary>The answer</summary>

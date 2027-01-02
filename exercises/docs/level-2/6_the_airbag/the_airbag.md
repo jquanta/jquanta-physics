@@ -20,7 +20,7 @@ It helps if you have done [The big drop](../../level-1/3_the_big_drop/the_big_dr
 <details>
 <summary>Hint</summary>
 
-Falling turns energy of height into energy of movement. Look for two methods in `Dynamics`. You need a mass for them. Does it matter which one?
+Falling turns energy of height into energy of movement. Look for two methods in [`Dynamics`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/mechanics/Dynamics.java). You need a mass for them. Does it matter which one?
 
 </details>
 

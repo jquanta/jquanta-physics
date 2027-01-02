@@ -253,7 +253,7 @@ There is something else to learn. Two things were possible: a law that had alway
 
 - **Slow electrons.** Which part of the electrons gets less than 0.1 MeV?
 - **Your own decay.** Can you invent a decay with the particles of `Particle` that balances, but costs energy? Then let your program search for all decays into two particles that are possible.
-- **Fifteen minutes.** Use `Decay` from the library, in `jquanta.physics.modern`. A neutron has a half-life of 608 seconds. A neutron from the Sun with 1 MeV needs about three hours to get here. Which part arrives?
+- **Fifteen minutes.** Use [`Decay`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/modern/Decay.java) from the library, in `jquanta.physics.modern`. A neutron has a half-life of 608 seconds. A neutron from the Sun with 1 MeV needs about three hours to get here. Which part arrives?
 
 <details>
 <summary>The answers</summary>
