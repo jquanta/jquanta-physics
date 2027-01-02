@@ -39,7 +39,7 @@ Work in `exercises/src/main/java/jquanta/physics/exercises/level3/ThrowABallArou
 3. Which part of it goes in the direction of x, and which part in the direction of y?
 4. What are the new speeds, and where is the ball now?
 
-The mass and the radius of the Earth are in `SolarSystem.EARTH`.
+The mass and the radius of the Earth are in [`SolarSystem.EARTH`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/space/SolarSystem.java#L23).
 
 <details>
 <summary>Hint: the design</summary>

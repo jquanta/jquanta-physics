@@ -37,7 +37,7 @@ Lemonade is almost completely water, so we calculate with water. We also forget 
 
 ## Step 1: the lemonade
 
-How much energy must the lemonade lose to get from 25 to 5 degrees? The class `Heat` in the library has a method for it, and `Material.WATER` knows everything about water.
+How much energy must the lemonade lose to get from 25 to 5 degrees? The class [`Heat`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/matter/Heat.java) in the library has a method for it, and [`Material.WATER`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/matter/Material.java#L47) knows everything about water.
 
 <details>
 <summary>Hint</summary>
@@ -67,7 +67,7 @@ Now calculate the three parts for 1 kilogram of ice that ends up as water of 5 d
 <details>
 <summary>Hint</summary>
 
-Pay attention to the material. First it is `Material.ICE`, and after it has melted it is `Material.WATER`. For the melting itself, there is `Heat.energyToMelt`.
+Pay attention to the material. First it is [`Material.ICE`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/matter/Material.java#L44), and after it has melted it is `Material.WATER`. For the melting itself, there is `Heat.energyToMelt`.
 
 </details>
 
@@ -171,7 +171,7 @@ That is probably because of what we forgot: the glass was warm too, and so is th
 
 </details>
 
-So put the glass in your program. It weighs 200 grams, and it is just as warm as the lemonade. `Material.GLASS` is in the library. The glass has to cool down together with the drink. How cold is your drink with 3 cubes now? Guess first: does the glass matter much?
+So put the glass in your program. It weighs 200 grams, and it is just as warm as the lemonade. [`Material.GLASS`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/matter/Material.java#L32) is in the library. The glass has to cool down together with the drink. How cold is your drink with 3 cubes now? Guess first: does the glass matter much?
 
 <details>
 <summary>Hint</summary>

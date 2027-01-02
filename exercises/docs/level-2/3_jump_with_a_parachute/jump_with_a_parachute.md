@@ -35,7 +35,7 @@ The *drag coefficient* tells how well a shape catches the air. Landing at 5 m/s 
 
 ## Step 1: without a parachute
 
-What is your terminal speed if your parachute stays closed? Look for a method in `Fluids`. `Material.AIR.density()` gives you the density of air.
+What is your terminal speed if your parachute stays closed? Look for a method in [`Fluids`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/matter/Fluids.java). `Material.AIR.density()` gives you the density of air.
 
 <details>
 <summary>The answer</summary>

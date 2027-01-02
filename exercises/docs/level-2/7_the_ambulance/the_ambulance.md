@@ -23,7 +23,7 @@ The driver hears nothing special. The siren itself doesn't change.
 
 The siren has a frequency of 700 Hz, and the ambulance drives 90 km/h. It is 15 degrees outside. Which frequency do you hear before it passes you, and which one after that?
 
-You find everything you need in the class `Waves`. Read the comments: what do you do when it drives away?
+You find everything you need in the class [`Waves`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/waves/Waves.java). Read the comments: what do you do when it drives away?
 
 <details>
 <summary>The answer</summary>

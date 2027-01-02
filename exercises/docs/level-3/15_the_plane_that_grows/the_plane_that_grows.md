@@ -19,7 +19,7 @@ On the ground, it was a strange machine. The panels of its skin fitted loosely, 
 
 The Blackbird is 32.74 meters long. In the hangar, it is 20 °C. In flight, its skin gets about 300 °C. It is made almost completely of titanium.
 
-1. How much longer does it get? `Heat.expansion` and `Material.TITANIUM` can help you.
+1. How much longer does it get? `Heat.expansion` and [`Material.TITANIUM`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/matter/Material.java#L30) can help you.
 2. And if it was made of aluminum?
 3. A tank doesn't only get longer, but also wider and higher. How many liters does a titanium tank of 1,000 liters gain?
 
@@ -152,7 +152,7 @@ Fuel tanks have seams as well. In the YF-12, there were 3 km of them, filled wit
 
 - **Mach 5.** Which temperature does the nose get? Look for a metal that can take that.
 - **White or black?** Concorde was painted white. Why was that better there? Think about how much a surface of 120 °C radiates, and about the Sun.
-- **A bridge in summer.** A steel bridge of 200 meters is −10 °C in winter and 40 °C in summer. How wide must its gaps be, all together? Use `Material.IRON`. Then look for them the next time you cross one.
+- **A bridge in summer.** A steel bridge of 200 meters is −10 °C in winter and 40 °C in summer. How wide must its gaps be, all together? Use [`Material.IRON`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/matter/Material.java#L26). Then look for them the next time you cross one.
 
 <details>
 <summary>The answers</summary>

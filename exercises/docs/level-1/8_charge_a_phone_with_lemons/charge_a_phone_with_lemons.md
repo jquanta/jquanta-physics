@@ -23,7 +23,7 @@ Push harder, and more flows. Make the hose narrower, and less flows. That is *Oh
 
 **current = voltage ÷ resistance**
 
-The class `Electricity` in the library knows this law. DJUnits has long names for these three: `ElectricPotential`, `ElectricCurrent` and `ElectricalResistance`.
+The class [`Electricity`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/electricity/Electricity.java) in the library knows this law. DJUnits has long names for these three: `ElectricPotential`, `ElectricCurrent` and `ElectricalResistance`.
 
 ## Step 1: what is inside?
 

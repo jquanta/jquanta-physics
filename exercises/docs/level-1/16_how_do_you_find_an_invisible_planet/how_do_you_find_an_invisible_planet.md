@@ -32,7 +32,7 @@ Work in `exercises/src/main/java/jquanta/physics/exercises/level1/HowDoYouFindAn
 <details>
 <summary>Hint</summary>
 
-`SolarSystem` knows the radius of the planets and of the Sun:
+[`SolarSystem`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/space/SolarSystem.java) knows the radius of the planets and of the Sun:
 
 ```java
 Length jupiter = SolarSystem.JUPITER.radius();

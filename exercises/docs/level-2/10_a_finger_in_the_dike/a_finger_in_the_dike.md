@@ -21,7 +21,7 @@ All water above you presses on you. So the deeper you go, the higher the pressur
 
 The hole is round and 1.5 centimeters wide. It's 2 meters below the surface of the sea. How hard does the water push against the finger?
 
-Look in `Fluids` for the pressure, and in `Material` for the density of seawater.
+Look in [`Fluids`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/matter/Fluids.java) for the pressure, and in [`Material`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/matter/Material.java) for the density of seawater.
 
 <details>
 <summary>The answer</summary>
@@ -150,7 +150,7 @@ So your force is right to within a few percent. But a dike that is heavy enough 
 
 ## Extra challenges
 
-- **The jet:** the boy pulls his finger out. The water comes out just as fast as a stone that fell 2 meters. (Look in `Kinematics`.) How much water comes through in a night of 10 hours?
+- **The jet:** the boy pulls his finger out. The water comes out just as fast as a stone that fell 2 meters. (Look in [`Kinematics`](https://github.com/jquanta/jquanta-physics/blob/master/lib/src/main/java/jquanta/physics/mechanics/Kinematics.java).) How much water comes through in a night of 10 hours?
 - **Fresh water:** a lake on one side, the sea on the other, both 4 meters high. Who pushes harder, and how much?
 - **A wall instead of a dike:** a wall of concrete, 4 meters high. How wide must it be, to weigh 3 times as much as the push of the sea?
 
